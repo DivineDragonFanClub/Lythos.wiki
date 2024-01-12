@@ -61,7 +61,7 @@ Material - ?
 
 ## Common Conditions
 * PID - Person ID
-* MPID - Message Person ID, typically used over PID (e.x. MPID_Lueur instead of PID_リュール for Alear) 
+* MPID - Name ID, typically used over PID (e.x. MPID_Lueur instead of PID_リュール for Alear) 
 * JID - Job ID (Class)
 * AID - Accessory ID
 * EID - Engage ID
