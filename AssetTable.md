@@ -58,3 +58,16 @@ Voice - The voice set a unit will use.
 FootStep - The sound of a unit's footsteps.
 
 Material - ?
+
+## Common Conditions
+* PID - Person ID
+* MPID - Message Person ID, typically used over PID (e.x. MPID_Lueur instead of PID_リュール for Alear) 
+* JID - Job ID (Class)
+* AID - Accessory ID
+* EID - Engage ID
+* GID - God ID (Emblem)
+* エンゲージ技 - Engage Attack
+* エンゲージ中 - During Engage
+* 女装 - Male 
+* 男装 - Female
+* 私服 - Somniel Clothing
