@@ -11,7 +11,7 @@ DressModel - Used for uBody, the model used in mode 2 for Combat and Exploration
 
 MaskColor###R,G,B - The RGB entries for colors used in models that support recoloring based on a unit, usually set in mode 0 entries for a MPID.
 
-HeadModel - The head used for either mode 1 or 2, oHair for mode 1 and uHair for mode 2.
+HeadModel - The head used for either mode 1 or 2, oHair for mode 1 and uHead for mode 2.
 
 HairModel - The hair used for mode 2, characters with long hair typically use a spine2 hair accessory with this being set to uHair_null.
 
@@ -31,9 +31,9 @@ Left/RightHand - The model that will appear in a unit's hand. Typically used for
 
 Trail - ?
 
-Magic - ?
+Magic - Effect that plays when attacking with weapons. Typically only applies for ranged weapons. If not set on a ranged weapon, the battle will softlock until force-skipped.
 
-Acc#.Locator - The locator bone that will be used in order to postion an accessory on a model.
+Acc#.Locator - The locator bone that will be used in order to position an accessory on a model.
 
 Acc#.Model - The model that an accessory will use.
 
@@ -63,9 +63,10 @@ Material - ?
 * PID - Person ID
 * MPID - Name ID, typically used over PID (e.x. MPID_Lueur instead of PID_リュール for Alear) 
 * JID - Job ID (Class)
-* AID - Accessory ID
-* EID - Engage ID
+* AID - Asset ID (Outfits, accessories, AID_異形兵 (corrupted), AID_レア異形兵(gold or silver corrupted), AID_幻影兵 (fabrication) , and AID_一般兵 (generic soldier). Also used by some DLC emblem weapons.
+* EID - Engage ID (Used for engage outfits and hair colors)
 * GID - God ID (Emblem)
+* IID - Item ID (Weapons and staves)
 * エンゲージ技 - Engage Attack
 * エンゲージ中 - During Engage
 * 男装 - Male 
