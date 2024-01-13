@@ -1,7 +1,7 @@
 WIP
 
 ## AssetTable.xml
-Mode - Which mode the entry will apply to, 1 is for Battle Map, 2 is for Combat/Exploration and 0 is always used.
+Mode - Which mode the entry will apply to, 1 is for Battle Map (oBody), 2 is for Combat/Exploration (uBody) and 0 is always used. 3 is exclusively used for Alear's world map model (gBody).
 
 Conditions - Conditions that need to be met for the entry to be used. Conditions are separated by ; for AND and | for OR.
 
@@ -13,7 +13,7 @@ MaskColor###R,G,B - The RGB entries for colors used in models that support recol
 
 HeadModel - The head used for either mode 1 or 2, oHair for mode 1 and uHead for mode 2.
 
-HairModel - The hair used for mode 2, characters with long hair typically use a spine2 hair accessory with this being set to uHair_null.
+HairModel - The hair used for mode 2, characters with long hair typically use a uacc_spine2 hair accessory with this being set to uHair_null.
 
 HairR,G,B - The color a hair will use, having 0 means it will use the color defined in the hair model bundle. Typically used for engage hair colors.
 
@@ -29,7 +29,7 @@ RideDressModel - The model that a unit's mount will use in mode 2.
 
 Left/RightHand - The model that will appear in a unit's hand. Typically used for IID entries.
 
-Trail - ?
+Trail - ? likely the weapon trails for 1 range weapons.
 
 Magic - Effect that plays when attacking with weapons. Typically only applies for ranged weapons. If not set on a ranged weapon, the battle will softlock until force-skipped.
 
@@ -57,7 +57,11 @@ Voice - The voice set a unit will use.
 
 FootStep - The sound of a unit's footsteps.
 
-Material - ?
+Material - ? possibly also affects the sound made when the unit moves.
+
+## General tips
+* The game will read lines from top to bottom and prioritize the lines at the bottom. For example, if an equippable outfit from a mod is put at the bottom of AssetTable, then equipping this outfit will override the outfit change when engaging. 
+* There does not seem to be a strict limit to the number of lines in AssetTable. However, there does seem to be a limit on the number of unique conditions that the game will read before turning everyone's models into the [Box Man](https://cdn.discordapp.com/attachments/1078157324667064360/1192174293237375076/image.png?ex=65a81dd5&is=6595a8d5&hm=010a654539cb1e3c958374022cc21025fd6ae7fc4df9a10dfa3f225ef2f41eb0&).
 
 ## Common Conditions
 * PID - Person ID
