@@ -1,81 +1,81 @@
 WIP
 
 ## AssetTable.xml
-Mode - Which mode the entry will apply to, 1 is for Battle Map (oBody), 2 is for Combat/Exploration (uBody) and 0 is always used. 3 is exclusively used for Alear's world map model (gBody).
+`Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`).
 
-Conditions - Conditions that need to be met for the entry to be used. Conditions are separated by ; for AND and | for OR.
+`Conditions` - Conditions that need to be met for the entry to be used. Conditions are separated by `;` for `AND` and `|` for `OR`.
 
-BodyModel - This is used for uRig in mode 2 or oBody for mode 1, uRig determines a separate rig from DressModel if needed and determines the model used on the battle map from oBody.
+`BodyModel` - This is used for `uRig` in mode `2` or `oBody` for mode `1`, `uRig` determines a separate rig from `DressModel` if needed and determines the model used on the battle map from oBody.
 
-DressModel - Used for uBody, the model used in mode 2 for Combat and Exploration.
+`DressModel` - Used for `uBody`, the model used in mode `2` for Combat and Exploration.
 
-MaskColor###R,G,B - The RGB entries for colors used in models that support recoloring based on a unit, usually set in mode 0 entries for a MPID.
+`MaskColor###R,G,B `- The RGB entries for colors used in models that support recoloring based on a unit, usually set in mode `0` entries for a MPID.
 
-HeadModel - The head used for either mode 1 or 2, oHair for mode 1 and uHead for mode 2.
+`HeadModel` - The head used for either mode `1` or `2`, `oHair` for mode `1` and `uHead` for mode `2`.
 
-HairModel - The hair used for mode 2, characters with long hair typically use a uacc_spine2 hair accessory with this being set to uHair_null.
+`HairModel` - The hair used for mode `2`, characters with long hair typically use a `uacc_spine2` hair accessory with this being set to `uHair_null`.
 
-HairR,G,B - The color a hair will use, having 0 means it will use the color defined in the hair model bundle. Typically used for engage hair colors.
+`HairR,G,B` - The color a hair will use, having `0` means it will use the color defined in the hair model bundle. Typically used for engage hair colors.
 
-GradR,G,B - The color that hair gradients will use, the location of gradients is determined by the vertex colors of the hair model.
+`GradR,G,B` - The color that hair gradients will use, the location of gradients is determined by the vertex colors of the hair model.
 
-SkinR,G,B - The color that skin will use. This will affect both head and body but for characters with Makeup keywords in their head materials, it will not be used.
+`SkinR,G,B` - The color that skin will use. This will affect both head and body but for characters with Makeup keywords in their head materials, it will not be used.
 
-ToonR,G,B - The color that shadows on the skin will use.
+`ToonR,G,B` - The color that shadows on the skin will use.
 
-RideModel - The model in mode 1 or rig in mode 2 that a unit's mount will use.
+`RideModel` - The model in mode `1` or rig in mode `2` that a unit's mount will use.
 
-RideDressModel - The model that a unit's mount will use in mode 2.
+`RideDressModel` - The model that a unit's mount will use in mode `2`.
 
-Left/RightHand - The model that will appear in a unit's hand. Typically used for IID entries.
+`Left/RightHand` - The model that will appear in a unit's hand. Typically used for IID entries.
 
-Trail - ? likely the weapon trails for 1 range weapons.
+`Trail` - ? likely the weapon trails for 1 range weapons.
 
-Magic - Effect that plays when attacking with weapons. Typically only applies for ranged weapons. If not set on a ranged weapon, the battle will softlock until force-skipped.
+`Magic` - Effect that plays when attacking with weapons. Typically only applies for ranged weapons. If not set on a ranged weapon, the battle will softlock until force-skipped.
 
-Acc#.Locator - The locator bone that will be used in order to position an accessory on a model.
+`Acc#.Locator` - The locator bone that will be used in order to position an accessory on a model.
 
-Acc#.Model - The model that an accessory will use.
+`Acc#.Model` - The model that an accessory will use.
 
-BodyAnim - The animation set that a unit will use when in Combat.
+`BodyAnim` - The animation set that a unit will use when in Combat.
 
-InfoAnim - The animation set that a unit will use when in the Inventory and similar screens.
+`InfoAnim` - The animation set that a unit will use when in the Inventory and similar screens.
 
-TalkAnim - The animation set that a unit will use in dialogue?
+`TalkAnim` - The animation set that a unit will use in dialogue?
 
-DemoAnim - The animation set that a unit will use when selected?
+`DemoAnim` - The animation set that a unit will use when selected?
 
-HubAnim - The animation set that a unit will use in the Somniel.
+`HubAnim` - The animation set that a unit will use in the Somniel.
 
-ScaleX - The scale of a part of the model.
+`ScaleX` - The scale of a part of the model.
 
-VolumeX - The volume of a a part of the model.
+`VolumeX` - The volume of a a part of the model.
 
-MapScaleX - The scale of a part of the model on the battle map.
+`MapScaleX` - The scale of a part of the model on the battle map.
 
-Voice - The voice set a unit will use.
+`Voice` - The voice set a unit will use.
 
-FootStep - The sound of a unit's footsteps.
+`FootStep` - The sound of a unit's footsteps.
 
-Material - ? possibly also affects the sound made when the unit moves.
+`Material` - ? possibly also affects the sound made when the unit moves.
 
 ## General tips
 * The game will read lines from top to bottom and prioritize the lines at the bottom. For example, if an equippable outfit from a mod is put at the bottom of AssetTable, then equipping this outfit will override the outfit change when engaging. 
 * There does not seem to be a strict limit to the number of lines in AssetTable. However, there does seem to be a limit on the number of unique conditions that the game will read before turning everyone's models into the [Box Man](https://cdn.discordapp.com/attachments/1078157324667064360/1192174293237375076/image.png?ex=65a81dd5&is=6595a8d5&hm=010a654539cb1e3c958374022cc21025fd6ae7fc4df9a10dfa3f225ef2f41eb0&).
 
 ## Common Conditions
-* PID - Person ID
-* MPID - Name ID, typically used over PID (e.x. MPID_Lueur instead of PID_リュール for Alear) 
-* JID - Job ID (Class)
-* AID - Asset ID (Outfits, accessories, AID_異形兵 (corrupted), AID_レア異形兵(gold or silver corrupted), AID_幻影兵 (fabrication) , and AID_一般兵 (generic soldier). Also used by some DLC emblem weapons.
-* EID - Engage ID (Used for engage outfits and hair colors)
-* GID - God ID (Emblem)
-* IID - Item ID (Weapons and staves)
-* エンゲージ技 - Engage Attack
-* エンゲージ中 - During Engage
-* 男装 - Male 
-* 女装 - Female
-* 私服 - Somniel Clothing
+* `PID` - Person ID
+* `MPID` - Name ID, typically used over PID (e.x. `MPID_Lueur` instead of `PID_リュール` for Alear) 
+* `JID` - Job ID (Class)
+* `AID` - Asset ID (Outfits, accessories, `AID_異形兵` (corrupted), `AID_レア異形兵`(gold or silver corrupted), `AID_幻影兵` (fabrication), and `AID_一般兵` (generic soldier). Also used by some DLC emblem weapons.
+* `EID` - Engage ID (Used for engage outfits and hair colors)
+* `GID` - God ID (Emblem)
+* `IID` - Item ID (Weapons and staves)
+* `エンゲージ技` - Engage Attack
+* `エンゲージ中` - During Engage
+* `男装` - Male Clothing
+* `女装` - Female Clothing
+* `私服` - Somniel Clothing
 
 ## Character IDs and numbers
 
@@ -189,7 +189,7 @@ Material - ? possibly also affects the sound made when the unit moves.
 | Dark Lucina |   | | 591 |
 | Dark Corrin |   | | 592 |
 
-Please note that for each chapter that an emblem shows up in, they may have a different GID. For example, there exists PID_S014_マルス for Marth's paralogue,  PID_闘技場_マルス for the Arena, GID_M000_マルス for the prologue, GID_相手マルス(not sure), GID_M011_敵マルス for chapter 11, GID_M017_敵マルス, for chapter 17, GID_M021_敵マルス for chapter 21, and GID_M024_敵マルス for chapter 24. Some things to note:
-* 敵 means corrupted or dark, aka red emblems. 
-* If you see M0XX that means the emblem shows up in the XXth main story chapter, E00X for the Xth Fell Xenologue chapter, and S0XX for the paralogue that they show up in.
+Please note that for each chapter that an emblem shows up in, they may have a different GID. For example, there exists `PID_S014_マルス` for Marth's paralogue,  `PID_闘技場_マルス` for the Arena, `GID_M000_マルス` for the prologue, `GID_相手マルス`(not sure), `GID_M011_敵マルス` for chapter 11, `GID_M017_敵マルス`, for chapter 17, `GID_M021_敵マルス` for chapter 21, and `GID_M024_敵マルス `for chapter 24. Some things to note:
+* `敵` ("enemy") means corrupted or dark, aka red emblems.
+* If you see `M0XX` that means the emblem shows up in the XXth main story chapter, `E00X` for the Xth Fell Xenologue chapter, and `S0XX` for the paralogue that they show up in.
 * to keep the list brief, not all appearances of the emblems are included in this list. However, searching up the number should bring you to the line that refers to the emblem's appearance.
