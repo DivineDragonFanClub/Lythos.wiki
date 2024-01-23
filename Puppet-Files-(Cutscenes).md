@@ -2,7 +2,7 @@ Custom cutscenes in Fire Emblem Engage have multiple components, mainly multiple
 
 # Documentation
 
-This first thing to note is that all event functions are in **Japanese**. However, I've documented the majority of the events used in puppet files [here](https://cdn.discordapp.com/attachments/1154895795733155881/1185778782431367219/Puppet.lua?ex=65ac890c&is=659a140c&hm=763097617dff027cdfcb5bb5585f77cd98ada9ba6db3d955c004451086de533e&). While not perfect yet, these functions have their Japanese names (what you'll actually see in puppet files) next to them, like this:
+This first thing to note is that all event functions are in **Japanese**. However, I've documented the majority of the events used in puppet files [here](https://github.com/DivineDragonFanClub/Lythos/blob/master/wiki-resources/Puppet.lua). While not perfect yet, these functions have their Japanese names (what you'll actually see in puppet files) next to them, like this:
 
 ```lua
 ---Shows Chapter Title before fade in
@@ -10,7 +10,7 @@ This first thing to note is that all event functions are in **Japanese**. Howeve
 ---|"CID_XXXX" - ChapterID
 function ShowTitle(cid) end --章タイトル
 ```
-Here, `章タイトル` is the name of the function you'll see in a puppet file. For my own convience, I use a python script I had chatGPT generate for me in order to automatically translate my msbts to Japanese so I don't have to program in it. You can find it [here](https://drive.google.com/file/d/1e5OuOLYK48Btf_MMxFLK6LsfuESSzzB9/view?usp=sharing), use it at your own risk (its safe just inefficient/bad)
+Here, `章タイトル` is the name of the function you'll see in a puppet file. For my own convience, I use a python script I had chatGPT generate for me in order to automatically translate my msbts to Japanese so I don't have to program in it. You can find it [here](https://github.com/DivineDragonFanClub/Lythos/blob/master/wiki-resources/PuppetConvert.py), use it at your own risk (it's safe just inefficient/bad)
 
 # General Structure
 In its most basic form, a cutscene sets up a few things at the start. Let's look at how my custom chapter looks (keep in mind Engage's puppet files won't be in English like mine is)
@@ -50,7 +50,7 @@ FadeIn()
 ---[MID_OP_ALAINA_#002]
 CharaAnim(PID_Lifolf, Surprise)
 ```
-Something to note real quick if you see any `---` comments in my code, its just to avoid vscode giving me errors since puppet files aren't quite lua but I like to use it for them. My script that translates also removes those, so they basically don't exist.
+Something to note real quick if you see any `---` comments in my code, it's just to avoid VS Code giving me errors since puppet files aren't quite lua but I like to use it for them. My script that translates also removes those, so they basically don't exist.
 
 Here, everything for the cutscene is setup on `MID_OP_ALAINA_#001`, the first message of the cutscene. These are done in the msbt for the chapter `message/us/usen`. First, we see `CharaPlacement`, which takes a PID, a location, a clothes type, an expression, an idle, and something I don't know. Clothes types in cutscenes is almost always `服装`, and is only different in supports it seems. I currently don't have any way of seeing where locations such as `YOU_OUT_A` are, but the naming structure is simple and can be assumed. Something like `ME_IN_B`, etc would work. Just need to trial and error most locations as of writing this.
 
