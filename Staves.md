@@ -3,6 +3,12 @@
 
 Staves (singular: staff) are one of the defined weapon types in Fire Emblem Engage. Unlike other weapon types, staves are subject to additional conditions that affects how skills impacting their effects are designed.
 
+> [!IMPORTANT]
+> **Key Points:**
+>
+> Skills that affect staves must have the `EnableRod` flag (2048) in order for them to function as intended.
+>
+> Unlike other weapon types, are unequipped after combat. Be mindful of this if you create a skill that triggers after combat, but checks whether a staff had been used during combat.
 
 Staves are referenced in many XML files as `Rod`, while the kanji associated with the weapon type is `杖`.
 
@@ -17,5 +23,5 @@ In the `相性` (weapon triangle interactions) section of `Item.xml` and the `We
 
 Also in `Skill.xml`, the following `Flag` values relate to staves:
 * `EnableRod` (`2048`) - a flag that must be enabled to allow the skill in question to activate when a Staff is used.
-* `SelfHealRod` (`549755813888`) - a flag used in the 自己回復 (Self-Healing) skill learned by High Priests, that allows self targeting with healing Staves.
-* `OnlyRecvoerRod` (yes, the typo is in the game) (`1099511627776`) - a flag used in Hortensia's 煌めく理力 (Big Personality) personal skill that selectively affects certain staves (but not exclusive to only `RodType=2`; documentation to follow, but certain non-healing staves are affected, and some ranged healing staves are not).
+* `SelfHealRod` (`549755813888`) - a flag used in the `自己回復` (Self-Healing) skill learned by High Priests, that allows self targeting with healing Staves.
+* `OnlyRecvoerRod` (yes, the typo is in the game) (`1099511627776`) - a flag used in Hortensia's `煌めく理力` (Big Personality) personal skill that selectively affects certain staves (but not exclusive to only `RodType=2`; documentation to follow, but certain non-healing staves are affected, and some ranged healing staves are not).
