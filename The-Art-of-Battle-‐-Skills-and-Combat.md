@@ -33,7 +33,7 @@ What are these strange terms referring to? Perhaps framing them in more familiar
 
 Although not present in the base game, it is possible to have both Action and Attack count to be greater than one; below is an example:
 
-_A rather sprightly unit has an Action count of 3 and an Attack count of 2. Due to the meddling of a Divine Dragon worshipping skill coder, their damage dealt changes for the first and second Attack count - let’s say 3 damage for the first, and 5 damage for the second. They will attack the enemy, initially three times for 3 damage each successful hit, and then another three times for 5 damage each successful hit, all before the enemy can counterattack._
+_A rather sprightly unit has an Action count of 2 and an Attack count of 3. Due to the meddling of a Divine Dragon worshipping skill coder, their damage dealt changes for the first and second Action count - let’s say 3 damage for the first, and 5 damage for the second. They will attack the enemy, initially three times for 3 damage each successful hit, and then another three times for 5 damage each successful hit, all before the enemy can counterattack._
 
 In essence, each Order has a number of Actions, of which each contains a number of Attacks; though effectively for all cases in the base game, at least one of the Action and Attack count is one - to prevent combat calculations from turning into a typical day in Fire Emblem Heroes. (We are not talking about Potent Follow-Ups here, shoo!)
 
@@ -43,5 +43,18 @@ In essence, each Order has a number of Actions, of which each contains a number 
 > The _Action_ count determines if an attack is brave.
 >
 > The _Attack_ count is typically one, except for various Engage Attacks and Chain Attack modifiers.
+
+There are various kanji parameters that relate to Order, Action and Attack, which can be used in your skill Conditions and ActNames:
+
+* `手番回数` - the number of Orders
+* `行動回数` - the number of Actions
+* `攻撃回数` - the number of Attacks
+
+For the following, these are used exclusively as conditions. A value of 0 refers to the first of each, and increases up to (n - 1) where n equals the total number:
+* `総手番回数` - the Order position
+* `総行動回数` - the Action position
+* `総攻撃回数` - the Attack position
+
+\~\~\~
 
 We’ll explore some Flags that affect Order the next time someone wakes the Divine One and coerces them to talk to Emblem Lyn and Emblem Leif. Wait, is that Emblem Marth rushing in with Divine Sp-
