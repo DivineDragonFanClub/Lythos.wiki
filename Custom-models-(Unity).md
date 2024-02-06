@@ -26,7 +26,7 @@ Navigate to the ``Packages`` directory in your project and find FallbackError.sh
 While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Toggle the checkbox on, and set the field to ``Shaders/Utils/FallbackError.shader`. After editing the field, click out of it to save your change.
 
 
-## Importing your edited model
+# Importing your edited model
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
