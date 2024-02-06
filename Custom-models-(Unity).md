@@ -116,7 +116,7 @@ You can now display the properties of the Shader by clicking on the > symbol on 
 
 ![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
 
-## Generating the files
+# Generating the files
 
 Now that your bundle is ready to be created, visit the ``Divine Dragon`` button in the menu bar at the top of Unity, select the ``Divine Dragon Window`` entry and follow the instructions to assign an output path for your mod. 
 
@@ -130,7 +130,7 @@ Once that is done, you'll find your ``.bundle`` files in the output path you pic
 > [!IMPORTANT]
 These bundles are being patched by ``bundle_tools`` behind the scenes to make them compatible with Switch games. You cannot simply build your project like you would for a PC game.
 
-## The End
+# The End
 
 Assuming you followed every instruction properly, you should now have files that can be placed in a [Cobalt](https://github.com/Raytwo/Cobalt) mod for either replacement or file addition.
 
