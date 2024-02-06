@@ -130,7 +130,7 @@ Once that is done, you'll find your ``.bundle`` files in the output path you pic
 > [!IMPORTANT]
 These bundles are being patched by ``bundle_tools`` behind the scenes to make them compatible with Switch games. You cannot simply build your project like you would for a PC game.
 
-# The End
+# Final words + sample projects
 
 Assuming you followed every instruction properly, you should now have files that can be placed in a [Cobalt](https://github.com/Raytwo/Cobalt) mod for either replacement or file addition.
 
