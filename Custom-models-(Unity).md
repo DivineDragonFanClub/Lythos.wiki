@@ -30,34 +30,9 @@ While selected, the Inspector (docked on the right) will display a greyed out ``
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
-Select your new asset, and it should open in the Inspector tab. Set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right. 
-
 > [!NOTE]
-> If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.
-
-When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
-
-![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
-
-When you're done, click the ``Apply`` button.
-
-Next, navigate to the ``Materials`` tab and change the ``Location`` option to ``Use External Materials (Legacy)``. A ``Naming`` dropdown should show up, which you'll set to ``From Model's Material``.
-
-![Example of how to unlock materials for editing](https://github.com/Raytwo/Cobalt/assets/3914917/fc9830fa-c118-4276-8bcc-b8e7f64763b1)
-
-When you're done, click on the ``Apply`` button at the bottom to confirm the changes.
-
-> [!TIP]
-> If you would like to make these import settings the default for your project, you can click the slider button in the upper right of the panel and then click "Save current to". 
->
-> <img width="272" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/1e8b05e9-0741-4046-902a-06ed7bb65ae8">. 
->
-> Then select the resulting asset file, and click "Add to FBX Importer Default".
->
-> <img width="279" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/fed86365-291a-4cae-99d4-faf0fef64913">
->
-> Now any future FBX files you add to this project will be imported with the same settings.
-> To learn more about this Unity feature, see the [Unity Documentation](https://docs.unity3d.com/Manual/Presets.html)
+> If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
+> When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
 
 ## Making it a bundle
 
@@ -88,6 +63,10 @@ Due to the game using the Addressables system (You may have noticed the ``Catalo
 
 Select your freshly made bundle, and at the top of the Inspector you'll see a "Addressable" checkbox. Toggle it on, and then assign it an addressable fitting for its purpose.
 
+> [!TIP]
+> If you don't see your file in-game, this is most likely one of the culprits.  
+> Come back here and triple check first before investigating other possibilities.
+
 An addressable is used to determine where to output a .bundle file in a project, so keep this logic in mind:
 * Capitalization matters.
 * Slashes (`/`) in your addressable will be treated as a sub-directory.
@@ -96,10 +75,6 @@ An addressable is used to determine where to output a .bundle file in a project,
 * The addressable is attached to ``fe_assets_``. This means the addressable ``Shaders/Utils/FallbackError.shader`` would output your file in ``fe_assets_shaders/utils/fallbackerror.shader.bundle``
 
 ![Screenshot of the Address being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122892782089015416/image.png)
-
-> [!TIP]
-> If you don't see your file in-game, this is most likely one of the culprits.  
-> Come back here and triple check first before investigating other possibilities.
 
 ## Assigning game shaders to the materials
 
