@@ -7,11 +7,11 @@ This page covers flags and enums used in Engage's XML data files.
 > For example: Rosado's starting weapon proficiencies of `Lance` and `Axe` would be `12` (`4` + `8`) for his Person entry for the `Aptitude` field. This will mark Rosado having both innate `Lance` and `Axe` proficiencies as a result.
 
 > [!TIP]
-> Since each flag is a power of 2, you can quickly all preceding flags by doubling the last value and subtracting one.
+> Since each flag is a power of 2, you can quickly add all preceding flags by doubling the last value and subtracting one.
 > If wanted to have someone with all weapon proficiencies, the resulting flag would be `1023` (multiplying 512 by 2 and subtracting 1).
 
 # Common Flags/Enums
-`WeaponMask` - used for weapon proficiencies in `Person` and weapon restrictions in `Skill`.
+`WeaponMask` - used for weapon proficiencies in `Person` and weapon restrictions in `Skill`. 
 ```csharp
 public WeaponMask.Flag 
 {
@@ -28,31 +28,31 @@ public WeaponMask.Flag
 }
 ```
 
-`Person.Attrs`/`Skill.Efficacy` - The effectiveness flags. 
+`Person.Attrs`/`Skill.Efficacy` - The effectiveness flags. `SkillData.EfficacyValue` is the effectiveness multiplier.
 
 ```csharp
 public PersonData.Attrs
 {
 	 None = 0, 
-	 Walk = 1, 
-	 Horse = 2, 
-	 Heavy = 4, 
+	 Walk = 1, 	 	 // Infantry
+	 Horse = 2, 	 	 
+	 Heavy = 4, 	 	 // Armored
 	 Fly = 8, 
 	 Dragon = 16, 
-	 Evil = 32, 
-	 Morph = 64, 
-	 Mediuth = 128, 
-	 Duma = 256, 
-	 Loptous = 512, 
-	 Veld = 1024, 
-	 Idenn = 2048, 
-	 Nergal = 4096, 
-	 Fodeth = 8192, 
-	 Ashnard = 16384, 
-	 Astarte = 32768, 
-	 Gimle = 65536, 
-	 Hydra = 131072, 
-	 Nemesis = 262144, 
+	 Evil = 32, 	 	 // Fell Dragon
+	 Morph = 64, 	 	 // Corrupted
+	 Mediuth = 128, 	 // Marth
+	 Duma = 256, 	 	 // Celica
+	 Loptous = 512, 	 // Sigurd
+	 Veld = 1024, 	 	 // Leif
+	 Idenn = 2048, 	 	 // Roy
+	 Nergal = 4096, 	 // Lyn
+	 Fodeth = 8192, 	 // Eirika
+	 Ashnard = 16384, 	 // Ike
+	 Astarte = 32768, 	 // Micaiah
+	 Gimle = 65536, 	 // Lucina
+	 Hydra = 131072, 	 // Corrin
+	 Nemesis = 262144, 	 // Byleth
 }
 ```
 
