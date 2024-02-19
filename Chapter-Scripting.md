@@ -73,3 +73,98 @@ function EventReg()
 	EventEntryBattleAfter(FirstDie, cutscene_guy, FORCE_ENEMY, "", FORCE_PLAYER, true, EnemyFirstDeathCondition) -- The function FirstDie will play after a battle with cutscene_guy, who is on the enemy's team. The next PID is left blank, as we still need to get to the condition which always comes after the 2nd pid in case you want this post battle event to only play when specific units fight eachother. EnemyFirstDeathCondition is a function that returns true/false depending on certain conditions for if this event should play or not.
 end
 ```
+# Opening
+``` lua
+function Opening() -- Plays on Chapter Opening
+	
+	Log("Opening");
+
+	-- PuppetDemo("X000, "MID_OP1")
+        -- Below this are examples added from my own custom chapter, and will not be present in the template file provided in this guide
+
+	PuppetDemo("X001", "MID_OP_ALAINA") -- msbt, message id
+	PuppetDemo("X001", "MID_OP2_ALAINA")
+
+	Log("Opening Finished")
+
+end
+```
+This function is for playing the opening cutscenes _before_ the map has loaded. For information on how to make custom cutscenes, please see the page for [puppet files](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes)).
+
+# MapOpening
+`MapOpening()` are the events/cutscenes that play on the map itself, before the prep screen or chapter start depending on the type of chapter.
+``` lua
+function MapOpening() -- Plays on loading/showing the map prior to chapter start
+	
+	Log("MapOpening"); -- Will print out to terminal if using Cobalt/Ryujinx
+
+	-- Your opening event here...
+	CursorSetPos(5, 5)
+	CursorSetDistanceMode(CURSOR_DISTANCE_NEAR)
+	MapCameraWait()
+
+	Dispos("DispoGroup", DISPOS_FLAG_FOCUS) -- Dispos is for loading units. This is the same as other FE games, so if you have modded other FE games you should be familiar with it.
+	Yield()
+	WaitTime(1.0) -- A function in the common.txt for waiting. Its not exactly seconds, look at the function if you want more specifics.
+
+	CursorAnimeCreate_FromPid("PID_M000_リュール") -- Animates/focues the cursor on the specified unit.
+		WinRule() -- Displays the chapters winrule, which is defined in `Startup()`
+	CursorAnimeDelete()
+	
+end
+```
+Everything above is fairly self explanatory. You can do anything you need to here, whether its a full cutscene or just preparing/loading the chapter map as you see fit. For now, this just sets the cursor's position, spawns in a dispo group, and displays the chapter's win/loss conditions.
+
+And thats it for all the startup/opening functions! From here, you'd define any new functions your chapter needs that you need for stuff like conditions and events, like what you saw in the `EventReg` section.
+
+# MapEnding
+The same as `MapOpening()`, but after the win condition has been met and the chapter is over.
+```lua
+function MapEnding()
+	Log("MapEnding")
+	
+	if VariableGet( g_key_turn2event ) == 0 then
+		MapHistoryRewindEnable()
+	end
+end
+```
+This specific example is from Chapter 4. Its for enabling the Draconic Time Crystal I beleive.
+
+# Ending
+The same as `Opening()`, but after the cahpter is over and `MapEnding()` has finished. These are the post chapter cutscenes, which are handled by the previously mentioned [puppet files](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes)).
+```lua
+function Ending()
+	
+	Log("Ending")
+	
+	PuppetDemo("M003", "MID_ED1")
+	
+	Movie("Scene30")
+	SkipEscape()
+	
+	FadeInAndWait(FADE_FAST)
+		Movie("S09")
+		SkipEscape()
+	FadeOutAndWait(FADE_FAST)
+	
+	Movie("Scene06")
+	SkipEscape()	
+end
+```
+This specific example is from Chapter 3. It plays a cutscene, and then an animated movie/cutscene.
+
+# GameOver
+This is the last required function in a chapter script, and plays whatever you want when you gameover. It goes almost entirely unused, except for some specific instances in important story chapters.
+```lua
+function GameOver()
+	
+	Log("GameOver")
+	
+	Movie("S21")
+	SkipEscape()
+	
+	VariableSet(g_key_M026_gameover, 1)
+	
+end
+```
+This example is from the final chapter in the game, for playing the bad ending where you lose.
