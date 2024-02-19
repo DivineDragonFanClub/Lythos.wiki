@@ -1,5 +1,5 @@
 > [!NOTE]
-> Initially, this page will only go over the `Template.lua` file for what the very basics of a chapter script looks like. Later, there will be specific examples of how to do specific things within your custom chapter scripts.
+> Initially, this page will only go over the [template.lua](https://cdn.discordapp.com/attachments/1154895795733155881/1209215845797204078/Template.lua?ex=65e61d03&is=65d3a803&hm=ff4d1e1199132ff3ff7a406cedefd6ce5038591710c8187c3a58b8dcd171dcd0&) file for what the very basics of a chapter script looks like. Later, there will be specific examples of how to do specific things within your custom chapter scripts.
 
 > [!IMPORTANT]
 > This specific guide will assume you have already dumped your game and have access to the `common.txt` lua file used for chapter scripting, found in `Switch\fe_assets_scripts`
