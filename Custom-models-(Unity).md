@@ -21,7 +21,7 @@ Before proceeding, you'll want to make sure to assign an addressable to `Fallbac
 
 Navigate to the ``Packages`` directory in your project and find FallbackError.shader in ``Universal RP > Shaders > Utils``.
 
-![The shader in question](https://cdn.discordapp.com/attachments/345670285040680982/1133803604331995247/image.png)
+![The shader in question](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/7a85e4e2-633e-4717-afa4-f2a376468a29)
 
 While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Toggle the checkbox on, and set the field to ``Shaders/Utils/FallbackError.shader`. After editing the field, click out of it to save your change.
 
@@ -43,7 +43,8 @@ Example: for Corrin's amiibo outfit, ``Unit/Model/uBody/Cor0AF/c000/Prefabs/`` i
 > [!IMPORTANT]
 > Note the capitalization here. It is not always important, but better safe than sorry!
 
-![Screenshot of the directory hierarchy from the example](https://cdn.discordapp.com/attachments/345670285040680982/1122889323222675482/image.png)
+![Screenshot of the directory hierarchy from the example](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/3ada3ae0-0048-40ba-a044-24520f0aaac1)
+
 
 Now, drag your FBX asset from the ``Assets`` directory to the Sample Scene at the center of the window, and make sure to give it the same name as the ``internal_path`` (or a made up one if you intend to add the file to the game). For our example, you'd pick ``uBody_Cor0AF_c000``.
 
@@ -51,11 +52,11 @@ Now, drag your FBX asset from the ``Assets`` directory to the Sample Scene at th
 > It is important that you respect the c_trans and meshGP hierarchy showcased here. All geometry must go under meshGP, while the bones are parented to c_trans.  
 > Models can work if they are elsewhere, but it can cause issues, so pay attention to this.
 
-![Screenshot of the scene with the model imported](https://cdn.discordapp.com/attachments/345670285040680982/1122895734996467862/image.png)
+![Screenshot of the scene with the model imported](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/7428a0f4-c2a2-4e85-9406-c9a91ef045d3)
 
 Once done, drag the root GameObject of your bundle (``uBody_Cor0AF_c000`` here), and drop it in the directory you made previously.
 
-![Screenshot of the asset in the correct directory and the proper name](https://cdn.discordapp.com/attachments/345670285040680982/1122891005239251046/image.png)
+![Screenshot of the asset in the correct directory and the proper name](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/b3280686-1d61-4737-a781-15c7502b93e9)
 
 ## Assign an Addressable to your bundle
 
@@ -74,7 +75,7 @@ An addressable is used to determine where to output a .bundle file in a project,
 * The addressable will output your filename in lowercase. That is normal and intended.
 * The addressable is attached to ``fe_assets_``. This means the addressable ``Shaders/Utils/FallbackError.shader`` would output your file in ``fe_assets_shaders/utils/fallbackerror.shader.bundle``
 
-![Screenshot of the Address being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122892782089015416/image.png)
+![Screenshot of the Address being assigned](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/8cf39c06-9684-4ea6-a621-3ba2a3c66878)
 
 ## Assigning game shaders to the materials
 
@@ -85,11 +86,11 @@ Navigate until your find CharaStandard and select it.
 
 Assuming you did it right, you should see the following:
 
-![Screenshot of the shader being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122897639554424842/image.png)
+![Screenshot of the shader being assigned](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/2190cf0c-f6d7-45be-8dde-dcc679a1bf94)
 
 You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  
 
-![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
+![Example of a material with some textures set](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/25b3222c-2c54-4d92-a2a3-130e616b13ee)
 
 # Generating the files
 
