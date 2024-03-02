@@ -2,7 +2,7 @@ WIP
 
 # Animation sets
 
-In AssetTable.xml under the BodyAnim parameter for unit classes, you will typically see something. This is the animation set that shows up in combat, and it refers to AnimSet.xml to determine what animations are used for certain actions.
+In AssetTable.xml under the BodyAnim parameter for unit classes in Mode 2 entries, you will typically see something in the naming convention below. This is the animation set that shows up in combat, and it refers to AnimSet.xml to determine what animations are used for certain actions.
 
 ## Naming convention 
 
