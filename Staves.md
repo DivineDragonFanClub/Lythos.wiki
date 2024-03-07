@@ -6,9 +6,9 @@ Staves (singular: staff) are one of the defined weapon types in Fire Emblem Enga
 > [!IMPORTANT]
 > **Key Points:**
 >
-> Skills that affect staves must have the `EnableRod` flag (2048) in order for them to function as intended.
+> Skills that affect staves must have the `EnableRod` flag (`2048`) in order for them to function as intended.
 >
-> Unlike other weapon types, are unequipped after combat. Be mindful of this if you create a skill that triggers after combat, but checks whether a staff had been used during combat.
+> Unlike other weapon types, staves are _unequipped_ after combat. Be mindful of this if you create a skill that triggers after combat, but checks whether a staff had been used during combat.
 
 Staves are referenced in many XML files as `Rod`, while the kanji associated with the weapon type is `杖`.
 
@@ -16,8 +16,8 @@ In `Item.xml`, staves have the following properties:
 * they have a `Kind` value of `7`.
 * they have a `RodType` value of `2` (for healing staves), `3` (for offensive staves), or `0` (for miscellaneous non-offensive staves such as Warp). While a value of `1` exists, it is not used in the XML.
 * they have a `UseType` value that is dependent on their primary effect; Araragi's page on Engage Enums collates these nicely, though a table will be added to this page in the future.
-* they have a `RodExp` value defined for the experience given to a user of the staff.
-* they have a non-zero `Endurance` (i.e. durability) value that does not equal `255`, though `255` can used for unbreakable staves.
+* they have a `RodExp` value defined for the experience given to the user of the staff.
+* they have a non-zero `Endurance` (i.e. durability) value. If it is less than `255`, the number of charges will go down until it reaches `0` and the staff breaks. If it is `255`, the staff will be unbreakable.
 
 In the `相性` (weapon triangle interactions) section of `Item.xml` and the `WeaponProhibit` field of `Skill.xml`, staves have a weapon flag of `128`.
 
