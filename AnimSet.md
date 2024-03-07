@@ -2,21 +2,21 @@ WIP
 
 # Animation sets
 
-In AssetTable.xml under the BodyAnim parameter for unit classes in Mode 2 entries, you will typically see something in the naming convention below. This is the animation set that shows up in combat, and it refers to AnimSet.xml to determine what animations are used for certain actions.
+In `AssetTable.xml`, under the `BodyAnim` parameter for unit classes in Mode `2` entries, you will typically see something in the naming convention below. This is the animation set that shows up in combat, and it refers to `AnimSet.xml` to determine what animations are used for certain actions.
 
 ## Naming convention 
 
-For ease of navigation of the AnimSet.xml (also useful for AssetTable), here is the naming convention.
+For ease of navigation of the `AnimSet.xml` (also useful for `AssetTable`), here is the naming convention.
 
 `XxxYAB-CD_c###_E`
 
-Where `Xxx` refers to the class style, `Y` refers to promoted or DLC class, `AB` refers to mount and gender, `CD` refers to weapon type, c### refers to generic animations (c000) or character specific animations, and `E` refers to the type of animation (N=Normal, M=Magic, L=Long).
+Where `Xxx` refers to the class style, `Y` refers to promoted or DLC class, `AB` refers to mount and gender, `CD` refers to weapon type, c### refers to generic animations (`c000`) or character specific animations, and `E` refers to the type of animation (`N`=`Normal`, `M`=`Magic`, `L`=`Long`).
 
 Please take a look at the reference table below for a nearly exhaustive list.
 
-## How to use AnimSet.xml
+## How to use `AnimSet.xml`
 
-When you first open up AnimSet.xml, it might seem confusing. There are lots of different parameters seemingly for each animation, yet each parameter just has a "=". Why is this the case? This is because AnimSet is a bit unique in how it determines what animations are used. 
+When you first open up `AnimSet.xml`, it might seem confusing. There are lots of different parameters seemingly for each animation, yet each parameter just has a "=". Why is this the case? This is because `AnimSet` is a bit unique in how it determines what animations are used. 
 
 Basically, the "=" is a short-form way of referencing what is already in the Param Name and the parameter. So for example, for the line that has `Param Name="Drg0AM-Sw1_c000_N"`, we see `Attack1="="`, the "=" is short form for Drg0AM-Sw1_c000_Attack1N. To reference this in another animation, we would put that animation's Attack1 parameter as `Drg0AM-Sw1_c000=` or in any other parameter as `Drg0AM-Sw1_c000_Attack1N`.
 
@@ -33,11 +33,11 @@ Weapon type list
 - Ft: Foot? (Arts)
 - No: Unarmed/Broken
 
-You may have noticed that there are multiple different versions of an animation set that have slightly different names. For example, c555 instead of c000 or having L, M, or N at the end of the name. This is what they mean.
-- c###: animation unique to a certain character, based on the character number, which can likely be found on the [AssetTable page](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable).
-- _L: Long range attacks. This is used for physical weapons that attack at 2-range like javelins, daggers, and hand axes.
-- _N: normal attacks. This is used for physical weapons that attack at 1-range.
-- _M: Magic attacks. This is used for magic attacks, including tomes and magic weapons like Levin Sword and Flame Spear.
+You may have noticed that there are multiple different versions of an animation set that have slightly different names. For example, `c555` instead of `c000` or having `L`, `M`, or `N` at the end of the name. This is what they mean.
+- `c###`: animation unique to a certain character, based on the character number, which can likely be found on the [AssetTable page](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable).
+- `_L`: Long range attacks. This is used for physical weapons that attack at 2-range like javelins, daggers, and hand axes.
+- `_N`: Normal attacks. This is used for physical weapons that attack at 1-range.
+- `_M`: Magic attacks. This is used for magic attacks, including tomes and magic weapons like Levin Sword and Flame Spear.
 
 Although most parameters are straightforward to understand, here is a bit of clarification on those that are less easily understood at a first glance.
 - `AttackC`: Critical hit animation
