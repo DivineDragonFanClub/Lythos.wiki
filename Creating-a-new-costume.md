@@ -42,20 +42,17 @@ It is best to think of each channel as separate from the others - it is merging 
 
 Each channel has a range of 0-255. Here is what each channel is for:
 
-Red is roughness. I honestly have no idea what this does. 
-
-Green is metal. The higher the values here, the more metallic that part of the material will be.
-
-Blue is occlusion. You can think of this as shadowing. The higher the value the darker it will be. This can be made in Blender by baking a occlusion map.
-
-Alpha is class colors. These work this way: (explain)
+- Red is roughness. I honestly have no idea what this does. 
+- Green is metal. The higher the values here, the more metallic that part of the material will be.
+- Blue is occlusion. You can think of this as shadowing. The higher the value the darker it will be. This can be made in Blender by baking a occlusion map.
+- Alpha is class colors. These work this way: (explain)
 
 ## Building your project
 
 
 ## Let the characters wear the costume in the game
 This next step involves the following 4 files:
-`Item.xml` - Make your costume into an item.
-`Shop.xml` - Make the costume item available in the accessories shop.
-`AssetTable.xml` - Define what 3D model to use when a character wears your costume.
-`accessories.txt` - Write the name and description for your costume.
+- `Item.xml` - Make your costume into an item.
+- `Shop.xml` - Make the costume item available in the accessories shop.
+- `AssetTable.xml` - Define what 3D model to use when a character wears your costume.
+- `accessories.txt` - Write the name and description for your costume.
