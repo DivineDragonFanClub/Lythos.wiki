@@ -22,14 +22,14 @@ StrValue0 and StrValue1: Parameters for the command. Arguments can be passed dir
 
 Trans: Unknown, but actions don't use them.
 
-For instance, take "AI_AT_Attack" shown above, a very common AI sequence for regular enemies in the game. Action commands 41, 72, 0, 71, 74 are HE_MiddleLow, MI_GuardBattleScore, AT_Default, MI_Guard, MI_GuardNoMove respectively. Thus, each turn will have the following procdure to decide what this unit will do each turn once it's active:
+For instance, take "AI_AT_Attack" shown above, a very common AI sequence for regular enemies in the game. Action commands 41, 72, 0, 71, 74 are HE_MiddleLow, MI_GuardBattleScore, AT_Default, MI_Guard, MI_GuardNoMove respectively. Thus, each turn will have the following procedure to decide what this unit will do each turn once it's active:
 
 First it's HE_MiddleLow. This means checking if it's appropriate to heal. If so, heal, otherwise move on to the next command which is MI_GuardBattleScore. This means checking if it's possible to chain guard and if it's smarter than attacking. If so, chain guard, otherwise move on to the next command, AT_Default. This one just checks if it's possible to attack an enemy. If not, move on to MI_Guard. Check if it's possible to chain guard an ally at all. If not, do nothing.
 
 Note that the MI_GuardNoMove command in this example is only to be attempted if the unit is inactive due to Active="-2", and the final command with Code="0" just signifies the end of the sequence. Also, this sequence, "AI_AT_Attack", is used by a wide variety of units, most of which cannot chain guard.
 
 ### Action commands
-Here's what each Mind value means for Code="3". Keep in mind the descriptions may be inaccurate, as this is just my conclusions from staring at disassembly code for a couple hours.
+Here's what each Mind value means for Code="3". Keep in mind the descriptions may be inaccurate, as this is just my conclusions from staring at disassembly code for a couple of hours.
 | Name | ID | Description |
 |-|-|-|
 | AT_Default | 0 | Attack an enemy |
