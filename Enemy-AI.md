@@ -29,7 +29,7 @@ First it's HE_MiddleLow. This means checking if it's appropriate to heal. If so,
 Note that the MI_GuardNoMove command in this example is only to be attempted if the unit is inactive due to Active="-2", and the final command with Code="0" just signifies the end of the sequence. Also, this sequence, "AI_AT_Attack", is used by a wide variety of units, most of which cannot chain guard.
 
 ### Action commands
-Here's what each Mind value means for Code="3".
+Here's what each Mind value means for Code="3". Keep in mind the descriptions may be inaccurate, as this is just my conclusions from staring at disassembly code for a couple hours.
 | Name | ID | Description |
 |-|-|-|
 | AT_Default | 0 | Attack an enemy |
