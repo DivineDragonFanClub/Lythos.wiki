@@ -3,12 +3,12 @@ AI for each enemy unit is determined both in dispos and by scripts. Fire Emblem 
 
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/b15aed88-b950-45ce-b4c9-2493f78fef84)
 
-Any AI component can be put into any of these fields, but usually Action determines when the unit "activates," and Mind, Attack, Move determines what the unit does. Usually, attack is battling or using staves, move is moving + waiting, and mind is other actions. What each of the AI components do is defined in AI.xml.
+Any AI sequence can be put into any of these fields, but usually Action determines when the unit "activates," and Mind, Attack, Move determines what the unit does. Usually, attack is battling or using staves, move is moving + waiting, and mind is other actions. What each of the AI sequences do is defined in AI.xml.
 
 ## AI.xml
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/048d428a-bb4b-41df-ac16-aa35d01c1eac)
 
-Each AI component is a list of commands. In the case of action commands (with code 3), the game will simply iterate though them in order and select the first action that can be performed. This is how each unit decides what to do each turn.
+Each AI sequence is a list of commands. In the case of action commands (with code 3), the game will simply iterate though them in order and select the first action that can be performed. This is how each unit decides what to do each turn.
 
 Active: Determines if the command is for active units, inactive units, or both. For actions, 0 is active, -1 is both, -2 is inactive.
 
@@ -22,7 +22,7 @@ StrValue0 and StrValue1: Parameters for the command. Arguments can be passed dir
 
 Trans: Unknown, but actions don't use them.
 
-For instance, take "AI_AT_Attack" shown above, a very common AI component for regular enemies in the game. Action commands 41, 72, 0, 71, 74 are HE_MiddleLow, MI_GuardBattleScore, AT_Default, MI_Guard, MI_GuardNoMove respectively. Thus, each turn will have the following procdure to decide what this unit will do each turn once it's active:
+For instance, take "AI_AT_Attack" shown above, a very common AI sequence for regular enemies in the game. Action commands 41, 72, 0, 71, 74 are HE_MiddleLow, MI_GuardBattleScore, AT_Default, MI_Guard, MI_GuardNoMove respectively. Thus, each turn will have the following procdure to decide what this unit will do each turn once it's active:
 
 First it's HE_MiddleLow. This means checking if it's appropriate to heal. If so, heal, otherwise move on to the next command which is MI_GuardBattleScore. This means checking if it's possible to chain guard and if it's smarter than attacking. If so, chain guard, otherwise move on to the next command, AT_Default. This one just checks if it's possible to attack an enemy. If not, move on to MI_Guard. Check if it's possible to chain guard an ally at all. If not, do nothing.
 
