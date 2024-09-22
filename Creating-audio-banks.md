@@ -73,7 +73,7 @@ Press ``Import`` and your playlist should now have two extra children: a ``Music
 
 ![image](https://github.com/user-attachments/assets/de958257-d323-47b2-bbae-bdd84554dc59)
 
-Then, click on the ``Music Track`` for your BGM and consult the ``Music Track Property Editor`` in the top-right corner and make sre to enable the ``Stream`` checkbox.
+Then, click on the ``Music Track`` for your BGM and consult the ``Music Track Property Editor`` in the top-center area and make sure to enable the ``Stream`` checkbox.
 
 ![image](https://github.com/user-attachments/assets/2c25d39a-445f-4e46-ae6b-166f9465dc59)
 
