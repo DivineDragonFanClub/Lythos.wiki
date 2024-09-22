@@ -175,3 +175,59 @@ Finally, set the Loop Count of the Loop segment to ``Infinity`` by decreasing th
 ![image](https://github.com/user-attachments/assets/51559038-a222-4a08-a68e-9e53d916aea1)
 
 Youu can now press the Play button in the ``Transport Control`` dock (bottom-left corner) while your playlist is selected to listen to the playlist and see if your loop sounds the way it should.
+
+## Creating an event
+
+> [!IMPORTANT]
+> Events are the one single thing used by the game to execute the content of your banks. The name you pick here will be called by the game, so choose something unique but appropriately named to not cause conflicts.
+
+In the ``Project Explorer`` (top-left corner), select the ``Events`` tab.
+
+![image](https://github.com/user-attachments/assets/0140abb9-6e34-45f2-a529-ec0fcf64c910)
+
+Right click on ``Events > Default Work Unit`` then select ``New Child > Play``. Choose a name that the game will have to call to play your playlist.
+
+> [!NOTE]
+> In other situations you'll might want to pick Event instead of Play when creating the Child. But for the purpose of this guide, Play is fine.
+
+Select your new Event in the hierarchy, and the dock in the center will change to the ``Event Editor``.
+
+![image](https://github.com/user-attachments/assets/2fd46273-0be7-4ac7-b938-7bd322babd1b)
+
+Right click on the Play event and select ``Browse...`` to be presented with your Audio values. Pick your Playlist from this list and confirm.
+
+![image](https://github.com/user-attachments/assets/992a0291-6d61-476d-95d4-8a8a1c9aa582)
+
+## Assigning the Event to the SoundBank
+
+> [!WARNING]
+> Make sure your layout is set to ``SoundBank`` by checking the ``Layouts`` menu at the top of the window.
+
+Select the SoundBank you previously created in the ``SoundBank Manager`` in the center panel, then check the ``SoundBank Editor`` panel at the bottom.
+
+![image](https://github.com/user-attachments/assets/d6c64a92-4d5f-4844-8b70-5caa41420fa7)
+
+Simply drag and drop your Event in this panel to include it in the SoundBank.
+
+![image](https://github.com/user-attachments/assets/05fd30e7-a284-4379-87d0-c9449a5bf592)
+
+## Exporting the project for Engage
+
+Finally, click the ``Generate All`` button in the ``SoundBank Manager`` panel in the top-center part. A converter will show up to convert your WAV file(s) to Vorbis WEM. This will happen every time you import a track into your project and is completely normal.
+
+Once done, close the window and you're done with the WWise part of the process.
+
+![image](https://github.com/user-attachments/assets/33ef15a4-9ea8-4b59-9407-48a6a78aff48)
+
+On Windows, the files can be found in ``My Documents/WwiseProjects/ProjectName/GeneratedSoundBanks/PlatformName/`` where ProjectName and PlatformName will vary depending on your environment.
+
+![image](https://github.com/user-attachments/assets/06112459-b783-4459-bca5-7344fe8fc222)
+
+> [!IMPORTANT]
+> You only need the ``.bnk`` and ``.wem`` files from this directory. Localized tracks are outside of the scope of this guide.
+
+## Final Words
+
+This guide will not cover the Cobalt side of things, as instructions and restrictions can change over time, so pay [the Wiki](https://github.com/Raytwo/Cobalt/wiki) a visit to find out how to use your SoundBank for the current version of it.
+
+Congratulations on making it this far!
