@@ -7,7 +7,7 @@ You do not need to check anything but the ``Authoring`` package and your own pla
 
 > [!NOTE]  
 > For compatibility reasons, you MUST use WWise``2019.2.15``, which is the version that Fire Emblem Engage uses.
-> Using a more recent version might create banks that are incompatible with Wwise implementation of the game.
+> Using a more recent version might create banks that are incompatible with the Wwise implementation of the game.
 
 ## Creating a project
 
