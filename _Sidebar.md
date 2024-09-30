@@ -1,0 +1,17 @@
+* Getting Started
+  * [Making Your First Mod](https://github.com/Raytwo/Cobalt/wiki/Making-Your-First-Mod)
+* XML Documentation
+  * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
+  * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
+  * [Item](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
+  * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
+  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
+  * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
+* Scripts
+  * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
+* Text and Puppet
+  * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
+* Models and Unity
+  * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
+  * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
+  * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
