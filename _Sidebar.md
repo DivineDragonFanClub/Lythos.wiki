@@ -1,5 +1,5 @@
 * Getting Started
-  * [Making Your First Mod](https://github.com/Raytwo/Cobalt/wiki/Making-Your-First-Mod)
+  * [Making Your First Mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
 * XML Documentation
   * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
