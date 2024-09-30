@@ -3,7 +3,8 @@
 * XML Documentation
   * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
-  * [Item](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
+  * Item
+    * [Staves]((https://github.com/DivineDragonFanClub/Lythos/wiki/Staves))
   * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
   * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
   * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
