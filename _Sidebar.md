@@ -19,4 +19,6 @@
 * Audio
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
-  * [Event List](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-names-for-WWise-Events)
+  * Lists of values
+    * [Events](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-names-for-WWise-Events)
+    * [SwitchGroups](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-SwitchGroups-for-WWise)
