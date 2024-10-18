@@ -1,7 +1,7 @@
 > [!WARNING]
 > Make sure your layout is set to ``SoundBank`` by checking the ``Layouts`` menu at the top of the window.
 
-In the ``SoundBank Manager``, start by checking your platform and language on the right.
+In the ``SoundBank Manager``, start by toggling your platform and language(s) on the right.
 
 ![image](https://github.com/user-attachments/assets/4dd9d04a-b4a1-4877-82f7-1a016718cf81)
 
