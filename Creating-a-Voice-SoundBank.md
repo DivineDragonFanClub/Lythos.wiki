@@ -14,6 +14,19 @@ You'll need to [make a new SoundBank](https://github.com/DivineDragonFanClub/Lyt
 
 Make sure to pick a name that is unique enough so that other mods do not risk a collision with yours.
 
+## Import your voice lines
+
+> [!NOTE]
+> Not written yet, feel free to contribute.
+
+## Create the Events you want to implement
+
+Follow the [instructions](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Wwise-event) to create a new event.
+
+The name of your event is important for Cobalt to know how to replace a character's voice lines or implement new ones. This [list of Event names](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-names-for-WWise-Events#voice-lines) is available to help you with the process, but they need to be modified for Cobalt.
+
+You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka.
+
 
 5. Import your voicelines
 6. 
