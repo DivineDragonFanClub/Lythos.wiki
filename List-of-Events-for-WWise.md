@@ -7,9 +7,9 @@
 | V_Attack_H         | Unit makes a heavy attack.                               |
 | V_Attack_L         | Unit makes a light attack.                               |
 | V_Avoid            | Unit avoids an attack.                                   |
-| V_C_Attack1        |                                                          |
-| V_C_Attack2        |                                                          |
-| V_C_Guard          |                                                          |
+| V_C_Attack1        | Unit makes a chain attack. (TBD)                         |
+| V_C_Attack2        | Unit makes a chain attack. (TBD)                         |
+| V_C_Guard          | Unit makes a chain guard.                                |
 | V_Cafe             |                                                          |
 | V_Critical         | Unit triggers a critical hit.                            |
 | V_Damage_H         | Unit is hit by a heavy attack.                           |
@@ -31,8 +31,11 @@
 | V_Ring_Touch       |                                                          |
 | V_Soranel          |                                                          |
 | V_Thanks           | Unit is the target of a beneficial action (eg. healing). |
-| V_Title            | Call the game's name on the Title Screen.                |
+| V_Thanks_Dance.    | Unit is the target of dancing.                           |
+| V_Title            | Call out the game's name on the Title Screen.            |
 | V_Wideuse          | General use voicelines.                                  |
 | V_Win              | Unit defeats a foe.                                      |
-| V_Win_God          | Unit defeats a foe while engaged.                        |
+| V_Win_Engage       | Unit defeats a foe while engaged. |
+| V_Win_After12      | Unit defeats a for after mission 12 (TBD) |
+| V_Win_God          | ?                      |
 
