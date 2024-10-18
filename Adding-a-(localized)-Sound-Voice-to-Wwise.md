@@ -28,6 +28,15 @@ Confirm everything went as you desired by clicking your ``Voice Sound`` item and
 
 ![image](https://github.com/user-attachments/assets/a5ed2627-7272-4da9-a9a0-3b0d294e8bfb)
 
+## Turn the Sound Voice into a Stream
+
+> [!IMPORTANT]
+> While this step is optional, this is how most Sound Voices in the game are flagged. Stream means that your voice lines might have a micro delay before playing but are loaded on demand.
+> If you **do** skip this step, think carefully about whether or not the clip will be played very frequently and if it needs to be played **as fast as possible**.
+>
+> Voice clips from a Unit or Emblem the player might not use at all time but are loaded permanently are a waste of memory that could be used for better things.  
+> Sound effects that are used very frequently is an acceptable case where not streaming them is better.
+
 ### Disabling localization for a specific Voice Sound
 
 > [!TIP]
