@@ -36,7 +36,7 @@ Select your new asset, and it should open in the Inspector tab. Set the ``Optimi
 > If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
 > When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
 
-Screenshot of the Inspector with the changes applies
+![Screenshot of the Inspector with the changes applied](https://github.com/user-attachments/assets/0220c466-d061-44bb-94be-fdd615eeebb6)
 
 When you're done, click the Apply button.
 
