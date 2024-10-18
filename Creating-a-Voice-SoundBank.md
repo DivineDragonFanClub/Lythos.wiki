@@ -7,7 +7,7 @@
 ## Prepare your WWise project
 Before starting, make sure you have [installed WWise](https://github.com/DivineDragonFanClub/Lythos/wiki/Installing-WWise) and [made a new project](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-WWise-project-for-Engage).
 
-Before doing anything else, modify the Languages of your project to add support for Japanese voice lines to not run into issues when importing your voice lines.
+Before doing anything else, [modify the Languages of your project to add support for Japanese voice lines](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-support-for-Japanese-in-Wwise) to not run into issues when importing your voice lines.
 
 ## Add a SoundBank to your project
 You'll need to [make a new SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Wwise-SoundBank) so you can add your Events to it.
