@@ -20,6 +20,10 @@
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-a-Music-Track-in-Wwise)
 
+## Creating a Music Switch Container
+
+[Instructions located here](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Container-in-Wwise)
+
 ## Splitting the track into Intro and Loop segments
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Splitting-your-BGM-into-Intro-and-Loop-sections)
