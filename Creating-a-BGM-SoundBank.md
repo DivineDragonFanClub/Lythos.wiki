@@ -1,4 +1,10 @@
-# Setting up WWise
+> [!IMPORTANT]
+> This page is still being worked on
+
+> [!NOTE]
+> Make sure to read the instructions on this page **before** following the guides as the instructions here will provide extra details and context to the generic guides.
+
+## Setting up WWise
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Installing-WWise)
 
