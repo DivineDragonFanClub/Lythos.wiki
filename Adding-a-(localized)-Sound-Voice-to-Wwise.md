@@ -37,6 +37,15 @@ Confirm everything went as you desired by clicking your ``Voice Sound`` item and
 > Voice clips from a Unit or Emblem the player might not use at all time but are loaded permanently are a waste of memory that could be used for better things.  
 > Sound effects that are used very frequently is an acceptable case where not streaming them is better.
 
+Select your Sound Voice in the ``Audio`` tab and look at the ``Sound Property Editor`` in the top-center area of Wwise.
+
+![image](https://github.com/user-attachments/assets/ac62b102-dce2-4b43-8be7-ca4a732865fa)
+
+Toggle the checkbox next to ``Stream`` to enable it. Default values are fine.
+
+![image](https://github.com/user-attachments/assets/4fe32311-2f6a-40c8-ba9b-b8f18f059d6a)
+
+
 ### Disabling localization for a specific Voice Sound
 
 > [!TIP]
