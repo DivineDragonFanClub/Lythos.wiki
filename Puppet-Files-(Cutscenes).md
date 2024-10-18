@@ -59,6 +59,6 @@ Next is the Map and its Lighting. Both inputs are included in the linked `Puppet
 The other functions are fairly self explanatory based on their English names, and `Puppet.lua` should be sufficently commented in order to help you get the gist of cutscenes from there. Just know that each MID entry is the next line of dialogue, and that's how the puppet file knows when to play certain actions. There's also sometimes a use of a `*`, which seems to denote functions that will happen after pressing the A button to close the dialogue box, but before the next message.
 
 # Adding new cutscenes/supports.
-Please refer to [Cobalt's guide for setting up a Unity Project and creating new bundles](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project).
+Please refer to [Cobalt's guide for setting up a Unity Project and creating new bundles](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)#setting-up-your-unity-project).
 
 New supports require the following file name structure: `r_pid1_pid2`, so `r_alaina_lifolf.txt` is what my custom units work.
