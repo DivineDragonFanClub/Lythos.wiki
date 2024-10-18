@@ -1,0 +1,79 @@
+> [!IMPORTANT]
+> The following paragraphs will teach you how to loop your BGM in the way Intelligent Systems did it. If your BGM is already looped, feel free to skip to the next section.
+
+Assuming your BGM is in need of a loop, we'll need to make two separate ``Music Segment`` for both the Intro **and** the Loop of your Track. Rename your ``Music Segment`` to make sure you're not mixing them up. We'll begin with the Intro part.
+
+![image](https://github.com/user-attachments/assets/6098668a-9e00-4a1c-9072-0eb3dcc9c700)
+
+In the bottom dock of the editor is found the ``Music Segment Editor`` which already displays your appropriately named track.
+
+![image](https://github.com/user-attachments/assets/8e8f8d7f-d644-4827-968b-78880fefa668)
+
+Notice the green and red cursors on top of the visualizer. These are respectively called the ``Entry Cue`` and the ``Exit Cue`` and are used to indicate the start and end of a "segment" (think of it as a clip) in a track.
+
+> [!WARNING]
+> This guide will not cover how to find loop points in a music file, as there are many approaches of varying accuracy.  
+> No matter your method, be advised that WWise uses milliseconds instead of sample numbers.
+
+For the purpose of this guide, the following values will be used:
+* Loop Start: ``03:18.402``
+* Loop End: ``07:01.500``
+
+As we are currently working on the intro (the part that does not loop), we will be moving the **Exit Cue** to ``03:18.402``.
+
+> [!TIP]
+> You can zoom on the signal wave with the ``+`` and ``-`` icon on the right of the bottom slider.  
+> The central icon is useful to have the signal take the entire available room. Try them to have an idea of how they work!
+
+![image](https://github.com/user-attachments/assets/3cb34ec8-fda1-4192-b14c-0d3e66890a0c)
+
+> [!TIP]
+> Enable the ``Bars/Beats`` option to snap the cue markers on seconds to make your life easier.
+
+Once you're done, grab the end of the signal wave (a small grey rectangle on the rightmost corner of it), enable snapping to Cues, and bring the wave to the same location as your exit cue.
+
+Before:  
+![image](https://github.com/user-attachments/assets/4b65f440-0c00-43c7-b02d-d0731d5ce8ed)
+
+After:  
+![image](https://github.com/user-attachments/assets/af101d90-b5c4-42a9-a0be-ce4bba6c58cb)
+
+Finally, grab the grey triangle in the timeline and drag it next to the Exit Cue too.
+
+![image](https://github.com/user-attachments/assets/f893f371-8096-4186-aed0-fcb58f4c3896)
+
+You're now done with the Intro part, so we'll proceed to the Loop. Copy your ``Music Segment`` (not the ``Music Track``!) and paste it to make a copy which you'll rename appropriately too.
+
+![image](https://github.com/user-attachments/assets/f0b170b4-56ab-4362-98b5-d3b1ed24f61a)
+
+> [!NOTE]
+> The reason we're doing it this way is to spare ourselves some time and make the cut as accurate as possible.
+> There are certainly other approaches to do the same thing, so feel free to contribute to this page.
+
+If you pay attention to the ``Music Segment Editor`` (at the bottom), you'll notice that we've essentially copied the Loop part of the track. This is on purpose! 
+ 
+Extend the track back to a more reasonable length that included the end of your loop (in this example, I will stretch it up to at least ``07:01.500``) but make sure to not move the Cues while doing so.
+
+![image](https://github.com/user-attachments/assets/09fac5e3-7a5d-4412-8e53-2ba782db16c1)
+
+Now, right click the timeline and select ``Add Custom Cue``, then move it on the same position as the Exit Cue (enable Cues snapping for accuracy).
+
+![image](https://github.com/user-attachments/assets/8a7c0e7d-70a5-4e5f-ba93-eb277def7c27)
+
+Next, move your Exit Cue to the right time (``07:01.500``) to end your loop.
+
+![image](https://github.com/user-attachments/assets/c6b7035b-177c-4252-b47e-ace38f9494bb)
+
+Same as the intro, resize the track up to your Exit Cue so the track is the perfect length. Then, move the Entry Cue (the green one) up to the Custom Cue (you'll have to hold the ``Control`` key for that!)
+
+![image](https://github.com/user-attachments/assets/29342adf-5af0-4970-b29b-fff3ecc5a7b4)
+
+Delete your Custom Cue and resize the track from the beginning up to the Entry Cue this time.
+
+![image](https://github.com/user-attachments/assets/f51be73d-286b-47db-a55f-9931270e7920)
+
+Finally, drag the track to the beginning by clicking and sliding it, and move your cues appropriately.
+
+![image](https://github.com/user-attachments/assets/7e72b4e4-e3f1-48d3-8376-a990c289b717)
+
+If you followed everything correctly, you now have a Loop segment! Congratulations, you're done with the worst part.
