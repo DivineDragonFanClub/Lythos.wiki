@@ -16,8 +16,7 @@ Make sure to pick a name that is unique enough so that other mods do not risk a 
 
 ## Import your voice lines
 
-> [!NOTE]
-> Not written yet, feel free to contribute.
+Follow the instructions from [this page](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-a-(localized)-Sound-Voice-to-Wwise) to start adding voice lines and localizing them.
 
 ## Create the Events you want to implement
 
