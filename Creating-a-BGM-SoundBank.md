@@ -14,7 +14,7 @@
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Music-playlist-in-Wwise)
 
-### Splitting the track into Intro and Loop segments
+## Splitting the track into Intro and Loop segments
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Splitting-your-BGM-into-Intro-and-Loop-sections)
 
