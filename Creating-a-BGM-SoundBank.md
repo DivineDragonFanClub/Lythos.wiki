@@ -16,9 +16,9 @@
 
 [Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Wwise-SoundBank)
 
-## Creating a Music Playlist
+## Creating a Music Track
 
-[Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Music-playlist-in-Wwise)
+[Instructions moved here](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-a-Music-Track-in-Wwise)
 
 ## Splitting the track into Intro and Loop segments
 
