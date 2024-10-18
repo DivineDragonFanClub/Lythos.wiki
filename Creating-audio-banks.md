@@ -174,7 +174,7 @@ Finally, set the Loop Count of the Loop segment to ``Infinity`` by decreasing th
 
 ![image](https://github.com/user-attachments/assets/51559038-a222-4a08-a68e-9e53d916aea1)
 
-Youu can now press the Play button in the ``Transport Control`` dock (bottom-left corner) while your playlist is selected to listen to the playlist and see if your loop sounds the way it should.
+You can now press the Play button in the ``Transport Control`` dock (bottom-left corner) while your playlist is selected to listen to the playlist and see if your loop sounds the way it should.
 
 ## Create an event
 
