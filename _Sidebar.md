@@ -16,7 +16,7 @@
   * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
-* Audio
+* Audio (WWise)
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
   * Lists of values
