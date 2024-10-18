@@ -22,4 +22,5 @@
   * Lists of values
     * [Events](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-Events-for-WWise)
     * [SwitchGroups](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-SwitchGroups-for-WWise)
+    * [States](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-States-for-WWise)
     * [Buses](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-Buses-for-WWise)
