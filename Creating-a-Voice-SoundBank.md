@@ -27,6 +27,3 @@ The name of your event is important for Cobalt to know how to replace a characte
 
 You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka.
 
-
-5. Import your voicelines
-6. 
