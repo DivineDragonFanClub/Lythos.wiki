@@ -31,7 +31,7 @@
 | V_Ring_Touch       |                                                          |
 | V_Soranel          |                                                          |
 | V_Thanks           | Unit is the target of a beneficial action (eg. healing). |
-| V_Thanks_Dance.    | Unit is the target of dancing.                           |
+| V_Thanks_Dance     | Unit is the target of dancing.                           |
 | V_Title            | Call out the game's name on the Title Screen.            |
 | V_Wideuse          | General use voicelines.                                  |
 | V_Win              | Unit defeats a foe.                                      |
