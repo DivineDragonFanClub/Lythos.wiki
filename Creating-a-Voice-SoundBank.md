@@ -18,6 +18,8 @@ Make sure to pick a name that is unique enough so that other mods do not risk a 
 
 Follow the instructions from [this page](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-a-(localized)-Sound-Voice-to-Wwise) to start adding voice lines and localizing them.
 
+It is recommended to use **Mono** clips as stereo would make the files twice as heavy for virtually no difference.
+
 > [!WARNING]
 > Voice lines that require lip syncing require extra steps to tell the game which file to load
 
