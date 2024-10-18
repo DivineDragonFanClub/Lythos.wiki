@@ -16,7 +16,7 @@
 | V_Damage_L         | Unit is hit by a light attack.                           |
 | V_Die              | Unit dies.                                               |
 | V_Emblem_Room      | Emblem's own Engage Attack voiceline.                    |
-| V_Engage_Active    |                                                          |
+| V_Engage_Active    | Played during the "Emblem Engage" animation                                                          |
 | V_Engage_Attack    | Unit uses an Engage Attack.                              |
 | V_Engage_Decide    | Unit equips an Emblem.                                   |
 | V_Engage_Respond   | Emblem is equipped by a unit.                            |
