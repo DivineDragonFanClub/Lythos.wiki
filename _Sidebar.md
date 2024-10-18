@@ -17,4 +17,4 @@
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
 * Audio
-  * [Creating Audio Banks](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-audio-banks)
+  * [Creating a BGM Bank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-audio-banks)
