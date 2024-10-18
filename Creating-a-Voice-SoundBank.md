@@ -27,3 +27,6 @@ The name of your event is important for Cobalt to know how to replace a characte
 
 You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka.
 
+## Assign the Event to your SoundBank
+
+Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Assigning-a-Wwise-Event-to-a-SoundBank) to add the Events you made to your SoundBank and then [export](https://github.com/DivineDragonFanClub/Lythos/wiki/Exporting-a-Wwise-project-for-Engage) your project.
