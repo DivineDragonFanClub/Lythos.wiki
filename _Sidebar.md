@@ -19,3 +19,4 @@
 * Audio
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
+  * [Event List](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-names-for-WWise-Events)
