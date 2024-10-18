@@ -14,7 +14,7 @@ You'll need to [make a new SoundBank](https://github.com/DivineDragonFanClub/Lyt
 
 Make sure to pick a name that is unique enough so that other mods do not risk a collision with yours.
 
-## 3 Import your voice lines
+## 3. Import your voice lines
 
 Follow the instructions from [this page](https://github.com/DivineDragonFanClub/Lythos/wiki/Adding-a-(localized)-Sound-Voice-to-Wwise) to start adding voice lines and localizing them.
 
@@ -23,7 +23,7 @@ Follow the instructions from [this page](https://github.com/DivineDragonFanClub/
 
 These extra steps are currently not documented on this Wiki but will be added down the road. 
 
-## 3.b Randomize your voice lines
+## 3.b. Randomize your voice lines
 
 > [!NOTE]
 > This step is not necessary if you only wish to use one voice clip for a specific Event
@@ -32,7 +32,7 @@ Create a ``Random Container`` and populate it with your ``Sound Voice`` items by
 
 Feel free to play with the container settings as you like to get the best results.
 
-## Create the Events you want to implement
+## 4. Create the Events you want to implement
 
 Follow the [instructions](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Wwise-event) to create a new Play Event and assign it your Sound Voice or Container.
 
@@ -40,6 +40,6 @@ The name of your event is important for Cobalt to know how to replace a characte
 
 You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka.
 
-## Assign the Event to your SoundBank
+## 5. Assign the Event to your SoundBank
 
 Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Assigning-a-Wwise-Event-to-a-SoundBank) to add the Events you made to your SoundBank and then [export](https://github.com/DivineDragonFanClub/Lythos/wiki/Exporting-a-Wwise-project-for-Engage) your project.
