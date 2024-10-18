@@ -7,7 +7,7 @@ In the ``Project Explorer`` in the top left corner, select the ``Audio`` tab.
 
 Under the ``Interactive Music Hierarchy`` folder, right click the ``Default Work Unit`` and select ``New Child > Music Playlist Container``. Feel free to give it an appropriate name.
 
-Once you're done, right click on your new playlist and select ``Import Audio Files...``, click on ``Add Files...``` in the new window and select a ``.wav`` file of your choice.
+Once you're done, right click on your new playlist and select ``Import Audio Files...``, click on ``Add Files...`` in the new window and select a ``.wav`` file of your choice.
 
 ![image](https://github.com/user-attachments/assets/2a199532-6455-4a9b-b81c-c94272acb84b)
 
