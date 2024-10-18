@@ -30,8 +30,8 @@
 | V_Ring_Thanks      |                                                          |
 | V_Ring_Touch       |                                                          |
 | V_Soranel          |                                                          |
-| V_Thanks           |                                                          |
-| V_Title            |                                                          |
+| V_Thanks           | Unit is the target of a beneficial action (eg. healing). |
+| V_Title            | Call the game's name on the Title Screen.                |
 | V_Wideuse          | General use voicelines.                                  |
 | V_Win              | Unit defeats a foe.                                      |
 | V_Win_God          | Unit defeats a foe while engaged.                        |
