@@ -5,14 +5,16 @@
 ## What you need
 > [!NOTE]
 > This page will cover _Ryujinx only._
+
+* A download of [Astra](https://github.com/thane98/Astra/releases/latest) [https://github.com/thane98/Astra/releases/latest]
+  * Ensure you download the compiled exe release and not the source code!
+
 <details>
   <summary>CFW</summary>
 
 * A dumped ``romfs`` (**ROM** **F**ile **S**ystem) of your Fire Emblem Engage ROM v2.0.0, either through a cart or through a digital install.
   * info on dumping your game's ``romfs`` can be found [here](https://dardel.codeberg.page/nxdumpguide/romfs_guide/) [https://dardel.codeberg.page/nxdumpguide/romfs_guide/]
   * Fire Emblem Engage's ``titleid`` is ``0100a6301214e000``
-* A download of [Astra](https://github.com/thane98/Astra/tags) [https://github.com/thane98/Astra/tags]
-  * Ensure you download the compiled exe release and not the source code!
 </details>
 <details>
   <summary>Emulator</summary>
@@ -20,8 +22,6 @@
 * A dumped ROM of Fire Emblem Engage and title updates up to 2.0.0 via CFW
   * info on dumping your game's ROM can be found [here](https://dardel.codeberg.page/nxdumpguide/emulator_guide/) [https://dardel.codeberg.page/nxdumpguide/emulator_guide/]
 * A dumped ``romfs`` (**ROM** **F**ile **S**ystem) from your extracted ROM.
-* A download of [Astra](https://github.com/thane98/Astra/tags) [https://github.com/thane98/Astra/tags]
-  * Ensure you download the compiled exe release and not the source code!
 
 ### Dumping your ``romfs`` through Ryujinx
 First, ensure that you've set your dumped Fire Emblem Engage copy to appear in Ryujinx's game list.
