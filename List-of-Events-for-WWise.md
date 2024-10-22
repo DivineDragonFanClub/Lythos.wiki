@@ -35,7 +35,6 @@
 | V_Title            | Call out the game's name on the Title Screen.            |
 | V_Wideuse          | General use voicelines.                                  |
 | V_Win              | Unit defeats a foe.                                      |
-| V_Win_Engage       | Unit defeats a foe while engaged.                        |
 | V_Win_After12      | Unit defeats a for after mission 12 (TBD)                |
+| V_Win_Engage       | Unit defeats a foe while engaged.                        |
 | V_Win_God          | ?                                                        |
-
