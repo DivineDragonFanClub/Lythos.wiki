@@ -11,9 +11,9 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `CommandName` - A Message ID to give the skill a name in the Command Window (alongside Wait, Engage, etc) during battle.
 
-`CommandHelp` - A Message ID to give the skill a brief descrition in the Command Window.
+`CommandHelp` - A Message ID to give the skill a brief description in the Command Window.
 
-`CommandWarning` - Unknown. 
+`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare.
 
 `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins.
 
@@ -27,11 +27,11 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `Layer` - Unknown and Unused.
 
-`Order` - When the skill will do it's effects. Higher order means it will take priority over other effects. For example Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
+`Order` - When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
 
-`Cycle` - When the skill is advanced in it's `Life`.
+`Cycle` - When the skill is advanced in its `Life`.
 
-`Life` - How long a skill last in accordance to it's `Cycle`.
+`Life` - How long a skill last in accordance to its `Cycle`.
 
 `Timing` - When the skill activates or is in effect.
 
@@ -43,11 +43,11 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `Action` - Makes a skill activate only if a certain side is attacking. `1` is unit actions and `2` is enemy actions.
 
-`Condition` - What needs to be fufilled in order for the skill to take effect.
+`Condition` - What needs to be fulfilled in order for the skill to take effect.
 
-`ActNames` - What parameter about the skill/unit/enemy/etc will be modified by the skill. Each `ActName` is seperated by a semicolon.
+`ActNames` - What parameter about the skill/unit/enemy/etc will be modified by the skill. Each `ActName` is separated by a semicolon.
 
-`ActOperation` - What operation will be done to `ActNames`. Seperated by a semicolon.
+`ActOperation` - What operation will be done to `ActNames`. Separated by a semicolon.
 
 `ActValues` - The value by which `ActNames` are modified by with respect to `ActOperation`.
 
@@ -63,7 +63,7 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `GiveTarget` - The target of the `GiveConditions` and `GiveSids`.
 
-`GiveConditions` - Conditions that must be fufilled for `GiveTarget` to receive `GiveSids`.
+`GiveConditions` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`.
 
 `GiveSids` - The SIDs that will be given to `GiveTarget`.
 
@@ -87,7 +87,7 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `HeavySkill` -  The skill will be replaced by the SID of this skill if unit is of the `Armored` type
 
-`FlySkill` -  The skill will be replaced by the SID of this skill if unit is of the `Flier` type
+`FlySkill` -  The skill will be replaced by the SID of this skill if unit is of the `Flying` type
 
 `MagicSkill` -  The skill will be replaced by the SID of this skill if unit is of the `Mystical` type
 
@@ -119,21 +119,21 @@ A breakdown of Skill.xml and relevant enums for fields.
 
 `VisionCount` - The number of doubles spawned. Used for Call Doubles.
 
-`Cost` - The amount of Engage turns is spent to use this skill. Used for the Combat Arts of Edelgard, Dimitri and Claude.
+`Cost` - The amount of Engage turn spent to use this skill. Used for the Combat Arts of Edelgard, Dimitri and Claude.
 
 `MoveSelf` - The number of spaces a unit will move when using this skill. Used in Advance and Swap.
 
 `MoveTarget` - The number of spaces a target unit will move when using this skill. Used in Repostion.
 
-`RangeTarget` - The weapon `Kind` that will be targeted by `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+`RangeTarget` - The weapon `Kind` that will be targeted by `RangeAdd` and `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
 `RangeI` - The inner range of effect of the skill. `0` means it starts at the same tile as the target unit.
 
 `RangeO` - The outer range of effect of the skill.
 
-`RangeAdd` - Unknown.
+`RangeAdd` - Extends the range of `RangeTarget` by this many spaces.
 
-`RangeExtend` - Extends the range of `RangeTarget` by this many spaces.
+`RangeExtend` - Extends the area of effect for `RangeTarget` by this many spaces.
 
 `Flag` - A value used to determine various effects, uses and properties of skills.
 
@@ -651,7 +651,7 @@ Thanks to the following contributors:
 * `ltranc` - Additions
 * `RutileMarmot/Hydra` - Additions, Testing
 * `Bad` - Additions
-* `picky—BA` - Testing
+* `picky—BA` - Additions, Testing
 * `Astro` - Sprite Dumping
 * `Heritor` - Useful Knowledge
 
