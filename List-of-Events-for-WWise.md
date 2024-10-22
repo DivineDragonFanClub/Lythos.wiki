@@ -56,8 +56,8 @@
 | V_Title                            | Call out the game's name on the Title Screen.            |
 | V_Wideuse                          | General use voicelines.                                  |
 | V_Win                              | Unit defeats a foe.                                      |
-| V_Win_After12                      | Unit defeats a foe after mission 12 (TBD)                |
+| V_Win_After12                      | Unit defeats a foe after Chapter 12 (TBD)                |
 | V_Win_Chain                        | Unit initiates combat, but a chain attack defeats foe.   |
 | V_Win_Engage                       | Unit defeats a foe while engaged.                        |
-| V_Win_Serious                      |                                                          |
+| V_Win_Serious                      | Unit defeats a foe during a serious chapter.             |
 | V_Win_God                          |                                                          |
