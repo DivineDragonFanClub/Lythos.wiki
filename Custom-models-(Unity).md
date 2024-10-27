@@ -30,8 +30,6 @@ While selected, the Inspector (docked on the right) will display a greyed out ``
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
-Select your new asset, and it should open in the Inspector tab. Set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right.
-
 > [!NOTE]
 > If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
 > When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
