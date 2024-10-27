@@ -36,28 +36,6 @@ Select your new asset, and it should open in the Inspector tab. Set the ``Optimi
 > If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
 > When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
 
-![Screenshot of the Inspector with the changes applied](https://github.com/user-attachments/assets/0220c466-d061-44bb-94be-fdd615eeebb6)
-
-When you're done, click the Apply button.
-
-Next, navigate to the Materials tab and change the Location option to Use External Materials (Legacy). A Naming dropdown should show up, which you'll set to From Model's Material.
-
-![image](https://private-user-images.githubusercontent.com/3914917/249609249-fc9830fa-c118-4276-8bcc-b8e7f64763b1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyODkxMDIsIm5iZiI6MTcyOTI4ODgwMiwicGF0aCI6Ii8zOTE0OTE3LzI0OTYwOTI0OS1mYzk4MzBmYS1jMTE4LTQyNzYtOGJjYy1iOGU3ZjY0NzYzYjEucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAxOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMThUMjIwMDAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MTJlMDBjY2NmMzYwYzdmYmExOGRlZTcwYzk5N2RjMTU0MGYzNjkwOGNhMWQ3Mzg3ODYwZWZkZjg3YjNiOWQ5ZSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.8oLJNmrm1RrXSHkeONztZtbEvEnwHXJedcHaGcrPozw)
-
-When you're done, click on the Apply button at the bottom to confirm the changes.
-
-> [!TIP]
-> If you would like to make these import settings the default for your project, you can click the slider button in the upper right of the panel and then click "Save current to".
-
-
-![image](https://private-user-images.githubusercontent.com/3914917/294409597-1e8b05e9-0741-4046-902a-06ed7bb65ae8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyODkxMDIsIm5iZiI6MTcyOTI4ODgwMiwicGF0aCI6Ii8zOTE0OTE3LzI5NDQwOTU5Ny0xZThiMDVlOS0wNzQxLTQwNDYtOTAyYS0wNmVkN2JiNjVhZTgucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAxOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMThUMjIwMDAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NmUyYjljZmRjYzI0ZjE3M2I4MWNiMDQyZTc1YTA0MTMzYzM0ZmUzMTNhNjA1ZTI5NjNjYTVkZjljOTNiOGIwYSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.iPoW2-gqmndlFublWaSjnwNx9iFbZtx6NEsvxJAee4Y)
-
-Then select the resulting asset file, and click "Add to FBX Importer Default".
-
-![image](https://private-user-images.githubusercontent.com/3914917/294410043-fed86365-291a-4cae-99d4-faf0fef64913.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyODkxMDIsIm5iZiI6MTcyOTI4ODgwMiwicGF0aCI6Ii8zOTE0OTE3LzI5NDQxMDA0My1mZWQ4NjM2NS0yOTFhLTRjYWUtOTlkNC1mYWYwZmVmNjQ5MTMucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAxOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMThUMjIwMDAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MjU4ZjM0YTdiN2UxODZhMmZiMGYxZTYzMzM5MjE3ZTNmNzA1YmQ3Mjg2YmJmMDA3NWQwZDdmN2EyOWQ3NzM2MCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.PBE5RY5ewKgB20Z1zj0z230r0dqo67sWkM1mvItlmm0)
-
-Now any future FBX files you add to this project will be imported with the same settings. To learn more about this Unity feature, see the [Unity Documentation](https://docs.unity3d.com/Manual/Presets.html)
-
 ## Making it a bundle
 
 You need to replicate the directory hierarchy of the game for the prefab of your choice. It is recommended to look at a similar bundle in a software such as ``AssetStudio`` or ``UABE(A)`` and observe the container path from it.
