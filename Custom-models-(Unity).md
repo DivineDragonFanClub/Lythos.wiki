@@ -23,7 +23,7 @@ Navigate to the ``Packages`` directory in your project and find FallbackError.sh
 
 ![The shader in question](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/7a85e4e2-633e-4717-afa4-f2a376468a29)
 
-While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Toggle the checkbox on, and set the field to ``Shaders/Utils/FallbackError.shader`. After editing the field, click out of it to save your change.
+While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Toggle the checkbox on, and set the field to ``Shaders/Utils/FallbackError.shader``. After editing the field, click out of it to save your change.
 
 
 # Importing your edited model
