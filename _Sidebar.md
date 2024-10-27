@@ -24,4 +24,4 @@
     * [SwitchGroups](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-SwitchGroups-for-WWise)
     * [States](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-States-for-WWise)
     * [Buses](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-Buses-for-WWise)
-    * [Inspecting the game's .bnk files](https://github.com/DivineDragonFanClub/Lythos/wiki/Inspecting-the-.bnk-files)
+    * [Inspecting the game's .bnk files](https://github.com/DivineDragonFanClub/Lythos/wiki/Inspecting-the-games-.bnk-files)
