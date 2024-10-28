@@ -1,7 +1,7 @@
 Once you're imported your sound clips, you can use the Marker system to add lipsync and expressions to them.
 
 ## Markers
-Markers are a string and timestamp pair that you can apply to soundclips through the Wwise [Source Editor](https://www.audiokinetic.com/en/library/edge/?source=Help&id=editing_audio_sources).
+Markers are a label and timestamp pair that you can apply to soundclips through the Wwise [Source Editor](https://www.audiokinetic.com/en/library/edge/?source=Help&id=editing_audio_sources).
 
 Engage uses these markers to drive lipsync and expressions.
 
@@ -28,7 +28,7 @@ For instructions on how to actually make lipsync files, see (TBD).
 ## Expression markers
 These have the character make a certain expression at the provided timestamp.
 
-Expression strings look like `Expression:Smile`, `Expression:Strike`, `Expression:Surprise`. (TODO: Provide a full list of known Expressions).
+Expression labels look like `Expression:Smile`, `Expression:Strike`, `Expression:Surprise`. (TODO: Provide a full list of known Expressions).
 
 Expression markers should be placed at the times you want the expression to show. Note that in various situations, expressions may already be provided by other means (such as through animations), and if that happens, this key will be overridden.
 
@@ -51,7 +51,7 @@ These are Cobalt features and don't exist in the original game.
 ### _Original
 `_Original` markers are used as an "escape hatch" to play the game's original sound clip that would've played in this event.
 
-For example, let's say you have made a custom event for the female player character winning, called `V_Win_PlayerF`, and you've added a few custom sound clips into the container. However, in addition to your custom sound clips, you also want the original ones to play occasionally. To do so, you can add an empty sound clip and add a marker at `Time: 0` with the string `CobaltEvent:V_Win_Original`. 
+For example, let's say you have made a custom event for the female player character winning, called `V_Win_PlayerF`, and you've added a few custom sound clips into the container. However, in addition to your custom sound clips, you also want the original ones to play occasionally. To do so, you can add an empty sound clip and add a marker at `Time: 0` with the label `CobaltEvent:V_Win_Original`. 
 <img width="687" alt="image" src="https://github.com/user-attachments/assets/dd071f20-d0d2-4f98-9eb2-87e6c93e494f">
 
 If you add this clip to your container, and this clip is selected, Cobalt will then ask the game to process the `V_Win` event again, but this time, ignoring the custom soundbank system.
