@@ -20,6 +20,7 @@ Lipsync markers look like `V_LUEUR_F_Seaside_Dragon_Summer_Win_1`, `V_LUEUR_F_Se
 They should follow the format of `V_` + `CHARACTER_NAME` + whatever you'd like to help identify the lipsync file. You should put the lipsync at `Time: 0` so that it'll be in sync with your sound clip.
 
 Then, Lipsync files should be put in your mod as follows:
+
 <img width="352" alt="image" src="https://github.com/user-attachments/assets/c70869f2-c379-488e-96e0-d15a098b988c">
 
 For instructions on how to actually make lipsync files, see (TBD).
