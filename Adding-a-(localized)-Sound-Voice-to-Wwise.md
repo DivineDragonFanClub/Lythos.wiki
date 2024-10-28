@@ -52,3 +52,6 @@ Toggle the checkbox next to ``Stream`` to enable it. Default values are fine.
 > If for some reason your voice clip does not have one or the other language, it is possible to click on the checkbox left of the language name to disable it for that specific clip. Failure to do so will result in errors at Export time.
 
 ![image](https://github.com/user-attachments/assets/1bd4c1bd-4ff2-4c2c-ba81-d5c4353f0579)
+
+## Add lipsync and expressions to your sound clip
+See [Markers](https://github.com/DivineDragonFanClub/Lythos/wiki/Markers)
