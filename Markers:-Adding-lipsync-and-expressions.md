@@ -44,6 +44,9 @@ Here is an example of `Expression:Smile` being used on a voice clip:
 
 </details>
 
+## Motion markers
+In the game code, but not yet investigated.
+
 
 ## CobaltEvent markers
 These are Cobalt features and don't exist in the original game.
