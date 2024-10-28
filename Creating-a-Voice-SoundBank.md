@@ -23,9 +23,8 @@ It is recommended to use **Mono** clips as stereo would make the files twice as 
 > [!WARNING]
 > Voice lines that require lip syncing require extra steps to tell the game which file to load
 
-These extra steps are currently not fully documented on this Wiki but will be added down the road. 
 
-You can use [https://github.com/DivineDragonFanClub/Lythos/wiki/Markers](Markers) to add lipsync and expression information to your sound clips. 
+You can use [Markers](https://github.com/DivineDragonFanClub/Lythos/wiki/Markers) to add lipsync and expression information to your sound clips. These extra steps are currently not fully documented on this Wiki but will be added down the road. 
 
 ## 3.b. Randomize your voice lines
 
