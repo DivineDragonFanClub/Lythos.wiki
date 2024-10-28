@@ -32,9 +32,18 @@ Expression strings look like `Expression:Smile`, `Expression:Strike`, `Expressio
 
 Expression markers should be placed at the times you want the expression to show. Note that in various situations, expressions may already be provided by other means (such as through animations), and if that happens, this key will be overridden.
 
-Here is an example of Expression:Smile being used on a voice clip:
+
+<details>
+<summary>
+
+Here is an example of `Expression:Smile` being used on a voice clip:
+
+</summary>
 
 ![Expression:Smile being used on a voice clip](https://github.com/user-attachments/assets/873a0f68-8c38-4d3b-a1c2-51e23ff9f81b)
+
+</details>
+
 
 ## CobaltEvent markers
 These are Cobalt features and don't exist in the original game.
