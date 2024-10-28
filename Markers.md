@@ -1,7 +1,7 @@
-Once you're imported your sound clips, you can use the Marker system to add lipsync and expressions to them.
+Once you're imported your voice clips, you can use the Marker system to add lipsync and expressions to them.
 
 ## Markers
-Markers are a label and timestamp pair that you can apply to soundclips through the Wwise [Source Editor](https://www.audiokinetic.com/en/library/edge/?source=Help&id=editing_audio_sources).
+Markers are a label and timestamp pair that you can apply to voice clip through the Wwise [Source Editor](https://www.audiokinetic.com/en/library/edge/?source=Help&id=editing_audio_sources).
 
 Engage uses these markers to drive lipsync and expressions.
 
@@ -17,7 +17,7 @@ To more easily edit the text and timestamp for the marker, use the list view
 ## Lipsync markers
 Lipsync markers look like `V_LUEUR_F_Seaside_Dragon_Summer_Win_1`, `V_LUEUR_F_Seaside_Dragon_Critical_1`.
 
-They should follow the format of `V_` + `CHARACTER_NAME` + whatever you'd like to help identify the lipsync file. You should put the lipsync at `Time: 0` so that it'll be in sync with your sound clip.
+They should follow the format of `V_` + `CHARACTER_NAME` + whatever you'd like to help identify the lipsync file. You should put the lipsync at `Time: 0` so that it'll be in sync with your voice clip.
 
 Then, Lipsync files should be put in your mod as follows:
 
@@ -48,11 +48,11 @@ In the game code, but not yet investigated.
 These are Cobalt features and don't exist in the original game.
 
 ### _Original
-`_Original` markers are used as an "escape hatch" to play the game's original sound clip that would've played in this event.
+`_Original` markers are used as an "escape hatch" to play the game's original voice clip that would've played in this event.
 
-For example, let's say you have made a custom event for the female player character winning, called `V_Win_PlayerF`, and you've added a few custom sound clips into the container. However, in addition to your custom sound clips, you also want the original ones to play occasionally. To do so, you can add an empty sound clip and add a marker at `Time: 0` with the label `CobaltEvent:V_Win_Original`. 
+For example, let's say you have made a custom event for the female player character winning, called `V_Win_PlayerF`, and you've added a few custom voice clips into the container. However, in addition to your custom voice clips, you also want the original ones to play occasionally. To do so, you can add an empty voice clip and add a marker at `Time: 0` with the label `CobaltEvent:V_Win_Original`. 
 <img width="687" alt="image" src="https://github.com/user-attachments/assets/dd071f20-d0d2-4f98-9eb2-87e6c93e494f">
 
-If you add this clip to your container, and this clip is selected, Cobalt will then ask the game to process the `V_Win` event again, but this time, ignoring the custom soundbank system.
+If you add this clip to your container, and this clip is selected, Cobalt will then ask the game to process the `V_Win` event again, but this time, ignoring the custom SoundBank system.
 
 Note that `_Original` event is currently only supported for `V_Pick` and voice lines in combat. Using it elsewhere may result in nothing playing at best, and the game crashing at worst.
