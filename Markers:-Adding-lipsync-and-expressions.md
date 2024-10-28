@@ -6,12 +6,15 @@ Markers are a label and timestamp pair that you can apply to soundclips through 
 Engage uses these markers to drive lipsync and expressions.
 
 For example, here's a example of markers being used in the Seaside Dragon mod in the Source Editor:
+
 <img width="1168" alt="image" src="https://github.com/user-attachments/assets/07b5c727-c50a-4358-b66a-8131c2253a22">
 
 You can add markers by right-clicking on the waveform and choosing "Add Marker"
+
 <img width="553" alt="image" src="https://github.com/user-attachments/assets/55509fbc-4392-4d52-b524-de993133ab20">
 
 To more easily edit the text and timestamp for the marker, use the list view
+
 <img width="296" alt="image" src="https://github.com/user-attachments/assets/3589d7fc-5372-4265-a519-ac8c6dd3fca7">
 
 ## Lipsync markers
@@ -34,11 +37,7 @@ Expression markers should be placed at the times you want the expression to show
 
 
 <details>
-<summary>
-
-Here is an example of `Expression:Smile` being used on a voice clip:
-
-</summary>
+<summary>Here is an example of Expression:Smile being used on a voice clip:</summary>
 
 ![Expression:Smile being used on a voice clip](https://github.com/user-attachments/assets/873a0f68-8c38-4d3b-a1c2-51e23ff9f81b)
 
