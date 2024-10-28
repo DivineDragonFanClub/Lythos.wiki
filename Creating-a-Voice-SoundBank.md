@@ -16,10 +16,12 @@ Make sure to pick a name that is unique enough so that other mods do not risk a 
 
 
 ## 3. Making the voice line bus
-In the Master-Mixer Hierarchy, right click on `Master Audio Bus` and add a new `Child Audio Bus`
+In the Master-Mixer Hierarchy, right click on `Master Audio Bus` and add a new `Child Audio Bus`.
+
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/39e13e47-a91b-4d6c-ba9f-e23a5989b7c2">
 
 Name it `Bus_Voice_System`.
+
 <img width="205" alt="image" src="https://github.com/user-attachments/assets/0906fb7c-3c84-4284-936b-685ce56384cc">
 
 ## 4. Import your voice lines
