@@ -9,8 +9,8 @@
 | V_Attack_H                         | Unit makes a heavy attack.                               |
 | V_Attack_L                         | Unit makes a light attack.                               |
 | V_Avoid                            | Unit avoids an attack.                                   |
-| V_C_Attack1                        | Unit makes a chain attack. (TBD)                         |
-| V_C_Attack2                        | Unit makes a chain attack. (TBD)                         |
+| V_C_Attack1                        | Unit makes a chain attack. (TBD: Is joining in as first chain attack?)                         |
+| V_C_Attack2                        | Unit makes a chain attack. (TBD: Is second or any other chain attack?)                         |
 | V_C_Guard                          | Unit makes a chain guard.                                |
 | V_Cafe                             |                                                          |
 | V_Cafe_Bad                         |                                                          |
