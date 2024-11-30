@@ -6,7 +6,7 @@
 | V_Arena_Name                       | Unit introduces themselves in the arena.                 |
 | V_Arena_Win                        | Unit wins in the arena.                                  |
 | V_Attack_F                         | Unit makes a finishing attack. (TBD)                     |
-| V_Attack_H                         | Unit makes a heavy attack.                               |
+| V_Attack_H                         | Unit makes an attack while hurt.                         |
 | V_Attack_L                         | Unit makes a light attack.                               |
 | V_Avoid                            | Unit avoids an attack.                                   |
 | V_C_Attack1                        | Unit makes a chain attack. (TBD: Is joining in as first chain attack?)                         |
