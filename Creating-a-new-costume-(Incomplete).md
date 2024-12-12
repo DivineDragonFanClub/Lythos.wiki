@@ -25,13 +25,9 @@ A: This can work but can be difficult. Benefits of using a base body: it has the
 ## Unity Work
 
 ### Assigning the albedo
-The albedo is pretty straightforward - it gives the base color that the game should display.
+The albedo is pretty straightforward - it gives the base color that the game should display. Albedos in Engage are usually flat, solid colors and don't have much shading.
 
-### Assigning the normal
-... Depending on what game you got the model from, it may not have a normal map. If you don't have a normal map...
-
-### The ramps
-Toon ramp and dress ramps.
+![Alear's albedo as an example.](https://github.com/user-attachments/assets/a0ea5cd4-7877-478c-a6a7-1374a681ebe2)
 
 ### Understanding the Multimap
 Now for the final texture to tackle. The multimap, known as the "multi" for short,  contains information that tells Engage how the costume should look in terms of material. It is an RGBA texture, meaning it is comprised of 4 channels: red (R), green (G), blue (B), and alpha (A). 
@@ -42,13 +38,21 @@ It is best to think of each channel as separate from the others - it is merging 
 
 Each channel has a range of 0-255. Here is what each channel is for:
 
-- Red is roughness. I honestly have no idea what this does. 
 - Green is metal. The higher the values here, the more metallic that part of the material will be.
+- Red is roughness. Metallic areas will be affected by this - you can have shiny metal which looks very reflective or a dull metal that looks rough.
 - Blue is occlusion. You can think of this as shadowing. The higher the value the darker it will be. This can be made in Blender by baking a occlusion map.
 - Alpha is class colors. These work this way: (explain)
 
-## Building your project
 
+### The gradients (ramps)
+The various texture ramps that Engage uses help give it its toon shading and metal reflections.
+
+
+### Assigning the normal
+... Depending on what game you got the model from, it may not have a normal map. If you don't have a normal map...
+
+
+## Building your project
 
 ## Let the characters wear the costume in the game
 This next step involves the following 4 files:
