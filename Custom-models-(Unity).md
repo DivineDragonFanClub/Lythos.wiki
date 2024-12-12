@@ -14,7 +14,7 @@ This guide is written with the assumption that you have downloaded and installed
 
 Head to the following [repository](https://github.com/DivineDragonFanClub/com.divinedragon.template) and follow the installation instructions in the README at the bottom of the front page.
 
-Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes, so be patient!
+Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes the first time, so be patient!
 
 ## Assigning an Address to FallbackError
 
