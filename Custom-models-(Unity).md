@@ -1,10 +1,14 @@
 # Setting up Unity
 
 1. Create a Unity account (free) [here](https://id.unity.com/account/new).
-1. Download and install the Unity Hub at [this link](https://unity.com/download).
-1. Install the Unity Editor. For compatibility reasons, you must use Unity ``2020.03.18f1``, which is the version that Fire Emblem Engage uses. To download it, visit [this page](https://unity.com/releases/editor/archive), click "2020", and scroll down to the `Unity 2020.3.18` section. <img width="662" alt="image" src="https://github.com/user-attachments/assets/d21eb106-a3df-4519-9ff1-f0e2a3b6031c"> <img width="799" alt="image" src="https://github.com/user-attachments/assets/f657335b-c3e8-4120-ba88-e5cfdba3222e">
+2. Download and install the Unity Hub at [this link](https://unity.com/download).
+3. Install the Unity Editor. For compatibility reasons, you must use Unity ``2020.03.18f1``, which is the version that Fire Emblem Engage uses.  
+To download it, visit [this page](https://unity.com/releases/editor/whats-new/2020.3.18#installs), pick the manual installer for your operating system.  
+![image](https://github.com/user-attachments/assets/95ab9d04-9996-4c79-9f40-5d69f7f6251e)
+4. Install the ``Android Build Support`` component that's also available on the page. Make sure to pick the one for your operation system.  
+![image](https://github.com/user-attachments/assets/c33e309e-d990-4766-9cdc-0775248ca4f9)
 
-This guide is written with the assumption that you have downloaded and installed the editor, alongside Unity Hub.
+This guide is written with the assumption that you have downloaded and installed the editor and the Android component, alongside Unity Hub.
 
 ## Installing the template
 
