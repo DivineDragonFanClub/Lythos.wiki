@@ -24,15 +24,19 @@ A: This can work but can be difficult. Benefits of using a base body: it has the
 
 ## Unity Work
 
-### Assigning the albedo
-The albedo is pretty straightforward - it gives the base color that the game should display. Albedos in Engage are usually flat, solid colors and don't have much shading.
+### The albedo
+The albedo gives the base color that the game should display. Albedos in Engage are usually flat, solid colors, and don't have much shading.
 
-![Alear's albedo as an example.](https://github.com/user-attachments/assets/a0ea5cd4-7877-478c-a6a7-1374a681ebe2)
+Here's an example of how Alear's albedo looks:
+
+<img src="https://github.com/user-attachments/assets/a0ea5cd4-7877-478c-a6a7-1374a681ebe2" width="300" title="Alear's albedo as an example." alt="Alear's albedo as an example."/>
 
 ### Understanding the Multimap
-Now for the final texture to tackle. The multimap, known as the "multi" for short,  contains information that tells Engage how the costume should look in terms of material. It is an RGBA texture, meaning it is comprised of 4 channels: red (R), green (G), blue (B), and alpha (A). 
+The multimap, known as the "multi" for short,  contains information that tells Engage how the costume should look in terms of material. It is an RGBA texture, meaning it is comprised of 4 channels: red (R), green (G), blue (B), and alpha (A). 
 
 If you just open up a multi in your image editor, you might notice that it has a similar shapes to the albedo you were using. However, the colors are all strange. This is because, unlike the albedo, these colors aren't going to be what the game displays directly. Instead, each channel has a specific role to play. 
+
+<img src="https://github.com/user-attachments/assets/1b7652e4-74f7-4908-9fd1-b9be7dc5140a" width="300" title="Alear's multi as an example." alt="Alear's multi as an example."/>
 
 It is best to think of each channel as separate from the others - it is merging into one file out of convenience for the game. 
 
@@ -47,9 +51,20 @@ Each channel has a range of 0-255. Here is what each channel is for:
 ### The gradients (ramps)
 The various texture ramps that Engage uses help give it its toon shading and metal reflections.
 
+They look like little stripes with a gradient.
 
-### Assigning the normal
+![Gradients_Dress](https://github.com/user-attachments/assets/e9109656-1b98-4d1a-a7ee-1515a54138f1)
+![Gradients_Metal](https://github.com/user-attachments/assets/899236bd-3036-4946-bd15-13019d4747f3)
+![Gradients_Skin](https://github.com/user-attachments/assets/177a9700-e9b2-471a-9579-a89806d28da3)
+
+They are important to assign to your materials. Compare the following images. Which one looks more like Engage?
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/c97b14dd-6abf-4ea6-8128-29eca309a2a1" /><img width="400" alt="image" src="https://github.com/user-attachments/assets/c5ee0d0c-9e3a-4c0f-8f7e-6bdb2428ba49" />
+
+
+### The normal
 ... Depending on what game you got the model from, it may not have a normal map. If you don't have a normal map...
+
+<img src="https://github.com/user-attachments/assets/09780022-d9bb-4f55-bb3c-19697f7b9441" width="300" title="Alear's normal as an example." alt="Alear's normal as an example."/>
 
 
 ## Building your project
