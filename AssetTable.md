@@ -53,7 +53,7 @@ WIP
 
 `MapScaleX` - The scale of a part of the model on the battle map.
 
-`Voice` - The voice set a unit will use.
+`Voice` - The voice set a unit will use. Cobalt supports custom voices with fallbacks if it does not find a proper event for the assigned voice. `SeasideDragon!Alear` will use `V_SeasideDragon` and fill in the rest with `V_Alear`.
 
 `FootStep` - The sound of a unit's footsteps.
 
