@@ -76,6 +76,7 @@ WIP
 * `男装` - Male Clothing
 * `女装` - Female Clothing
 * `私服` - Somniel Clothing
+* `SID` - SKill ID（the skill timing should be 0）
 
 ## Character IDs and numbers
 
