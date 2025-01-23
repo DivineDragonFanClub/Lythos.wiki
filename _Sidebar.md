@@ -14,7 +14,7 @@
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
 * Models and Unity
   * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
-  * [Remixing Animations] (https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
+  * [Remixing Animations](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
