@@ -1,3 +1,5 @@
+This page will show how to grab an animation from source, and bring it to unity, where you can substitute an animation, for example, replacing a lance animation with a bow animation.
+
 ## 1. [AssetStudio] Export Model with Animations you want to repurpose.
 Asset Studio does not let you create an FBX without a model. What I do is I create a directory with the bundles that I intend to use (model, and animations), and then have asset studio open that directory.
 ![unnamed](https://github.com/user-attachments/assets/739bebe5-7f70-4b15-89f1-3447c6dd9f92)
