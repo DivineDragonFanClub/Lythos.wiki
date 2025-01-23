@@ -28,7 +28,7 @@ Anim Compression: Optimal (this can probably be anything)
 Rot. Error: 0.5
 Pos Error: 0.5
 Scale Error: 0.5
-Under the animation Root Motion Node: I have it set to <Root Transform> but this may also not be needed.
+Under the animation Root Motion Node: I have it set to "\<Root Transform\>" but this may also not be needed.
 
 ![unnamed-1](https://github.com/user-attachments/assets/2d721522-e8bc-4f77-84e6-94ad59b20483)
 
