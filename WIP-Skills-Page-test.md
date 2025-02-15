@@ -1,10 +1,9 @@
 # Skills Documentation
-###  **DISCLAIMER: Information in this resource is community submitted and may be incomplete or inaccurate.**
+### 🔴 **DISCLAIMER: Information in this resource is community submitted and may be incomplete or inaccurate.** 🔴
 This WIP page covers the various aspects of the skill.xml file and explains how to modify or create skills for different use cases.
 
-## Definitions
 Basic knowledge of programming terminology and conventions are required to make the most out of the skill system.  
-The end of the document will contain a basic overview if needed.
+The end of the page will contain a basic overview if needed.
 
 ## Getting Started
 ### Required
