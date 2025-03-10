@@ -13,9 +13,10 @@ This guide assumes some knowledge of how animations work in Engage, and assume y
 3. Prepare a new folder and copy your animations and dependency bundles in there.
 4. Include the associated rigs for your model. For example, for female sword master, you'll need `urig_humnf1`.
 5. Have AssetRipper open that folder.
-6. Then, Export -> and choose the unity project export option
+6. Then, Export -> Export All Files.
 7. Make a folder and then provide that path to AssetRipper.
-8. You can then move those animations along with their dependencies, into your Engage unity project.
+8. Choose the `Export Unity Project` option
+9. You can then move those animations along with their dependencies, into your Engage unity project.
 
 Now you should be able to see those animations in Unity.
 
