@@ -18,6 +18,8 @@
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
+* Animations
+  * Extracting Animation Clips
 * Audio (WWise)
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
