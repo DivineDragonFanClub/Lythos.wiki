@@ -17,7 +17,7 @@ This guide assumes some knowledge of how animations work in Engage, and assume y
 7. Make a folder and then provide that path to AssetRipper.
 8. Choose the `Export Unity Project` option
 9. Once the export finishes, your animations and their dependencies will be in the Asset/Share folder of the exported project.
-9. You can then move those animations along with their dependencies, into your Engage unity project.
+9. You can then move those animations along with their dependencies, into your Engage unity project. Do this with your file explorer, and make sure you include the assets along with their meta files. The meta files are required to make sure the dependencies resolve correctly.
 
 Now you should be able to see those animations in Unity.
 
