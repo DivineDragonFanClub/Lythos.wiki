@@ -1,4 +1,10 @@
-# Setting up Unity
+Since Fire Emblem Engage was made with the Unity game engine, we can use the Unity Editor to help make our modding easier.
+
+This guide covers how to set up the Unity editor for modding Engage, with a focus on custom costumes. 
+
+If you are unfamiliar with Unity, you can check out a general tutorial for it [here](https://catlikecoding.com/unity/tutorials/basics/).
+
+# Setting up Unity for Engage
 
 1. Create a Unity account (free) [here](https://id.unity.com/account/new).
 2. Download and install the Unity Hub at [this link](https://unity.com/download).
@@ -15,6 +21,8 @@ This guide is written with the assumption that you have downloaded and installed
 Head to the following [repository](https://github.com/DivineDragonFanClub/com.divinedragon.template) and follow the installation instructions in the README at the bottom of the front page.
 
 Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes the first time, so be patient!
+
+The template includes community-made tools to help make modding Engage easier. It also comes with some pre-created assets that you can inspect to see how Engage models are set up.
 
 ## Assigning an Address to FallbackError
 
@@ -65,7 +73,7 @@ Once done, drag the root GameObject of your bundle (``uBody_Cor0AF_c000`` here),
 
 ## Assign an Addressable to your bundle
 
-Due to the game using the Addressables system (You may have noticed the ``Catalog.json/.bundle`` file in your dump), your bundle needs to be assigned an Addressable so the game is able to call it.
+Due to the game using the Addressables system (You may have noticed the ``Catalog.json/.bundle`` file in your dump), your bundle needs to be assigned an Addressable so the game is able to load it.
 
 Select your freshly made bundle, and at the top of the Inspector you'll see a "Addressable" checkbox. Toggle it on, and then assign it an addressable fitting for its purpose.
 
@@ -99,6 +107,8 @@ You can now display the properties of the Shader by clicking on the > symbol on 
 
 # Generating the files
 
+Finally, we need to "build" the project so that your files will be available to use in your mod. 
+
 Now that your bundle is ready to be created, visit the ``Divine Dragon`` button in the menu bar at the top of Unity, select the ``Divine Dragon Window`` entry and follow the instructions to assign an output path for your mod. 
 
 > [!TIP]
@@ -107,6 +117,8 @@ Now that your bundle is ready to be created, visit the ``Divine Dragon`` button 
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/18125485/5fb0a154-d9c1-4e42-b018-b8cc6334243f)
 
 Once that is done, you'll find your ``.bundle`` files in the output path you picked.
+
+This tool is still under development, and generally you will see that the build has succeeded. This does not mean all the files were patched successfully. Make a habit to check the [Unity Editor Console](https://docs.unity3d.com/Manual/Console.html) for all the details.
 
 > [!IMPORTANT]
 These bundles are being patched by ``bundle_tools`` behind the scenes to make them compatible with Switch games. You cannot simply build your project like you would for a PC game.
