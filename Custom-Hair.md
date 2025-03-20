@@ -19,7 +19,7 @@ Next, transfer the vertex colors to the model that has both UV maps. First, sele
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20134726.png)
 
-Then press **"F3"** and select the option **"Transfer Mesh Data"**, and then **"Colors"**
+Then press **"F3"** in the Viewport in Object Mode and select the option **"Transfer Mesh Data"**, and then **"Colors"**
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20131354.png)
 
