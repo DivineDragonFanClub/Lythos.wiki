@@ -147,6 +147,19 @@ To add physics to your hair, follow this [Guide](https://github.com/Raytwo/Cobal
 
 ![Captura de pantalla 2025-01-20 144516](https://github.com/user-attachments/assets/efcf2160-19c9-4b83-8694-06850c3f55c5)
 
+3. In Unity, drag and drop your .fbx model into the Assets folder.
+
+![image](https://github.com/user-attachments/assets/8c944e9d-5065-4ad2-9a49-1026390599e5)
+
+4. Drag the newly imported .fbx into the Scene Hierarchy.
+
+![image](https://github.com/user-attachments/assets/f2f25b28-f124-4d14-aac9-07f63a2db447)
+
+5. Select your Hair mesh and tick the checkbox for **Update When Offscreen** in the Inspecter under **Skinned Mesh Renderer**.
+
+![image](https://github.com/user-attachments/assets/a58b0310-81de-4922-826a-e4a8a0c6c178)
+![image](https://github.com/user-attachments/assets/59a2f381-260d-4704-ba7f-6b9951c0e00a)
+
 
 2. In mesh settings, select this option.
 
