@@ -161,16 +161,16 @@ To add physics to your hair, follow this [Guide](https://github.com/Raytwo/Cobal
 ![image](https://github.com/user-attachments/assets/59a2f381-260d-4704-ba7f-6b9951c0e00a)
 
 
-2. In mesh settings, select this option.
+6. In mesh settings, select this option.
 
 ![Sin título-9](https://github.com/user-attachments/assets/1eef002f-86c8-488f-8457-f593146e0dec)
 
-3. Set up the properties from your hair mesh to your liking..
+7. Set up the properties from your hair mesh to your liking..
 
-4. Make your bundle "Addressable" with this path.
+8. Make your bundle "Addressable" with this path.
 
 ![Captura de pantalla 2025-01-20 145214](https://github.com/user-attachments/assets/6fc09ef5-a393-485c-be93-725f838e6939)
 
 Warning: `Hair099a` is just an example. You must change it to another name that does not exist already in the game.
 
-5. Finally, once your bundle is "Addressable" go to the "Divine Dragon" window and pick "Build Addressables".
+9. Finally, once your bundle is "Addressable" go to the "Divine Dragon" window and pick "Build Addressables".
