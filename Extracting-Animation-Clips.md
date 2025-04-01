@@ -1,4 +1,4 @@
-This guide assumes some knowledge of how animations work in Engage, and assume you have your Engage Unity template project set up.
+This guide assumes some knowledge of how animations work in Engage, and assumes you have your Engage Unity template project set up.
 
 ### Setting up AssetRipper
 1. Download the latest release of [AssetRipper](https://github.com/AssetRipper/AssetRipper) and run it.
