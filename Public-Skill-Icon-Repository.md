@@ -17,7 +17,7 @@ _Icons are provides as is and are free to use, edit, and redistribute with credi
 ***
 ## FAQ
 ### Want to contribute to the Public Skill Icon Repository?
-Follow the formatting for [Ashai's Icons](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository/_edit#ashais-icons).
+Follow the formatting for [Ashai's Icons](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository#ashais-icons).
 
 ### Having trouble with markdown tables?  
 Try using a [table generator](https://www.tablesgenerator.com/markdown_tables).
