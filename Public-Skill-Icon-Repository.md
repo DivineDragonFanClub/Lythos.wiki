@@ -24,37 +24,18 @@ _Icons are provided as is and are free to use, edit, and redistribute with credi
 **[GameBanana]**: SeikatsuFE  
 _Icons are provided as is and are free to use, edit, and redistribute with credits._
 
-| Icon | Name                 |   |                               |
-|------|----------------------|---|-------------------------------|
-|![Hyperactive](https://github.com/user-attachments/assets/df9d733a-cc89-4215-9cf0-43af9f95a918)| All in the Cards|||      
-|![SealAttack](https://github.com/user-attachments/assets/ab92f41c-7b5a-49e6-b2ee-a6dc47aaf977)| Seal Attack|||
-|![SealProtection](https://github.com/user-attachments/assets/00d64b8d-d634-4481-ba9c-7e0e0c5cf39d)| Seal Protection|||
-|![SealAgility](https://github.com/user-attachments/assets/81a067c3-35ca-4100-9750-a4e82b2741dc)| Seal Agility|||
-|![BraveGeneral](https://github.com/user-attachments/assets/d6259072-a866-427d-bc7b-b25bbf33fe37)| Brave General|![BraveGeneral2](https://github.com/user-attachments/assets/cea0efb0-3856-465d-979d-390b3b487064)|Brave General+|
-|![RightfulRuler2](https://github.com/user-attachments/assets/db580cef-b843-4812-9d7e-c5a6d8c812c6)| Rightful Ruler+|||
-|![FiendishBlow](https://github.com/user-attachments/assets/f55be726-14f8-4090-ae3d-cf0dea404998)|Fiendish Blow|||
-|![KestrelBlow](https://github.com/user-attachments/assets/8361b231-8191-4d50-9f5f-ece45a9f2db8)| Kestrel Blow|||
-|![SteadyBlow](https://github.com/user-attachments/assets/e7a49459-5a11-436b-8ada-42ae676e925d)| Steady Blow|||
-|![ElusiveBlow](https://github.com/user-attachments/assets/a132746c-33b6-4cad-80dd-824fe3516c94)| Elusive Blow|||
-|![Anathema](https://github.com/user-attachments/assets/63d4f08a-a521-4a3d-a30f-999f0511215a)| Anathema|||
-|![Prescience](https://github.com/user-attachments/assets/90aca101-744f-44c9-92bc-a5db25273476)| Prescience|||
-|![Tantivy](https://github.com/user-attachments/assets/7dae4c25-0356-4455-972f-39dc63362ed0)| Tantivy|||
-|![Renewal2](https://github.com/user-attachments/assets/ad7813c3-01f5-4a1e-be95-455f790e4a20)| Renewal+|||
-|![PneumaStrike](https://github.com/user-attachments/assets/b30ed38f-f9d8-46b9-a598-05ec3b4f5b77)| Pneuma Strike|||
-|![WyvernRift](https://github.com/user-attachments/assets/ff4c917d-5c93-47ee-ad4a-b3b5692623ae)| Wyvern Rift|||
-|![StaffSavant](https://github.com/user-attachments/assets/9dc083a7-44d8-4e2f-9cc6-c6cb8ac49546)| Staff Savant|||
-|![Immobilize](https://github.com/user-attachments/assets/14bc4a17-0e5b-48df-b890-7cd71df9d6a3)| Immobilize|||
-|![RingHunter](https://github.com/user-attachments/assets/890e4982-9c4b-423a-a860-504d712e6d9d)| Ring Hunter|||
-|![MarthEngageAtk+](https://github.com/user-attachments/assets/15aba47d-e8bb-484e-b013-82eb691017d6)| Lodestar Rush+|||
-|![DragonPierce](https://github.com/user-attachments/assets/6542d079-7eb9-4380-9b73-7dea60e0b67d)| Dragon Pierce|||
-|![StrSpdScowl](https://github.com/user-attachments/assets/92a6db0e-fd33-4a6c-8bf3-09952316e12f)| Str/Spd Scowl|||
-|![Hawkeye](https://github.com/user-attachments/assets/38dd2407-15f7-44ce-a04a-1e011edd7ef2)| Hawkeye|||
-|![ReducedCurse](https://github.com/user-attachments/assets/d2fc260d-4f6f-4866-aaa7-b1ee3483b5bd)| Reduced Curse|||
-|![InstaHeal](https://github.com/user-attachments/assets/ec848722-2c0c-4e53-a3bc-32acc15930e2)| Insta-Heal|||
-|![Megidolaon](https://github.com/user-attachments/assets/2e99339b-94b4-4508-ae99-be7e147be920)| Megidolaon|||
-|![AllStatsUp](https://github.com/user-attachments/assets/b444976c-e224-40ed-a51a-8d49ac9aea89)| All Stats Up|||
-|![FoundationsMemento](https://github.com/user-attachments/assets/07478639-ff09-4597-9f15-157b5256b471)| Foundation's Memento|![FoundationsMementoLocked](https://github.com/user-attachments/assets/4e74ba7b-689d-4c27-9014-8b4bf24f9311)| Foundation's Memento (locked) |
-
+| Icon                                                                                                   | Name                 |                                                                                                              |                               |                                                                                                     |                |                                                                                                 |              |
+|--------------------------------------------------------------------------------------------------------|----------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------|----------------|-------------------------------------------------------------------------------------------------|--------------|
+| ![BraveGeneral](https://github.com/user-attachments/assets/d6259072-a866-427d-bc7b-b25bbf33fe37)       | Brave General        | ![BraveGeneral2](https://github.com/user-attachments/assets/cea0efb0-3856-465d-979d-390b3b487064)            | Brave General+                |                                                                                                     |                |                                                                                                 |              |
+| ![Renewal2](https://github.com/user-attachments/assets/ad7813c3-01f5-4a1e-be95-455f790e4a20)           | Renewal+             | ![RightfulRuler2](https://github.com/user-attachments/assets/db580cef-b843-4812-9d7e-c5a6d8c812c6)           | Rightful Ruler+               | ![MarthEngageAtk+](https://github.com/user-attachments/assets/15aba47d-e8bb-484e-b013-82eb691017d6) | Lodestar Rush+ |                                                                                                 |              |
+| ![SealAttack](https://github.com/user-attachments/assets/ab92f41c-7b5a-49e6-b2ee-a6dc47aaf977)         | Seal Attack          | ![SealProtection](https://github.com/user-attachments/assets/00d64b8d-d634-4481-ba9c-7e0e0c5cf39d)           | Seal Protection               | ![SealAgility](https://github.com/user-attachments/assets/81a067c3-35ca-4100-9750-a4e82b2741dc)     | Seal Agility   |                                                                                                 |              |
+| ![FiendishBlow](https://github.com/user-attachments/assets/f55be726-14f8-4090-ae3d-cf0dea404998)       | Fiendish Blow        | ![KestrelBlow](https://github.com/user-attachments/assets/8361b231-8191-4d50-9f5f-ece45a9f2db8)              | Kestrel Blow                  | ![SteadyBlow](https://github.com/user-attachments/assets/e7a49459-5a11-436b-8ada-42ae676e925d)      | Steady Blow    | ![ElusiveBlow](https://github.com/user-attachments/assets/a132746c-33b6-4cad-80dd-824fe3516c94) | Elusive Blow |
+| ![Hyperactive](https://github.com/user-attachments/assets/df9d733a-cc89-4215-9cf0-43af9f95a918)        | All in the Cards     | ![InstaHeal](https://github.com/user-attachments/assets/ec848722-2c0c-4e53-a3bc-32acc15930e2)                | Insta-Heal                    | ![AllStatsUp](https://github.com/user-attachments/assets/b444976c-e224-40ed-a51a-8d49ac9aea89)      | All Stats Up   | ![Immobilize](https://github.com/user-attachments/assets/14bc4a17-0e5b-48df-b890-7cd71df9d6a3)  | Immobilize   |
+| ![Anathema](https://github.com/user-attachments/assets/63d4f08a-a521-4a3d-a30f-999f0511215a)           | Anathema             | ![Prescience](https://github.com/user-attachments/assets/90aca101-744f-44c9-92bc-a5db25273476)               | Prescience                    | ![Tantivy](https://github.com/user-attachments/assets/7dae4c25-0356-4455-972f-39dc63362ed0)         | Tantivy        | ![RingHunter](https://github.com/user-attachments/assets/890e4982-9c4b-423a-a860-504d712e6d9d)  | Ring Hunter  |
+| ![PneumaStrike](https://github.com/user-attachments/assets/b30ed38f-f9d8-46b9-a598-05ec3b4f5b77)       | Pneuma Strike        | ![WyvernRift](https://github.com/user-attachments/assets/ff4c917d-5c93-47ee-ad4a-b3b5692623ae)               | Wyvern Rift                   | ![StaffSavant](https://github.com/user-attachments/assets/9dc083a7-44d8-4e2f-9cc6-c6cb8ac49546)     | Staff Savant   | ![Hawkeye](https://github.com/user-attachments/assets/38dd2407-15f7-44ce-a04a-1e011edd7ef2)     | Hawkeye      |
+| ![DragonPierce](https://github.com/user-attachments/assets/6542d079-7eb9-4380-9b73-7dea60e0b67d)       | Dragon Pierce        | ![StrSpdScowl](https://github.com/user-attachments/assets/92a6db0e-fd33-4a6c-8bf3-09952316e12f)              | Str/Spd Scowl                 | ![ReducedCurse](https://github.com/user-attachments/assets/d2fc260d-4f6f-4866-aaa7-b1ee3483b5bd)    | Reduced Curse  |                                                                                                 |              |
+| ![FoundationsMemento](https://github.com/user-attachments/assets/07478639-ff09-4597-9f15-157b5256b471) | Foundation's Memento | ![FoundationsMementoLocked](https://github.com/user-attachments/assets/4e74ba7b-689d-4c27-9014-8b4bf24f9311) | Foundation's Memento (locked) |                                                                                                     |                |                                                                                                 |              |
+| ![Megidolaon](https://github.com/user-attachments/assets/2e99339b-94b4-4508-ae99-be7e147be920)         | Megidolaon           |                                                                                                              |                               |                                                                                                     |                |                                                                                                 |              |
 
 ***
 
