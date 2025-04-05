@@ -1,4 +1,12 @@
-| Icons                                                                                            |               |                                                                                                   |                |                                                                                                  |              |
+## Ashai's Icons
+- [&check;] Requires credits
+- [&check;] Edits allowed
+- [&cross;] Sacrifice Sommie (Sample text for cross icon)
+  
+**[GameBanana]**: Ashai  
+_*Icons are provides as is and are free to use, edit, and redistribute with credits._
+
+| Icons                                                                                            |       |                                                                                                   |                |                                                                                                  |              |
 |--------------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------|----------------|--------------------------------------------------------------------------------------------------|--------------|
 | ![Countercurse](https://github.com/user-attachments/assets/e0cd88d7-af49-430a-9e78-dbb1e11438e5) | Countercurse  |                                                                                                   |                |                                                                                                  |              |
 | ![Glacies](https://github.com/user-attachments/assets/8f850fef-e60b-42fc-96a1-465608da2122)      | Glacies       | ![Paragon](https://github.com/user-attachments/assets/162e726d-efa1-466a-94dc-c7527f7aa0b1)       | Paragon        |                                                                                                  |              |
