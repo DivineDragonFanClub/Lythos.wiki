@@ -70,7 +70,7 @@ Follow the formatting for [Ashai's Icons](https://github.com/DivineDragonFanClub
 Try using a [table generator](https://www.tablesgenerator.com/markdown_tables).
 
 ### How do I upload images?
-You can do so by either dragging and dropping them into the editor, or using upload image button above the editor.
+You can do so by either dragging and dropping them into the editor, or using the upload image button above the editor.
 
 ### I want to make my own icons, is there a template?
 [GIMP 2.10+ Template](https://files.catbox.moe/m801ve.xcf)  
