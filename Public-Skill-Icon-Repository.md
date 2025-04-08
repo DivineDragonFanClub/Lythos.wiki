@@ -62,6 +62,36 @@ _*Icons are provided as is and are free to use, edit, and redistribute with cred
 
 ***
 
+
+## Pearl Galaxy's Icons
+- [&check;] Requires credits
+- [&check;] Edits allowed
+  
+**[GameBanana]**: PearlGalaxy
+
+_*Icons are provided as is and are free to use, edit, and redistribute with credits._
+
+| Icons |  Name            |   |   |   |   |   |   |   |   |
+|-------|--------------|---|---|---|---|---|---|---|---|
+|![Accost](https://github.com/user-attachments/assets/3cd6b345-abef-4ce2-91a5-2a224ac5981f)       | Accost |![Acrobat](https://github.com/user-attachments/assets/02610105-1728-49c9-9dd9-44c353ea3dd6)       | Acrobat   |![Adept](https://github.com/user-attachments/assets/2a0b9cde-cc24-4f9c-8f6c-297af06b27a5)   | Adept | ![Aegis](https://github.com/user-attachments/assets/ffcb949d-4db3-448a-8a87-89a1c93a4f17) | Aegis |![Aggressor](https://github.com/user-attachments/assets/3aa77382-9892-4294-9ddf-ed00930ac2e9) | Aggressor
+|![AirSuperiority](https://github.com/user-attachments/assets/42b46904-f17c-42d1-837f-87d23c453709)   | Air Superiority |![ApexLance](https://github.com/user-attachments/assets/67d0fe21-39aa-4276-9b9a-fe3af01f063e)  | Apex Lance |![Bond](https://github.com/user-attachments/assets/8bfb8da1-28ce-46c2-92a2-3a316dac5c5f)   | Bond |![BrazenAtkDef](https://github.com/user-attachments/assets/bbdc7655-4b43-42c6-a108-5724a9241935) | Brazen Atk/Def |![BrazenAtkRes](https://github.com/user-attachments/assets/1db2f7e3-0a7f-4e32-b488-8363cea823f7)   | Brazen Atk/Res |
+|![Camaraderie](https://github.com/user-attachments/assets/300f73c1-5b50-44ec-8be4-f0476b8fd868)   | Camaraderie |![Colossus](https://github.com/user-attachments/assets/b23d78c7-055b-4137-8e46-05e78b79716c) | Colossus | ![Counter](https://github.com/user-attachments/assets/555410e5-a19d-45ee-ad8c-b056b9e7b43f) | Counter |![Countermagic](https://github.com/user-attachments/assets/73ac2dbc-30b1-40ef-bd6b-52c8a366d4a9) | Countermagic | ![Defender](https://github.com/user-attachments/assets/57d4f0ed-f147-4757-b48a-16e3574548c9) | Defender |
+|![DragonWard](https://github.com/user-attachments/assets/3c5d3759-7783-43c7-8f1a-4d54d7db8937) | Dragon Ward |![EarthBoost](https://github.com/user-attachments/assets/8844bc97-765d-490d-8a26-dd212204299d) | Earth Boost |![ElbowRoom](https://github.com/user-attachments/assets/f39bd91c-7ef5-4f89-9ac8-ed285730be78)   | Elbow Room |![FireBoost](https://github.com/user-attachments/assets/9db5370c-4b9f-402a-b7f2-792b38e8fca4) | Fire Boost |![Focus](https://github.com/user-attachments/assets/cc580d46-d000-43db-9164-0e18d7d28c64) | Focus |
+|![Galeforce](https://github.com/user-attachments/assets/b5fd6f0b-db52-4866-9837-0a37a0b10043) | Galeforce |![Gamble](https://github.com/user-attachments/assets/dc1cc2c6-49c2-4284-808a-228e54629efd) | Gamble |![Hex](https://github.com/user-attachments/assets/14ff7a38-7d6a-4cfd-91c2-1fa459b15ba1) | Hex |![HitAndRun](https://github.com/user-attachments/assets/9fb1e70e-11a1-4907-8500-978becd182d1)   | Hit and Run |![Impale](https://github.com/user-attachments/assets/43aaccae-8dca-4d4e-9568-d2ccae26b703)   | Impale |
+|![IronWill](https://github.com/user-attachments/assets/f2b62ccf-5925-4c41-b156-62041094e3a2) | Iron Will |![Lifetaker](https://github.com/user-attachments/assets/dfc4c18f-ea46-42d4-9929-57310a6cf728) | Lifetaker |![LuckySeven](https://github.com/user-attachments/assets/eeeb674d-570a-4ec5-9249-1f4b8ae6e0e3) | Lucky Seven |![MaleficAura](https://github.com/user-attachments/assets/3d76c5cb-7ce0-4724-b739-a737760b13d0) | Malefic Aura |![NaturalCover](https://github.com/user-attachments/assets/6688d460-06ad-4796-8c55-cf838ce96af0) | Natural Cover |
+|![Pavise](https://github.com/user-attachments/assets/b8f281aa-3bf5-4a57-b360-3b0d04e934cf)| Pavise |![Pursuit](https://github.com/user-attachments/assets/41faf152-292d-457f-b437-388831e96be3) | Pursuit |![QuickDraw](https://github.com/user-attachments/assets/d04aa52c-c817-4f55-86c7-69a6f2299023) | Quick Draw |![Quixotic](https://github.com/user-attachments/assets/8876f413-ec02-449a-8661-4518736d8ef5) | Quixotic |![Relief](https://github.com/user-attachments/assets/f18c7ea9-4f60-44de-a575-a688e72bec68) | Relief |
+|![RendHeaven](https://github.com/user-attachments/assets/710d9635-c1f6-4385-8875-84a55d7c4e14) | Rend Heaven |![Stride](https://github.com/user-attachments/assets/3f5cea84-7ecd-4298-97a6-a685f996b727)  | Stride |![StrongRiposte](https://github.com/user-attachments/assets/b723d036-2081-4f07-bf83-16987775d10e) | Strong Riposte |![Tantivy](https://github.com/user-attachments/assets/00ebc288-a76c-4377-b0eb-7caaa8116d53) | Tantivy |![Trample](https://github.com/user-attachments/assets/13e3a5ca-545f-43e7-824d-ba9d0310f0a6)  | Trample | 
+|![WaryFighter](https://github.com/user-attachments/assets/b610b340-b857-4803-9673-8de6baa52563) | Wary Fighter |![Watchfulness](https://github.com/user-attachments/assets/9043bf5d-468e-41fb-9165-1c59acde8f28) | Watchfulness | ![WaterBoost](https://github.com/user-attachments/assets/13d9d648-18f8-4f0c-b153-f6c30f6e8975) | Water Boost |![WindBoost](https://github.com/user-attachments/assets/062c686d-08df-415c-9556-323752b42a30) | Wind Boost |![Wrath](https://github.com/user-attachments/assets/97bfaaaa-3397-46aa-827a-e0d5f33ed9d3) | Wrath
+|![Wyrmsbane](https://github.com/user-attachments/assets/6f7da72f-87d6-4a51-8092-4c9abc0252e0) | Wyrmsbane |
+
+
+
+
+
+
+
+***
+
 ## FAQ
 ### Want to contribute to the Public Skill Icon Repository?
 Follow the formatting for [Ashai's Icons](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository#ashais-icons).
