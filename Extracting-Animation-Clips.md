@@ -10,7 +10,7 @@ This guide assumes you have a dump of your game, some knowledge of how animation
 ### Setting up your files (Broad approach)
 You should only attempt them if you have enough disk space and a powerful enough computer. 
 This rips _all_ the animations and models for the game.
-1. Locate the `fe_assets_unit/anim`, `fe_assets_effects` folders. If you also want the models, locate `fe_assets_unit/model` as well.
+1. Locate the `fe_assets_unit`, `fe_assets_effects` folders.
 2. Copy the folders and their contents to a new folder.
 3. Continue with "Ripping the animations" below.
 4. If this causes issues with your machine, consider the targeted approach instead.
