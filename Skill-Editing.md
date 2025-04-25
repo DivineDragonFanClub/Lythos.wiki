@@ -723,76 +723,76 @@ Table of existing skill effects from effect.xml (Translations are from [DeepL](h
 | MoveCostCommand                  | 移動コスト       |
 
 ### UnitStatus
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Ignore if not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
-```csharp
-	public enum Unit.Status
-	{
-		Fixed = 1;
-   		MoveNotAllow = 2;
-    		MustSortie = 4;
-    		NeverSortie = 8;
-    		DontPosChange = 16;
-    		DangerShowing = 32;
-    		ChainGuard = 64;
-    		DualGuard = 128;
-    		Sortie = 256;
-    		Dead = 512;
-    		EscapeHere = 1024;
-    		DiedHere = 2048;
-    		JoinHere = 4096;
-    		PureHide = 8192;
-    		DisposHide = 16384;
-    		ViewOut = 32768;
-    		UnderRoof = 65536;
-    		LockedUpdate = 131072;
-    		Removing = 262144;
-    		Remagicing = 524288;
-    		Rerewarping = 1048576;
-    		Guest = 2097152;
-    		DisposGuset = 4194304;
-    		Engaging = 8388608;
-    		EngageAttack = 16777216;
-    		EngageLinked = 33554432;
-    		EngageAttacked = 67108864;
-    		Vision = 134217728;
-    		ExistDead = 268435456;
-    		Continued = 536870912;
-    		Defect = 1073741824;
-    		BowCannon = 4294967296;
-    		MagicCannon = 8589934592;
-    		FireCannon = 17179869184;
-    		IgnoreWholeSkill = 68719476736;
-    		IgnoreEquipSkill = 137438953472;
-    		IgnoreEquipEnhance = 274877906944;
-    		RelayLeave = 549755813888;
-    		IgnoreImmortal = 1099511627776;
-    		IgnoreGodUnit = 2199023255552;
-    		IgonreMapEnhance = 4398046511104;
-    		BeforeSortied = 8796093022208;
-    		IgnoreSupportedSkill = 17592186044416;
-    		Summon = 35184372088832;
-    		Lockon = 70368744177664;
-    		Reacted = 140737488355328;
-    		HoldHp = 281474976710656;
-    		IgnoreMapHistory = 562949953421312;
-   		ChangeEngaged = 1125899906842624;
-    		LockedSupport = 2251799813685248;
-    		HideImage = 8192;
-    		HideRender = 122880;
-    		NotTarget = 65536;
-    		InitMapBegin = 1130298490224924;
-    		InitPhaseBegin = 1125899906842816;
-    		InitPhaseEnd = 1548112424075265;
-    		InitMapEnd = 3874680177943037;
-    		DeadMask = 268438016;
-    		GuardMask = 192;
-    		EngageMask = 125829248;
-    		FixedMask = 70368744177857;
-    		CannonMask = 30064771072;
-    		ReactionMask = 1835008;
-    		SaveMask = -1;
-	}
-```
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) 
+A list made for use with [Bad's Skill Commands Plugin](https://gamebanana.com/mods/574346), this is a list of potentially usable states that can be checked for.
+
+Ignore if not using the above plugin, or if you are not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
+| UnitStatus                       | Value       |
+|----------------------------------|-------------|
+| Fixed                            | 1           |
+| MoveNotAllow                     | 2           |
+| MustSortie                       | 4           |
+| NeverSortie                      | 8           |
+| DontPosChange                    | 16           |
+| DangerShowing                    | 32           |
+| ChainGuard                       | 64           |
+| DualGuard                        | 128           |
+| Sortie                           | 256           |
+| Dead                             | 512           |
+| EscapeHere                       | 1024           |
+| DiedHere                         | 2048           |
+| JoinHere                         | 4096           |
+| PureHide                         | 8192           |
+| DisposHide                       | 16384           |
+| ViewOut                          | 32768           |
+| UnderRoof                        | 65536           |
+| LockedUpdate                     | 131072           |
+| Removing                         | 262144           |
+| Remagicing                       | 524288           |
+| Rerewarping                      | 1048576           |
+| Guest                            | 2097152           |
+| DisposGuset                      | 4194304           |
+| Engaging                         | 8388608           |
+| EngageAttack                     | 16777216           |
+| EngageLinked                     | 33554432           |
+| EngageAttacked                   | 67108864           |
+| Vision                           | 134217728           |
+| ExistDead                        | 268435456           |
+| Continued                        | 536870912           |
+| Defect                           | 1073741824           |
+| BowCannon                        | 4294967296           |
+| MagicCannon                      | 8589934592           |
+| FireCannon                       | 17179869184           |
+| IgnoreWholeSkill                 | 68719476736           |
+| IgnoreEquipSkill                 | 137438953472           |
+| IgnoreEquipEnhance               | 274877906944           |
+| RelayLeave                       | 549755813888           |
+| IgnoreImmortal                   | 1099511627776           |
+| IgnoreGodUnit                    | 2199023255552           |
+| IgonreMapEnhance                 | 4398046511104           |
+| BeforeSortied                    | 8796093022208           |
+| IgnoreSupportedSkill             | 17592186044416           |
+| Summon                           | 35184372088832           |
+| Lockon                           | 70368744177664           |
+| Reacted                          | 140737488355328           |
+| HoldHp                           | 281474976710656           |
+| IgnoreMapHistory                 | 562949953421312           |
+| ChangeEngaged                    | 1125899906842624           |
+| LockedSupport                    | 2251799813685248           |
+| HideImage                        | 8192           |
+| HideRender                       | 122880           |
+| NotTarget                        | 65536           |
+| InitMapBegin                     | 1130298490224924           |
+| InitPhaseBegin                   | 1125899906842816           |
+| InitPhaseEnd                     | 1548112424075265           |
+| InitMapEnd                       | 3874680177943037           |
+| DeadMask                         | 268438016           |
+| GuardMask                        | 192           |
+| EngageMask                       | 125829248           |
+| FixedMask                        | 70368744177857           |
+| CannonMask                       | 30064771072           |
+| ReactionMask                     | 1835008           |
+| SaveMask                         | -1           |
 
 ## Credits
 
