@@ -1,11 +1,26 @@
 # Skill.xml
 
-This page is a work in progress. Please look at all resources first before asking questions in the Discord server.
+This page is a work in progress. If there is something missing, you may find it in the Google Doc linked in the [Credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Credits) section, the Google Sheet linked in the [Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) section or somewhere within the server messages of the [Fire Emblem Divorce Discord server](https://discord.com/channels/1081322520516493384/1081322771277156382/1197603925394722837) or the [old Discord server](https://discord.gg/5ANBhPS). Please look at all resources first before asking questions in the [Fire Emblem Discord server](https://discord.com/channels/1081322520516493384/1081322771277156382/1197603925394722837).
 
-A breakdown of Skill.xml and relevant enums for fields. Much of the info here is tried & tested you may run into things that haven't been reported or not 100% accurate. If you do, feel free to edit the page! If there is something missing, you may find it in the Google Doc linked in the [Credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Credits) section, the Google Sheet linked in the [Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) section, or the [Fire Emblem Divorce Discord server](https://discord.com/channels/1081322520516493384/1081322771277156382/1197603925394722837).
+A breakdown of Skill.xml and relevant enums for fields. Much of the info here is tried & tested but you may run into things that haven't been reported or not 100% accurate. If you do, feel free to edit the page!
+
+## Blank Skill Line
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) A blank skill line for simple copy and pasting with default values from RutileMarmot/Hydra.
+
+```
+<Param Out="" Sid="SID_MonkeSeeMonkeDo" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+```
 
 ## Fields
-`SID` - A unique ID to identify and assing skills.
+
+| Group | Fields | 
+|-------|--------|
+|  |  |
+|  |  |
+|  |  |
+
+
+`SID` - A unique ID to identify and assign skills.
 
 `Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, this is required!
 
@@ -19,7 +34,7 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins.
 
-[`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel) & [`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind)
+[`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind) & [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)
 
 `IconBmap` - The icon used on the battle map on the bottom right of the tile the map character model is on. The game just uses the pictures labeled as Effect Icons located [here](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) as `IconBmap`'s, but anything can be used as an `IconBmap`. As long as you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
 
@@ -29,7 +44,7 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `Order` - When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
 
-[`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) & [`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle)
+[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)
 
 [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)
 
@@ -49,7 +64,9 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `ActValues` - The value by which `ActNames` are modified by with respect to `ActOperation`.
 
-`AroundCenter` - The center of which `AroundName`, `AroundOperation` and `AroundValue` will occur.
+[`AroundCenter`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundCenter)
+
+[`AroundTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundTarget)
 
 `AroundCondition` - Same as `Condition` but for an area around the `AroundCenter`.
 
@@ -59,9 +76,9 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `AroundValue` - Same as `ActValues` but for an area around the `AroundCenter`
 
-`GiveTarget` - The target of the `GiveConditions` and `GiveSids`.
+[`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget)
 
-`GiveConditions` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`.
+`GiveCondition` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`.
 
 `GiveSids` - The SIDs that will be given to `GiveTarget`.
 
@@ -75,7 +92,7 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `EngageSid` - Allows skills to be upgraded when engaging with an Emblem. Unknown how it fully works but is used to upgrade Eirika/Ephraim's Brace skills into Eclipse Brace.
 
-`ChangeSid` - Allows skills to switch between other ones. Primarily used for Eirika and her skills.
+`ChangeSids` - Allows skills to switch between other ones. Primarily used for Eirika and her skills.
 
 `CooperationSkill` - The skill will be replaced by the SID of this skill if unit is of the `Backup` type.
 
@@ -101,7 +118,7 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `ZocRange` - The range of the skill's Zone of Control.
 
-`ZocType` - The enum that determines what happens in `ZocRange`. `1` is minimum move cost, `2` is maximum move cost and `3` prevents movement.
+[`ZocType`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ZocType)
 
 [`Work`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Work)
 
@@ -145,7 +162,7 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 
 `WeaponProhibit` - Prohibits the use of certain weapon types for the skill. Commonly used to limit weapons for Engage Attacks.
 
-`EnhanceLevel` - Increases the effective level of the unit. Used in Roy's Rise Up skill. 
+`EnhanceLevel` - Increases the effective level of the unit. Used in Roy's Rise Up skill. If `EnhanceLevel` is a positive integer and the `Cycle="1"`, `Timing` does not need to be 1. This is useful if you want to save some skill space.
 
 `EnhanceValue.Stat` - Increases the value of `Stat`. In the base game this increase is limited to 20 from all sources. 
 
@@ -160,24 +177,56 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 `InheritanceSort` - The position of a skill in the inheritance list. Lower values are higher on the list.
 
 ## Enums
-Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
-### Timing
-When the skill activates or is in effect.
+### IconKind
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
+
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Unknown/**Needs Testing** (Likely does nothing, obviously). |
+| 0 | None | [These](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211076/) [pictures](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211077/). |
+| 1 | Efficacy | [The pictures with outlines.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/209791/) |
+| 2 | Category | Unknown & unused. |
+
+### IconLabel
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
+
+### Life
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) How long a skill last in accordance to its `Cycle`.
+
+### Cycle
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) When the skill is advanced in its `Life`. Tied to `Life`, **needs research.** Determines when a skill expiration counter (starts at 0) should go +1. When this counter reaches the value determined in `Life`, the skill expires.
+
+E.g., `Cycle=”7” Life=”4”` means that a skill will expire after the unit with the skill initiated four battles.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None |  |
+| 1 | Map | Refers to the duration of a chapter. |
+| 2 | PhaseBefore | Counter goes up at the beginning of player turn . |
+| 3 | PhaseAfter | Counter goes up at the end of player turn. |
+| 4 | Fixed | Refers to when a unit finishes its action. If you're using `Life="1"` but it doesn't work with your skill, try `Life="2"`. |
+| 5 | Engaged | Used in Attuned. Counts engage durations. |
+| 6 | Battled | Counter goes up after every battle of the unit (unclear, needs research). |
+| 7 | BattledOf | Counter goes up after a battle the unit initiated. Staves cannot remove a `Life` of skills with this `Cycle`? |
+| 8 | BattledDf | Counter goes up after a battle the foe initiated. |
+
+### Timing
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) When the skill activates or is in effect.
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Unknown/**Needs Testing** (Likely does nothing). |
 | 1 | Always | Skill is always active. Used in stat boost skills, etc. |
 | 2 | BattleBefore | Skill can activate before battle calculations are taken into effect, and specifically used for Attack Speed related skills, such as Air Raid, Chaos Style, and the enemy-only Darting Blow and Darting Stance. |
 | 3 | BattleDetail | Skill can activate just before battle calculations are done for the pre-battle information screen. Used for many skills, including Fairy-Tale Folk, Fair Fight, Share Spoils, etc. |
-| 4 | BattleInvoke | **Needs testing.** |
+| 4 | BattleInvoke | **Needs testing.** Used in Hold Out & World Tree. |
 | 5 | BattleStart | Activates at the start of battle, typically for checks used during  damage calculations. Used in Merciless.  |
 | 6 | OrderStart | **Needs testing.** |
-| 7 | ActionStart | **Needs testing.** |
+| 7 | ActionStart | **Needs testing.** Frequently used in skills with the EnableChaining flag enabled. |
 | 8 | AttackStart | **Needs testing.** On some skills that trigger before an attack, like Sandstorm and Grasping Void. |
 | 9 | AttackBranch | **Needs testing.** Used in ‘Divine Pulse’ and ‘World Tree’. |
 | 10 | HitBefore | Skill can activate just before a unit is about to be hit. Used in skills such as Smash+. |
-| 11 | HitAfter | Skill can activate after unit is hit. Used in skills such as Hobble |
+| 11 | HitAfter | Skill can activate after unit is hit. Used in skills such as Hobble. Even though the Break status can be inflicted in other `Timing`'s, this specific `Timing` enables the Break text to show in the battle forecast & the Break animation? |
 | 12 | HitAffect | Skill can activate as an additional effect during a hit. Used in skills such as Sol or Back At You. |
 | 13 | AttackEnd | Skill can activate after an attack has finished. Used only in Break Defense. |
 | 14 | ActionEnd | **Needs testing.** Unused on any skills in Version 2.0.0. |
@@ -187,69 +236,60 @@ When the skill activates or is in effect.
 | 18 | BattleAfter | Usually used for skills that have after battle effects like Draconic Hex, Dreadful Aura, and Savage Blow. |
 | 19 | Around | Skill activates when condition occurs around the unit. Used in skills such as ‘Get Behind Me’ |
 | 20 | Support | Skill is active constantly (assuming conditions are fulfilled), providing support to nearby allies. Used in skills such as ‘Mentorship’. |
-| 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’. When this skill & `GiveTarget="1"` is used, the skills within its `GiveSids` are usually removed after the battle, unless those skills have a `Cycle` that doesn't equal 0. However, it may remove given skills |
+| 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’. When this skill & `GiveTarget="1"` is used, the skills within its `GiveSids` are usually removed after the battle, unless those skills have a `Cycle` that is at least 3? |
 | 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Typically for movement/reposition skills. Used in skills such as Swap, Shove and Pivot. When skill has this `Timing` and its `Target="0"`, you're not able to give skills thorugh `GiveSids`? Also, when the `Target="0"`, the skill can be used against anyone & the battle forcecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. |
 | 23 | OverlapCommand | **Needs testing.** Skill is activated when using a specific command menu selection that affects nearby tiles. Used in Corrin/Camilla’s Dragon Veins. |
 | 24 | SupportCommand | Skills with this `Timing` must have their `Target="2"` in order to work. Needs testing. Skill is activated when using a specific command menu selection that affects the unit or nearby allies. Used in Byleth’s ‘Instruct’ skills and ‘Shield Gambit’. |
 | 25 | FixedNone | **Needs testing.** Skill is activated after the unit waits without attacking or using an item. Used in ‘Lifesphere’ and Alfred’s ‘Self-Improver’ |
 | 26 | FixedDone | Skill activates after unit acts or waits, and conditions are filled. Used in ‘Quality Time’, ‘Groundswell’ and ‘Lost & Found’ |
 | 27 | PhaseStart | Activates skill at the start of the unit's turn. Used in ‘Curious Dance’ and ‘Fell Spirit’ (A crash seems to occur when starting maps when setting スキル確率( 幸運 ) in Condition="". Potentially use `GiveCondition=""` as a workaround?) |
-### Stand
-Makes a skill activate only if a certain side initiates. `1` is unit initiation and `2` is enemy initiation.
-```csharp
-	public enum Stands
-	{
-		None = 0,
-		Offence = 1,
-		Defence = 2
-	}
-```
-### Action
-Makes a skill activate only if a certain side is attacking. `1` is unit actions and `2` is enemy actions.
-```csharp
-	public enum Actions
-	{
-		None = 0,
-		Offence = 1,
-		Defence = 2
-	}
-```
-### Target
-Who the skill will affect. `0` is self, `1` is enemy and `2` is ally. Relative to the skill owner.
-```csharp
-	public enum Targets
-	{
-		Target = 0,
-		Enemy = 1,
-		Friend = 2,
-		Destroy = 3,
-		Pierce = 4,
-		Range = 5,
-		Around = 6,
-		Overlap = 7
-	}
-```
-### Life
-How long a skill last in accordance to its `Cycle`.
-### Cycle
-When the skill is advanced in its `Life`. Tied to `Life`, **needs research.** Determines when a skill expiration counter (starts at 0) should go +1. When this counter reaches the value determined in `Life`, the skill expires.
 
-E.g., `Cycle=”7” Life=”4”` means that a skill will expire after the unit with the skill initiated four battles.
+### Target
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Who the skill will affect. Relative to the skill owner.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Refers to the duration of a chapter. |
-| 1 | Map | Counter goes up at the beginning of player turn |
-| 2 | PhaseBefore | Counter goes up at the end of player turn. |
-| 3 | PhaseAfter | Refers to when a unit finishes its action. |
-| 4 | Fixed | Refers to when a unit finishes its action. If you're using `Life="1"` but it doesn't work with your skill, try `Life="2"`. |
-| 5 | Engaged | Used in Attuned. Counts engage durations. |
-| 6 | Battled | Counter goes up after every battle of the unit (unclear, needs research). |
-| 7 | BattledOf | Counter goes up after a battle the unit initiated. Staves cannot remove a `Life` of skills with this `Cycle`? |
-| 8 | BattledDf | Counter goes up after a battle the foe initiated. |
+| 0 | Target | Likely self-target. |
+| 1 | Enemy | Targets an enemy. |
+| 2 | Friend | Targets an ally. |
+| 3 | Destroy | Targets destructible terrain. See Ike’s Demolish. |
+| 4 | Pierce | Targets a line of enemies. See Sigurd’s Override. |
+| 5 | Range | Targets enemies at range. See Corrin’s Torrential Roar, Soren’s Cataclysm. |
+| 6 | Around | Targets the space around the skill user. See Camilla’s Dark Inferno. |
+| 7 | Overlap | Targets the space the skill user is currently on. See Corrin’s Dragon Vein for most movement types. |
+
+### Frequency
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Unknown.
+```csharp
+	public enum Frequencies
+	{
+		Every = 1,
+		First = 2,
+		Last = 4,
+		Mask = 7
+	}
+```
+
+### Stand
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Skill may require a certain side to initiate action to activate.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Skill activates regardless of who initiates action. |
+| 1 | Offense | Skill activates if unit initiates action. |
+| 2 | Defense | Skill activates if foe initiates action. |
+
+### Action
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Skill's activation may be dependent on who is acting.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Skill activates regardless of who is acting. |
+| 1 | Offense | Skill activates during unit's action. |
+| 2 | Defense | Skill activates during foe's action. |
 
 ### Operation
-These values should not be used in Act/Around. Symbols such as + or - are used.
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) These values should not be used in Act/Around. Symbols such as + or - are used.
 ```csharp
 	public enum Operations
 	{
@@ -261,61 +301,49 @@ These values should not be used in Act/Around. Symbols such as + or - are used.
 		Div = 5
 	}
 ```
-### Work
-This value determines what will be done by `WorkOperation` and `WorkValue`.
-```csharp
-	public enum Works
-	{
-		None = 0,
-		ItemHealScale = 1,      // Item Healing Factor
-		JobGrowChange = 2,      // Class Growths
-		TotalGrowChange = 3     // Class + Personal Growths
-	}
-```
-### ZOC
-```csharp
-	public enum Zocs
-	{
-		None = 0,
-		CostMin = 1,
-		CostMax = 2,
-		NotMove = 3
-	}
-```
 
-### BadState
-This value sets status conditions if the skill is present on a unit.
-### BadIgnore
-Grants immunity to this value of `BadState`.
-```csharp
-	public enum States
-	{
-		None = 0,
-		Poison = 1,
-		DeadlyPoison = 2,
-		SeverePoison = 4,
-		Heal = 8,
-		Sleep = 16,
-		Silence = 32,
-		Charm = 64,
-		Confusion = 128,
-		Freeze = 256,
-		Weakness = 512,
-		Stun = 1024,
-		Interact = 2048,
-		Decoy = 4096,
-		NotEnhance = 8192,
-		Enhance = 65536,
-		Immovable = 131072,
-		NotMove = 262144,
-		NotWeaponWeight = 524288,
-		NotChainAttacked = 1048576,
-		IgnoreDebug = -2147483648,
-		PoisonMask = 7
-	}
-```
+### AroundCenter
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) [s8] Defines the center of the skill’s area of effect (AOE), of where `AroundName`, `AroundOperation` and `AroundValue` will occur.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | There is no AOE center. (Set for non-aoe skills) |
+| 1 | Self | AOE centered around the unit. |
+| 2 | Target | AOE centered around the enemy. |
+| 3 | Link | AOE centered around linked unit. See Attuned. |
+
+### AroundTarget
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) [s8] Defines the target of skill’s area of effect (AOE)
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | There is no AOE center. (Set for non-aoe skills) |
+| 1 | Self | AOE centered around the unit. |
+| 2 | Target | AOE centered around the enemy. |
+| 3 | Link | AOE centered around linked unit. See Attuned. |
+
+### ZocType
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) The enum that determines what happens in `ZocRange`.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Likely does nothing. |
+| 1 | CostMin | Movement cost through the zone of control is reduced to 1. (See Clear the Way).  |
+| 2 | CostMax | Unsure if this sets the zone of control to have movement costs be an absurdly high value of say 100, or something else. |
+| 3 | NotMove | Prevents enemies moving to the spaces of the zone of control. See Piercing Gaze. |
+
+### Work
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) This value determines what will be done by `WorkOperation` and `WorkValue`.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Likely does nothing. |
+| 1 | ItemHealScale | Modifies healing done by items **(or skills? Needs Testing).** Used exclusively in Celine’s ‘Gentle Flower’. |
+| 2 | JobGrowChange | Modifies growth rates given by the unit's class. Used exclusively in Jean’s ‘Expertise’. |
+| 3 | TotalGrowChange | Modifies either personal growth rates or combined personal+class growth rates (super likely to be the latter but requires research for confirmation). Used exclusively in Tiki’s ‘Starsphere’. |
+
 ### Flag
-A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself.
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself.
 | Value | Term | Description |
 |-------|------|-------------|
 | 1 | Invisible | When this flag is set, the skill will not show its icon, name or display visually upon activation. Normally skills display at the moment of activation (i.e. a pop-up alongside an action), or a persistent visual indicator (such as the Normal mode specific Hit/Avo -X skills). Many skills with multiple components use this flag so popups do not appear after each sub-skill’s condition is satisfied. |
@@ -336,18 +364,18 @@ A value used to determine various effects, uses and properties of skills. Typos 
 | 32768 | IgnoreTraial | The function of this flag requires more research. Disables the skill during “Trial” maps such as the Tempest Trials. It is set on お金入手_500G / _1000G Gain 500G / 1000G effects from Anna’s Make A Killing (the flag is also present on Anna’s personal itself) and Leif’s Covert Quadruple Hit respectively, and Byleth’s Lost and Found. |
 | 65536 | IgnoreSimulation | This flag appears to be set on skills that force 0% or 100% Hit or Crit, but not related to Engage Attacks. Most of these skills are hidden (or a given skill from items such as the Rafail Gem), though it also is set on Finn Bond Ring’s Miracle. It’s thought that these skills do not display their effect on the battle forecast, but more research is required to confirm this. I’m confirming this ~Erin Rose |
 | 131072 | ExclusiveDance | This flag is set on the Dancer’s Special Dance. Its exact function needs more research. |
-| 262144 | RevengeAutoEquip | This flag is set on Leif’s Adaptable. Based on the description it’s probably the logic to allow the automatic weapon swap while defending. |
+| 262144 | RevengeAutoEquip | This flag is set on Leif’s Adaptable. Probably allows the automatic weapon swap while defending. Determines the best weapon using the following criteria: 1. Allows the user to counterattack, 2. Has weapon triangle advantage, or at least does not have disadvantage, 3. Deals bonus damage, 4. Has the highest combined might, hit, crit, avoid, and dodge & 5. Has the highest position in the user's inventory. |
 | 524288 | SwapOrder | This flag is set on Leif’s Vantage, Lyn’s Alacrity, and Hector’s Storm’s Eye+ (the Vantage effect specifically). Needs a bit more research to confirm, but it appears to reverse the intended order of upcoming attack progression (Vantage activates at battle start, while Alacrity activates at the end of the attacking unit’s first attack). |
 | 1048576 | InterruptOrder | This flag is set on Marth’s Break Defenses. The exact function needs more research; in lieu of the skill itself adding an extra combat round, is it forcing an additional combat round of the attacking unit’s before combat progression continues as expected? |
 | 2097152 | ContinueBattle | This flag is currently unused, and needs more research regardless. Forces the current combat to occur again, respecting the Condition field of the skill the flag is on. Unit and foe attack again using current stats, and prevents either from dying during the “first” combat, allowing them to attack during the Continued combat even after taking a fatal blow. Skills that reference a certain attack number will not trigger again in this combat, since the attack counts are also continued from the first combat. Only one skill can Continue a battle each combat, and the rest will simply not trigger, even if they would also do something else alongside Continuing the battle. ~Erin Rose, confirmation on all of this would be nice, as these are just my findings. |
-| 4194304 | ForceLateOrder | This flag is set on the スマッシュ Smash property skill (that great weapons have) and Tiki Breath skills; these all have the 追撃不可 Cannot Followup property skill. As per description, this forces the unit with this skill to always attack last in combat if the user initiates combat. |
+| 4194304 | ForceLateOrder | This flag is set on the スマッシュ Smash property skill (that great weapons have) and Tiki Breath skills; these all have the 追撃不可 Cannot Followup property skill. As per description, this forces the unit with this skill to always attack last in combat if the user initiates combat. For some reason, having this flag enabled in the Smash property skill causes the game to always follow the rules of the スマッシュ skill if the Smash effect is used elsewhere. You can remove this restriction by instead removing the flag, and inserting a skill with this flag with `GiveSids`, using `GiveTarget="1"`. You may still run into restrictions depending on what you do with the Smash effect, but you'll likely be able to get what you want by editing other aspects of the skill? Credits to Deklou for [finding](https://gamebanana.com/mods/488454) this. |
 | 8388608 | EachSupport | This flag is set on Vander’s Alabaster Duty, Clanne’s Verdant Faith, and Framme’s Crimson Cheer. It appears to function as follows: if the unit with the flag-active skill gives another unit another skill via GiveSids, the unit giving the skill will also receive it.If one unit gives another unit a skill through GiveSids, gives skill to both units (Vander/Clanne/Framme personals) |
-| 16777216 | Reactable | This flag is set on Edelgard’s Raging Storm (the trigger effect) and Houses Unite+ (the move again effect). Think of it as a Galeforce enabling flag. Interacts weridly with IteamHealGive (will describe later). |
-| 33554432 | Remagicable | This flag is set on Celica’s Echo. Likely allows a second combat action but only with tomes? but needs more research to confirm this restriction. |
+| 16777216 | Reactable | This flag is set on Edelgard’s Raging Storm (the trigger effect) and Houses Unite+ (the move again effect). Think of it as a Galeforce enabling flag. |
+| 33554432 | Remagicable | This flag is set on Celica’s Echo. Allows a second combat action but second action forces unit to use to use tomes. |
 | 67108864 | BeforeMove | This flag is set on Roy’s Advance. This appears to allow movement prior to combat (as opposed to say the Swordmaster’s Run Through or Dimitri Bond Ring’s Paraselene). |
 | 134217728 | AllowChainAttack | This flag is set on the チェインアタック許可 Can Chain Attack property skill. Pretty straightforward. |
 | 268435456 | AllowChainGuard | This flag is set on the チェインガード許可 Can Chain Guard property skill. No prizes for guessing what this does. |
-| 536870912 | AllowEngageGuard | This flag is set on Lucina’s Bonded Shield. As you’d expect, allows a unit to take a hit similar to Chain Guard, but with the Bonded Shield perk of taking no damage. Requires unit to be engaged (needs confirmation) |
+| 536870912 | AllowEngageGuard | This flag is set on Lucina’s Bonded Shield. As you’d expect, allows a unit to take a hit similar to Chain Guard, but with the Bonded Shield perk of taking no damage. Can activate an unlimited number of times per turn. Only active when the enemy initiates combat. If unit that has the Bonded Shield skill has the skill active but is broken, skill can't activate? Requires unit to be engaged (needs confirmation) |
 | 1073741824 | ForceChainAttack | This flag is set on the 強制チェインアタック１マス / ２マス / ３マス Force Chain Attack Within 1 / 2 / 3 Spaces skills, that are associated with Chrom’s Giga Levin Sword+ (the Chain Attack effect), and Lucina’s All For One (with the 3 range being specific to Dragon type). This as expected forces all (allied) units within the defined radius to participate in a Chain Attack. |
 | 2147483648 | JoinChainAttack | This flag is set on Lucina’s Dual Assist, the Divine Paralogue specific version of Robin’s Other Half, and what appears to be a pack attack skill for Phantom Wolves. This allows the unit with this flag-active skill to participate in a chain attack outside of their standard attack range (needs further testing when the Phantom Wolves arrive). Interestingly this doesn’t seem to be active on any skill or item relating to Lyn’s Doubles. |
 | 4294967296 | RangeReliance | This flag is set on Corrin’s Quality Time. Unsure what the Range part implies at this stage, since Quality Time only affects directly adjacent allies, but otherwise this flag allows support (Reliance) points to be gained. |
@@ -356,13 +384,13 @@ A value used to determine various effects, uses and properties of skills. Typos 
 | 34359738368 | MoveEnemyPass | This flag is set on the Thief’s Pass, and like its namesake allows a unit to pass through enemies. |
 | 68719476736 | ResetDisorder | This flag is set on Tiki’s Lifesphere and Qi Adept type Divine Blessing, as a means to reset negative status effects. Bizarrely it’s not used in Micaiah’s Qi Adept type Great Sacrifice… |
 | 137438953472 | ItemHealAround | This flag is set on Citrinne’s Generosity. Needs more research, but appears to give the effect of a healing item to surrounding units (as defined by the RangeI and RangeO parameters).Needs research. Activates skill when unit heals with item and allies are around? Used in Citrinne’s ‘Generosity’ |
-| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a GiveSids parameter specifically) after using a healing item. Needs research. Activates skill when unit heals with item? Used in Etie’s ‘Energized’. Interacts weridly with Reactable (will describe later). |
+| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a `GiveSids` parameter specifically) after using a healing item. If this skill is the start of a "skill bloodline" and a skill with the Reactable flag enabled is in GiveSids, it won't work unless you're beside Alear. When you're beside Alear & it activates, it can constantly give you an extra action until your HP becomes full & items that heal HP can no longer be used. You can get it to work like expected, if a `Timing="20"` skill is the start of the skill bloodline & the `ItemHealGive` skill as it's child. |
 | 549755813888 | SelfHealRod | This flag is set on the High Priest’s Self-Healing, and likely enables staff users to target themselves with healing staves. |
 | 1099511627776 | OnlyRecvoerRod | This flag is set on Hortensia’s Big Personality. While intended to restrict the skill in question to  just healing staves, it affects a number of non-healing type staves (I will need to chase down the list again…) as well. |
 | 2199023255552 | DecayEnhance | This flag is set on skill effects that have a decaying stat boost or penalty, such as the effect of Pure Water, Seal X skills, and Draconic Hex. |
 | 4398046511104 | SubEngageCountLimit | This flag is set on the Divine Dragon’s Divine Spirit, and appears to have the same effect as the Deep Synergy bonus from Bond 20 with Emblems - that is, reducing the maximum engage meter count by 1. |
 | 8796093022208 | ReverseCount | This flag is set on Timerra’s Racket of Solm. Its actual function is unknown and needs more research. |
-| 17592186044416 | ReCooking | This flag is set on Bunet’s Seconds?. Needs more research, but appears to trigger specifically after eating a Meal. Needs research. Activates skill when unit eats a packed lunch? Used in Bunet’s ‘Seconds?’ |
+| 17592186044416 | ReCooking | This flag is set on Bunet’s Seconds?. Needs more research, but appears to trigger specifically after eating a Meal. |
 | 35184372088832 | BasisSkill | Skill’s modifiers to HP, Str, Mag, Dex, Spd, Def, Res, Lck, Bld, Mov, Hit, Crit, Avoid, Dodge do not apply a blue/red color on the stat and do not display as an effect granted by a Skill. (Used on the -10 Hit/Avoid and -20 Hit/Avoid Skills granted to enemies on Normal Mode) |
 | 70368744177664 | Unstoppable |  |
 | 140737488355328 | HideChangeGod | Used on Eirika and Ephraim’s Night and Day. |
@@ -382,64 +410,50 @@ A value used to determine various effects, uses and properties of skills. Typos 
 | -9223372036854775808 | HasRangeTarget |  |
 | 127168 | IgnoreMask |  |
 
-### IconLabel
-The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. The game uses & defines [these](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211076/) [pictures](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211077/) as`IconKind="0"` `IconLabel`s. Anything can be used as `IconLabel`, as long as its `IconKind=0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
+### BadState
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml)
+This value sets status conditions if the skill is present on a unit. Some `BadState`s can be combined together.
 
-### IconKind
-The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
-```csharp
-	public enum IconKinds
-	{
-		None = 0,
-		Efficacy = 1,
-		Category = 2
-	}
-```
+### BadIgnore
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Grants immunity to this value of `BadState`.
+
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Needs testing. Unknown/No effect. |
+| 1 | Poison | Poison effect. Adds an additional point of damage to DMG result if the inflicted unit takes additional DMG. |
+| 2 | SeverePoison | Poison effect - two stacks. Adds two additional points of damage to DMG result if the inflicted unit takes additional DMG. |
+| 4 | DeadlyPoison | Poison effect - three stacks. Adds three additional points of damage to DMG result if the inflicted unit takes additional DMG. |
+| 7 | PoisonMask | **Needs testing.** Is the combination of all three poison flags? (1+2+4) |
+| 8 | Heal | **Needs testing.** Used on Unyielding skills and Renewal. Triggers auto healing/start of turn recovery. |
+| 16 | Sleep | **Needs testing.** When unit is inflicted, unit will have their action removed start of turn, but can be refreshed through Dances? |
+| 32 | Silence | Silence effect. Stops unit from using tomes or staves for 1 turn. |
+| 64 | Charm | **Needs testing.** Unused in version 2.0.0. When unit is inflicted, unit tries to move toward allies & fight them? When 2 or more allies are inflicted, they will move towards & try to battle each other? |
+| 128 | Confusion | **Needs testing.** Causes enemy units to attack other enemy units.  |
+| 256 | Freeze | Freeze effect. Stops unit from moving for 1 turn. |
+| 512 | Weakness | **Needs testing.** Might be purely visual? Enables a small red arrow that is placed in the bottom right of the tile the unit's map model is on. Usually used in skills with their `EnhanceValue.Stat`'s as negative integers. |
+| 1024 | Stun | Break effect. Stops unit from counter attacking during next combat, or until turn change. When unit has this Flag in their BadIgnore, unit can still be hit by Fracture by enemy staffers but is still immune from Breal. |
+| 2048 | Interact | |
+| 4096 | Decoy | Sets the skill target as a decoy, enemies will focus the afflicted unit during the next phase. Even in Maddening mode where enemies won't attack a unit they deal 0 damage or have 0 hit against, they will attack! Used in Soren’s Assign Decoy. |
+| 8192 | NotEnhance | Disables skills with `BadState="512"` & `BadState="65536"` or removes buffs/nerfs to `EnhanceValue.Stats`? |
+| 65536 | Enhance | Might be purely visual? Enables a small blue arrow that is placed in the bottom right of the tile the unit's map model is on. |
+| 131072 | Immovable | Grants the unit immunity to skills that would otherwise move the skill holder. Unit cannot be moved by Entrap. Used in Anchor. |
+| 262144 | NotMove |  |
+| 524288 | NotWeaponWeight |  |
+| 1048576 | NotChainAttacked |  |
+| -2147483648 | IgnoreDebug |  |
+
 ### GiveTarget
-```csharp
-	public enum GiveTargets
-	{
-		Target = 0,
-		Self = 1,
-		Chain = 2,
-		Around = 3,
-		Dance = 4
-	}
-```
-### AroundCenter
-```csharp
-	public enum AroundCenters
-	{
-		None = 0,
-		Self = 1,
-		Target = 2,
-		Link = 3
-	}
-```
-### AroundTarget
-```csharp
-	public enum AroundTargets
-	{
-		None = 0,
-		Friend = 1,
-		Enemy = 2,
-		Both = 3
-	}
-```
-### Frequency
-Unknown.
-```csharp
-	public enum Frequencies
-	{
-		Every = 1,
-		First = 2,
-		Last = 4,
-		Mask = 7
-	}
-```
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) The target of the `GiveConditions` and `GiveSids`.
+| Value | Term | Description |
+|-------|------|-------------|
+| 0 | None | Usually "matches" whatever the `Target` of the skill is, if `Target="1"`, then the skill[s] within `GiveSids` are given to enemies. |
+| 1 | Self | Skill is given to the current unit. |
+| 2 | Chain | Skill is given to units participating in user’s combat via chain attack. Used exclusively in ‘All for One [Dragon]’. |
+| 3 | Around | **Needs testing.** Gives skill to target (can be self), and those around target. Used in ‘Dreadful Aura’, ‘Attuned’ and ‘Racket of Solm’. |
+| 4 | Dance | **Needs testing.** Gives skill to target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
 
-### Effect 
-[String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. Sometimes, the right effect can be the difference between your skill working & not working.
+### Effect
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) [String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. Sometimes, the right effect can be the difference between your skill working & not working.
 
 Table of existing skill effects from effect.xml (Translations are from [DeepL](https://www.deepl.com/en/translator)):
 | JP Sequence Name | English Translation | Effect Description |
@@ -458,7 +472,7 @@ Table of existing skill effects from effect.xml (Translations are from [DeepL](h
 | 汎用スキル_発動ステータス上昇 | Generic Skill Activation Status Increase | |
 | シンクロスキル_発動ヒット | Synchro Skill Invoke Hit | |
 | シンクロスキル_発動ステータス下降 | Synchro Skill Launch Status Down | |
-| シンクロスキル_発動ステータス上昇 | Synchro Skill Activation Status Increase | This effect must be used if you want to a unit to give themselves a skill using `Timing="24"`. |
+| シンクロスキル_発動ステータス上昇 | Synchro Skill Activation Status Increase | This effect must be used if you want a unit to give themselves a skill using `Timing="24"`. |
 | エンゲージスキル_発動ヒット | Engage Skill Launch Hit| |
 | エンゲージスキル_発動ステータス下降 | Engage Skill Activation Status Down | |
 | エンゲージスキル_発動ステータス上昇 | Engage Skill Termination Rise | |
@@ -509,80 +523,8 @@ Table of existing skill effects from effect.xml (Translations are from [DeepL](h
 | 水球 | Water Ball | |
 | 起動盤 | Launch Panel | |
 
-### UnitStatus
-Ignore if not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
-```csharp
-	public enum Unit.Status
-	{
-		Fixed = 1;
-   		MoveNotAllow = 2;
-    		MustSortie = 4;
-    		NeverSortie = 8;
-    		DontPosChange = 16;
-    		DangerShowing = 32;
-    		ChainGuard = 64;
-    		DualGuard = 128;
-    		Sortie = 256;
-    		Dead = 512;
-    		EscapeHere = 1024;
-    		DiedHere = 2048;
-    		JoinHere = 4096;
-    		PureHide = 8192;
-    		DisposHide = 16384;
-    		ViewOut = 32768;
-    		UnderRoof = 65536;
-    		LockedUpdate = 131072;
-    		Removing = 262144;
-    		Remagicing = 524288;
-    		Rerewarping = 1048576;
-    		Guest = 2097152;
-    		DisposGuset = 4194304;
-    		Engaging = 8388608;
-    		EngageAttack = 16777216;
-    		EngageLinked = 33554432;
-    		EngageAttacked = 67108864;
-    		Vision = 134217728;
-    		ExistDead = 268435456;
-    		Continued = 536870912;
-    		Defect = 1073741824;
-    		BowCannon = 4294967296;
-    		MagicCannon = 8589934592;
-    		FireCannon = 17179869184;
-    		IgnoreWholeSkill = 68719476736;
-    		IgnoreEquipSkill = 137438953472;
-    		IgnoreEquipEnhance = 274877906944;
-    		RelayLeave = 549755813888;
-    		IgnoreImmortal = 1099511627776;
-    		IgnoreGodUnit = 2199023255552;
-    		IgonreMapEnhance = 4398046511104;
-    		BeforeSortied = 8796093022208;
-    		IgnoreSupportedSkill = 17592186044416;
-    		Summon = 35184372088832;
-    		Lockon = 70368744177664;
-    		Reacted = 140737488355328;
-    		HoldHp = 281474976710656;
-    		IgnoreMapHistory = 562949953421312;
-   		ChangeEngaged = 1125899906842624;
-    		LockedSupport = 2251799813685248;
-    		HideImage = 8192;
-    		HideRender = 122880;
-    		NotTarget = 65536;
-    		InitMapBegin = 1130298490224924;
-    		InitPhaseBegin = 1125899906842816;
-    		InitPhaseEnd = 1548112424075265;
-    		InitMapEnd = 3874680177943037;
-    		DeadMask = 268438016;
-    		GuardMask = 192;
-    		EngageMask = 125829248;
-    		FixedMask = 70368744177857;
-    		CannonMask = 30064771072;
-    		ReactionMask = 1835008;
-    		SaveMask = -1;
-	}
-```
-
 ## Skill Commands
-Skill Commands are the basis of skill modification. In simple terms, these are what can be put into `Conditions`, `ActNames` and more. This data primarily comes from triabolical, so thanks to them for compiling this data. For use in Skill.xml, the `Name(s)` column is what should be used. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) This section is mostly for [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading). Skill Commands are the basis of skill modification. In simple terms, these are what can be put into `Conditions`, `ActNames` and more. This data primarily comes from triabolical, so thanks to them for compiling this data. For use in Skill.xml, the `Name(s)` column is what should be used. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
 
 | Class Name                       | Name(s)     |
 |----------------------------------|-------------|
@@ -780,16 +722,81 @@ Skill Commands are the basis of skill modification. In simple terms, these are w
 | SkillIndexCommand                | スキル         |
 | MoveCostCommand                  | 移動コスト       |
 
-## Blank Skill Line
-A blank skill line for simple copy and pasting with default values from RutileMarmot/Hydra.
-
-```
-<Param Out="" Sid="SID_MonkeSeeMonkeDo" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+### UnitStatus
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Ignore if not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
+```csharp
+	public enum Unit.Status
+	{
+		Fixed = 1;
+   		MoveNotAllow = 2;
+    		MustSortie = 4;
+    		NeverSortie = 8;
+    		DontPosChange = 16;
+    		DangerShowing = 32;
+    		ChainGuard = 64;
+    		DualGuard = 128;
+    		Sortie = 256;
+    		Dead = 512;
+    		EscapeHere = 1024;
+    		DiedHere = 2048;
+    		JoinHere = 4096;
+    		PureHide = 8192;
+    		DisposHide = 16384;
+    		ViewOut = 32768;
+    		UnderRoof = 65536;
+    		LockedUpdate = 131072;
+    		Removing = 262144;
+    		Remagicing = 524288;
+    		Rerewarping = 1048576;
+    		Guest = 2097152;
+    		DisposGuset = 4194304;
+    		Engaging = 8388608;
+    		EngageAttack = 16777216;
+    		EngageLinked = 33554432;
+    		EngageAttacked = 67108864;
+    		Vision = 134217728;
+    		ExistDead = 268435456;
+    		Continued = 536870912;
+    		Defect = 1073741824;
+    		BowCannon = 4294967296;
+    		MagicCannon = 8589934592;
+    		FireCannon = 17179869184;
+    		IgnoreWholeSkill = 68719476736;
+    		IgnoreEquipSkill = 137438953472;
+    		IgnoreEquipEnhance = 274877906944;
+    		RelayLeave = 549755813888;
+    		IgnoreImmortal = 1099511627776;
+    		IgnoreGodUnit = 2199023255552;
+    		IgonreMapEnhance = 4398046511104;
+    		BeforeSortied = 8796093022208;
+    		IgnoreSupportedSkill = 17592186044416;
+    		Summon = 35184372088832;
+    		Lockon = 70368744177664;
+    		Reacted = 140737488355328;
+    		HoldHp = 281474976710656;
+    		IgnoreMapHistory = 562949953421312;
+   		ChangeEngaged = 1125899906842624;
+    		LockedSupport = 2251799813685248;
+    		HideImage = 8192;
+    		HideRender = 122880;
+    		NotTarget = 65536;
+    		InitMapBegin = 1130298490224924;
+    		InitPhaseBegin = 1125899906842816;
+    		InitPhaseEnd = 1548112424075265;
+    		InitMapEnd = 3874680177943037;
+    		DeadMask = 268438016;
+    		GuardMask = 192;
+    		EngageMask = 125829248;
+    		FixedMask = 70368744177857;
+    		CannonMask = 30064771072;
+    		ReactionMask = 1835008;
+    		SaveMask = -1;
+	}
 ```
 
 ## Credits
 
-Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
+[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill.xml) Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
 
 Originally authored by Draz, the original credits have been appended here. Some contributors from this document may not be properly credited and are encouraged to add their names and contributions to these credits if desired.
 
