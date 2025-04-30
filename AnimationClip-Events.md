@@ -52,7 +52,7 @@ The `int` value is usually `0`, but for most Engage attack animations, the value
 `V_Attack_H`, `V_Attack_H_RoyEngage`, `V_Attack_L`, `V_Engage_Attack`.
 
 ### Notes
-The game takes the string and adds on the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event emitted looks like `V_Attack_L_Misutira`, `V_Attack_L_Marth`, `V_Attack_L_ENEMY_F2`, etc.
+The game takes the string as the event, and sets a switch for the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event is `V_Attack_L` with a person switch `Misutira`, `V_Attack_L`, switch `Marth`, `V_Attack_L`, switch `ENEMY_F2`, etc.
 
 ## 命中 (Hit)
 Tell the game an attack connected.
