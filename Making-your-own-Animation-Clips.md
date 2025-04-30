@@ -28,6 +28,6 @@ Events have these parameters:
 * `string`: A string.
 * `object`: A reference to a dependency object.
 
-Here is a list of events that Engage has defined.
+Here is a [list](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events) of events that Engage has defined.
 
 
