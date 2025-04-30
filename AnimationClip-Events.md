@@ -35,22 +35,51 @@
 | 命中 | Hit | | 294972 | 右手で斬る (Use Right Hand to Strike) |
 | 着地 | Landing | -1.5 |
 
-# 表情 (Expression)
+## 表情 (Expression)
 Play a facial expression for the character.
 
-## Notes
-While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and in practice) that only the `string` is actually used. The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
+### Notes
+While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and in practice) that only the `string` is actually used. 
 
-# 音攻撃ボイス (Sound Attack Voice)
-Play the character's attack voice clip.
+The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
 
-The int provided is used to determine which side says the line.
+## 音攻撃ボイス (Sound Attack Voice)
+Play the character's attack voice clip (string)
 
-## Known values for string
+The `int` value is usually `0`, but for most Engage attack animations, the value is `1`. This could be used as a flag for something but needs to be investigated.
+
+### Known values for string
 `V_Attack_H`, `V_Attack_H_RoyEngage`, `V_Attack_L`, `V_Engage_Attack`.
 
-## Notes
+### Notes
 The game takes the string and adds on the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event emitted looks like `V_Attack_L_Misutira`, `V_Attack_L_Marth`, `V_Attack_L_ENEMY_F2`, etc.
+
+## 命中 (Hit)
+Tell the game an attack connected.
+
+The int is a packed value that needs to be decoded.
+The string value seems to be superfluous and describes in Japanese the type of hit.
+
+### Actual parameters (packed in the int)
+
+Use the editor to set this values.
+
+1. Hitstop Scale
+`One, Half, Quarter, Zero`. This tells the game how long to freeze the animation when a hit is made
+
+2. Slash Type
+`Slash, Sting, Blow, Undisplay, Magic`. Plays associated sound effect and particles.
+
+3. Slash Direction
+Represented as a normalized Vec3. For Slash at least, this is the glowy line that shows after the attack.
+
+4. Hit Hand Type
+An int. TBD.
+
+5. Is Dummy
+If true, not the "actual" attack. For example, the swordmaster critical animation makes three stabbing actions that the enemy responds to, but two of them are `Is Dummy`.
+
+
 
 
 
