@@ -34,3 +34,23 @@
 | 武器軌跡始 | Start Tracking Weapon |
 | 命中 | Hit | | 294972 | 右手で斬る (Use Right Hand to Strike) |
 | 着地 | Landing | -1.5 |
+
+# 表情 (Expression)
+Play a facial expression for the character.
+
+## Notes
+While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and in practice) that only the `string` is actually used. The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
+
+# 音攻撃ボイス (Sound Attack Voice)
+Play the character's attack voice clip.
+
+The int provided is used to determine which side says the line.
+
+## Known values for string
+`V_Attack_H`, `V_Attack_H_RoyEngage`, `V_Attack_L`, `V_Engage_Attack`.
+
+## Notes
+The game takes the string and adds on the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event emitted looks like `V_Attack_L_Misutira`, `V_Attack_L_Marth`, `V_Attack_L_ENEMY_F2`, etc.
+
+
+
