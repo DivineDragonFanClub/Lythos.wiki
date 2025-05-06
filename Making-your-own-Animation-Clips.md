@@ -14,12 +14,34 @@ Animation Clips in Unity have two parts:
 
 You can make animations in a 3D modeling program such as [Blender](http://blender.org/). You can also rip animations from Engage or another game.
 
-##### Remarks on animations:
+##### Remarks on animations (to be further organized):
 * If you want animations to be useable by Engage characters, you need to target the animation to use the game's rigs. Keep in mind that in Engage, male and female animations have proportions.
 * Root motion is allowed on animations, but in the base game's animations, this use is limited. 
-* * Only root motion on the floor plane is accepted - cases where characters seeming jump into the air are done with animating the hip bone.
-* * Jumps and sliding on the floor are driven by the Jump animation event.
-* There are different attack animations and 
+* Only root motion on the floor plane is accepted - cases where characters seeming jump into the air are done with animating the hip bone.
+* Aerial jumps and sliding on the ground are driven by the Jump animation event.
+
+##### Attacks
+There are various types of attack animations and the rules governing them are different:
+
+###### Basic attack: `Attack1`, `Attack2`, `Attack3`, etc.
+These are the animations used for normal attacking and for chain attacks.
+
+For melee attacks, these should have their Hit event somewhere around 0.5 seconds. If the Hit event is too late in the animation clip, it can cause glitches where a chain attacker warps to behind the enemy target, leading to some unexpected combat camera behaviors. See `Combat.BaseCombatLocation$$LocateForChainAttack` for details on why this happens.
+
+###### Critical attack: `AttackC`
+These are complex animations that have camera control events, and use `World Time` events for slow motion, allowing extra emphasis on certain actions.
+
+They also have an animated camera and look at position, which is what drives the fancier camerawork they have.
+
+###### Finisher attack: `AttackT`
+These are (seemingly) randomly used occasionally for delivering the finishing blow on the enemy. They also have `World Time` events, but don't have camera control events.
+
+##### Evasion: `EvasionL`, `EvasionR`, `EvasionB`
+Used when the character events an attack Left, Right, and Back.
+These will have root motion.
+
+##### Parries
+Not yet investigated.
 
 #### Animation Events
 
