@@ -43,7 +43,7 @@ While all of the game's `表情 (Expression)` events have both a `string` and an
 
 The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
 
-## 音攻撃ボイス (Sound Attack Voice)
+## 音攻撃ボイス (Sound attack voice)
 Play the character's attack voice clip (string)
 
 The `int` value is usually `0`, but for most Engage attack animations, the value is `1`. This could be used as a flag for something but needs to be investigated.
@@ -53,6 +53,19 @@ The `int` value is usually `0`, but for most Engage attack animations, the value
 
 ### Notes
 The game takes the string as the event, and sets a switch for the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event is `V_Attack_L` with a person switch `Misutira`, `V_Attack_L`, switch `Marth`, `V_Attack_L`, switch `ENEMY_F2`, etc.
+
+## 音必殺ボイス (Critical attack voice)
+Plays the character's critical attack voice clip.
+
+Unlike the normal attack voice clip, this doesn't need a string parameter.
+
+It does take an int parameter of unknown purpose, but all of the game's events of this type use an int parameter of `1`.
+
+## 音汎用 (Generic sound)
+
+Plays the sound clip specified in the string parameter.
+
+Also takes an int parameter with an unknown purpose.
 
 ## 命中 (Hit)
 Tell the game an attack connected.
@@ -94,4 +107,22 @@ Here are the string/int combinations found in the game's events:
 "OpenLoop", 3
 ```
 
+## 汎用Object (Generic Object)
+
+While the name of the function implies that it would be used for various purposes, in reality, it is only ever used to provide a reference `PrefetchedCurve_Bridge` object, with `PC` as the string parameter.
+
+### Explanation
+This lets the game preload the `PrefetchedCurve_Bridge` object, which is used for weapon trails.
+
+## 武器軌跡始 (Weapon trail start)
+
+This requires the existence of a `汎用Object (Generic Object)` with the proper setup.
+
+This starts the weapon trail. It takes both a float and int parameter with, at this time, unknown effects.
+
+A single animation clip can have multiple start and end events.
+
+## 武器軌跡終 (Weapon trail end)
+
+Ends a weapon trail that was started by 武器軌跡始 (Weapon trail start). 
 
