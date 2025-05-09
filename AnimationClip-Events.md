@@ -87,9 +87,11 @@ Plays an animation on the character's equipped weapon.
 While all of the game's `武器アニメ (Weapon animation)` events have both a `string` and an `int` parameter, it seems (from reading the code and through experimentation) that only the `string` is actually used. 
 
 Here are the string/int combinations found in the game's events:
-```"Open", 0
+```
+"Open", 0
 "Close", 1
 "OpenHold", 2
-"OpenLoop", 3```
+"OpenLoop", 3
+```
 
 
