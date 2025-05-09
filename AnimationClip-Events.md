@@ -126,3 +126,15 @@ A single animation clip can have multiple start and end events.
 
 Ends a weapon trail that was started by 武器軌跡始 (Weapon trail start). 
 
+
+## 相手回避 (Opponent dodge)
+Defines when the opponent would start dodge this particular attack, if the attack misses.
+
+## 相手動作 (Opponent action)
+Plays an animation on the opponent.
+In the game's events this is only ever called with the string parameter `Ready`. 
+
+## Vec3
+This is actually a family of events that serve different purposes for the game.
+
+
