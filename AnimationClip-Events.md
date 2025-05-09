@@ -138,3 +138,8 @@ In the game's events this is only ever called with the string parameter `Ready`.
 This is actually a family of events that serve different purposes for the game.
 
 
+## 重い動作始 | 重い動作終 (Start/end of heavy motion), 素早い動作始 | 素早い動作終 (Start/end of fast motion)
+
+These events always come in a start/end pair. Their function is unclear, but heavy motion/light movement motion speed is set in
+`Combat.CharacterGameStatus$$ImportImpl	71027e0c80`
+
