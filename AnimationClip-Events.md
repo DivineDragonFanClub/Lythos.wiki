@@ -39,7 +39,7 @@
 Play a facial expression for the character.
 
 ### Notes
-While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and in practice) that only the `string` is actually used. 
+While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and through experimentation) that only the `string` is actually used. 
 
 The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
 
@@ -79,7 +79,17 @@ An int. TBD.
 5. Is Dummy
 If true, not the "actual" attack. For example, the swordmaster critical animation makes three stabbing actions that the enemy responds to, but two of them are `Is Dummy`.
 
+## 武器アニメ (Weapon animation)
 
+Plays an animation on the character's equipped weapon.
 
+### Notes
+While all of the game's `武器アニメ (Weapon animation)` events have both a `string` and an `int` parameter, it seems (from reading the code and through experimentation) that only the `string` is actually used. 
+
+Here are the string/int combinations found in the game's events:
+```"Open", 0
+"Close", 1
+"OpenHold", 2
+"OpenLoop", 3```
 
 
