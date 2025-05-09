@@ -15,7 +15,7 @@ Animation Clips in Unity have two parts:
 You can make animations in a 3D modeling program such as [Blender](http://blender.org/). You can also rip animations from Engage or another game.
 
 ##### Remarks on animations (to be further organized):
-* If you want animations to be useable by Engage characters, you need to target the animation to use the game's rigs. Keep in mind that in Engage, male and female animations have proportions.
+* If you want animations to be useable by Engage characters, you need to target the animation to use the game's rigs. Keep in mind that in Engage, male and female rigs (and thus, animations) have different proportions.
 * Root motion is allowed on animations, but in the base game's animations, this use is limited. 
 * Only root motion on the floor plane is accepted - cases where characters seeming jump into the air are done with animating the hip bone.
 * Aerial jumps and sliding on the ground are driven by the Jump animation event.
