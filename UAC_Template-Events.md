@@ -1,5 +1,3 @@
-Entries ending in `?` mean not yet verified.
-
 | Animation Name                   | Remarks |
 |----------------------------------|---------|
 | oAnim_Nul_Attack_Axe            |   |
