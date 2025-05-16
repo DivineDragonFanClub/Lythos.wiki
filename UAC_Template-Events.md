@@ -7,7 +7,7 @@
 | oAnim_Nul_Attack_Lance          |        |
 | oAnim_Nul_Attack_Magic          |        |
 | oAnim_Nul_Attack_None           |        |
-| oAnim_Nul_Attack_Sword          |       |
+| oAnim_Nul_Attack_Sword          |  attack with sword   |
 | oAnim_Nul_Dance                 |  dance animation       |
 | oAnim_Nul_Event1                |         |
 | oAnim_Nul_Event2                |         |
