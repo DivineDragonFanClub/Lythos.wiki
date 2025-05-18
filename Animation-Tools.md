@@ -22,6 +22,7 @@ There also needs to be an `Animation` and `Animator` component attached. These a
 If this is not open for you, you can open it from Windows -> Animation -> Animation.
 
 This will open a timeline of the animation clip
+
 <img width="691" alt="image" src="https://github.com/user-attachments/assets/6b0d4355-2551-43fd-a449-c8e8cce097e8" />
 
 You can scrub it to see the animation play.
@@ -41,9 +42,13 @@ Here is an example of the `Event Viewer` in action.
 
 https://github.com/user-attachments/assets/bb0b1ce1-22c8-4457-b7c2-c0b6b0102c2d
 
-
 > [!IMPORTANT]  
 > If you make any changes, you must `Save` the entire scene for the changes to be written to your animation clips. 
+
+> [!IMPORTANT]  
+> You must provide enough space for the `Event Viewer` to be rendered correctly. Give it more space if you see something scrunched up like this. <img width="229" alt="image" src="https://github.com/user-attachments/assets/fa0bec3a-ebc1-4617-a890-2710eec1288f" />
+
+
 
 # Event Palette
 To add events to your open animation clip, you can use `Event Palette` window, found at `Divine Dragon -> Animation Tools -> Event Palette`.
@@ -52,7 +57,7 @@ To add events to your open animation clip, you can use `Event Palette` window, f
 
 Hover over events to see a tooltip. Click on it to add that event to the current playhead time in your Animation window.
 
-If your `Event View` is open, the new event will also be selected.
+If your `Event Viewer` is open, the new event will also be selected.
 
 https://github.com/user-attachments/assets/d5d7e2ae-3c81-48d6-b861-37f994807620
 
