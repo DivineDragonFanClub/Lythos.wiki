@@ -26,7 +26,7 @@ This will open a timeline of the animation clip
 
 You can scrub it to see the animation play.
 
-https://github.com/user-attachments/assets/a4f4ed63-88b7-4313-a775-90ddcf918a15
+https://github.com/user-attachments/assets/756e556c-29c5-4358-a045-5c59abcccdab
 
 If you have the object with the `Animation Editor` component attached, you will see information overlayed as the animation is playing. You can turn them on and off by toggling these options in the component.
 
@@ -38,7 +38,9 @@ Animations clips have [events](https://github.com/DivineDragonFanClub/Lythos/wik
 You can use the `Event Viewer` window, found at `Divine Dragon -> Animation Tools -> Event Viewer`, to look at the events and edit them.
 
 Here is an example of the `Event Viewer` in action.
-https://github.com/user-attachments/assets/b04aad72-7e05-46b4-92b3-516329278ec5
+
+https://github.com/user-attachments/assets/bb0b1ce1-22c8-4457-b7c2-c0b6b0102c2d
+
 
 > [!IMPORTANT]  
 > If you make any changes, you must `Save` the entire scene for the changes to be written to your animation clips. 
@@ -52,7 +54,9 @@ Hover over events to see a tooltip. Click on it to add that event to the current
 
 If your `Event View` is open, the new event will also be selected.
 
-https://github.com/user-attachments/assets/05fcec3c-fd3b-48c8-97bf-f76c5a6350b6
+https://github.com/user-attachments/assets/d5d7e2ae-3c81-48d6-b861-37f994807620
+
+
 
 
 
