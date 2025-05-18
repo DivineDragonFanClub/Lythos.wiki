@@ -90,9 +90,20 @@ An example of this can be found in the template at `Assets/Share/Addressables/Un
 
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/74d42902-4b6a-4d93-900d-45b8be95f215" />
 
+# Developing the tool
 
+This tool is still under development, and we have many missing Animation Events. If you encounter missing features or bugs, we welcome PRs.
 
+To develop the `Animation Tools` locally:
+1. Clone the [repo](https://github.com/DivineDragonFanClub/animation-tools)
+2. In your Unity project you want to develop with, open `Window -> Package Manager`
+3. Find the animation tools and `Remove` them. 
+<img width="802" alt="Screenshot 2025-05-18 at 13 19 51" src="https://github.com/user-attachments/assets/874c03eb-d7c5-4c03-bc23-fbde814b4862" />
+4. Click the little plus, and choose `Add package from disk`
+<img width="168" alt="image" src="https://github.com/user-attachments/assets/4d818e5f-6b16-4c58-bf1f-32c0bf0a5d51" />
+5. Navigate to where you cloned the repo, and select the `package.json` within it.
 
+Now, any changes you make to the `Animation Tools` will reflect in your Unity project automatically.
 
 
 
