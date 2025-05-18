@@ -56,7 +56,35 @@ If your `Event View` is open, the new event will also be selected.
 
 https://github.com/user-attachments/assets/d5d7e2ae-3c81-48d6-b861-37f994807620
 
+# Clip Manager
+> [!NOTE]  
+> This is provided for your convenience while editing animation clips - it is not related to what your will be included in your final build.
 
+When working with many clips, you can use the `Clip Manager` window to help keep track of them all.
+It is found at `Divine Dragon -> Animation Tools -> Clip Manager`.
+
+Drag and drop animation clips into the manager to save them for future use. You can then Apply them to the `Animation Editor` in your scene.
+
+https://github.com/user-attachments/assets/978fbfa2-201b-463c-9a57-acda9deceb78
+
+# Prefetched Curve Helper
+This is found at `Divine Dragon -> Animation Tools -> Prefetched Curve Helper`.
+
+This window helps you make custom [weapon trails](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events#%E6%B1%8E%E7%94%A8object-generic-object). You don't need to use this if you're working on an animation that already has them.
+
+<img width="396" alt="image" src="https://github.com/user-attachments/assets/91b327af-7902-4d05-92d7-f3d46043981f" />
+
+For the best results, you should provide a weapon object that has a `TrailRoot` and `TrailTip`, such as the one provided as a sample in the template. 
+
+<img width="253" alt="image" src="https://github.com/user-attachments/assets/fb1e8d70-c71c-4232-8863-c18bc17dbd76" />
+
+## Prefetched Curve
+An example of this can be found in the template at `Assets/Share/Addressables/Unit/Anim/Combat/Swd0AF/Sw1/c000/curves/uAnim_Swd0AF-Sw1_c000_Attack1.asset`
+<img width="556" alt="image" src="https://github.com/user-attachments/assets/74d42902-4b6a-4d93-900d-45b8be95f215" />
+
+
+> [!IMPORTANT]  
+> If you are switching between animation clips and keep this window open, you may need to use the `Refresh` button for this window to see the changes.
 
 
 
