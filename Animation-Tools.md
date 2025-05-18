@@ -72,10 +72,6 @@ Drag and drop animation clips into the manager to save them for future use. You 
 
 https://github.com/user-attachments/assets/978fbfa2-201b-463c-9a57-acda9deceb78
 
-> [!IMPORTANT]  
-> If you are switching between animation clips and keep this window open, you may need to use the `Refresh` button for this window to see the changes.
-
-
 # Prefetched Curve Helper
 This is found at `Divine Dragon -> Animation Tools -> Prefetched Curve Helper`.
 
@@ -88,6 +84,9 @@ For the best results, you should provide a weapon object that has a `TrailRoot` 
 <img width="253" alt="image" src="https://github.com/user-attachments/assets/fb1e8d70-c71c-4232-8863-c18bc17dbd76" />
 
 ## Prefetched Curve
+
+> [!IMPORTANT]  
+> If you are switching between animation clips and keep this window open, you may need to use the `Refresh` button for this window to see the changes.
 
 Prefetched curves define a weapon's trail when the attack animation plays.
 
