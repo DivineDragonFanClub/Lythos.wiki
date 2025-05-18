@@ -26,4 +26,20 @@ This will open a timeline of the animation clip
 
 You can scrub it to see the animation play.
 
+https://github.com/user-attachments/assets/a4f4ed63-88b7-4313-a775-90ddcf918a15
+
+If you have the object with the `Animation Editor` component attached, you will see information overlayed as the animation is playing. You can turn them on and off by toggling these options in the component.
+
+<img width="470" alt="Screenshot 2025-05-18 at 12 49 30" src="https://github.com/user-attachments/assets/213a8a6b-ff9d-46cc-86d2-576e23da8f91" />
+
+# Event Viewer
+
+Animations clips have [events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events) in them that tell the game about the animation.
+
+You can use the `Event Viewer` window, found at `Divine Dragon -> Animation Tools -> Event Viewer`, to help make sense of what is going on.
+
+
+
+
+
 
