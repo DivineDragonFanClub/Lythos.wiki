@@ -47,11 +47,26 @@ Here is an example of the `Event Viewer` in action.
 
 https://github.com/user-attachments/assets/9f72e47b-17c2-468f-b8c1-2f8fdab8c336
 
+You can also right click on the events in the `Event Viewer` to access menu options.
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/6c7d6769-79b8-4c85-a334-419d796a3623" />
+
+## Special Editors and Backing Parameters
+
+As discussed in the [animation events list](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events), some events have `int` and `float` parameters that are read as special values by the game. The `Animation Tools` will decode this and present an editor for you.
+
+For example, this is the `Hit` event's editor
+<img width="647" alt="image" src="https://github.com/user-attachments/assets/b15a3b6d-e45a-4e39-863e-0b8ec34a15f0" />
+
+The `Special Editor` shows how the game will see the event. You should use this to edit the event.
+
+The `Backing Parameters` are the actual `string`, `int`, and `float` values in the event. You probably don't need to edit these directly unless you're copy and pasting the numbers in from somewhere else.
+
 > [!IMPORTANT]  
 > If you make any changes, you must `Save` the entire scene for the changes to be written to your animation clips. 
 
 > [!IMPORTANT]  
-> You must provide enough space for the `Event Viewer` to be rendered correctly. Give it more space if you see something scrunched up like this. <img width="251" alt="image" src="https://github.com/user-attachments/assets/8c9f7d82-3009-4711-b80b-f1619e7d7a17" />
+> You must provide enough space for the `Event Viewer` to be rendered correctly. Give it more space if you see something scrunched up like this. 
+> <img width="251" alt="image" src="https://github.com/user-attachments/assets/8c9f7d82-3009-4711-b80b-f1619e7d7a17" />
 
 
 # Event Palette
