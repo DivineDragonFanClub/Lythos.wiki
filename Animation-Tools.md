@@ -11,9 +11,9 @@ To best follow along, open `Scenes/AnimationSampleScene`.
 # Animation Editor component
 This component needs to be attached to the character you want to animate. This allows our tooling to run. In the sample scene, we have one attached to the `uBody_Drg0AF_c051` object.
 
-There also needs to be an `Animation` component attached. The clip assigned here is what the our editor tooling will be editing.
+There also needs to be an `Animation` component attached. The clip assigned here is what the our editor tooling will be editing. Note that it's assigned as both the Animation and the first element in the Animations array. For help in managing this, you can use the [clip manager](https://github.com/DivineDragonFanClub/Lythos/wiki/Animation-Tools#clip-manager).
 
-<img width="451" alt="image" src="https://github.com/user-attachments/assets/3f2f56ae-9286-42d6-8aa4-5cbfd343a835" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/6b31b46a-617e-4b6a-a078-aa153576c5c1" />
 
 > [!NOTE]  
 > Currently, you are limited to having one `Animation Editor` component per scene. If you have two or more, the behavior of the tooling is undefined.
@@ -98,6 +98,13 @@ Prefetched curves define a weapon's trail when the attack animation plays.
 An example of this can be found in the template at `Assets/Share/Addressables/Unit/Anim/Combat/Swd0AF/Sw1/c000/curves/uAnim_Swd0AF-Sw1_c000_Attack1.asset`
 
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/74d42902-4b6a-4d93-900d-45b8be95f215" />
+
+## Building your animation
+
+1. Animations can be built into bundles the [same way](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)#generating-the-files) that models are.
+1. Remember to remove the `.anim` extension from the addressable path.
+1. If your animation has dependencies that exist in the game, make sure to remove them after the build.
+1. If your animation is introducing a new Object reference such as the `Prefetched Curve`, do _not_ mark that curve as addressable.
 
 # Developing the tool
 
