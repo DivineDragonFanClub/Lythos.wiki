@@ -13,13 +13,16 @@
 * Text and Puppet
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
 * Models and Unity
-  * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
-  * [Remixing Animations](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
 * Animations
   * [Extracting Animation Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Extracting-Animation-Clips)
+  * [Animation Tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Animation-Tools)
+  * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
+  * [Making your own Animation Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-your-own-Animation-Clips)
+  * [UAC_Template Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/UAC_Template-Clips)
+  * [Remixing Animations (Old)](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
 * Audio (WWise)
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
