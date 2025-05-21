@@ -1,4 +1,3 @@
-# What it is
 The `Animation Tools` package helps your reverse engineer and author [animation clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-your-own-Animation-Clips) for Engage.
 
 It does not simulate a battle, so you will need to put the animations into the game to see how they behave. 
@@ -36,6 +35,8 @@ https://github.com/user-attachments/assets/e6336d64-a3e6-4831-a42f-79e137394b8c
 If you have the object with the `Animation Editor` component attached, you will see information overlayed as the animation is playing. You can turn them on and off by toggling these options in the component.
 
 <img width="470" alt="Screenshot 2025-05-18 at 12 49 30" src="https://github.com/user-attachments/assets/213a8a6b-ff9d-46cc-86d2-576e23da8f91" />
+
+If you turn off rendering for these options, we will render them when the event is selected in the `Event Viewer`.
 
 
 # Event Viewer
