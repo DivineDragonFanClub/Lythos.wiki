@@ -38,7 +38,6 @@ If you have the object with the `Animation Editor` component attached, you will 
 <img width="470" alt="Screenshot 2025-05-18 at 12 49 30" src="https://github.com/user-attachments/assets/213a8a6b-ff9d-46cc-86d2-576e23da8f91" />
 
 
-
 # Event Viewer
 Animations clips have [events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events) in them that tell the game about the animation.
 
@@ -55,7 +54,6 @@ https://github.com/user-attachments/assets/9f72e47b-17c2-468f-b8c1-2f8fdab8c336
 > You must provide enough space for the `Event Viewer` to be rendered correctly. Give it more space if you see something scrunched up like this. <img width="251" alt="image" src="https://github.com/user-attachments/assets/8c9f7d82-3009-4711-b80b-f1619e7d7a17" />
 
 
-
 # Event Palette
 To add events to your open animation clip, you can use `Event Palette` window, found at `Divine Dragon -> Animation Tools -> Event Palette`.
 
@@ -64,6 +62,8 @@ To add events to your open animation clip, you can use `Event Palette` window, f
 Hover over events to see a tooltip. Click on it to add that event to the current playhead time in your Animation window.
 
 If your `Event Viewer` is open, the new event will also be selected.
+
+https://github.com/user-attachments/assets/59ae88b9-cb0b-45aa-b834-866f3ca8bc9f
 
 
 # Clip Manager
