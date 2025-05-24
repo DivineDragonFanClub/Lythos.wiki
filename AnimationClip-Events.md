@@ -1,145 +1,353 @@
-| Event name | Localized name | Float | Int | String | Uses an object? |
-|--|--|--|--|--|--|
-| 攻撃可能範囲 | Attack range (Area where attack is possible) | -5 | -35000 | 
-| 前キャンセル | Cancel (what comes) before
-| 魔法動作1 | Magic Action 1 |
-| 魔法動作1 | Magic Action 2 |
-| 魔法動作3 | Magic Action 3 |
-| 表情 | Facial Expression || 1 (for Angry) | Name of the animation (Angry) |
-| 音攻撃ボイス | Sound Attack Voice | || Name of the audio event (V_Attack_L) |
-| 後キャン始 | After cancel start
-| 後キャン終 | After cancel end
-| 羽ばたき | Wing Flap | 1 |
-| 手綱 | Reins | 0 | 1/0 | つかむ (Grab)/離す (Release) | No
-| 相手動作 | Opponent's behavior | 0 | 1 | Name of the animation (Ready) |
-| ワールド時間 | World Time | 0.7 (ratio) | 3 |
-| Vec3 | Vector3 | Value | 2 | ルート移動後 (After Run Movement?)/命中方向 (In the direction of the target)/命中位置 (Strike Location) |
-| 重い動作始 | Initiate heavy action/Start of heavy action | 
-| 重い動作終 | End heavy action/End of heavy action |
-| 素早い動作始 | Initiate quick action/Start of quick action |
-| 素早い動作終 | End quick action/End of quick action |
-| 武器アニメ | Weapon Animation | 0 | 1 | Close |
-| 音汎用 | General Purpose Audio (SFX?) | 0 | 0 | UnitMaterial/WingFlap/CriticalUp/SE_Critical_Drg0AM_Sw1_01 |
-| 注目率 | Unk | 8 | 80 | 
-| 汎用Object | General Purpose Object? | 0 | 0 | PC |
-| カメラ | Camera | 0 | 3 | Camera name (VCam_Selfie, ...) |
-| カメラ戻す | Restore Camera |
-| パーティクル | Particles | 0 | 2 | Name of bone (c_trans) |
-| 地面パーティクル | Ground Particles | 1.466667 | 0
-| ジャンプ | Jump | 1.05 | 65152 |
-| 左足上昇 |
-| 右足上昇 |
-| 武器軌跡終 | End of Weapon Trail |
-| 相手回避 | Avoid Opponent? |
-| 武器軌跡始 | Start Tracking Weapon |
-| 命中 | Hit | | 294972 | 右手で斬る (Use Right Hand to Strike) |
-| 着地 | Landing | -1.5 |
+| Localized name | Original Event Function Name | String Parameter Subname |
+|--|--|--|
+| [Expression](#expression-表情) | 表情 | |
+| [Attack Voice](#attack-voice-音攻撃ボイス) | 音攻撃ボイス | |
+| [Critical Voice](#critical-voice-音必殺ボイス) | 音必殺ボイス | |
+| [Generic Sound](#generic-sound-音汎用) | 音汎用 | |
+| [Hit](#hit-命中) | 命中 | |
+| [Weapon Animation](#weapon-animation-武器アニメ) | 武器アニメ | |
+| [Generic Object](#generic-object-汎用object) | 汎用Object | |
+| [Weapon Trail Begin](#weapon-trail-begin-武器軌跡始) | 武器軌跡始 | |
+| [Weapon Trail End](#weapon-trail-end-武器軌跡終) | 武器軌跡終 | |
+| [Opponent Dodge](#opponent-dodge-相手回避) | 相手回避 | |
+| [Opponent Action](#opponent-action-相手動作) | 相手動作 | |
+| [Heavy Motion Begin](#heavy-motion-begin-重い動作始) | 重い動作始 | |
+| [Heavy Motion End](#heavy-motion-end-重い動作終) | 重い動作終 | |
+| [Jump](#jump-ジャンプ) | ジャンプ | |
+| [Landing](#landing-着地) | 着地 | |
+| [Left Foot Up](#foot-events) | 左足上昇 | |
+| [Left Foot Down](#foot-events) | 左足接地 | |
+| [Right Foot Up](#foot-events) | 右足上昇 | |
+| [Right Foot Down](#foot-events) | 右足接地 | |
+| [Camera](#camera-カメラ) | カメラ | |
+| [Restore Camera](#restore-camera-カメラ戻す) | カメラ戻す | |
+| [Attack Possible Range](#attack-possible-range-攻撃可能範囲) | 攻撃可能範囲 | |
+| [Particle](#particle-パーティクル) | パーティクル | |
+| [Delete Particle](#delete-particle-パーティクル削除) | パーティクル削除 | |
+| [Ground Surface Particle](#ground-surface-particle-地面パーティクル) | 地面パーティクル | |
+| [Forward Cancel](#forward-cancel-前キャンセル) | 前キャンセル | |
+| [Forward Rush Cancel](#forward-rush-cancel-突進前キャン) | 突進前キャン | |
+| [Backward Cancel Begin](#backward-cancel-begin-後キャン始) | 後キャン始 | |
+| [Backward Cancel End](#backward-cancel-end-後キャン終) | 後キャン終 | |
+| [Run Speed](#run-speed-run速度) | Run速度 | |
+| [Look At Rate](#look-at-rate-注目率) | 注目率 | |
+| [Shooting Event](#shooting-event-発射) | 発射 | |
+| [Transition Time](#transition-time-遷移時間) | 遷移時間 | |
+| [World Time](#world-time-ワールド時間) | ワールド時間 | |
+| [Hit Direction](#hit-direction-vec3-命中方向) | Vec3 | 命中方向 |
+| [Hit Position](#hit-position-vec3-命中位置) | Vec3 | 命中位置 |
+| [Local Shoot Position](#local-shoot-position-vec3-発射位置) | Vec3 | 発射位置 |
+| [Local Shoot Position (SP)](#local-shoot-position-sp-vec3-sp) | Vec3 | SP |
+| [Root After Movement](#root-after-movement-vec3-ルート移動後) | Vec3 | ルート移動後 |
 
-## 表情 (Expression)
+## Expression (表情)
 Play a facial expression for the character.
 
+### Parameters
+- `string`: Facial expression name
+- `int`: Index in AC_Face AnimatorController (appears to be unused)
+
 ### Notes
-While all of the game's `表情 (Expression)` events have both a `string` and an `int` parameter, it seems (from reading the code and through experimentation) that only the `string` is actually used. 
+While all of the game's `表情 (Expression)` events have both parameters, it seems (from reading the code and through experimentation) that only the `string` is actually used. The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
 
-The `int` happens to correspond to the index of the corresponding position of the `string` in the `AC_Face` `AnimatorController`'s list of facial animation clips. The animation editor provides a dropdown of known facial expressions to use taking from this list.
+## Attack Voice (音攻撃ボイス)
+Play the character's attack voice clip.
 
-## 音攻撃ボイス (Sound attack voice)
-Play the character's attack voice clip (string)
-
-The `int` value is usually `0`, but for most Engage attack animations, the value is `1`. This could be used as a flag for something but needs to be investigated.
-
-### Known values for string
-`V_Attack_H`, `V_Attack_H_RoyEngage`, `V_Attack_L`, `V_Engage_Attack`.
+### Parameters
+- `string`: Voice clip name (e.g., `V_Attack_H`, `V_Attack_H_RoyEngage`, `V_Attack_L`, `V_Engage_Attack`)
+- `int`: Usually `0`, but `1` for most Engage attack animations (purpose unclear)
 
 ### Notes
 The game takes the string as the event, and sets a switch for the name of the character. If the string provided is `V_Attack_L`, the resulting Wwise event is `V_Attack_L` with a person switch `Misutira`, `V_Attack_L`, switch `Marth`, `V_Attack_L`, switch `ENEMY_F2`, etc.
 
-## 音必殺ボイス (Critical attack voice)
+## Critical Voice (音必殺ボイス)
 Plays the character's critical attack voice clip.
 
-Unlike the normal attack voice clip, this doesn't need a string parameter.
-
-It does take an int parameter of unknown purpose, but all of the game's events of this type use an int parameter of `1`.
-
-## 音汎用 (Generic sound)
-
-Plays the sound clip specified in the string parameter.
-
-Also takes an int parameter with an unknown purpose.
-
-## 命中 (Hit)
-Tell the game an attack connected.
-
-The int is a packed value that needs to be decoded.
-The string value seems to be superfluous and describes in Japanese the type of hit.
-
-### Actual parameters (packed in the int)
-
-Use the editor to set this values.
-
-1. Hitstop Scale
-`One, Half, Quarter, Zero`. This tells the game how long to freeze the animation when a hit is made
-
-2. Slash Type
-`Slash, Sting, Blow, Undisplay, Magic`. Plays associated sound effect and particles.
-
-3. Slash Direction
-Represented as a normalized Vec3. For Slash at least, this is the glowy line that shows after the attack.
-
-4. Hit Hand Type
-An int. TBD.
-
-5. Is Dummy
-If true, not the "actual" attack. For example, the swordmaster critical animation makes three stabbing actions that the enemy responds to, but two of them are `Is Dummy`.
-
-## 武器アニメ (Weapon animation)
-
-Plays an animation on the character's equipped weapon.
+### Parameters
+- `int`: Always `1` in game events (purpose unknown)
 
 ### Notes
-While all of the game's `武器アニメ (Weapon animation)` events have both a `string` and an `int` parameter, it seems (from reading the code and through experimentation) that only the `string` is actually used. 
+Unlike the normal attack voice clip, this doesn't need a string parameter.
 
-Here are the string/int combinations found in the game's events:
-```
-"Open", 0
-"Close", 1
-"OpenHold", 2
-"OpenLoop", 3
-```
+## Generic Sound (音汎用)
+Plays the sound clip specified in the string parameter.
 
-## 汎用Object (Generic Object)
+### Parameters
+- `string`: Sound clip name
+- `int`: Purpose unknown
 
-While the name of the function implies that it would be used for various purposes, in reality, it is only ever used to provide a reference `PrefetchedCurve_Bridge` object, with `PC` as the string parameter.
+## Hit (命中)
+Tell the game an attack connected.
 
-### Explanation
+### Parameters
+- `string`: Describes the type of hit in Japanese (appears to be superfluous)
+- `int`: Packed value containing:
+  - Hitstop Scale: `One`, `Half`, `Quarter`, `Zero` (controls freeze duration on hit)
+  - Slash Type: `Slash`, `Sting`, `Blow`, `Undisplay`, `Magic` (affects sound? and particles)
+  - Slash Direction: Normalized Vec3 (for Slash type, creates the glowy line effect)
+  - Hit Hand Type: Integer value (purpose TBD)
+  - Is Dummy: Boolean flag (if true, not the "actual" attack)
+
+### Notes
+Use the editor to set these values. For example, the swordmaster critical animation makes three stabbing actions that the enemy responds to, but two of them are marked as `Is Dummy`.
+
+## Weapon Animation (武器アニメ)
+Plays an animation on the character's equipped weapon.
+
+### Parameters
+- `string`: Animation name (`Open`, `Close`, `OpenHold`, `OpenLoop`)
+- `int`: Corresponds to string (0, 1, 2, 3 respectively) but appears unused
+
+### Notes
+While all of the game's `武器アニメ (Weapon animation)` events have both parameters, it seems (from reading the code and through experimentation) that only the `string` is actually used.
+
+## Generic Object (汎用Object)
+While the name of the function implies that it would be used for various purposes, in reality, it is only ever used to provide a reference `PrefetchedCurve_Bridge` object.
+
+### Parameters
+- `string`: Always `PC` in game events
+
+### Notes
 This lets the game preload the `PrefetchedCurve_Bridge` object, which is used for weapon trails.
 
-## 武器軌跡始 (Weapon trail start)
+## Weapon Trail Begin (武器軌跡始)
+Starts the weapon trail effect.
 
-This requires the existence of a `汎用Object (Generic Object)` with the proper setup.
+### Parameters
+- `float`: Purpose unknown
+- `int`: Purpose unknown
 
-This starts the weapon trail. It takes both a float and int parameter with, at this time, unknown effects.
+### Notes
+This requires the existence of a `汎用Object (Generic Object)` with the proper setup. A single animation clip can have multiple start and end events for weapon trails.
 
-A single animation clip can have multiple start and end events.
+## Weapon Trail End (武器軌跡終)
+Ends a weapon trail that was started by Weapon Trail Begin.
 
-## 武器軌跡終 (Weapon trail end)
+### Parameters
+None 
 
-Ends a weapon trail that was started by 武器軌跡始 (Weapon trail start). 
-
-
-## 相手回避 (Opponent dodge)
+## Opponent Dodge (相手回避)
 Defines when the opponent would start dodge this particular attack, if the attack misses.
 
-## 相手動作 (Opponent action)
+### Parameters
+None
+
+## Opponent Action (相手動作)
 Plays an animation on the opponent.
-In the game's events this is only ever called with the string parameter `Ready`. 
 
-## Vec3
-This is actually a family of events that serve different purposes for the game.
+### Parameters
+- `string`: Animation name (only `Ready` is used in game events) 
 
+## Heavy Motion Begin (重い動作始)
+Marks the start of a heavy motion sequence.
 
-## 重い動作始 | 重い動作終 (Start/end of heavy motion), 素早い動作始 | 素早い動作終 (Start/end of fast motion)
+### Parameters
+None
 
+### Notes
+See also: [Heavy Motion End](#heavy-motion-end-重い動作終)
+
+## Heavy Motion End (重い動作終)
+Marks the end of a heavy motion sequence.
+
+### Parameters
+None
+
+### Notes
 These events always come in a start/end pair. Their function is unclear, but heavy motion/light movement motion speed is set in
 `Combat.CharacterGameStatus$$ImportImpl	71027e0c80`
 
+## Jump (ジャンプ)
+
+Controls character jumping behavior with complex parameters packed into the int value.
+
+### Parameters
+- `float`: Landing time duration (in seconds?)
+- `int`: Packed value containing:
+  - Landing point position
+  - Is grounding flag
+  - Jump curve type (9 different curve types)
+  - Jump curve power
+
+### Jump Curve Types
+Linear, Accel, Decel, AccelDecel, DecelAccel, EasyIn, EasyOut, EasyInOut, EasyOutIn
+
+Further testing is needed to figure out what exactly the above curve types are.
+
+## Landing (着地)
+
+Handles character landing with an offset value. Unsure how this relates to Jump.
+
+### Parameters
+- `float`: Landing offset value
+
+## Foot Events
+
+These events signal when feet leave or touch the ground, probably used for footstep sounds and effects.
+
+### Left Foot Up (左足上昇)
+Signals when the left foot leaves the ground.
+
+### Left Foot Down (左足接地)
+Signals when the left foot touches the ground.
+
+### Right Foot Up (右足上昇)
+Signals when the right foot leaves the ground.
+
+### Right Foot Down (右足接地)
+Signals when the right foot touches the ground.
+
+### Parameters
+- `float`: Always 0.5 (purpose unclear)
+
+## Camera (カメラ)
+
+Switches to a specific combat camera during the animation. 
+
+If using `Animation Tools`, you can preview what this camera is seeing via the Game view window - note that we do not support the actual different camera names.
+
+Note that the current implementation of the Camera does not handle tilt correctly.
+
+### Parameters
+- `string`: Camera name (from combatcameras bundle)
+- `int`: Bit flags:
+  - Bit 0: For Self
+  - Bit 1: For Enemy
+  - Bit 3: Inverse camera
+
+## Restore Camera (カメラ戻す)
+Restores the camera to its original position, ending any active Camera event.
+
+### Parameters
+None
+
+## Attack Possible Range (攻撃可能範囲)
+
+Defines the valid distance range for using this attack animation. Exactly purpose unclear.
+
+### Parameters
+- `int`: Near range (divided by 10000.0f)
+- `float`: Far range
+
+### Notes
+The game uses this to select appropriate animations based on distance to target.
+
+## Particle (パーティクル)
+
+Spawns a particle effect.
+
+### Parameters
+- `object`: Particle prefab reference (must be an addressable)
+- `string`: Spawn location
+- `int`: Particle settings
+
+## Delete Particle (パーティクル削除)
+
+Removes an active particle effect.
+
+### Parameters
+- `object`: Particle system reference
+- `string`: Particle name to delete
+
+## Ground Surface Particle (地面パーティクル)
+
+Plays a ground surface particle effect.
+
+### Parameters
+- `string`: Location
+- `int`: Options
+
+## Forward Cancel (前キャンセル)
+Marks the point where the forward cancel is in the animation. Purpose unclear.
+
+### Parameters
+None
+
+## Forward Rush Cancel (突進前キャン)
+Marks the point where the forward rush cancel is in the animation. Purpose unclear.
+
+### Parameters
+None
+
+## Backward Cancel Begin (後キャン始)
+Marks the start of the backward cancel in the animation. Purpose unclear.
+
+### Parameters
+None
+
+## Backward Cancel End (後キャン終)
+Marks the end of the backward cancel in the animation. Purpose unclear.
+
+### Parameters
+None
+
+## Run Speed (Run速度)
+
+Sets the character's run speed. Optional and used in `RunLoop` animations only.
+
+### Parameters
+- `float`: Speed value. In the game's events, this goes from as low as `5` for armored units to `12` for Wing units, to `20` for cavalry. 
+
+## Look At Rate (注目率)
+
+Controls look-at behavior (purpose needs investigation).
+
+### Parameters
+- `float`: Unknown
+- `int`: Unknown
+
+## Shooting Event (発射)
+Marks when a ranged attack projectile is fired. Not yes investigated.
+
+## Transition Time (遷移時間)
+
+Controls animation transition timing (needs further investigation).
+
+### Parameters
+- `float`: Time value
+
+## World Time (ワールド時間)
+
+Controls world time scale for slow motion effects.
+
+### Parameters
+- `float`: Time scale (1 = normal, <1 = slow motion)
+- `int`: Might be for who this event is for?
+
+### Notes
+Some events still run in realtime even when world time is slowed.
+
+## Hit Direction (Vec3 命中方向)
+
+Specifies the direction of a hit impact.
+
+### Parameters
+- Encoded Vec3 direction (quantized)
+
+## Hit Position (Vec3 命中位置)
+
+Specifies the position where a hit connects.
+
+### Parameters
+- Encoded Vec3 position (quantized)
+
+## Local Shoot Position (Vec3 発射位置)
+
+Specifies the local position where a projectile spawns.
+
+### Parameters
+- Encoded Vec3 position (quantized)
+
+## Local Shoot Position SP (Vec3 SP)
+
+The game allows for Alternative shoot position event with a string name of SP. As far as I can tell, it is never used?
+
+### Parameters
+- Encoded Vec3 position (quantized)
+
+## Root After Movement (Vec3 ルート移動後)
+
+Marks the root position at the end of the animation clip.
+
+### Parameters
+- Encoded Vec3 position (quantized)
