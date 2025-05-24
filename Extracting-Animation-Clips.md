@@ -40,7 +40,7 @@ Now you should be able to see your animations in Unity.
 2. Build with the Divine Dragon Builder.
 3. Remember to delete any dependencies that you don't actually want to patch. 
 
-### Exporting animation clips as FBX file
+### Exporting animation clips as an FBX file
 You can use the Unity package `FBX Exporter` to export GameObjects that have animations attached to them.
 Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation#5-unity-attach-animation-to-another-engage-body-model-with-skeletonrigging).
 
