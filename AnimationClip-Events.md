@@ -1,44 +1,44 @@
-| Localized name | Original Event Function Name | String Parameter Subname |
-|--|--|--|
-| [Expression](#expression-表情) | 表情 | |
-| [Attack Voice](#attack-voice-音攻撃ボイス) | 音攻撃ボイス | |
-| [Critical Voice](#critical-voice-音必殺ボイス) | 音必殺ボイス | |
-| [Generic Sound](#generic-sound-音汎用) | 音汎用 | |
-| [Hit](#hit-命中) | 命中 | |
-| [Weapon Animation](#weapon-animation-武器アニメ) | 武器アニメ | |
-| [Generic Object](#generic-object-汎用object) | 汎用Object | |
-| [Weapon Trail Begin](#weapon-trail-begin-武器軌跡始) | 武器軌跡始 | |
-| [Weapon Trail End](#weapon-trail-end-武器軌跡終) | 武器軌跡終 | |
-| [Opponent Dodge](#opponent-dodge-相手回避) | 相手回避 | |
-| [Opponent Action](#opponent-action-相手動作) | 相手動作 | |
-| [Heavy Motion Begin](#heavy-motion-begin-重い動作始) | 重い動作始 | |
-| [Heavy Motion End](#heavy-motion-end-重い動作終) | 重い動作終 | |
-| [Jump](#jump-ジャンプ) | ジャンプ | |
-| [Landing](#landing-着地) | 着地 | |
-| [Left Foot Up](#foot-events) | 左足上昇 | |
-| [Left Foot Down](#foot-events) | 左足接地 | |
-| [Right Foot Up](#foot-events) | 右足上昇 | |
-| [Right Foot Down](#foot-events) | 右足接地 | |
-| [Camera](#camera-カメラ) | カメラ | |
-| [Restore Camera](#restore-camera-カメラ戻す) | カメラ戻す | |
-| [Attack Possible Range](#attack-possible-range-攻撃可能範囲) | 攻撃可能範囲 | |
-| [Particle](#particle-パーティクル) | パーティクル | |
-| [Delete Particle](#delete-particle-パーティクル削除) | パーティクル削除 | |
-| [Ground Surface Particle](#ground-surface-particle-地面パーティクル) | 地面パーティクル | |
-| [Forward Cancel](#forward-cancel-前キャンセル) | 前キャンセル | |
-| [Forward Rush Cancel](#forward-rush-cancel-突進前キャン) | 突進前キャン | |
-| [Backward Cancel Begin](#backward-cancel-begin-後キャン始) | 後キャン始 | |
-| [Backward Cancel End](#backward-cancel-end-後キャン終) | 後キャン終 | |
-| [Run Speed](#run-speed-run速度) | Run速度 | |
-| [Look At Rate](#look-at-rate-注目率) | 注目率 | |
-| [Shooting Event](#shooting-event-発射) | 発射 | |
-| [Transition Time](#transition-time-遷移時間) | 遷移時間 | |
-| [World Time](#world-time-ワールド時間) | ワールド時間 | |
-| [Hit Direction](#hit-direction-vec3-命中方向) | Vec3 | 命中方向 |
-| [Hit Position](#hit-position-vec3-命中位置) | Vec3 | 命中位置 |
-| [Local Shoot Position](#local-shoot-position-vec3-発射位置) | Vec3 | 発射位置 |
-| [Local Shoot Position (SP)](#local-shoot-position-sp-vec3-sp) | Vec3 | SP |
-| [Root After Movement](#root-after-movement-vec3-ルート移動後) | Vec3 | ルート移動後 |
+| Localized name | Original Event Function Name |
+|--|--|
+| [Expression](#expression-表情) | 表情 |
+| [Attack Voice](#attack-voice-音攻撃ボイス) | 音攻撃ボイス |
+| [Critical Voice](#critical-voice-音必殺ボイス) | 音必殺ボイス |
+| [Generic Sound](#generic-sound-音汎用) | 音汎用 |
+| [Hit](#hit-命中) | 命中 |
+| [Weapon Animation](#weapon-animation-武器アニメ) | 武器アニメ |
+| [Generic Object](#generic-object-汎用object) | 汎用Object |
+| [Weapon Trail Begin](#weapon-trail-begin-武器軌跡始) | 武器軌跡始 |
+| [Weapon Trail End](#weapon-trail-end-武器軌跡終) | 武器軌跡終 |
+| [Opponent Dodge](#opponent-dodge-相手回避) | 相手回避 |
+| [Opponent Action](#opponent-action-相手動作) | 相手動作 |
+| [Heavy Motion Begin](#heavy-motion-begin-重い動作始) | 重い動作始 |
+| [Heavy Motion End](#heavy-motion-end-重い動作終) | 重い動作終 |
+| [Jump](#jump-ジャンプ) | ジャンプ |
+| [Landing](#landing-着地) | 着地 |
+| [Left Foot Up](#foot-events) | 左足上昇 |
+| [Left Foot Down](#foot-events) | 左足接地 |
+| [Right Foot Up](#foot-events) | 右足上昇 |
+| [Right Foot Down](#foot-events) | 右足接地 |
+| [Camera](#camera-カメラ) | カメラ |
+| [Restore Camera](#restore-camera-カメラ戻す) | カメラ戻す |
+| [Attack Possible Range](#attack-possible-range-攻撃可能範囲) | 攻撃可能範囲 |
+| [Particle](#particle-パーティクル) | パーティクル |
+| [Delete Particle](#delete-particle-パーティクル削除) | パーティクル削除 |
+| [Ground Surface Particle](#ground-surface-particle-地面パーティクル) | 地面パーティクル |
+| [Forward Cancel](#forward-cancel-前キャンセル) | 前キャンセル |
+| [Forward Rush Cancel](#forward-rush-cancel-突進前キャン) | 突進前キャン |
+| [Backward Cancel Begin](#backward-cancel-begin-後キャン始) | 後キャン始 |
+| [Backward Cancel End](#backward-cancel-end-後キャン終) | 後キャン終 |
+| [Run Speed](#run-speed-run速度) | Run速度 |
+| [Look At Rate](#look-at-rate-注目率) | 注目率 |
+| [Shooting Event](#shooting-event-発射) | 発射 |
+| [Transition Time](#transition-time-遷移時間) | 遷移時間 |
+| [World Time](#world-time-ワールド時間) | ワールド時間 |
+| [Hit Direction](#hit-direction-vec3-命中方向) | Vec3 (命中方向) |
+| [Hit Position](#hit-position-vec3-命中位置) | Vec3 (命中位置) |
+| [Local Shoot Position](#local-shoot-position-vec3-発射位置) | Vec3 (発射位置) |
+| [Local Shoot Position (SP)](#local-shoot-position-sp-vec3-sp) | Vec3 (SP) |
+| [Root After Movement](#root-after-movement-vec3-ルート移動後) | Vec3 (ルート移動後) |
 
 ## Expression (表情)
 Play a facial expression for the character.
