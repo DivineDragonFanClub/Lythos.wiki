@@ -25,23 +25,23 @@ You should do this if you're lower on storage space or compute power, or just li
 4. Include the associated rigs for your model. For example, for female sword master, you'll need `urig_humnf1`. Without this step, your exported animations will have strange bone names. 
 5. Continue with "Ripping the animations" below.
 
-### Ripping the animations
+### Ripping the animation clips
 1. Have AssetRipper open that folder.
 2. Then, Export -> Export All Files.
 3. Make a new destination folder and then provide its path to AssetRipper.
 4. Choose the `Export Unity Project` option
-5. Once the export finishes, your animations and their dependencies will be in the Asset/Share folder of the exported project.
-6. You can then move those animations along with their dependencies, into your Engage unity project. Do this with your file explorer, and make sure you include the assets along with their meta files. The meta files are required to make sure the dependencies resolve correctly.
+5. Once the export finishes, your animation clips and their dependencies will be in the Asset/Share folder of the exported project.
+6. You can then move those animation clips along with their dependencies, into your Engage unity project. Do this with your file explorer, and make sure you include the assets along with their meta files. The meta files are required to make sure the dependencies resolve correctly.
 
-Now you should be able to see your animations in Unity.
+Now you should be able to see your animation clips in Unity.
 
-### Building your animations for Engage
-1. Set the addressables for all the dependencies and your animation
+### Building your animation clips for Engage
+1. Set the addressables for all the dependencies and your animation clips
 2. Build with the Divine Dragon Builder.
 3. Remember to delete any dependencies that you don't actually want to patch. 
 
 ### Exporting animations from Unity
-You can use the Unity package `FBX Exporter` to export GameObjects that have animations attached to them.
+You can use the Unity package `FBX Exporter` to export FBX files from GameObjects that have animation clips attached to them.
 Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation#5-unity-attach-animation-to-another-engage-body-model-with-skeletonrigging).
 
 Be aware that this will not include `Animation Event` data, since those are a Unity concept, and not part of FBX files. You will need to add the events back later when reimporting into Engage.
