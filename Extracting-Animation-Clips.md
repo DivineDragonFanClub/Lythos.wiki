@@ -40,8 +40,43 @@ Now you should be able to see your animations in Unity.
 2. Build with the Divine Dragon Builder.
 3. Remember to delete any dependencies that you don't actually want to patch. 
 
-### Exporting animation clips as an FBX file
+### Exporting animation clips from Unity
 You can use the Unity package `FBX Exporter` to export GameObjects that have animations attached to them.
 Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation#5-unity-attach-animation-to-another-engage-body-model-with-skeletonrigging).
+
+### Exporting animations clips with AssetStudio
+Another way to export animations is with AssetStudio. 
+
+This is unrelated to the AssetRipper method above, but be aware that doing it this way will lose all the `Animation Event` data, since those are a Unity concept, and not part of FBX files.
+
+Steps to export animations with AssetStudio (adapted from `zer0ducks` guide):
+1. Create a new temporary folder.
+2. Drag in the `.bundle` files of the animations you want to export.
+3. Drag in a `.bundle` file of a `uBody` model. It should match the gender of the animation you want to export.
+4. Open the temporary folder with AssetStudioGUI by clicking File → Load Folder
+5. In Scene Hierarchy, check all the files. 
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/ff815b29-9298-46d8-93b6-8bcf27ab753b" />
+
+6. Select all the animations under `Asset List`
+<img width="426" alt="image" src="https://github.com/user-attachments/assets/6a260089-37d4-4a23-bf8e-7280ee842891" />
+
+7. Model → Export selected objects (merge) + Selected animations clips
+<img width="498" alt="image" src="https://github.com/user-attachments/assets/c03e6770-dd17-4a65-a96a-8e62580e8da6" />
+
+### Importing Engage Animations into Unity
+Once you have your FBX and desired animation clips exported, here are some tips on handling them in Blender. This is not a Blender tutorial. 
+
+1. You can import FBX files into Blender with this import option here: 
+
+<img width="498" alt="image" src="https://github.com/user-attachments/assets/22dbb4e2-591d-4c2b-a5e8-232d9d26fa92" />
+
+2. Do not import them with any special tools that will "fix" the bone orientations. They must be kept the way that the game has them.
+
+3. When the file is imported into Blender, you will probably see nothing.
+
+<img width="966" alt="image" src="https://github.com/user-attachments/assets/200563c2-4035-4479-a326-3ffbd8337fc6" />
+
+You can scale it up by 100x to see it better. Remember to lower the scale afterwards.
+
 
 
