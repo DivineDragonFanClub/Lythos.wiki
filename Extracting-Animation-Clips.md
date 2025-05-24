@@ -40,16 +40,16 @@ Now you should be able to see your animations in Unity.
 2. Build with the Divine Dragon Builder.
 3. Remember to delete any dependencies that you don't actually want to patch. 
 
-### Exporting animation clips from Unity
+### Exporting animations from Unity
 You can use the Unity package `FBX Exporter` to export GameObjects that have animations attached to them.
 Follow the instructions [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation#5-unity-attach-animation-to-another-engage-body-model-with-skeletonrigging).
 
 Be aware that this will not include `Animation Event` data, since those are a Unity concept, and not part of FBX files. You will need to add the events back later when reimporting into Engage.
 
-### Exporting animations clips with AssetStudio
-Another way to export animations is with AssetStudio. 
+### Exporting animations with AssetStudio
+This is unrelated to the `AssetRipper` method above. 
 
-This is unrelated to the AssetRipper method above. Be aware that this will not include `Animation Event` data, since those are a Unity concept, and not part of FBX files. You will need to add the events back later when reimporting into Engage.
+Another way to export animations is with AssetStudio. Despite what the menu option says, this does not actually export animation clips, as FBXs do not include `Animation Event` data. `Animation Events` are a Unity concept, and not part of FBX files. You will need to rip the Animation Clips using `AssetRipper` if you intend to re-import the animations into Engage, 
 
 Steps to export animations with AssetStudio (adapted from `zer0ducks` guide):
 1. Create a new temporary folder.
