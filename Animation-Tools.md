@@ -115,6 +115,12 @@ An example of this can be found in the template at `Assets/Share/Addressables/Un
 
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/74d42902-4b6a-4d93-900d-45b8be95f215" />
 
+
+## Previewing camera movement
+If your animation has camera animations, we try to simulate the movement on the scene's camera. There should be just one camera for this to work.
+
+If you open the Game view, you will be able to see this motion. Note that it doesn't properly simulate tilting at the moment.
+
 ## Building your animation
 
 1. Animations can be built into bundles the [same way](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)#generating-the-files) that models are.
