@@ -56,13 +56,14 @@ You can also right click on the events in the `Event Viewer` to access menu opti
 
 There are two methods to add a new event. 
 
-* Right click on the timeline where you want to make a new event, and click "Add Animation Event" 
+### Right click on the timeline where you want to make a new event, and click "Add Animation Event" 
 <img width="555" alt="image" src="https://github.com/user-attachments/assets/3ae96929-6ba9-4187-854b-5778c7e3cf3c" />
 
-* Right click on an event in the Event Viewer to create an event at the same time as that event. (You can move it later.)
+### Right click on an event in the Event Viewer to create an event at the same time as that event. (You can move it later.)
 <img width="346" alt="image" src="https://github.com/user-attachments/assets/a9593633-88d2-4b4a-9087-02a22fb1d6d0" />
 
-Either method will open the `Add Event` window.
+
+### Either method will open the `Add Event` window.
 
 <img width="603" alt="image" src="https://github.com/user-attachments/assets/5e0beb71-6678-4558-87fd-905758979d26" />
 
@@ -71,6 +72,7 @@ Either method will open the `Add Event` window.
 As discussed in the [animation events list](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events), some events have `int` and `float` parameters that are read as special values by the game. The `Animation Tools` will decode this and present an editor for you.
 
 For example, this is the `Hit` event's editor
+
 <img width="647" alt="image" src="https://github.com/user-attachments/assets/b15a3b6d-e45a-4e39-863e-0b8ec34a15f0" />
 
 The `Special Editor` shows how the game will see the event. You should use this to edit the event.
@@ -100,7 +102,7 @@ This is found at `Divine Dragon -> Animation Tools -> Prefetched Curve Helper`.
 
 This window helps you make custom [weapon trails](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events#%E6%B1%8E%E7%94%A8object-generic-object). You don't need to use this if you're working on an animation that already has them.
 
-<img width="396" alt="image" src="https://github.com/user-attachments/assets/91b327af-7902-4d05-92d7-f3d46043981f" />
+<img width="438" alt="image" src="https://github.com/user-attachments/assets/260c737f-f88a-4542-bc7f-b5fcf72127e0" />
 
 For the best results, you should provide a weapon object that has a `TrailRoot` and `TrailTip`, such as the one provided as a sample in the template. 
 
