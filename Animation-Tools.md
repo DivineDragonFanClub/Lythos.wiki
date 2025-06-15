@@ -49,6 +49,7 @@ Here is an example of the `Event Viewer` in action.
 https://github.com/user-attachments/assets/d6b0d6ba-912f-46ad-ad69-9fddba3f7599
 
 You can also right click on the events in the `Event Viewer` to access menu options.
+
 <img width="386" alt="image" src="https://github.com/user-attachments/assets/e899a125-e2e1-434f-897a-de067d40259a" />
 
 ## Adding a new event
@@ -57,10 +58,12 @@ There are two methods to add a new event.
 
 * Right click on the timeline where you want to make a new event, and click "Add Animation Event" 
 <img width="555" alt="image" src="https://github.com/user-attachments/assets/3ae96929-6ba9-4187-854b-5778c7e3cf3c" />
+
 * Right click on an event in the Event Viewer to create an event at the same time as that event. (You can move it later.)
 <img width="346" alt="image" src="https://github.com/user-attachments/assets/a9593633-88d2-4b4a-9087-02a22fb1d6d0" />
 
 Either method will open the `Add Event` window.
+
 <img width="603" alt="image" src="https://github.com/user-attachments/assets/5e0beb71-6678-4558-87fd-905758979d26" />
 
 ## Special Editors and Backing Parameters
