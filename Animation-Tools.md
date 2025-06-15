@@ -29,7 +29,7 @@ This will open a timeline of the animation clip
 
 You can click and drag to "scrub" the timeline and see the animation play in the Scene window.
 
-https://github.com/user-attachments/assets/e6336d64-a3e6-4831-a42f-79e137394b8c
+https://github.com/user-attachments/assets/800b2140-b4ee-4f07-859b-eb9a42de6e08
 
 
 If you have the object with the `Animation Editor` component attached, you will see information overlayed as the animation is playing. You can turn them on and off by toggling these options in the component.
@@ -46,10 +46,22 @@ You can use the `Event Viewer` window, found at `Divine Dragon -> Animation Tool
 
 Here is an example of the `Event Viewer` in action.
 
-https://github.com/user-attachments/assets/9f72e47b-17c2-468f-b8c1-2f8fdab8c336
+https://github.com/user-attachments/assets/d6b0d6ba-912f-46ad-ad69-9fddba3f7599
 
 You can also right click on the events in the `Event Viewer` to access menu options.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/6c7d6769-79b8-4c85-a334-419d796a3623" />
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/e899a125-e2e1-434f-897a-de067d40259a" />
+
+## Adding a new event
+
+There are two methods to add a new event. 
+
+* Right click on the timeline where you want to make a new event, and click "Add Animation Event" 
+<img width="555" alt="image" src="https://github.com/user-attachments/assets/3ae96929-6ba9-4187-854b-5778c7e3cf3c" />
+* Right click on an event in the Event Viewer to create an event at the same time as that event. (You can move it later.)
+<img width="346" alt="image" src="https://github.com/user-attachments/assets/a9593633-88d2-4b4a-9087-02a22fb1d6d0" />
+
+Either method will open the `Add Event` window.
+<img width="603" alt="image" src="https://github.com/user-attachments/assets/5e0beb71-6678-4558-87fd-905758979d26" />
 
 ## Special Editors and Backing Parameters
 
@@ -68,19 +80,6 @@ The `Backing Parameters` are the actual `string`, `int`, and `float` values in t
 > [!IMPORTANT]  
 > You must provide enough space for the `Event Viewer` to be rendered correctly. Give it more space if you see something scrunched up like this. 
 > <img width="251" alt="image" src="https://github.com/user-attachments/assets/8c9f7d82-3009-4711-b80b-f1619e7d7a17" />
-
-
-# Event Palette
-To add events to your open animation clip, you can use `Event Palette` window, found at `Divine Dragon -> Animation Tools -> Event Palette`.
-
-<img width="505" alt="image" src="https://github.com/user-attachments/assets/e023c5ad-266d-457c-8feb-2689bb0a77fb" />
-
-Hover over events to see a tooltip. Click on it to add that event to the current playhead time in your Animation window.
-
-If your `Event Viewer` is open, the new event will also be selected.
-
-https://github.com/user-attachments/assets/59ae88b9-cb0b-45aa-b834-866f3ca8bc9f
-
 
 # Clip Manager
 > [!NOTE]  
@@ -115,11 +114,35 @@ An example of this can be found in the template at `Assets/Share/Addressables/Un
 
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/74d42902-4b6a-4d93-900d-45b8be95f215" />
 
+## Animated camera movement
 
-## Previewing camera movement
-If your animation has camera animations, we try to simulate the movement on the scene's camera. There should be just one camera for this to work.
+Some animation clips, like critical hits or engage attacks, have custom keyframe-animated camera control. For engage attacks, it seems like this animated control is the default, but for other animation clips, this is control through the [Camera](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events#camera-%E3%82%AB%E3%83%A1%E3%83%A9) event. 
 
-If you open the Game view, you will be able to see this motion. Note that it doesn't properly simulate tilting at the moment.
+Use the `Camera Preview` window found in `Divine Dragon -> Animation Tools -> Camera Preview`.
+I recommend clicking around and getting a few for how it works. 
+
+When ready, use the `Auto-Keyframe` feature to automatically save your changes to the camera movement into the animation clip.
+
+Here is an example of using the tool with Marth's engage attack, `uAnim_Mar1AF-Sw1_c000_Special1` (not included in the template):
+
+https://github.com/user-attachments/assets/9a66babb-cea0-43d8-97dc-f7aa8a07a92d
+
+
+
+# Event Palette (Deprecated)
+
+You should use the easier to access and more space efficient methods to add events described above.
+
+To add events to your open animation clip, you can use `Event Palette` window, found at `Divine Dragon -> Animation Tools -> Event Palette`.
+
+<img width="505" alt="image" src="https://github.com/user-attachments/assets/e023c5ad-266d-457c-8feb-2689bb0a77fb" />
+
+Hover over events to see a tooltip. Click on it to add that event to the current playhead time in your Animation window.
+
+If your `Event Viewer` is open, the new event will also be selected.
+
+https://github.com/user-attachments/assets/59ae88b9-cb0b-45aa-b834-866f3ca8bc9f
+
 
 ## Building your animation
 
