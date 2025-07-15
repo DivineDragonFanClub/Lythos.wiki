@@ -38,14 +38,42 @@ Navigate to the ``Packages`` directory in your project and find FallbackError.sh
 
 While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Toggle the checkbox on, and set the field to ``Shaders/Utils/FallbackError.shader``. After editing the field, click out of it to save your change.
 
+## Preparing your model
 
-# Importing your edited model
+In Engage, a costume is 3D model rigged to an Engage skeleton. You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging).
+
+The game then takes the costume model, and puts each character's head onto it and adjusts the body proportions. 
+
+As such, your model should have not just the clothes, but also any body parts like hands or feet that aren't covered by clothing.
+
+You can find a reference Blender project here: [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume).
+
+You can find reference body models here:
+[male](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseMale) 
+[female](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseFemale)
+
+## Importing your edited model
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
 > [!NOTE]
 > If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
 > When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
+
+## Testing your model
+
+To test if your model is rigged, you can use an animation that is included in the template. (Currently, only a female test animation if provided.)
+
+1. Make sure your model is in the scene.
+2. In the Project window, open the `Assets/Share/Addressables/Unit/Anim/Combat/Swd0AF/Sw1/c000` folder.
+3. Drag the animation clip onto your model in the scene.
+4. Re-select your model in the scene.
+5. Open the Animation window.
+6. Play the animation by dragging around on the timeline.
+
+If you can see an animation play, and it looks OK, you have rigged your character correctly.
+
+https://github.com/user-attachments/assets/8bfc3118-81ce-47bd-8280-b8f17a420762
 
 ## Making it a bundle
 
