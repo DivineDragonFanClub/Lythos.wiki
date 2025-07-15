@@ -62,7 +62,7 @@ Import your rigged FBX in your Unity project by dragging it in the Assets direct
 
 ## Testing your model
 
-To test if your model is rigged, you can use an animation that is included in the template. (Currently, only a female test animation if provided.)
+To test if your model is rigged correctly with the right object hierarchies, you can use an animation that is included in the template. (Currently, only a female test animation if provided.)
 
 1. Make sure your model is in the scene.
 2. In the Project window, open the `Assets/Share/Addressables/Unit/Anim/Combat/Swd0AF/Sw1/c000` folder.
