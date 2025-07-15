@@ -40,13 +40,15 @@ While selected, the Inspector (docked on the right) will display a greyed out ``
 
 ## Preparing your model
 
-In Engage, a costume is 3D model rigged to an Engage skeleton. You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging).
+In Engage, a costume is 3D model rigged to an Engage skeleton.  
 
-The game then takes the costume model, and puts each character's head onto it and adjusts the body proportions. 
+You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging). Doing this lets the game move the costume when characters are moving.
+
+The game takes the costume model, and puts each character's head onto it and adjusts the body proportions. 
 
 As such, your model should have not just the clothes, but also any body parts like hands or feet that aren't covered by clothing.
 
-You can find a reference Blender project here: [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume).
+You can find a reference rigged Blender project here: [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume).
 
 You can find reference body models here:
 [male](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseMale) 
