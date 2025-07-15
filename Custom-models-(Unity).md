@@ -71,7 +71,7 @@ To test if your model is rigged, you can use an animation that is included in th
 5. Open the Animation window.
 6. Play the animation by dragging around on the timeline.
 
-If you can see an animation play, and it looks OK, you have rigged your character correctly.
+If you can see an animation play, and it looks OK, you have rigged your costume correctly.
 
 https://github.com/user-attachments/assets/8bfc3118-81ce-47bd-8280-b8f17a420762
 
