@@ -157,7 +157,7 @@ These bundles are being patched by ``bundle_tools`` behind the scenes to make th
 
 # Final words + sample projects
 
-Assuming you followed every instruction properly, you should now have files that can be placed in a [Cobalt](https://github.com/Raytwo/Cobalt) mod for either replacement or file addition.
+Assuming you followed every instruction properly, you should now have files that can be placed in a [Cobalt](https://github.com/Raytwo/Cobalt) mod for either replacement or file addition. If there are still issues, check the [Troubleshooting Bundle Creation](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-Bundle-Creation) page.
 
 The followings are examples of Unity projects that you can look at for comparison if you struggle with the previous steps.
 
