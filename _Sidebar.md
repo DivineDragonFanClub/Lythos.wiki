@@ -13,7 +13,7 @@
 * Text and Puppet
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
 * Models and Unity
-  * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)#setting-up-unity-for-engage)
+  * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
