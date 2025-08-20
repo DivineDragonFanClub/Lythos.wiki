@@ -13,7 +13,7 @@
   <summary>CFW</summary>
 
 * A dumped ``romfs`` (**ROM** **F**ile **S**ystem) of your Fire Emblem Engage ROM v2.0.0, either through a cart or through a digital install.
-  * info on dumping your game's ``romfs`` can be found [here](https://dardel.codeberg.page/nxdumpguide/romfs_guide/) [https://dardel.codeberg.page/nxdumpguide/romfs_guide/]
+  * info on dumping your game's ``romfs`` can be found [here](https://dardel.codeberg.page/nxdumpguide/romfs_guide/)
   * Fire Emblem Engage's ``titleid`` is ``0100a6301214e000``
 </details>
 <details>
