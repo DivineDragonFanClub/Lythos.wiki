@@ -1,3 +1,5 @@
+Since Fire Emblem Engage was made with the Unity game engine, we can use the Unity Editor to help make our modding easier.
+
 If you are unfamiliar with Unity, you can check out a general tutorial for it [here](https://catlikecoding.com/unity/tutorials/basics/).
 
 # Setting up Unity for Engage
@@ -15,7 +17,5 @@ This guide is written with the assumption that you have downloaded and installed
 ## Installing the template
 
 Head to the following [repository](https://github.com/DivineDragonFanClub/com.divinedragon.template) and follow the installation instructions in the README at the bottom of the front page.
-
-Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes the first time, so be patient!
 
 The template includes community-made tools to help make modding Engage easier. It also comes with some pre-created assets that you can inspect to see how Engage models are set up.
