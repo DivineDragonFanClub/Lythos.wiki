@@ -2,7 +2,8 @@ This guide covers how to set up a Unity Project for modding models with a focus 
 
 > [!IMPORTANT]
 > Make sure that [Unity is installed alongside the Engage Mod (Cobalt) template](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding) and make a new project with a name of your choosing.  
-> Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes on first opening, so be patient!
+
+Once your new project is created and you've opened it, sit tight and wait for the downloads to finish. This can take up to 5 minutes on first opening, so be patient!
 
 ## Assigning an Address to FallbackError
 
