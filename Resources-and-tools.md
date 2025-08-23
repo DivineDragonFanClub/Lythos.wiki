@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Before getting started with modding Engage, it is necessary that you are knowledgeable about the various tools that you will be using in this journey.
 
 This page is a collection of tools and resources that you might need based on what you are trying to achieve with the game.
@@ -7,9 +7,9 @@ This page is a collection of tools and resources that you might need based on wh
 > Due to the volatility of modding and file hosting, some links and tools might disappear without any warning.  
 > Feel free to link to alternatives or let us know if something is down.
 
-### General tools for Unity modding
+## General tools for Unity modding
 
-#### AssetStudioGUI
+### AssetStudioGUI
 Fork of AssetStudio, this tool is used to observe and extract the content of Unity bundles such as models, animations and textures among other things. This specific version was edited to support Engage's bundles out of the box.
 
 Can be used interchangeably with UABEA, both tools have their strengths and weaknesses.
@@ -17,7 +17,7 @@ Can be used interchangeably with UABEA, both tools have their strengths and weak
 Download links:
 * [Windows](https://github.com/BadAtGames26/AssetStudio/releases/latest)
 
-#### UABEA and UABEANext
+### UABEA and UABEANext
 Alternative to AssetStudioGUI with an emphasis on editing and observation rather than extraction. It is the go-to tool if you would like to study how a bundle is composed and/or observe materials to reproduce them in Unity.
 
 UABEA seems in a state of abandonment in favor of its newer, cross-platform alternative UABEANext. Most guides in this Wiki will assume you're using UABEA until we can confirm all the necessary features are available on Next.
