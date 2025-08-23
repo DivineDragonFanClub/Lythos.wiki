@@ -4,7 +4,7 @@ Before getting started with modding Engage, it is necessary that you are knowled
 This page is a collection of tools and resources that you might need based on what you are trying to achieve with the game.
 
 > [!WARNING]
-> Due to the volatility of modding and file hosting, some links and tools might disappear without any warning.  
+> Due to the volatility of modding and file hosting, some links and tools might disappear without warning.  
 > Feel free to link to alternatives or let us know if something is down.
 
 ## General tools for Unity modding
