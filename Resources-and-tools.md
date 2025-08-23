@@ -54,3 +54,16 @@ Multi maps contain 3 to 4 different textures to achieve different purposes on a 
 
 Download links:
 * [Windows](https://github.com/BadAtGames26/feemultitool/releases/latest)
+
+### Substance Painter 3D Setup
+
+> [!TIP]
+> Substance Painter 3D is a paid software by Adobe that can be acquired through a subscription or a one-time fee.  
+> The price can be steep for some people, but it is possible to find discounted yearly keys for 20-30 USD on reselling websites such as G2A.
+
+It can sometimes be hard to paint the textures blindly due to Engage's unique aesthetic and various textures. While it is possible to figure out a workflow with Unity and the preview it offers, Substance Painter gives you a dedicated environment where you can focus on achieving the look you aim for without worrying about the small things.
+
+Think of it like Photoshop but for texturing on models!
+
+Download link and setup guide:
+* [All platforms](https://github.com/VelouriasMoon/FE-Engage-SP)
