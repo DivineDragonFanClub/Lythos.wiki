@@ -32,6 +32,14 @@ Download links (UABEANext):
 * [Windows](https://nightly.link/nesrak1/UABEANext/workflows/build-windows/master/uabea-windows.zip)
 * [Ubuntu](https://nightly.link/nesrak1/UABEANext/workflows/build-ubuntu/master/uabea-ubuntu.zip)
 
+### AssetRipper
+Unlike AssetStudio and UABEA, AssetRipper is not made to inspect the content of a bundle. Instead, AssetRipper is capable of transforming bundles back into native Unity files to use in your own projects with a bit of effort and knowing what you are doing.
+
+It can be daunting at first, but it is very useful when trying to modify existing game files through Unity. 
+
+Download links:
+* [All platforms](https://github.com/AssetRipper/AssetRipper/releases/latest)
+
 ## Game data editing
 
 ### Astra
