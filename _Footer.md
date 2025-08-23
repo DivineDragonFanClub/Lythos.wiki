@@ -1,1 +1,1 @@
-test
+Lythos, the Engage modding Wiki • [Resources](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools) • [Getting Started](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod) • [Cobalt Wiki](https://github.com/Raytwo/Cobalt/wiki)
