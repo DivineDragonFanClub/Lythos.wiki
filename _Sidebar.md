@@ -1,10 +1,12 @@
-* **Getting Started**
+**Getting Started**
   * [Resources and tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools)
   * [Making your first mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
 
 ---
 
-* **XML Documentation**
+**Documentation**
+
+* **XML**
   * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
   * Item
@@ -17,6 +19,8 @@
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
 
 ---
+
+**Modding guides**
 
 * **Models and Unity**
   * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
