@@ -6,7 +6,7 @@
 > [!NOTE]
 > This page will cover _Ryujinx only._
 
-* A download of [Astra](https://github.com/thane98/Astra/releases/latest)
+* A download of [Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools#astra)
   * Ensure you download the compiled exe release and not the source code!
 
 <details>
