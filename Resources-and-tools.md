@@ -7,6 +7,10 @@ This page is a collection of tools and resources that you might need based on wh
 > Due to the volatility of modding and file hosting, some links and tools might disappear without warning.  
 > Feel free to link to alternatives or let us know if something is down.
 
+> [!IMPORTANT]
+> This might be obvious to some, but a dump of the game is required to use most of these tools.  
+> An average of 15 GB is needed to store the game files, but relatively useless data (such as voices) can be deleted to make it lighter.
+
 ## General tools for Unity modding
 
 ### AssetStudioGUI
