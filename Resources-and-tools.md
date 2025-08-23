@@ -62,6 +62,12 @@ Multi maps contain 3 to 4 different textures to achieve different purposes on a 
 Download links:
 * [Windows](https://github.com/BadAtGames26/feemultitool/releases/latest)
 
+### Unit Icons
+Dumped sprites for every unit and class variation, with colors applied.
+
+Download link:
+* [Here](https://github.com/DivineDragonFanClub/Lythos/blob/f254ae97da403e9a3361be1d5e09320233cf2128/wiki-resources/Unit%20Icons.7z)
+
 ### Substance Painter 3D Setup
 
 > [!TIP]
