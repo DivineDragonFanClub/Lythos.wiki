@@ -1,11 +1,12 @@
 **Getting Started**
   * [Resources and tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools)
-  * [Making your first mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
 
 ---
 
 **Modding guides**
 
+* **Game data**
+  * [Setting up Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra)
 * **Models and Unity**
   * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
