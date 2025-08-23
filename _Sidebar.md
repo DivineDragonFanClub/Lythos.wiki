@@ -4,22 +4,6 @@
 
 ---
 
-**Documentation**
-
-* **XML**
-  * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
-  * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
-  * Item
-    * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
-  * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
-  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
-  * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
-* **Scripting**
-  * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
-  * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
-
----
-
 **Modding guides**
 
 * **Models and Unity**
@@ -44,3 +28,19 @@
     * [States](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-States-for-WWise)
     * [Buses](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-Buses-for-WWise)
     * [Inspecting the game's .bnk files](https://github.com/DivineDragonFanClub/Lythos/wiki/Inspecting-the-games-.bnk-files)
+
+---
+
+**Documentation**
+
+* **XML**
+  * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
+  * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
+  * Item
+    * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
+  * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
+  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
+  * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
+* **Scripting**
+  * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
+  * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
