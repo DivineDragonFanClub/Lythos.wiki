@@ -28,3 +28,13 @@ Download links (UABEA):
 Download links (UABEANext):
 * [Windows](https://nightly.link/nesrak1/UABEANext/workflows/build-windows/master/uabea-windows.zip)
 * [Ubuntu](https://nightly.link/nesrak1/UABEANext/workflows/build-ubuntu/master/uabea-ubuntu.zip)
+
+## Game data editing
+
+### Astra
+All-in-one game data editor in a similar vein as Paragon was for 3DS modding (if you are familiar with it, Astra is made by the same person).
+
+Offers an intuitive interface to modify various things such as units, items, classes and even map dispos. Can export your changes as a mod for [Cobalt](https://github.com/Raytwo/Cobalt).
+
+Download links:
+* [Windows](https://github.com/thane98/Astra/releases)
