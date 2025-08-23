@@ -1,4 +1,5 @@
 * Getting Started
+  * [Resources and tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools)
   * [Making Your First Mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
 * XML Documentation
   * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
