@@ -34,7 +34,7 @@
 
 **Documentation**
 
-* **XML**
+* **Game data**
   * [General knowledge](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
   * Item
