@@ -1,4 +1,3 @@
-# Introduction
 Before getting started with modding Engage, it is necessary that you are knowledgeable about the various tools that you will be using in this journey.
 
 This page is a collection of tools and resources that you might need based on what you are trying to achieve with the game.
