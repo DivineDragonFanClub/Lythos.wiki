@@ -2,7 +2,7 @@ Since Fire Emblem Engage was made with the Unity game engine, we can use the Uni
 
 If you are unfamiliar with Unity, you can check out a general tutorial for it [here](https://catlikecoding.com/unity/tutorials/basics/).
 
-# Setting up Unity for Engage
+## Installing Unity
 
 1. Create a Unity account (free) [here](https://id.unity.com/account/new).
 2. Download and install the Unity Hub at [this link](https://unity.com/download).
