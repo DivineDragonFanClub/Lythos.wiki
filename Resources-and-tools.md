@@ -42,3 +42,15 @@ Offers an intuitive interface to modify various things such as units, items, cla
 
 Download links:
 * [Windows](https://github.com/thane98/Astra/releases)
+
+## Textures
+
+### FEEMultiTool
+Engage makes use of normal maps and "multi maps" to achieve its unique visual style. Working with these textures can be tedious when extracting them from the game and this tool aims to facilitate the process.
+
+Extracting normal maps from Engage bundles will give you a red tinted texture instead of the expected "blurple" you might expect from a normal map. Use this tool to fix them!
+
+Multi maps contain 3 to 4 different textures to achieve different purposes on a model. Roughness, metallic and ambient occlusion effects as well as the unique colors for each unit are achieved through it. FEEMultiTool helps you with splitting it into different textures and merging them back.
+
+Download links:
+* [Windows](https://github.com/BadAtGames26/feemultitool/releases/latest)
