@@ -34,7 +34,7 @@
 **Documentation**
 
 * **XML**
-  * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
+  * [General knowledge](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
   * Item
     * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
