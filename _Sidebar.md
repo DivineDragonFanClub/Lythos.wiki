@@ -1,7 +1,10 @@
-* Getting Started
+* **Getting Started**
   * [Resources and tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Resources-and-tools)
-  * [Making Your First Mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
-* XML Documentation
+  * [Making your first mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
+
+---
+
+* **XML Documentation**
   * [General Info](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
   * Item
@@ -9,23 +12,25 @@
   * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
   * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
   * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
-* Scripts
+* **Scripting**
   * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
-* Text and Puppet
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
-* Models and Unity
+
+---
+
+* **Models and Unity**
   * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Creating a New Costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-new-costume-(Incomplete))
-* Animations
+* **Animations**
   * [Extracting Animation Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Extracting-Animation-Clips)
   * [Animation Tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Animation-Tools)
   * [AnimationClip Events](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimationClip-Events)
   * [Making your own Animation Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-your-own-Animation-Clips)
   * [UAC_Template Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/UAC_Template-Clips)
   * [Remixing Animations (Old)](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
-* Audio (WWise)
+* **Audio**
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
   * [Markers](https://github.com/DivineDragonFanClub/Lythos/wiki/Markers)
