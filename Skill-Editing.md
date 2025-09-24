@@ -556,7 +556,9 @@ The most clean way to fix this issue with just XML edits is to have a lower `Pri
 
 Table of existing skill effects from Effect.xml (Translations are from [DeepL.](https://www.deepl.com/en/translator)
 
-[Linked](https://vimeo.com/1115247180) is a video showcasing some of these `Effect`s outside of combat.
+[Linked](https://vimeo.com/1115247180) is a video showcasing some of these `Effect`s outside of combat. Video made using [Test Skill Effects.zip](https://github.com/user-attachments/files/22506574/Test.Skill.Effects.zip)
+
+[To run the zip.](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
 
 :white_check_mark: = Effect can be played, :x: = Effect can't be played
 
