@@ -1,3 +1,21 @@
+# AI Flags
+These are set in Dispos xmls, in `AI_Flag`. `AI_Flag`'s data `Type="b32"`. Taken from [DogeThis,](https://discord.com/channels/608790115002875934/1065367882290176060/1125593763641819166) & edited.
+
+```csharp
+public enum AIFlags
+        {
+            NotActivateByAttacked = 1,
+            Dummy = 2,
+            ZeroAttack = 4,
+            Heal = 8,
+            Break = 16,
+            Chain = 32,
+            EquipShortAfterLongRange = 64,
+            MoveBreak = 128,
+            EngageAttackOnce = 256
+        }
+```
+
 # Enemy AI
 AI for each enemy unit is determined both in dispos and by scripts. Fire Emblem Engage has a modular approach to AI, meaning the enemy AI consists of up to 4 components, as seen in dispos: Action, Mind, Attack, and Move.
 
@@ -134,6 +152,10 @@ Here's what each Mind value means for Code="3". Keep in mind the descriptions ma
 | VS_CS_FullBullet | -12 | Use let fly on an enemy |
 
 ### Custom AI Example
-![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/45253787-a940-4f72-83cb-3bd4b4d8966b)
+<img width="1960" height="1042" alt="AI_AT_ALittle_Secret_AI" src="https://github.com/user-attachments/assets/5b776152-13d2-4820-b031-53b2f2f953cb" />
+
+Lines above are from [here.](https://github.com/Nifyr/A-Little-Secret-Ingredient/releases/tag/v1.5.0) They're created when program randomizes & exports files.
+
+[Download lines.](https://github.com/user-attachments/files/22531646/AI_AT_ALittle_Secret_AI.xml) Copy paste into AI.xml. Then, in a Dispos.xml, have at least one `AI_AttackVal="AI_AT_ALittle_Secret_AI"` to try it out.
 
 With this knowledge we can now design our own AI sequences, and possibly even cram as much functionality as possible into one. The sequence shown above will make units attempt to use engage attacks, command skills, regular attacks, artillery, dancing, enchanting, offensive staves, healing staves, warp, rescue, chain guarding, healing items, rewarp, and also takes care of how they will move if they don't do any of those things. Great as a general-purpose enemy AI, if you need that for some reason...
