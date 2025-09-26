@@ -169,7 +169,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 |-------|------|-------------|
 | 0 | Target | Likely self-target. |
 | 1 | Enemy | Targets an enemy. |
-| 2 | Friend | Targets an ally. If `RangeI="0"`, affects self. |
+| 2 | Friend | Targets an ally. If `RangeI="0"`, also affects self. |
 | 3 | Destroy | Targets destructible terrain. See Ike’s Demolish. |
 | 4 | Pierce | Targets a line of enemies. See Sigurd’s Override. |
 | 5 | Range | Targets enemies at range. See Corrin’s Torrential Roar, Soren’s Cataclysm. |
