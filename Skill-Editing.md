@@ -27,14 +27,14 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 
 | Group | Fields | 
 |-------|--------|
-| Naming | `Out` - Unknown & unused, its data type is PublicFile.<br><br>`SID` - A unique ID to identify and assign skills. If within the string after `SID_` matches the name of an `IconLabel`, that becomes the `IconLabel` of the skill.<br><br>`Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, this is required! Time Crystal & just the [Battle Info Command Window](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/216994/), (not the Action Command Window) use this string.<br><br>`Help` - A Message ID to give the skill help text displayed to describe the skill's effects.<br><br>`CommandName` - A Message ID to give the skill a name in the Action Command Window (alongside Wait, Engage, etc) during battle.<br><br>`CommandHelp` - A Message ID to give the skill a brief description in the Action Command Window.<br><br>`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare. Only works with `Timing` 22 & 24.<br><br>[Click here to see how you get `Name`, `Help`, `CommandName`, `CommandHelp`, `CommandWarning` to show ingame.](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) |
+| Naming | `Out` - Unknown & unused, its data type is PublicFile.<br><br>`SID` - A unique ID to identify and assign skills. If within the string after `SID_` matches the name of an `IconLabel`, that becomes the `IconLabel` of the skill.<br>Total Possible Unique Skill/`SID`s: 4096<br><br>`Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, this is required! Time Crystal & just the [Battle Info Command Window](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/216994/), (not the Action Command Window) use this string.<br><br>`Help` - A Message ID to give the skill help text displayed to describe the skill's effects.<br><br>`CommandName` - A Message ID to give the skill a name in the Action Command Window (alongside Wait, Engage, etc) during battle.<br><br>`CommandHelp` - A Message ID to give the skill a brief description in the Action Command Window.<br><br>`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare. Only works with `Timing` 22 & 24.<br><br>[Click here to see how you get `Name`, `Help`, `CommandName`, `CommandHelp`, `CommandWarning` to show ingame.](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) |
 | Grouping | `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins. You select this skill command to access other skill commands. Mostly a dummy skill. This skill will not show in the command menu if unit doesn't have at least 1 sub command. Only works with `Timing` 21-23. Cannot have a `RootCommandSid` within a `RootCommandSid`. |
-| Icons | [`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind) & [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)<br><br>`IconBmap` - The icon used on the battle map on the bottom right of the tile the map character model is on. The game just uses the pictures labeled as Effect Icons located [here](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) as `IconBmap`'s, but anything can be used as an `IconBmap`. As long as you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites). |
-| Basic [Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Enums) | `Priority` - Skills with higher priorities take precedent over skills with lower priority. Used for upgrading skills such as Vantage to Vantage+. Leave at `0` if skill does not have an upgrade.<br><br>Skills like Speedtaker and Level Boost that swap out sub-skills to increase in power work by being next to each other and in ascending priority order in Skill.xml. The cap for this type of `Priority` is 50.<br><br>If you have a [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState) that can be cured by [`UseType="18"` &/or `AddType="18"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) in a `Priority` chain like in Speedtaker's buffs, & you have a dummy skill with lower `Priority` & no [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState), once cured, the dummy skill goes away too.<br><br>In addition, there is a special priority system starting at 100 that is used by Veronica's book of worlds which allows skills to stack on top of each other instead of overriding the previous one.<br><br>[`Layer`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Layer) [`Order`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Order)<br><br>[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)<br><br>[`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) [`Frequency`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Frequency) [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
+| Icons | [`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind) & [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)<br><br>`IconBmap` - The icon used in the battle map on the bottom right of the tile the map character model is on. The same place where Poison icons are placed. The game just uses the pictures labeled as Effect Icons located [here](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) as `IconBmap`'s, but anything can be used as an `IconBmap`. As long as you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites). |
+| Basic [Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Enums) | `Priority` - Skills with higher priorities take precedent over skills with lower priority. Used for upgrading skills such as Vantage to Vantage+. Leave at `0` if skill does not have an upgrade.<br><br>Skills like Speedtaker and Level Boost that swap out sub-skills to increase in power work by being next to each other and in ascending priority order in Skill.xml. The cap for this type of `Priority` is 50.<br>Maximum Number Skill Groups: 255 (Skills with priorities from 1 up to 50)<br><br>If you have a [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState) that can be cured by [`UseType="18"` &/or `AddType="18"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) in a `Priority` chain like in Speedtaker's buffs, & you have a dummy skill with lower `Priority` & no [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState), once cured, the dummy skill goes away too.<br><br>In addition, there is a special priority system starting at 100 that is used by Veronica's book of worlds which allows skills to stack on top of each other instead of overriding the previous one.<br><br>[`Layer`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Layer) [`Order`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Order)<br><br>[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)<br><br>[`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) [`Frequency`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Frequency) [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
 | [Conditionals](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Conditionals) | `Condition` - What needs to be fulfilled in order for the skill to take effect. The game doesn't accept `Condition`s like these, maybe because the game can't check if two different Skill acts added together are greater than something? `(技 + 幸運) &gt;= 50` |
 | Act Attributes | `ActNames` - What parameter about the skill/unit/enemy/etc will be modified by the skill. Each `ActName` is separated by a semicolon.<br><br>[`ActOperations`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - What operation will be done to `ActNames`. Separated by a semicolon.<br><br>`ActValues` - The value by which `ActNames` are modified by with respect to `ActOperations`. |
 | Arounds | [`AroundCenter`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundCenter) [`AroundTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundTarget)<br><br>`AroundCondition` - Same as `Condition` but for an area around the `AroundCenter`.<br><br>`AroundName` - Same as `ActNames` but for an area around the `AroundCenter`.<br><br>[`AroundOperation`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - Same as `ActOperation` but for an area around the `AroundCenter`.<br><br>`AroundValue` - Same as `ActValues` but for an area around the `AroundCenter`. |
-| Gives/SID Manipulation | [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget)<br><br>`GiveCondition` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`. Copies what's written in `Condition`.<br><br>`GiveSids` - The SIDs that will be given to `GiveTarget`. Skills with `Timing`s 2-16 have the skill set here given after combat/staff use, like if the skill was given at `Timing="18"`.<br><br>`RemoveSids` - The SIDs that will be removed from `GiveTarget`. `Timing="20"` skills may not be able to be removed if inserted here.<br><br>`SyncConditions` - Conditions required to be met for `SyncSids` to be received by a unit. If invalid &/or written incorrectly, the game will automatically sync the skill. Can't use &#124;&#124; or &amp;amp;&amp;amp; if there are no skills in `ChangeSids`?<br><br>`SyncSids` - The SIDs that will be synced to a unit. Usually done in favor of `GiveSids` for Engage Attack bonuses. Can't sync to the same SID more than once.<br><br>`RebirthSid` - Unused. The skill set here is gained outside of combat (& staff use?) when the skill it's set in reaches the end of its `Life`. <br><br>`EngageSid` - Allows skills to be upgraded when engaging with an Emblem. Unknown how it fully works but is used to upgrade Eirika/Ephraim's Brace skills into Eclipse Brace.<br><br>`ChangeSids` - Allows skills to switch between other ones. Primarily used for Eirika and her skills. Whatever skill is written first left to right is the skill units will start with.<br><br>If there are more than two `SID`s within `ChangeSids`, the emblem equipped will automatically switch to a different character & skill. |
+| Gives/SID Manipulation | [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget)<br><br>`GiveCondition` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`. Copies what's written in `Condition`.<br><br>`GiveSids` - The SIDs that will be given to `GiveTarget`. Skills with `Timing`s 2-16 have the skill set here given after combat/staff use, like if the skill was given at `Timing="18"`.<br><br>`RemoveSids` - The SIDs that will be removed from `GiveTarget`. `Timing="20"` skills may not be able to be removed if inserted here.<br><br>`SyncConditions` - Conditions required to be met for `SyncSids` to be received by a unit. If invalid &/or written incorrectly, the game will automatically sync the skill. Can't use &#124;&#124; or &amp;amp;&amp;amp; if there are no skills in `ChangeSids`?<br><br>`SyncSids` - The SIDs that will be synced to a unit. Usually done in favor of `GiveSids` for Engage Attack bonuses. Can't sync to the same SID more than once.<br><br>`RebirthSid` - Unused. The skill set here is gained outside of combat (& staff use?) when the skill it's set in reaches the end of its `Life`.<br><br>There's something called Age which is related to this but is used for [code modding.](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)<br>If skill matches cycle mask (combining multiple cycles into one value) then, Skill's Age + 1<br>If Skill's Life < Skill's Current Age then give Rebirth Skill and remove the skill from the array<br>Age gets updated by cycle. If Age is equal/greater than Life then give Rebirth<br>Age Limit: 255<br><br>`EngageSid` - Allows skills to be upgraded when engaging with an Emblem. Unknown how it fully works but is used to upgrade Eirika/Ephraim's Brace skills into Eclipse Brace.<br><br>`ChangeSids` - Allows skills to switch between other ones. Primarily used for Eirika and her skills. Whatever skill is written first left to right is the skill units will start with.<br><br>If there are more than two `SID`s within `ChangeSids`, the emblem equipped will automatically switch to a different character & skill start of each turn. |
 | [Class Skill Attributes](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#class-skill-attributes) | `CooperationSkill` `HorseSkill` `CovertSkill` `HeavySkill` `FlySkill` `MagicSkill` `PranaSkill` `DragonSkill` |
 | Range Attributes | `AttackRange` - The attack range of Area of Effect skills. [Defined in Range.xml.](https://discord.com/channels/1081322520516493384/1261795133230153728/1353475256093900833)<br><br>`OverlapRange` - Range used for skills that overlap with terrain. The terrain set is defined in `OverlapTerrain`.<br><br>`OverlapTerrain` - Terrain that is set in the `OverlapRange`. Defined in Terrain.xml.<br><br>`ZocRange` - The range of the skill's Zone of Control.<br><br>[`ZocType`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ZocType) |
 | Work Attributes | [`Work`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Work)<br><br>[`WorkOperation`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - The mathmatical operation done on `Work`.<br><br>`WorkValue` - The value that the `WorkOperation` will be done to `Work`. |
@@ -47,13 +47,13 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 | [Stat Enhancements](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements) | `EnhanceLevel` `EnhanceValue.Hp` `EnhanceValue.Str` `EnhanceValue.Tech` `EnhanceValue.Quick` `EnhanceValue.Luck` `EnhanceValue.Def` `EnhanceValue.Magic` `EnhanceValue.Mdef` `EnhanceValue.Phys` `EnhanceValue.Move` |
 | [Weapon Level Buffs](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Weapon-Level-Buffs) | `WeaponLevel.None` `WeaponLevel.Sword` `WeaponLevel.Lance` `WeaponLevel.Axe` `WeaponLevel.Bow` `WeaponLevel.Dagger` `WeaponLevel.Magic` `WeaponLevel.Rod` `WeaponLevel.Fist` `WeaponLevel.Special` |
 | Leftover Attributes | `EquipIids` - Forces the equipment of a certain `IID`. Used commonly in some Engage Attacks such as Warp Ragnarok & Summon Heroes. Works with `Timing` 21-22. <br><br>[`Effect`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Effect)<br><br>`InheritanceCost` - The SP required to inherit the skill from an Emblem.<br><br>`InheritanceSort` - The position of a skill in the inheritance list. Lower values are higher on the list. |
-| [Miscellaneous](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Miscellaneous) | [Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) [Unit Status](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Unit-Status)<br><br>[Noteworthy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Noteworthy-Skills) [Engage Attacks](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Engage-Attacks) [Not Dummy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Not-Dummy-Skills)<br><br> [To-Do List/Needs Testing](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#To-Do-ListNeed-Testing)<br><br> [XML Symbols](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#XML-Symbols) [Basic Terminology](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Basic-Terminology) [Operators](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operators) [Common Math Functions](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) [Common Skill Data Types](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Skill-Data-Types) [Skill Command Translations](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Command-Translations) [Credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Credits) |
+| [Miscellaneous](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Miscellaneous) | [Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) [Unit Status](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#UnitStatus)<br><br>[Noteworthy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Noteworthy-Skills) [Engage Attacks](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Engage-Attacks) [Not Dummy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Not-Dummy-Skills)<br><br> [To-Do List/Needs Testing](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#To-Do-ListNeed-Testing)<br><br> [XML Symbols](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#XML-Symbols) [Basic Terminology](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Basic-Terminology) [Operators](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operators) [Common Math Functions](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) [Common Skill Data Types](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Skill-Data-Types) [Skill Command Translations](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Command-Translations) [Credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Credits) |
 
 ## Enums
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
 ### IconKind
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -62,12 +62,12 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 | 2 | Category | Unknown & unused. |
 
 ### IconLabel
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
 
 If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill with higher `Priority`, & its `SyncConditions` are fulfilled, the `IconLabel`s' colors will be dulled, like how it is when a unit doesn't have enough SP to inherit a skill. When `SyncConditions` aren't fufilled, the `IconLabel` will only get its color back in Unit Details. The color will come back outside of Unit Details when a phase passes. [Picture link.](https://discord.com/channels/1081322520516493384/1261795133230153728/1406161200353509406)
 
 ### Layer
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Unknown & Unused.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Unknown & Unused.
 | Value | Term | Description |
 |-------|------|-------------|
 | 1 | A |  |
@@ -76,7 +76,7 @@ If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill
 | 8 | D |  |
 
 ### Order
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
 
 This is important to keep track of if you have skills that affect the same [Skill Command](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) during the same [`Timing`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)
 
@@ -93,7 +93,7 @@ The skills below have an `Order` that isn't 0.
 | 65 | Staff Mastery, Healtouch |
 | 70 | `SID_魔法ダメージ５０％` a.k.a. Echo Damage Reduction, `SID_杖回復量＋２０％` a.k.a. Augment Qi Adept bonus, Merciless, Golden Lotus |
 | 75 | Healing Light, Diffuse Healer(1) |
-| 85 | `SID_ダメージ１２０％` a.k.a. Quadruple Hit Dragon bonus, Great Aether(2), Lethality. `SID_確率被ダメ半減` damage halving skill found Byleth's engage weapons, Aegis Shield, Thyrsus, & Rafail Gem. |
+| 85 | `SID_ダメージ１２０％` a.k.a. Quadruple Hit Dragon bonus, Great Aether(2), Lethality. `SID_確率被ダメ半減` damage halving skill found in Byleth's engage weapons, Aegis Shield, Thyrsus, & Rafail Gem. |
 | 90 | Bane |
 | 91 | `SID_敵エンゲージ技ダメージ軽減`, skill is found in God.xml `EngageSkills`, reduces Engage Attack damage by 20%. |
 | 92 | Fell Barrier(2) other acting, Hold Out(2) & similar Enchanter skill other acting, Shield Gambit |
@@ -105,10 +105,10 @@ The skills below have an `Order` that isn't 0.
 | 100 | Solar Brace, Eclipse Brace, Sol, Back At You |
 
 ### Life
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) How long a skill last in accordance to its `Cycle`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) How long a skill last in accordance to its `Cycle`.
 
 ### Cycle
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) When the skill is advanced in its `Life`. Tied to `Life`, **needs research.**
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill is advanced in its `Life`. Tied to `Life`, **needs research.**
 
 Determines when a skill expiration counter (starts at 0) should go +1. When this counter reaches the value determined in `Life`, the skill expires. E.g., `Cycle=”7” Life=”4”` means that a skill will expire after the unit with the skill initiated four battles.
 
@@ -123,11 +123,11 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 | 4 | Fixed | Refers to when a unit finishes its action. Skill is removed at the end of phase or start of the next phase. |
 | 5 | Engaged | Used in Attuned. Counts engage durations. |
 | 6 | Battled | Counter goes up after every battle of the unit (unclear, needs research). If unit has no weapon or has weapon unequipped, no `Life` is removed? Staves cannot remove a `Life` of skills with this `Cycle`.  |
-| 7 | BattledOf | Counter goes up after a battle the unit initiated. Staves cannot remove a `Life` of skills with this `Cycle`. If this or the `Cycle` right above & IgnoreEngageAttacking [`Flag`]((https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml)) are set, the Engage Attack will not remove a `Life`. |
+| 7 | BattledOf | Counter goes up after a battle the unit initiated. Staves cannot remove a `Life` of skills with this `Cycle`. If this or the `Cycle` right above & IgnoreEngageAttacking [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) are set, the Engage Attack will not remove a `Life`. |
 | 8 | BattledDf | Counter goes up after a battle the foe initiated. |
 
 ### Timing
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
 
 During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Picture link.](https://discord.com/channels/1081322520516493384/1261795133230153728/1372417615276019823)
 
@@ -155,7 +155,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 19 | Around | Skill activates when condition occurs around the unit after battle/staff use. Used in skills such as ‘Get Behind Me’.<br><br>If you want to make a skill like Speedtaker using this `Timing`, you have to give a near copy of this skill, (it still needs a different `SID`) & the stat buff for each copy. The skill can trigger up to 6 times in a phase.<br><br>Can't execute `ActNames` & `AroundName` at the same time, if both can execute, will only execute `ActNames`. |
 | 20 | Support | Skill is active constantly (assuming conditions are fulfilled), providing support to nearby allies. Used in skills such as ‘Mentorship’.<br><br>A maximum of 11 Skill Effect Icons can be shown at a time.<br><br>The game will prioritize showing skill icons that are located higher in the Skill.xml file, if you go over 11 Skill Effect icons.<br><br> Cannot give a skill with a `Timing` of 20 or over.<br><br>In order for a Skill Effect Icon to show up on the top left, a skill with `Timing="20"` has to have a skill in its `GiveSids`. The skill given can be a skill that does nothing. |
 | 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’.<br><br>If you want to give skills that last more than a battle, you need the skill within the `GiveSids` of the `Timing="21"` skill to be the skill that gives the skill that lasts more than just a battle. |
-| 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Another unit must be in range in order for command to show up. Typically for movement/reposition skills. Used in skills such as Swap, Shove & Pivot.<br><br>When [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) doesn't equal 2, the skill can be used against anyone & the battle forecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. This is through giving the unit themselves a skill that affects the battle forecast. This seems to be the only type of skill that can be given to self using this `Timing`.<br><br>Doesn't accept Numbers in `Condition`? |
+| 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Another unit must be in range in order for command to show up. Typically for movement/reposition skills. Used in skills such as Swap, Shove & Pivot.<br><br>When [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) doesn't equal 1 or 2, the skill can be used against anyone & the battle forecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. This is through giving the unit themselves a skill that affects the battle forecast. This seems to be the only type of skill that can be given to self using this `Timing`.<br><br>Doesn't accept Numbers in `Condition`? |
 | 23 | OverlapCommand | **Needs testing.** Skill is activated when using a specific command menu selection that affects nearby tiles. Used in Corrin/Camilla’s Dragon Veins.<br><br>Can't give skills using this `Timing`. Can't be used if `OverlapRange` has Emblem Energy tile within range.<br><br>Only checks for `Condition`s if https://github.com/UndertaleAlphys/DragonVeinFix is installed. |
 | 24 | SupportCommand | Skills with this `Timing` must have their [`Target="2"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) in order to work.<br><br>Skill is activated when using a specific command menu selection that affects the unit &/or nearby allies. Even if [`GiveTarget="1"`,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) will give skills to allies if `RangeO` is at least 1.<br><br>Used in Byleth’s ‘Instruct’ skills & ‘Shield Gambit’. |
 | 25 | FixedNone | **Needs testing.** Skill is activated after the unit waits without attacking or using an item. Used in ‘Lifesphere’ & Alfred’s ‘Self-Improver’.<br><br>Syncing to a skill with the Reactable [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) disables skill from triggering. |
@@ -163,7 +163,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 27 | PhaseStart | Activates skill at the start of the unit's turn only during their own phase. Used in ‘Curious Dance’ and ‘Fell Spirit’.<br><br>Can't `GiveSids` if [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) doesn't equal 1. |
 
 ### Target
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Who the skill will affect. Relative to the skill owner.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Who the skill will affect. Relative to the skill owner.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -177,7 +177,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 7 | Overlap | Targets the space the skill user is currently on. See Corrin’s Dragon Vein for most movement types. |
 
 ### Frequency
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Used exclusively on Camilla’s Dragon class type bonus Soar. Don't know what it does.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Used exclusively on Camilla’s Dragon class type bonus Soar. Don't know what it does.
 ```csharp
 	public enum Frequencies
 	{
@@ -189,7 +189,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 ```
 
 ### Stand
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Skill may require a certain side to initiate action to activate.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill may require a certain side to initiate action to activate.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -198,7 +198,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 2 | Defense | Skill activates if foe initiates action. |
 
 ### Action
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Skill's activation may be dependent on who is acting.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill's activation may be dependent on who is acting.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -207,7 +207,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 2 | Defense | Skill activates during foe's action. |
 
 ### Conditionals
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The condition field is the second most important/complicated attribute type a skill can have. It determines the conditions required for the skill to activate, if any. If the logical expression listed in the condition field is TRUE (fulfilled), the skill will be able to activate.<br>
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The condition field is the second most important/complicated attribute type a skill can have. It determines the conditions required for the skill to activate, if any. If the logical expression listed in the condition field is TRUE (fulfilled), the skill will be able to activate.<br>
 
 The conditional field can be as complicated or simple as required, there are also often multiple ways to get the same result. It can involve multiple logical operators, such as AND, OR, NOT and more. The condition attribute can also be left empty if you’d like your skill to always be active - an empty conditional is typically used in stat boosting skills like Speed +3.<br>
 
@@ -275,7 +275,7 @@ So re-examining the translated conditional, in plain english it reads:<br>
 If this condition is met, the skill will activate.</p>
 
 ### Operation
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) If editing Skill.xml, ignore Value.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) If editing Skill.xml, ignore Value.
 
 | Value | Term | Skill.xml Symbol |
 |-------|------|------------------|
@@ -286,7 +286,7 @@ If this condition is met, the skill will activate.</p>
 | 5 | Div | / |
 
 ### AroundCenter
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) [s8] Defines the center of the skill’s area of effect (AOE), of where `AroundName`, `AroundOperation` and `AroundValue` will occur.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [s8] Defines the center of the skill’s area of effect (AOE), of where `AroundName`, `AroundOperation` and `AroundValue` will occur.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -296,7 +296,7 @@ If this condition is met, the skill will activate.</p>
 | 3 | Link | AOE centered around linked unit. See Attuned. |
 
 ### AroundTarget
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) [s8] Defines the target of skill’s area of effect (AOE)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [s8] Defines the target of skill’s area of effect (AOE)
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -306,7 +306,7 @@ If this condition is met, the skill will activate.</p>
 | 3 | Both | AOE affects all units within range. |
 
 ### GiveTarget
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The target of `GiveCondition` & `GiveSids`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The target of `GiveCondition` & `GiveSids`.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -317,7 +317,7 @@ If this condition is met, the skill will activate.</p>
 | 4 | Dance | **Needs testing.** Gives skill to target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
 
 ### Class Skill Attributes
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields)
 Class Skill Attributes
 Skills defined under these attributes will overwrite the parent skill, dependent on the unit type (battle style). This generally applies to Engage skills and Engage attacks, though Dragon Veins are an example outside this general situation (though they are both Sync skills).
 
@@ -337,7 +337,7 @@ The following attributes overwrite the parent skill with their specific variant:
 If you want the "Type Bonus!" text to display with inherited skills, use the appropiate `SyncConditions` to sync to the class type bonus skills that have higher `Priority`. Then, have a dummy skill (which doesn't need to be connected to the base skill) that has the class type bonus skills in the correct `ClassTypeSkill` identifier. Click [here](https://discord.com/channels/1081322520516493384/1261795133230153728/1411289877248475189) to see example (scroll down) Thanks `Alphys`!
 
 ### ZocType
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The enum that determines what happens in `ZocRange`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The enum that determines what happens in `ZocRange`.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -347,7 +347,7 @@ If you want the "Type Bonus!" text to display with inherited skills, use the app
 | 3 | NotMove | Prevents enemies moving to the spaces of the zone of control. See Piercing Gaze. |
 
 ### Work
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) This value determines what will be done by `WorkOperation` and `WorkValue`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) This value determines what will be done by `WorkOperation` and `WorkValue`.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -357,7 +357,7 @@ If you want the "Type Bonus!" text to display with inherited skills, use the app
 | 3 | TotalGrowChange | Modifies either personal growth rates or combined personal+class growth rates (super likely to be the latter but requires research for confirmation). Used exclusively in Tiki’s ‘Starsphere’. |
 
 ### Power
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Said to increase damage for engage attacks but changing the `Power` value doesn't change the damage? Also set for skills that don't affect damage, which don't seem to affect those types of skills anyway. Maybe the game devs had previous plans for these skills, scrapped them, then forgot to make the `Power="0"` again?
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Said to increase damage for engage attacks but changing the `Power` value doesn't change the damage? Also set for skills that don't affect damage, which don't seem to affect those types of skills anyway. Maybe the game devs had previous plans for these skills, scrapped them, then forgot to make the `Power="0"` again?
 
 The skills below have `Power` that isn't 0.
 
@@ -372,7 +372,7 @@ The skills below have `Power` that isn't 0.
 | 7 | Warp Ragnarok, Blazing Lion, Astra Storm, Torrential Roar. |
 
 ### RangeTarget
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The weapon `Kind` that will be targeted by `RangeAdd` and `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The weapon `Kind` that will be targeted by `RangeAdd` and `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
 | Number | Weapon |
 |--------|--------|
@@ -387,7 +387,7 @@ The skills below have `Power` that isn't 0.
 | 9 | Special (Cannonballs, Dragonstones, Tiki's weapons, enemy Dragon Breaths) |
 
 ### Flag
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself. Flags can be combined.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself. Flags can be combined.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -414,7 +414,7 @@ The skills below have `Power` that isn't 0.
 | 1048576 | InterruptOrder | This flag is set on Marth’s Break Defenses.<br><br>The exact function needs more research; in lieu of the skill itself adding an extra combat round, is it forcing an additional combat round of the attacking unit’s before combat progression continues as expected? |
 | 2097152 | ContinueBattle | This flag is currently unused, and needs more research regardless. **Forces the current combat to occur again, respecting the Condition field of the skill the flag is on. Unit and foe attack again using current stats, and prevents either from dying during the “first” combat, allowing them to attack during the Continued combat even after taking a fatal blow. Skills that reference a certain attack number will not trigger again in this combat, since the attack counts are also continued from the first combat. Only one skill can Continue a battle each combat, and the rest will simply not trigger, even if they would also do something else alongside Continuing the battle. Confirmation on all of this would be nice, as these are just my findings. ~Erin Rose** |
 | 4194304 | ForceLateOrder | This flag is set on the スマッシュ Smash property skill (that great weapons have) and Tiki Breath skills; these all have the 追撃不可 Cannot Followup property skill. As per description, this forces the unit with this skill to always attack last in combat if the user initiates combat.<br><br>For some reason, having this flag enabled in the Smash property skill causes the game to always follow the rules of the スマッシュ skill if the Smash effect is used elsewhere. You can remove this restriction by editing `SID_スマッシュ`, remove the flag and insert a skill with this flag using [`GiveTarget="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) & `GiveSids`.<br><br>Credits to Deklou for [finding](https://gamebanana.com/mods/488454) this. |
-| 8388608 | EachSupport | This flag is set on Vander’s Alabaster Duty, Clanne’s Verdant Faith & Framme’s Crimson Cheer.<br><br>It appears to function as follows: if the unit with the flag-active skill gives another unit another skill via GiveSids, the unit giving the skill will also receive it. If one unit gives another unit a skill through GiveSids, gives skill to both units (Vander/Clanne/Framme personals) |
+| 8388608 | EachSupport | This flag is set on Vander’s Alabaster Duty, Clanne’s Verdant Faith & Framme’s Crimson Cheer.<br><br>It appears to function as follows: if the unit with the flag-active skill gives another unit another skill via GiveSids, the unit giving the skill will also receive it. If one unit gives another unit a skill through GiveSids, gives skill to both units (Vander/Clanne/Framme personals)<br><br>Doesn't share [`EfficacyIgnore`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Efficacy) |
 | 16777216 | Reactable | This flag is set on Edelgard’s Raging Storm (the trigger effect) and Houses Unite+ (the move again effect). Think of it as a Galeforce enabling flag.<br><br>If a unit has a [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) 21 or 24 skill that gives a Reactable skill & a [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill with that gives different skills active at the same time, the [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill won't give skills. |
 | 33554432 | Remagicable | This flag is set on Celica’s Echo. Allows a second combat action but second action forces unit to use to use tomes. |
 | 67108864 | BeforeMove | This flag is set on Roy’s Advance. This appears to allow movement prior to combat (as opposed to say the Swordmaster’s Run Through or Dimitri Bond Ring’s Paraselene). |
@@ -456,13 +456,13 @@ The skills below have `Power` that isn't 0.
 | 127168 | IgnoreMask | Combines IgnoreSimulation, IgnoreTraial, IgnoreTraining, IgnoreMultiAttacking, IgnoreAlone, IgnoreNoEngageAttacking, & IgnoreEngageAttacking? |
 
 ### Efficacy
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Grants effectiveness to a certain enemy type. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Grants effectiveness to a certain enemy type. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
 ### BadIgnore
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Grants immunity to this value of `BadState`.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Grants immunity to this value of `BadState`.
 
 ### BadState
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields)
 This value sets status conditions if the skill is present on a unit. Some for sure & maybe all `BadState`s can be combined together?
 
 | Value | Term | Description |
@@ -491,7 +491,7 @@ This value sets status conditions if the skill is present on a unit. Some for su
 | -2147483648 | IgnoreDebug |  |
 
 ### WeaponProhibit
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Prohibits the use of certain weapon types for the skill. Commonly used to limit weapons for Engage Attacks. Values can be combined.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Prohibits the use of certain weapon types for the skill. Commonly used to limit weapons for Engage Attacks. Values can be combined.
 
 | Value | Weapon |
 |-------|--------|
@@ -509,7 +509,7 @@ This value sets status conditions if the skill is present on a unit. Some for su
 Add the relevant weapon flags to disable; the 1 / None flag is also added in any restriction of weapon types.
 
 ### Stat Enhancements
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Increases or decreases the value of stats. In the base game this increase is limited to 20 from all sources, but the value can be any integer between -40 to 40. A number like -21 can remove a +20 boost, -1 more of the same stat.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Increases or decreases the value of stats. In the base game this increase is limited to 20 from all sources, but the value can be any integer between -40 to 40. A number like -21 can remove a +20 boost, -1 more of the same stat.
 
 `EnhanceLevel` increases the effective level of the unit. Used in Roy's Rise Up skill. `EnhanceLevel` can't be a negative integer, despite it's `Min="-40"`.
 
@@ -530,11 +530,11 @@ Doesn't need to have [`Timing="1"`.](https://github.com/DivineDragonFanClub/Lyth
 | EnhanceValue.Mov | Movement |
 
 ### Weapon Level Buffs
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Increases the weapon level of `Weapon`. This can allow units to use weapons they can't wield due to their class weapon restrictions & class weapon ranks. Used in Micaiah's Cleric skill. Any integer above 1 will only work if skill is 1st generation, cannot be given or synced to.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Increases the weapon level of `Weapon`. This can allow units to use weapons they can't wield due to their class weapon restrictions & class weapon ranks. Used in Micaiah's Cleric skill. Any integer above 1 will only work if skill is 1st generation, cannot be given or synced to.
 
 If a Item.xml `WeaponLevel` is edited to be higher than a Job.xml `MaxWeaponLevel.`Weapon, it causes units to have those weapons unequipped before the chapter/skirmish starts. They won't be able to equip them, basically becoming statues.
 
-The most clean way to fix this issue with just XML edits is to have a lower `Priority` skill that sets all WeaponLevel except `WeaponLevel.None` to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a skill with higher `Priority`. Like the skill [linked here.](https://discord.com/channels/1081322520516493384/1154934346520739860/1375507643715817544)
+The most clean way to fix this issue with just XML edits is to have a skill set for all Job.xml `Style`s, `Skills`, excluding None Style, which can be connected through a dummy skill. This skill must have lower `Priority` skill that sets all WeaponLevel except `WeaponLevel.None` to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a dummy skill with higher `Priority`. Like the skill [linked here.](https://discord.com/channels/1081322520516493384/1154934346520739860/1375507643715817544)
 
 `WeaponLevel.`Weapon`="1"` = D<br>`WeaponLevel.`Weapon`="2"` = C<br>`WeaponLevel.`Weapon`="3"` = B<br>`WeaponLevel.`Weapon`="4"` = A<br>`WeaponLevel.`Weapon`="5"` = S
 
@@ -552,7 +552,7 @@ The most clean way to fix this issue with just XML edits is to have a lower `Pri
 | WeaponLevel.Special | Unused. Lets unit wield weapons like Cannonballs, Dragonstones, Tiki's weapons, enemy Dragon Breaths, etc. |
 
 ### Effect
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) [String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. General, Synchro & Engage effects differences unknown. While many Effects are unused in Skill.xml, they can all be used in it. They likely can't be used with all [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s. Can also be used in [Chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. General, Synchro & Engage effects differences unknown. While many Effects are unused in Skill.xml, they can all be used in it. They likely can't be used with all [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s. Can also be used in [Chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
 
 Table of existing skill effects from Effect.xml (Translations are from [DeepL.](https://www.deepl.com/en/translator)
 
@@ -630,10 +630,10 @@ Table of existing skill effects from Effect.xml (Translations are from [DeepL.](
 | 起動盤 | Startup disk | Unused in Skill.xml but used in `0100A6301214E000\romfs\Data\StreamingAssets\aa\Switch\fe_assets_scripts\g003.txt.bundle` <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=1m32s) | :white_check_mark: 24<br>:x: |
 
 # Miscellaneous
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Various resources for aspects of the skills file. In most cases meant to only be refreshers, not to teach you to understand their full use.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Various resources for aspects of the skills file. In most cases meant to only be refreshers, not to teach you to understand their full use.
 
 ## Skill Commands
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Skill Commands are the basis of skill modification. In simple terms, most, but not all, of these can be put into `Condition`, `GiveCondition`, `SyncConditions` `ActNames` & `ActValues`. This data primarily comes from `triabolical`, so thanks to them for compiling this data. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill Commands are the basis of skill modification. In simple terms, most, but not all, of these can be put into `Condition`, `GiveCondition`, `SyncConditions` `ActNames` & `ActValues`. This data primarily comes from `triabolical`, so thanks to them for compiling this data. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
 
 You can't always copy & paste command names & expect them to work, you should search them in Skill.xml to see how they're written. Not all of these Skill Commands are used but they may be used in other people's edited Skill.xmls so search those too.
 
@@ -842,7 +842,7 @@ There are more skill commands [here.](https://github.com/AraragiHoozuki/FE-Engag
 | TurnCommand                      | ターン          | :white_check_mark: 0, 27<br>:x: |
 
 ### UnitStatus
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) 
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) 
 A list made for use with [Bad's Skill Commands Plugin](https://gamebanana.com/mods/574346), this is a list of potentially usable states that can be checked for.
 
 Ignore if not using the above plugin, or if you are not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
@@ -915,10 +915,10 @@ Ignore if not using the above plugin, or if you are not [code modding](https://g
 | SaveMask                         | -1           |
 
 ## Noteworthy Skills
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The following are a list of noteworthy skills that the game uses in Engage attacks, status application, etc. 
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are a list of noteworthy skills that the game uses in Engage attacks, status application, etc. 
 
 ### Engage Attacks
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) `SID_エンゲージ技_汎用設定` | Generic Engage Attack Settings<br>
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) `SID_エンゲージ技_汎用設定` | Generic Engage Attack Settings<br>
 Sets the following default values for engage attacks:
 |||
 |-|-|
@@ -930,7 +930,7 @@ Sets the following default values for engage attacks:
 | Opponent Moves (Counters): | 0 |
 
 ### Not Dummy Skills
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) All? of these skills appear to be dummy skills but are actually not. The game searches for the string within `SID` to execute their function somewhere else.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) All? of these skills appear to be dummy skills but are actually not. The game searches for the string within `SID` to execute their function somewhere else.
 | Skill.xml Name | Name Ingame or [DeepL Translation](https://www.deepl.com/en/translator) | Description |
 |-|-|-|
 | SID_主人公 | SID_Protagonist | Set in Person.xml, in Alear's `CommonSids`. |
@@ -954,7 +954,7 @@ Sets the following default values for engage attacks:
 | SID_三級長_アラドヴァル | SID_Third-Grade Leader_Aradval | Set in Item.xml in the `EquipSids` of Areadbhar. |
 
 ## To Do List/Need Testing
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Will fill this list out eventually, but things that require testing or research are currently marked as such. 
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Will fill this list out eventually, but things that require testing or research are currently marked as such. 
 
 Identifying terminology:
 
@@ -964,7 +964,7 @@ Identifying terminology:
 | **Needs testing** | The specific changes made by a certain value are generally understood, but require further testing to be confirmed. |
 
 ### XML Symbols
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Certain special symbols are not translated when viewing the raw text of an XML document. This is not an issue if you are using EngageXml to view the files in an xlsx document. 
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Certain special symbols are not translated when viewing the raw text of an XML document. This is not an issue if you are using EngageXml to view the files in an xlsx document. 
 
 These are the symbols and their definitions: 
 | Special Character | Format |
@@ -982,7 +982,7 @@ Inequality symbols may also be combined with ‘=’ like so:<br>
 &amp;lt;=	| >= 
 
 ### Basic Terminology
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The following are **brief** descriptions of basic terminology/concepts that you should understand to take full advantage of the skills document.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are **brief** descriptions of basic terminology/concepts that you should understand to take full advantage of the skills document.
 
 **Boolean** - A data type in programming that can only be true or false. 
 
@@ -991,7 +991,7 @@ Inequality symbols may also be combined with ‘=’ like so:<br>
 **Operand** - Any value/variable that is manipulated by an operator. 
 
 ### Operators
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) There are various operators you can use in conditions and/or skill functions.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) There are various operators you can use in conditions and/or skill functions.
 
 Including the operators in [Operation](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation), you can use % & these logical operators.
 
@@ -1009,7 +1009,7 @@ Including the operators in [Operation](https://github.com/DivineDragonFanClub/Ly
 | !=  | Not Equal To | If the left operand is not equal to the right operand, equals true. |
 
 ### Common Math Functions
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Here are some very basic explanations of common math commands you may see or are usable in the skills file. Mainly for people who are familiar with the mathematical concepts, but not with the programming terminology. If you don’t understand any of them, look for resources online. 
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Here are some very basic explanations of common math commands you may see or are usable in the skills file. Mainly for people who are familiar with the mathematical concepts, but not with the programming terminology. If you don’t understand any of them, look for resources online. 
 
 x etc can be a number, or an expression that is calculated before the function is performed.
 
@@ -1028,7 +1028,7 @@ x etc can be a number, or an expression that is calculated before the function i
 | `rand(x, y)` | Returns a random number where x and y are the range. (Inclusive) |
 
 ### Common Skill Data Types
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) The following are the (thus far undefined) data types that you’ll run into in the skills file. These are the data-types defined found in the header table at the top of the file.
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are the (thus far undefined) data types that you’ll run into in the skills file. These are the data-types defined found in the header table at the top of the file.
 
 PublicFile -<br>
 PublicString - I may not bother defining these there’s not much point.
@@ -1064,10 +1064,10 @@ s16 = -32768 - 32767<br>
 s32 = -2,147,483,648 - 2,147,483,648
 
 ### Skill Command Translations
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Provided by Araragi [here.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Provided by Araragi [here.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
 
 ## Credits
-[Back to top of page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skillxml) Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
+[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
 
 Originally authored by Draz, the original credits have been appended here. Some contributors from this document may not be properly credited and are encouraged to add their names and contributions to these credits if desired.
 
