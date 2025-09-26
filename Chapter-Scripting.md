@@ -6,6 +6,8 @@
 
 So you want to edit a chapter script, or even make your own custom chapter? Then it's important to understand what each function in a chapter script does and how it works. Here, I'll be going step by step into each _required_ function for a chapter script, and what they basically do. Later, there will be more specific and involved examples, but for now we'll just be going over the bare minimum.
 
+Look at this [document](https://docs.google.com/document/d/1uhYJ8Z9vgO11kLbM8P6ly0RyOTnntT910cUAJGCJN8k/edit?tab=t.0#heading=h.j7xyx2m7dwpu) & the pinned messages of the [old server](https://discord.com/channels/608790115002875934/1078167351381475398) & [active server](https://discord.com/channels/1081322520516493384/1154895795733155881) to learn more.
+
 # Includes & Shortcuts
 At the start of every chapter script, you'll find a section for includes and shortcuts/variables. Most chapter scripts will also do the same for its chapter specific variables, but this example just has an `Include` and a `PID` variable. I'll likely refer to these variables as shortcuts because its good to think of them like that. While you could type out "PID_リュール" each time you want to refer to Alear, it's easier to just shortcut it out to be something like `g_pid_alear`.
 ``` lua
