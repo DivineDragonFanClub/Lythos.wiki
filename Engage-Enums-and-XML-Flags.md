@@ -182,3 +182,29 @@ public enum ItemData.UseTypes
 	GainSkillPoint = 42,		// SP Gain. Amount of SP gain is 10 x ItemData.Power
 }
 ```
+
+###### Interaction Data Flags
+These flags may not exist as a data type, but do as a value used in Item.xml `Flag`s. Probably done in code, & only the attacking weapon is referenced. Checks if unit can break foe in phase they can initiate.
+
+```
+1 - None
+2 - Sword
+4 - Lance
+8 - Axe
+16 - Bow
+32 - Knife
+64 - Tome
+128 - Staff
+256 - Arts
+512 - Special
+1024 - Reverse None
+2048 - Reverse Sword
+4096 - Reverse Lance
+8192 - Reverse Axe
+16384 - Reverse Bow
+32768 - Reverse Knife
+65536 - Reverse Tome
+131072 - Reverse Staff
+262144 - Reverse Arts
+524288 - Reverse Special
+```
