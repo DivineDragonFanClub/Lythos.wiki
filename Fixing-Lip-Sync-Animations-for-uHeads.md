@@ -10,7 +10,7 @@ Set `Additive Reference Pose Clip` to your face's neutral expression, which shou
 
 If you hit the play button and drag your uHead into the scene, you can then open the AnimationController to see if the additive Lip layers work when the weight is increased.
 
-<img width="1143" height="767" alt="Screenshot 2025-10-08 200031" src="https://github.com/user-attachments/assets/d855afa4-5dc4-4841-8813-c3a2c18bb585" />
+<img width="572" height="384" alt="Screenshot 2025-10-08 200031" src="https://github.com/user-attachments/assets/d855afa4-5dc4-4841-8813-c3a2c18bb585" />
 
 Click the play button again to stop Unity running. Next, in the Animator window, click on the gear next to the Lip layer and add the Mouth Mask to each. If done correctly, an M should be displayed next to the A on the layer. Do this for each layer. To get the Mouth Mask, you may download this(link when it can be) package and import it to your project.
 
