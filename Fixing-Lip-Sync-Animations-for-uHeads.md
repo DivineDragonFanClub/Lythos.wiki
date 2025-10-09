@@ -14,7 +14,7 @@ If you hit the play button and drag your uHead into the scene, you can then open
 
 Click the play button again to stop Unity running. Next, in the Animator window, click on the gear next to the Lip layer and add the Mouth Mask to each. If done correctly, an M should be displayed next to the A on the layer. Do this for each layer. To get the Mouth Mask, you may download this(link when it can be) package and import it to your project.
 
-<img width="1174" height="577" alt="Screenshot 2025-10-08 200213" src="https://github.com/user-attachments/assets/8bc36a0b-8249-4dba-a602-7ecd5181f02e" />
+<img width="587" height="289" alt="Screenshot 2025-10-08 200213" src="https://github.com/user-attachments/assets/8bc36a0b-8249-4dba-a602-7ecd5181f02e" />
 
 You may test the animations again in Unity to ensure only the mouth moves for each Lip layer if you'd like. Next, build your project and test ingame.
 
