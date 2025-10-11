@@ -41,7 +41,7 @@
   * Item
     * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
   * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
-  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
+  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing) & [Skill Icons Repository](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository)
   * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
 * **Scripting**
   * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
