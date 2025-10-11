@@ -64,12 +64,15 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 ### IconLabel
 [Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
 
-If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill with higher `Priority`, & its `SyncConditions` are fulfilled, the `IconLabel`s' colors will be dulled, like how it is when a unit doesn't have enough SP to inherit a skill. When `SyncConditions` aren't fufilled, the `IconLabel` will only get its color back in Unit Details. The color will come back outside of Unit Details when a phase passes. [Picture link.](https://discord.com/channels/1081322520516493384/1261795133230153728/1406161200353509406)
+If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill with higher `Priority`, & its `SyncConditions` are fulfilled, the `IconLabel`s' colors will be dulled, like how it is when a unit doesn't have enough SP to inherit a skill. When `SyncConditions` aren't fufilled, the `IconLabel` will only get its color back in Unit Details. The color will come back outside of Unit Details when a phase passes.  
+
+<img width="1280" height="720" alt="Skill_Icon_With_Dulled_Colors" src="https://github.com/user-attachments/assets/a3f90650-791c-453a-b964-26435e15740a" />
 
 ### Layer
 [Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Unknown & Unused.
 | Value | Term | Description |
 |-------|------|-------------|
+
 | 1 | A |  |
 | 2 | B |  |
 | 4 | C |  |
@@ -129,7 +132,8 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 ### Timing
 [Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
 
-During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Picture link.](https://discord.com/channels/1081322520516493384/1261795133230153728/1372417615276019823)
+During combat animation, a maximum of 6 `IconLabel`s can pop up at once.
+<img width="1280" height="720" alt="Timing_5_Max_Skill_Icons" src="https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18" />
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -138,7 +142,7 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once. [Pictur
 | 2 | BattleBefore | Skill can activate before battle calculations are taken into effect, and specifically used for Attack Speed related skills, such as Air Raid, Chaos Style, and the enemy-only Darting Blow and Darting Stance. |
 | 3 | BattleDetail | Skill can activate just before battle calculations are done for the pre-battle information screen. Used for many skills, including Fairy-Tale Folk, Fair Fight, Share Spoils, etc. |
 | 4 | BattleInvoke | **Needs testing.** Used in Hold Out, World Tree, Divine Speed, Echo, Let Fly & Great Sacrifice. |
-| 5 | BattleStart | Activates at the start of battle, typically for checks used during damage calculations. Used in Merciless.<br><br>Very similar to `Timing="3"`, except when there is a skill icon attached, the icon will also fully show for the duration of the combat animation.<br><br>A maximum of 9 of these skill icons can be on screen. [Picture link.](https://discord.com/channels/1081322520516493384/1261795133230153728/1372417615276019823)<br><br>If [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) doesn't equal 2, [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) can't equal 2. |
+| 5 | BattleStart | Activates at the start of battle, typically for checks used during damage calculations. Used in Merciless.<br><br>Very similar to `Timing="3"`, except when there is a skill icon attached, the icon will also fully show for the duration of the combat animation.<br><br>A maximum of 9 of these skill icons can be on screen. [Picture link.](https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18)<br><br>If [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) doesn't equal 2, [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) can't equal 2. |
 | 6 | OrderStart | **Needs testing.** Used in Moved To Tears, `SID_旋風`, skill that enables brave attacks for brave weapons, Wind Adept, Break Defenses sub skills, Engage Attacks & other.  |
 | 7 | ActionStart | **Needs testing.** Frequently used in skills with the EnableChaining flag enabled, used in Momentum & Engage Attacks. [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)s can pop up at the start of chain attacks during this `Timing`. |
 | 8 | AttackStart | **Needs testing.** On some skills that trigger before an attack, like Sandstorm and Grasping Void. |
