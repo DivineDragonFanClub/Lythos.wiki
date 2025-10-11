@@ -66,7 +66,7 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 
 If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill with higher `Priority`, & its `SyncConditions` are fulfilled, the `IconLabel`s' colors will be dulled, like how it is when a unit doesn't have enough SP to inherit a skill. When `SyncConditions` aren't fufilled, the `IconLabel` will only get its color back in Unit Details. The color will come back outside of Unit Details when a phase passes.  
 
-<img width="1280" height="720" alt="Skill_Icon_With_Dulled_Colors" src="https://github.com/user-attachments/assets/a3f90650-791c-453a-b964-26435e15740a" />
+<img alt="Skill_Icon_With_Dulled_Colors" src="https://github.com/user-attachments/assets/a3f90650-791c-453a-b964-26435e15740a" />
 
 ### Layer
 [Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Unknown & Unused.
@@ -133,7 +133,7 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 [Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
 
 During combat animation, a maximum of 6 `IconLabel`s can pop up at once.
-<img width="1280" height="720" alt="Timing_5_Max_Skill_Icons" src="https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18" />
+<img alt="Timing_5_Max_Skill_Icons" src="https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18" />
 
 | Value | Term | Description |
 |-------|------|-------------|
