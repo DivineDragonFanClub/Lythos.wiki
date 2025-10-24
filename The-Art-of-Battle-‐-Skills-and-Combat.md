@@ -19,13 +19,18 @@ These correlate roughly to the `Timing` values of:
 * _In-battle_: `Timing` 6 through 15
 * _Post-battle_: `Timing` 16 through 18
 
-Further detail into these timings will be highlighted in the Skills page.
+Further detail into these timings will be highlighted in the [Skill Editing page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing)
 
 \~\~\~
 
 **Order, Action and Attack**
 
-What are these strange terms referring to? Perhaps framing them in more familiar Fire Emblem terminology will help:
+What are these strange terms referring to? Here's a picture to help.
+![Picture Guide - Order - Action - Attack](https://github.com/user-attachments/assets/4d6cddb8-3375-4c3c-ad26-70c2b62e6638)
+> [!Note]
+> The multiplication in this battle forecast means Action as it is a brave weapon, but in vanilla Engage Attacks, only Attack is used.
+
+Explaining them in more detail by using familiar Fire Emblem terminology:
 
 * _Order_ (手番) - a ‘round’ of combat. It’s better to think of a ‘round’ in the context of follow-up attacks as dictated by the speed check or skill effects - in this case, a unit that can perform a follow-up has two ‘rounds’ of combat for the battle.
 * _Action_ (行動) - this term is rather nebulous, but best interpreted in the framing of brave attacks or ‘unit attacks twice’ if you come from Heroes - in this instance, the number of ‘actions’ is two for a brave attack.
