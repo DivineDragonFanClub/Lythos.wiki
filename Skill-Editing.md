@@ -1,5 +1,7 @@
 # Skill.xml
-
+Please read everything.
+<details>
+<summary>Click</summary>
 This page is a work in progress.
 
 While this page contains unique info, there may be things that could be added to this page somewhere within the server messages of the [Fire Emblem Divorce Discord server](https://discord.gg/aP6xWBvCtQ) or the [old Discord server.](https://discord.gg/5ANBhPS) Please look at all resources & test things yourself first before asking questions in the [Fire Emblem Divorce Discord server.](https://discord.gg/aP6xWBvCtQ)
@@ -9,8 +11,11 @@ A breakdown of Skill.xml and relevant enums for fields. Much of the info here is
 Regardless if you run into these things, we highly encourage you to double check everything written & edit the page!
 
 While you can do a lot by editing this file, there's stuff you can only do with [code mods.](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)
+</details>
 
 ## Blank Skill Line
+<details>
+<summary>Click</summary>
 A blank skill line for simple copy and pasting with default values from RutileMarmot/Hydra.
 
 ```
@@ -19,27 +24,30 @@ A blank skill line for simple copy and pasting with default values from RutileMa
 
 You can use this skill & edit as you follow along or you copy a similar skill to the one you have in mind & edit it so that it works the way you want it to.
 
-Looking at other people's mods is a great way to inspire yourself & learn how to make skills.
+Much of what is written here is applied in [wexiyeb618's Gamedata Edits](https://gamebanana.com/mods/495866) but we encourage you to look at other peoples mods. It's a great way to inspire yourself & learn how to make skills.
 
 When you're adding new skills & they don't need to be anywhere else, to make it work with [Draconic Vibe Crystal: Runtime Randomizer + More,](https://gamebanana.com/mods/502630) make sure to put them to at the end of Skill.xml so the plugin can detect emblem stat bonuses properly. Skills should not be added in between Eirika's twin skills or Edelgard emblem gambits. New skills/Items are required to have a valid [MSID/MIID](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) and not be hidden to be in the randomization pool. The plugin should indicate any bad skills/items when randomizing.
+</details>
 
 ## Fields
+<details>
+<summary>Click</summary>
 
 | Group | Fields | 
 |-------|--------|
-| Naming | `Out` - Unknown & unused, its data type is PublicFile.<br><br>`SID` - A unique ID to identify and assign skills. If within the string after `SID_` matches the name of an `IconLabel`, that becomes the `IconLabel` of the skill.<br>Total Possible Unique Skill/`SID`s: 4096<br><br>`Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, this is required! Time Crystal & just the [Battle Info Command Window](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/216994/), (not the Action Command Window) use this string.<br><br>`Help` - A Message ID to give the skill help text displayed to describe the skill's effects.<br><br>`CommandName` - A Message ID to give the skill a name in the Action Command Window (alongside Wait, Engage, etc) during battle.<br><br>`CommandHelp` - A Message ID to give the skill a brief description in the Action Command Window.<br><br>`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare. Only works with `Timing` 22 & 24.<br><br>[Click here to see how you get `Name`, `Help`, `CommandName`, `CommandHelp`, `CommandWarning` to show ingame.](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) |
-| Grouping | `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins. You select this skill command to access other skill commands. Mostly a dummy skill. This skill will not show in the command menu if unit doesn't have at least 1 sub command. Only works with `Timing` 21-23. Cannot have a `RootCommandSid` within a `RootCommandSid`. |
+| Naming | `Out` - Unknown & unused, its data type is PublicFile.<br><br>`SID` - A unique ID to identify and assign skills. If within the string after `SID_` matches the name of an `IconLabel`, that becomes the `IconLabel` of the skill.<br><br>**Total Possible Unique Skill/`SID`s: 4096**<br><br>`Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, all that is required is that a string is within `Name`, doesn't matter if Message ID doesn't exist. Time Crystal & just the [Battle Info Command Window](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/216994/), (not the Action Command Window) use this string.<br><br>`Help` - A Message ID to give the skill help text displayed to describe the skill's effects.<br><br>`CommandName` - A Message ID to give the skill a name in the Action Command Window (alongside Wait, Engage, etc) during battle.<br><br>`CommandHelp` - A Message ID to give the skill a brief description in the Action Command Window.<br><br>`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare. Only works with `Timing` 22 & 24.<br><br>[Click here to see how you get `Name`, `Help`, `CommandName`, `CommandHelp`, `CommandWarning` to show ingame.](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) |
+| Grouping | `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins. You select this skill command to access the branch skill commands which contain the actual skill affects. Mostly a dummy skill.<br><br>This skill will not show in the command menu if unit doesn't have at least 1 sub command.<br><br>Only works with `Timing` 21-23. Cannot have a `RootCommandSid` within a `RootCommandSid`.<br><br>There's a difference between obtaining the `RootCommandSid` that syncs to the Branch Command `SID`s & just the Branch Command `SID`s via Item.xml `PassiveSids`.<br><br>For reasons currently unknown, when you obtain a `RootCommandSid` that syncs to their Branch Command `SID`s, you are able to use [Range_CountCommands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) & it will work just fine.<br><br> When you obtain just Branch Commands & you have the `RootCommandSid`, you're forced to use [UnitSkillCommand](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) if you want to emulate [Range_CountCommands.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) |
 | Icons | [`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind) & [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)<br><br>`IconBmap` - The icon used in the battle map on the bottom right of the tile the map character model is on. The same place where Poison icons are placed. The game just uses the pictures labeled as Effect Icons located [here](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) as `IconBmap`'s, but anything can be used as an `IconBmap`. As long as you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites). |
-| Basic [Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Enums) | `Priority` - Skills with higher priorities take precedent over skills with lower priority. Used for upgrading skills such as Vantage to Vantage+. Leave at `0` if skill does not have an upgrade.<br><br>Skills like Speedtaker and Level Boost that swap out sub-skills to increase in power work by being next to each other and in ascending priority order in Skill.xml. The cap for this type of `Priority` is 50.<br>Maximum Number Skill Groups: 255 (Skills with priorities from 1 up to 50)<br><br>If you have a [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState) that can be cured by [`UseType="18"` &/or `AddType="18"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) in a `Priority` chain like in Speedtaker's buffs, & you have a dummy skill with lower `Priority` & no [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState), once cured, the dummy skill goes away too.<br><br>In addition, there is a special priority system starting at 100 that is used by Veronica's book of worlds which allows skills to stack on top of each other instead of overriding the previous one.<br><br>[`Layer`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Layer) [`Order`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Order)<br><br>[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)<br><br>[`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) [`Frequency`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Frequency) [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
-| [Conditionals](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Conditionals) | `Condition` - What needs to be fulfilled in order for the skill to take effect. The game doesn't accept `Condition`s like these, maybe because the game can't check if two different Skill acts added together are greater than something? `(技 + 幸運) &gt;= 50` |
+| Basic [Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Enums) | `Priority` - There are two ranges of `Priority` which do two different things & have different properties. If you edit the `Priority` of a skill currently active in a map, then [Reload game data,](https://github.com/Raytwo/Cobalt/wiki/Game-data-reload) then go back to the map, the game will freeze.<br><br>**`Priority` 1-50** - Skills like Speedtaker & Level Boost swap out sub-skills to increase in power work by being next to each other and in ascending priority order in Skill.xml.<br><br>Skills with higher priorities will override skills above it that have lower priority that isn't 0.<br><br>Used for upgrading skills such as Vantage to Vantage+. Leave at `0` if skill does not have an upgrade.<br><br>Individiual `SID`s are unable to `GiveSids` & `RemoveSids` at the same time if they belong to the same `Priority` group.<br><br>**Maximum Number Skill Groups: 255**<br><br>**`Priority` 100-255** - Used by Veronica's Book of Worlds. Allows skills to stack on top of each other instead of overriding the previous one.<br><br>[`Layer`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Layer) [`Order`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Order)<br><br>[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)<br><br>[`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) [`Frequency`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Frequency) [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
+| [Conditionals](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Conditionals) | `Condition` - What needs to be fulfilled in order for the skill to take effect. The game doesn't accept `Condition`s like these, maybe because the game can't check if two different Skill acts added together are greater than something? `(技 + 幸運) &gt;= 50`.<br><br>If you put a skill command in any type of `Condition` which is incomptible with the `Timing` or write it incorrectly, the skill will trigger/give/sync regardless. |
 | Act Attributes | `ActNames` - What parameter about the skill/unit/enemy/etc will be modified by the skill. Each `ActName` is separated by a semicolon.<br><br>[`ActOperations`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - What operation will be done to `ActNames`. Separated by a semicolon.<br><br>`ActValues` - The value by which `ActNames` are modified by with respect to `ActOperations`. |
 | Arounds | [`AroundCenter`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundCenter) [`AroundTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#AroundTarget)<br><br>`AroundCondition` - Same as `Condition` but for an area around the `AroundCenter`.<br><br>`AroundName` - Same as `ActNames` but for an area around the `AroundCenter`.<br><br>[`AroundOperation`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - Same as `ActOperation` but for an area around the `AroundCenter`.<br><br>`AroundValue` - Same as `ActValues` but for an area around the `AroundCenter`. |
-| Gives/SID Manipulation | [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget)<br><br>`GiveCondition` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`. Copies what's written in `Condition`.<br><br>`GiveSids` - The SIDs that will be given to `GiveTarget`. Skills with `Timing`s 2-16 have the skill set here given after combat/staff use, like if the skill was given at `Timing="18"`.<br><br>`RemoveSids` - The SIDs that will be removed from `GiveTarget`. `Timing="20"` skills may not be able to be removed if inserted here.<br><br>`SyncConditions` - Conditions required to be met for `SyncSids` to be received by a unit. If invalid &/or written incorrectly, the game will automatically sync the skill. Can't use &#124;&#124; or &amp;amp;&amp;amp; if there are no skills in `ChangeSids`?<br><br>`SyncSids` - The SIDs that will be synced to a unit. Usually done in favor of `GiveSids` for Engage Attack bonuses. Can't sync to the same SID more than once.<br><br>`RebirthSid` - Unused. The skill set here is gained outside of combat (& staff use?) when the skill it's set in reaches the end of its `Life`.<br><br>There's something called Age which is related to this but is used for [code modding.](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)<br>If skill matches cycle mask (combining multiple cycles into one value) then, Skill's Age + 1<br>If Skill's Life < Skill's Current Age then give Rebirth Skill and remove the skill from the array<br>Age gets updated by cycle. If Age is equal/greater than Life then give Rebirth<br>Age Limit: 255<br><br>`EngageSid` - Allows skills to be upgraded when engaging with an Emblem. Unknown how it fully works but is used to upgrade Eirika/Ephraim's Brace skills into Eclipse Brace.<br><br>`ChangeSids` - Allows skills to switch between other ones. Primarily used for Eirika and her skills. Whatever skill is written first left to right is the skill units will start with.<br><br>If there are more than two `SID`s within `ChangeSids`, the emblem equipped will automatically switch to a different character & skill start of each turn. |
+| Gives/SID Manipulation | [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget)<br><br>`GiveCondition` - Conditions that must be fulfilled for `GiveTarget` to receive `GiveSids`. Copies what's written in `Condition`.<br><br>`GiveSids` - The `SID`s that will be given to GiveTarget. If `Timing`s 2-16 `SID`s contain `GiveSids` that raise or lower `EnhanceValue`.Stat, those specific SIDs are given after combat/staff use, like if they were given at `Timing="18"`.<br><br>If `Action` is above 0, most of the time, will give the other unit in combat (& staff use/dance?) the SID written here.<br><br>Can't during battle (& staff use/dance?) give other unit more than 1 `SID` in a `Priority` group in the 1-50 range.<br><br>`RemoveSids` - The SIDs that will be removed from `GiveTarget`. `Timing="20"` skills may not be able to be removed if inserted here.<br><br>`SyncConditions` - Conditions required to be met for `SyncSids` to be received by a unit.<br><br>Can't check for more than two skills & use more than one &#124;&#124; and &amp;amp;&amp;amp; in a condition within `SyncConditions`? <br><br>`SyncSids` - The SIDs that will be synced to a unit. Usually done in favor of `GiveSids` for Engage Attack bonuses. An individual `SID` can't sync to the same SID more than once.<br><br>`RebirthSid` - Unused. The skill set here is gained outside of combat (& staff use?) when the skill it's set in reaches the end of its `Life`.<br><br>There's something called Age which is related to this but is used for [code modding.](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)<br>If skill matches cycle mask (combining multiple cycles into one value) then, Skill's Age + 1<br>If Skill's Life < Skill's Current Age then give Rebirth Skill and remove the skill from the array<br>Age gets updated by cycle. If Age is equal/greater than Life then give Rebirth<br><br>**Age Limit: 255**<br><br>`EngageSid` - Allows skills to be upgraded when engaging with an Emblem. Unknown how it fully works but is used to upgrade Eirika/Ephraim's Brace skills into Eclipse Brace.<br><br>`ChangeSids` - Allows skills to switch between other ones. Primarily used for Eirika and her skills. Whatever skill is written first left to right is the skill units will start with.<br><br>If there are more than two `SID`s within `ChangeSids`, the emblem equipped will automatically switch to a different character & skill start of each turn. |
 | [Class Skill Attributes](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#class-skill-attributes) | `CooperationSkill` `HorseSkill` `CovertSkill` `HeavySkill` `FlySkill` `MagicSkill` `PranaSkill` `DragonSkill` |
-| Range Attributes | `AttackRange` - The attack range of Area of Effect skills. [Defined in Range.xml.](https://discord.com/channels/1081322520516493384/1261795133230153728/1353475256093900833)<br><br>`OverlapRange` - Range used for skills that overlap with terrain. The terrain set is defined in `OverlapTerrain`.<br><br>`OverlapTerrain` - Terrain that is set in the `OverlapRange`. Defined in Terrain.xml.<br><br>`ZocRange` - The range of the skill's Zone of Control.<br><br>[`ZocType`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ZocType) |
+| [Range Attributes](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Rangexml) | `AttackRange` - The attack range of Area of Effect skills. Defined in Range.xml.<br><br>`OverlapRange` - Range used for skills that overlap with terrain. The terrain set is defined in `OverlapTerrain`.<br><br>`OverlapTerrain` - Terrain that is set in the `OverlapRange`. Defined in Terrain.xml.<br><br>`ZocRange` - The range of the skill's Zone of Control.<br><br>[`ZocType`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ZocType) |
 | Work Attributes | [`Work`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Work)<br><br>[`WorkOperation`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) - The mathmatical operation done on `Work`.<br><br>`WorkValue` - The value that the `WorkOperation` will be done to `Work`. |
-| Misc. Attributes | [`Power`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Power)<br><br>`Rewarp` - The number of spaces a unit can warp. Used for Warp Ragnarok.<br><br>`Removable` - The number of spaces a unit can move. Used for Canter.<br><br>`VisionCount` - The number of doubles spawned. Used for Call Doubles.<br><br>`Cost` - The amount of Engage turn spent to use this skill. Used for the Combat Arts of Edelgard, Dimitri and Claude. |
-| Movement Attributes | `MoveSelf` - The number of spaces a unit will move when using this skill. Used in Advance & Swap. Can allow self to move through walls. When integer is over 0, Smash effect is disabled.<br><br>`MoveTarget` - The number of spaces a target unit will move when using this skill. Used in Reposition. Can't allow target to move through walls if `Timing="21"`, but can if `Timing="22"`. When integer doesn't equal 0, Smash effect is disabled.<br><br>When `MoveSelf` & `MoveTarget` don't equal 0, the values likely only apply during `Timing` 21 & 22.|
+| Misc. Attributes | [`Power`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Power)<br><br>`Rewarp` - The number of spaces a unit can warp. Used for Warp Ragnarok.<br><br>`Removable` - The number of spaces a unit can move. Used for Canter. Does not trigger when `Timing` 22-24 commands are used. <br><br>`VisionCount` - The number of doubles spawned. Used for Call Doubles.<br><br>`Cost` - The amount of Engage turn spent to use this skill. Used for the Combat Arts of Edelgard, Dimitri and Claude. |
+| Movement Attributes | `MoveSelf` - The number of spaces a unit will move when using this skill. Used in Advance & Swap. Can allow self to move through walls. When integer is over 0, Smash effect is disabled.<br><br>`MoveTarget` - The number of spaces a target unit will move when using this skill. Used in Reposition. Can't allow target to move through walls if `Timing="21"`, but can if `Timing="22"`. When integer doesn't equal 0, Smash effect is disabled.<br><br>May only work during `Timing` 21-22.|
 | Secondary Range Attributes | [`RangeTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#RangeTarget)<br><br>`RangeI` - The inner range of effect of the skill. `RangeI="0"` means it starts at the same tile as the target unit.<br><br>`RangeO` - The outer range of effect of the skill.<br><br>`RangeAdd` - Extends the range of `RangeTarget` by this many spaces. Used in Wind God.<br><br>`RangeExtend` - Extends the area of effect for `RangeTarget` by this many spaces. Used in Augment. |
 | Efficacy Attributes | [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) [`Efficacy`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Efficacy)<br><br>`EfficacyValue` - The damage multiplier caused by this skill to `Efficacy` type. Commonly `3` for most effectiveness skills.<br><br>`EfficacyIgnore` - Ignores effectiveness damage from this value. |
 | Bads | [`BadState`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadState) & [`BadIgnore`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadIgnore) |
@@ -48,38 +56,61 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 | [Weapon Level Buffs](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Weapon-Level-Buffs) | `WeaponLevel.None` `WeaponLevel.Sword` `WeaponLevel.Lance` `WeaponLevel.Axe` `WeaponLevel.Bow` `WeaponLevel.Dagger` `WeaponLevel.Magic` `WeaponLevel.Rod` `WeaponLevel.Fist` `WeaponLevel.Special` |
 | Leftover Attributes | `EquipIids` - Forces the equipment of a certain `IID`. Used commonly in some Engage Attacks such as Warp Ragnarok & Summon Heroes. Works with `Timing` 21-22. <br><br>[`Effect`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Effect)<br><br>`InheritanceCost` - The SP required to inherit the skill from an Emblem.<br><br>`InheritanceSort` - The position of a skill in the inheritance list. Lower values are higher on the list. |
 | [Miscellaneous](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Miscellaneous) | [Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) [Unit Status](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#UnitStatus)<br><br>[Noteworthy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Noteworthy-Skills) [Engage Attacks](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Engage-Attacks) [Not Dummy Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Not-Dummy-Skills)<br><br> [To-Do List/Needs Testing](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#To-Do-ListNeed-Testing)<br><br> [XML Symbols](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#XML-Symbols) [Basic Terminology](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Basic-Terminology) [Operators](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operators) [Common Math Functions](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) [Common Skill Data Types](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Skill-Data-Types) [Skill Command Translations](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Command-Translations) [Credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Credits) |
+</details>
 
 ## Enums
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+<details>
+<summary>Click</summary>
+
+Various enums for fields. Not all enums are presented here as they are relevant to other xml datas in addition to Skill. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+
+</details>
 
 ### IconKind
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
+<details>
+<summary>Click</summary>
+
+The type of icon, the default value is `0`. Used for effectiveness at a value of `1`.
 
 | Value | Term | Description |
 |-------|------|-------------|
 | 0 | None | [These](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211076/) [pictures](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/211077/). |
 | 1 | Efficacy | [The pictures labeled as Effectiveness Balloons.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) |
 | 2 | Category | Unknown & unused. |
+</details>
 
 ### IconLabel
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
+<details>
+<summary>Click</summary>
+
+The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
 
 If the `IconLabel` of a class skill has lower `Priority` & is syncing to a skill with higher `Priority`, & its `SyncConditions` are fulfilled, the `IconLabel`s' colors will be dulled, like how it is when a unit doesn't have enough SP to inherit a skill. When `SyncConditions` aren't fufilled, the `IconLabel` will only get its color back in Unit Details. The color will come back outside of Unit Details when a phase passes.  
 
 <img alt="Skill_Icon_With_Dulled_Colors" src="https://github.com/user-attachments/assets/a3f90650-791c-453a-b964-26435e15740a" />
 
+</details>
+
 ### Layer
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Unknown & Unused.
+<details>
+<summary>Click</summary>
+
+Unknown & Unused.
+
 | Value | Term | Description |
 |-------|------|-------------|
-
 | 1 | A |  |
 | 2 | B |  |
 | 4 | C |  |
 | 8 | D |  |
 
+</details>
+
 ### Order
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
+<details>
+<summary>Click</summary>
+
+When the skill will do its effects. Higher order means it will take priority over other effects. For example, Unit A attacks Unit B. Unit A has a skill to increase damage by 3 and Unit B has a skill that halves damage. If A's skill has a higher order than B, then the damage gained by the skill will NOT be halved.
 
 This is important to keep track of if you have skills that affect the same [Skill Command](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) during the same [`Timing`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)
 
@@ -107,11 +138,21 @@ The skills below have an `Order` that isn't 0.
 | 99 | Pair Up, Mercy, Fallen Star(Effect) |
 | 100 | Solar Brace, Eclipse Brace, Sol, Back At You |
 
+</details>
+
 ### Life
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) How long a skill last in accordance to its `Cycle`.
+<details>
+<summary>Click</summary>
+
+How long a skill last in accordance to its `Cycle`.
+
+</details>
 
 ### Cycle
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill is advanced in its `Life`. Tied to `Life`, **needs research.**
+<details>
+<summary>Click</summary>
+
+When the skill is advanced in its `Life`. Tied to `Life`, **needs research.**
 
 Determines when a skill expiration counter (starts at 0) should go +1. When this counter reaches the value determined in `Life`, the skill expires. E.g., `Cycle=”7” Life=”4”` means that a skill will expire after the unit with the skill initiated four battles.
 
@@ -119,7 +160,7 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | If `Condition` is fulfilled, skill is also active outside of chapters/skirmishes. |
+| 0 | None | If `Condition` is fulfilled, skill is also active outside of chapters/skirmishes. If skill with this `Cycle` is gained outside of combat (& staff use/dance?), skill will persist after chapter/skirmish is complete. |
 | 1 | Map | Refers to the duration of a chapter. |
 | 2 | PhaseBefore | Counter goes up at the beginning of turn. |
 | 3 | PhaseAfter | Counter goes up at the end of turn. Is there a significant difference between `Cycle="2"` & `Cycle="3"`? |
@@ -129,59 +170,114 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 | 7 | BattledOf | Counter goes up after a battle the unit initiated. Staves cannot remove a `Life` of skills with this `Cycle`. If this or the `Cycle` right above & IgnoreEngageAttacking [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) are set, the Engage Attack will not remove a `Life`. |
 | 8 | BattledDf | Counter goes up after a battle the foe initiated. |
 
-### Timing
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
+</details>
 
-During combat animation, a maximum of 6 `IconLabel`s can pop up at once.
+### Timing
+<details>
+<summary>Click</summary>
+
+When the skill activates or is in effect. [What is **Order**, **Action**, & **Attack**?](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
+
+A maximum of 11 Skill Effect Icons can be on screen per unit.
+<img width="1280" height="720" alt="Timing 20 Max Skill Icons" src="https://github.com/user-attachments/assets/a67b447d-9c42-4020-8d77-0d859c0976a6" />
+
+During combat (& staff/dance?) animation, a maximum of 6 `IconLabel`s can pop up at once.
 <img alt="Timing_5_Max_Skill_Icons" src="https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18" />
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Unknown/**Needs Testing** Is there a significant difference between this Timing & `Timing="1"`? |
-| 1 | Always | Skill is always active. Used in skills that affect [`EnhanceValue.`Stats](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements), skills that sync to skills that affect [`BadIgnore`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadIgnore) & Wind God. It doesn't seem `Timing="1"` is necessary for those type of skills to work. |
+| 0 | None | Unknown/**Needs Testing** - The only significant difference known between this `Timing` & `Timing` 1 is that this Timing can be used as a [AssetTable condition.](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable#common-conditions) |
+| 1 | Always | Skill is always active. Used in skills that affect [`EnhanceValue.`Stats](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements), skills that sync to skills that affect [`BadIgnore`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadIgnore) & Wind God. It doesn't seem `Timing="1"` is necessary for those type of skills to work.<br><br>Can't give skills to others in map. |
 | 2 | BattleBefore | Skill can activate before battle calculations are taken into effect, and specifically used for Attack Speed related skills, such as Air Raid, Chaos Style, and the enemy-only Darting Blow and Darting Stance. |
 | 3 | BattleDetail | Skill can activate just before battle calculations are done for the pre-battle information screen. Used for many skills, including Fairy-Tale Folk, Fair Fight, Share Spoils, etc. |
 | 4 | BattleInvoke | **Needs testing.** Used in Hold Out, World Tree, Divine Speed, Echo, Let Fly & Great Sacrifice. |
-| 5 | BattleStart | Activates at the start of battle, typically for checks used during damage calculations. Used in Merciless.<br><br>Very similar to `Timing="3"`, except when there is a skill icon attached, the icon will also fully show for the duration of the combat animation.<br><br>A maximum of 9 of these skill icons can be on screen. [Picture link.](https://github.com/user-attachments/assets/820d30b7-370e-4d9a-b40c-b761d9ac7a18)<br><br>If [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) doesn't equal 2, [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) can't equal 2. |
+| 5 | BattleStart | Activates at the start of battle, typically for checks used during damage calculations. Used in Merciless.<br><br>Very similar to `Timing="3"`, except when there is a skill icon attached, the icon will also fully show for the duration of the combat animation.<br><br>A maximum of 9 of these skill icons can be on screen. [Bottom picture.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)<br><br>If [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) doesn't equal 2, [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) can't equal 2. |
 | 6 | OrderStart | **Needs testing.** Used in Moved To Tears, `SID_旋風`, skill that enables brave attacks for brave weapons, Wind Adept, Break Defenses sub skills, Engage Attacks & other.  |
 | 7 | ActionStart | **Needs testing.** Frequently used in skills with the EnableChaining flag enabled, used in Momentum & Engage Attacks. [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)s can pop up at the start of chain attacks during this `Timing`. |
-| 8 | AttackStart | **Needs testing.** On some skills that trigger before an attack, like Sandstorm and Grasping Void. |
+| 8 | AttackStart | **Needs testing.** On some skills that trigger before an Attack, like Sandstorm and Grasping Void. |
 | 9 | AttackBranch | **Needs testing.** Used in ‘Divine Pulse’, Sure Strike, Fallen Star & Surge's equip skill. |
 | 10 | HitBefore | Skill can activate just before a unit is about to be hit. Used in skills such as Smash+. |
 | 11 | HitAfter | Skill can activate after unit is hit. Used in skills such as Hobble. Even though the Break status can be inflicted in other `Timing`'s, this specific `Timing` enables the Break text to show in the battle forecast & the Break animation. |
-| 12 | HitAffect | Skill can activate as an additional effect during a hit. Used in skills such as Sol or Back At You. |
-| 13 | AttackEnd | Skill can activate after an attack has finished. Used only in Break Defense. |
-| 14 | ActionEnd | **Needs testing.** Unused on any skills in Version 2.0.0. Activates probably after an action is finished? |
-| 15 | OrderEnd | **Needs testing.** Used exclusively in Alacrity. Activates after an order is finished? |
+| 12 | HitAffect | Skill can activate as an additional effect during a hit. Used in skills such as Sol or Back At You.<br><br>Needs `ActNames`, `ActOperations` & `ActValues` in order for skill [`Effect`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Effect) to play. |
+| 13 | AttackEnd | Skill can activate after an Attack has finished. Used only in Break Defense. |
+| 14 | ActionEnd | **Needs testing.** Unused on any skills in Version 2.0.0. Activates probably after an Action is finished? |
+| 15 | OrderEnd | **Needs testing.** Used exclusively in Alacrity. Activates after an Order is finished? |
 | 16 | BattleEnd |**Needs testing.** Unused on any skills in Version 2.0.0. |
 | 17 | BattleResult | Skill activates after battle finishes, effects after battle exp/item gain. Used in skills like ‘Void Curse’ and the ‘Get 500G’ type skills. |
 | 18 | BattleAfter | Usually used for skills that have after battle effects like Draconic Hex, Dreadful Aura, and Savage Blow. Can execute `ActNames` & `AroundName` at the same time. |
-| 19 | Around | Skill activates when condition occurs around the unit after battle/staff use. Used in skills such as ‘Get Behind Me’.<br><br>If you want to make a skill like Speedtaker using this `Timing`, you have to give a near copy of this skill, (it still needs a different `SID`) & the stat buff for each copy. The skill can trigger up to 6 times in a phase.<br><br>Can't execute `ActNames` & `AroundName` at the same time, if both can execute, will only execute `ActNames`. |
-| 20 | Support | Skill is active constantly (assuming conditions are fulfilled), providing support to nearby allies. Used in skills such as ‘Mentorship’.<br><br>A maximum of 11 Skill Effect Icons can be shown at a time.<br><br>The game will prioritize showing skill icons that are located higher in the Skill.xml file, if you go over 11 Skill Effect icons.<br><br> Cannot give a skill with a `Timing` of 20 or over.<br><br>In order for a Skill Effect Icon to show up on the top left, a skill with `Timing="20"` has to have a skill in its `GiveSids`. The skill given can be a skill that does nothing. |
+| 19 | Around | Skill activates when condition occurs around the unit after battle/staff use. Used in skills such as ‘Get Behind Me’.<br><br>If you want to make a skill like Speedtaker using this `Timing`, you have to give a near copy of this skill, (it still needs a different `SID`) & the stat buff for each copy. [Example.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-19-Data-Block)<br><br> The skill can trigger up to 6 times in a phase.<br><br>Can't execute `ActNames` & `AroundName` at the same time, if both can execute, will only execute `ActNames`. |
+| 20 | Support | Skill is active constantly (assuming conditions are fulfilled), providing support to nearby allies. Used in skills such as ‘Mentorship’.<br><br>A maximum of 11 Skill Effect Icons can be shown at a time. [Top picture.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)<br><br>Skills given only if unit[s] are within range, if not in range, then no more given skill.<br><br>The game will prioritize showing skill icons that are located higher in the Skill.xml file, if you go over 11 Skill Effect icons.<br><br> Cannot give a skill with a `Timing` of 20 or over.<br><br>In order for a Skill Effect Icon to show up on the top left, a skill with `Timing="20"` has to have a skill in its `GiveSids`. The skill given can be a skill that does nothing.<br><br>In order to show Skill Effect icon when Item with Item.xml [`UseType="31"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) is used, the `Timing="20"` `SID` must be written in that item's Item.xml `GiveSids`. Can't show Skill Effect icon when obtained through this method by `GiveSids` or `SyncSids` in Skill.xml.|
 | 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’.<br><br>If you want to give skills that last more than a battle, you need the skill within the `GiveSids` of the `Timing="21"` skill to be the skill that gives the skill that lasts more than just a battle. |
-| 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Another unit must be in range in order for command to show up. Typically for movement/reposition skills. Used in skills such as Swap, Shove & Pivot.<br><br>When [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) doesn't equal 1 or 2, the skill can be used against anyone & the battle forecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. This is through giving the unit themselves a skill that affects the battle forecast. This seems to be the only type of skill that can be given to self using this `Timing`.<br><br>Doesn't accept Numbers in `Condition`? |
+| 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Another unit must be in range in order for command to show up. Typically for movement/reposition skills. Used in skills such as Swap, Shove & Pivot.<br><br>When [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) doesn't equal 1 or 2, the skill can be used against anyone & the battle forecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. This is through giving the unit themselves a skill that affects the battle forecast. This seems to be the only type of skill that can be given to self using this `Timing`.<br><br>Can't check if stats like Defense are specific range of numbers? |
 | 23 | OverlapCommand | **Needs testing.** Skill is activated when using a specific command menu selection that affects nearby tiles. Used in Corrin/Camilla’s Dragon Veins.<br><br>Can't give skills using this `Timing`. Can't be used if `OverlapRange` has Emblem Energy tile within range.<br><br>Only checks for `Condition`s if https://github.com/UndertaleAlphys/DragonVeinFix is installed. |
-| 24 | SupportCommand | Skills with this `Timing` must have their [`Target="2"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) in order to work.<br><br>Skill is activated when using a specific command menu selection that affects the unit &/or nearby allies. Even if [`GiveTarget="1"`,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) will give skills to allies if `RangeO` is at least 1.<br><br>Used in Byleth’s ‘Instruct’ skills & ‘Shield Gambit’. |
-| 25 | FixedNone | **Needs testing.** Skill is activated after the unit waits without attacking or using an item. Used in ‘Lifesphere’ & Alfred’s ‘Self-Improver’.<br><br>Syncing to a skill with the Reactable [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) disables skill from triggering. |
-| 26 | FixedDone | Skill activates after unit acts or waits only on their own phase, and conditions are filled. Used in ‘Quality Time’, ‘Groundswell’ and ‘Lost & Found’ |
-| 27 | PhaseStart | Activates skill at the start of the unit's turn only during their own phase. Used in ‘Curious Dance’ and ‘Fell Spirit’.<br><br>Can't `GiveSids` if [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) doesn't equal 1. |
+| 24 | SupportCommand | Skills with this `Timing` must have their [`Target="2"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) in order to work. With workarounds, just with XML edits, we're able to give skills to foes.<br><br>[An example that mantains the range preview while only giving skills to foes after use.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-24-Data-Block-1)<br><br>[An example that maintains the range preview while only giving skills to foes & allies after use.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-24-Data-Block-2)<br><br>Skill is activated when using a specific command menu selection that affects the unit &/or nearby allies. Even if [`GiveTarget="1"`,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) will give skills to allies if `RangeO` is at least 1.<br><br>Used in Byleth’s ‘Instruct’ skills & ‘Shield Gambit’. |
+| 25 | FixedNone | **Needs testing.** Skill is activated after the unit waits without attacking or using an item. Used in ‘Lifesphere’ & Alfred’s ‘Self-Improver’.<br><br>If `SID` has this or 26 as its `Timing`, syncing to a skill with the Reactable [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) disables skill from triggering. |
+| 26 | FixedDone | Skill activates after unit acts or waits only on their own phase, and conditions are filled.<br><br>Used in ‘Quality Time’, ‘Groundswell’ and ‘Lost & Found’.<br><br>Can't `RemoveSids` no matter what the [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) is set as?<br><br>Even if [`GiveTarget="1`,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) will `GiveSids` to not just self, but the appropriate units within its range.<br><br>If unit has no weapon equipped, skills given during this `Timing` that negatively affect [`EnhanceValue.Quick`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements) will reduce it but it won't have the Speed stat red or have a red arrow beside it in Unit Details.<br><br>Staves may only be able to give skills to multiple units on map using this `Timing`? |
+| 27 | PhaseStart | Activates skill at the start of the unit's turn only during their own phase. Used in ‘Curious Dance’ and ‘Fell Spirit’.<br><br>Can't `GiveSids` or `RemoveSids` if [`GiveTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) doesn't equal 1.<br><br>If you want `IconLabel` to pop up during this `Timing` but rest of skill is dummy, you must have `GiveTarget="1"` and have a skill in at least `GiveSids` or `RemoveSids`. Will pop up even if unit doesn't have skill in `RemoveSids`.  |
+
+###### Timing 24 Data Block 1
+
+This skill silences & freezes foes within two spaces for a turn when the command is used.
+
+```
+			<Param Out="" Sid="SID_Silence_And_Freeze_Foes_Within_Two_Spaces_Command" Name="MSID_WhateverYouWant" Help="" CommandName="MSID_WhateverYouWant" CommandHelp="MSID_H_WhateverYouWant_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="24" Target="2" Frequency="0" Stand="0" Action="0" Condition="周囲の敵数(2) &gt; 0" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_Trigger_Silence_And_Freeze_Foes_Within_Two_Spaces;" RemoveSids="SID_Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces;" SyncConditions="" SyncSids="SID_Give_Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces;SID_Silence_And_Freeze_Foes_Within_Two_Spaces;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Give_Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="26" Target="2" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />			
+			<Param Out="" Sid="SID_Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="4" Life="2" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />			
+			<Param Out="" Sid="SID_Trigger_Silence_And_Freeze_Foes_Within_Two_Spaces" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="4" Life="2" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />			
+			<Param Out="" Sid="SID_Silence_And_Freeze_Foes_Within_Two_Spaces" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="26" Target="1" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;Disable_Allies_Having_Silence_And_Freeze_Foes_Within_Two_Spaces&quot;) == 0 &amp;&amp; スキル所持(&quot;Trigger_Silence_And_Freeze_Foes_Within_Two_Spaces&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_沈黙;SID_移動不可;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_沈黙" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="3" Life="1" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Negative_Status;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="1" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="70368744177665" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="32" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_移動不可" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="3" Life="1" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Negative_Status;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="1" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="70368744177665" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="256" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+```
+
+###### Timing 24 Data Block 2
+
+This skill is an edited version of Instruct, Covert class type version.
+
+```
+[MSID_H_BylethEngage_Covert]
+Use to grant allies/foes within
+2 spaces stats based on user's
+type. Bonus/nerf lasts for 1 turn.
+[Covert] Spd+/-5.
+```
+
+```
+			<Param Out="" Sid="SID_先生_隠密" Name="MSID_BylethEngage" Help="MSID_H_BylethEngage_Covert" CommandName="MSID_BylethEngage_Covert_CMD" CommandHelp="MSID_H_BylethEngage_Covert_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="先生" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="24" Target="2" Frequency="0" Stand="0" Action="0" Condition="周囲のユニット数(2) &gt; 0" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_Trigger_Instruct_Speed;" RemoveSids="SID_Disable_Allies_Having_Instruct;" SyncConditions="" SyncSids="SID_GiveFoes_Within_Two_Spaces_LastsFor_1Turn_Minus_5_Speed;SID_Give_Allies_Instruct_Speed_Buff;SID_Give_Disable_Allies_Having_Instruct;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="2" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用ステータス上昇" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Trigger_Instruct_Speed" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="4" Life="2" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Disable_Allies_Having_Instruct" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="4" Life="2" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_GiveFoes_Within_Two_Spaces_LastsFor_1Turn_Minus_5_Speed" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="26" Target="1" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;Disable_Allies_Having_Instruct&quot;) == 0 &amp;&amp; スキル所持(&quot;Trigger_Instruct_Speed&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_LastsFor_1Turn_Minus_5_Speed;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_LastsFor_1Turn_Minus_5_Speed" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="2" Life="1" Timing="1" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="512" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="-5" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Give_Allies_Instruct_Speed_Buff" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="26" Target="2" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;Disable_Allies_Having_Instruct&quot;) == 0 &amp;&amp; スキル所持(&quot;Trigger_Instruct_Speed&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_ベレト増強_隠密;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_ベレト増強_隠密" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="2" Life="1" Timing="1" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="5" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Give_Disable_Allies_Having_Instruct" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="26" Target="2" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_Disable_Allies_Having_Instruct;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="2" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+</details>
 
 ### Target
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Who the skill will affect. Relative to the skill owner.
+<details>
+<summary>Click</summary>
+
+Who the skill will affect. Relative to the skill owner.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | Target | Likely self-target. |
+| 0 | Target | Sometimes means self & sometimes means all. |
 | 1 | Enemy | Targets an enemy. |
-| 2 | Friend | Targets an ally. If `RangeI="0"`, also affects self. |
+| 2 | Friend | Targets allies only on unit's own team. If `RangeI="0"`, also affects self. |
 | 3 | Destroy | Targets destructible terrain. See Ike’s Demolish. |
 | 4 | Pierce | Targets a line of enemies. See Sigurd’s Override. |
 | 5 | Range | Targets enemies at range. See Corrin’s Torrential Roar, Soren’s Cataclysm. |
 | 6 | Around | Targets the space around the skill user. See Camilla’s Dark Inferno. |
 | 7 | Overlap | Targets the space the skill user is currently on. See Corrin’s Dragon Vein for most movement types. |
 
+</details>
+
 ### Frequency
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Used exclusively on Camilla’s Dragon class type bonus Soar. Don't know what it does.
+<details>
+<summary>Click</summary>
+
+Used exclusively on Camilla’s Dragon class type bonus Soar. Don't know what it does.
 ```csharp
 	public enum Frequencies
 	{
@@ -191,9 +287,13 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once.
 		Mask = 7
 	}
 ```
+</details>
 
 ### Stand
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill may require a certain side to initiate action to activate.
+<details>
+<summary>Click</summary>
+
+Skill may require a certain side to initiate action to activate.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -201,17 +301,27 @@ During combat animation, a maximum of 6 `IconLabel`s can pop up at once.
 | 1 | Offense | Skill activates if unit initiates action. |
 | 2 | Defense | Skill activates if foe initiates action. |
 
+</details>
+
 ### Action
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill's activation may be dependent on who is acting.
+<details>
+<summary>Click</summary>
+
+Skill's activation may be dependent on who is attacking & (using staff & dancing?)
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Skill activates regardless of who is acting. |
-| 1 | Offense | Skill activates during unit's action. |
-| 2 | Defense | Skill activates during foe's action. |
+| 0 | None | Skill activates regardless of who is attacking (& using staff/dancing?) |
+| 1 | Offense | Skill activates during unit's attack (& staff use/dance?) |
+| 2 | Defense | Skill activates during foe's attack (& staff use/dance?) |
+
+</details>
 
 ### Conditionals
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The condition field is the second most important/complicated attribute type a skill can have. It determines the conditions required for the skill to activate, if any. If the logical expression listed in the condition field is TRUE (fulfilled), the skill will be able to activate.<br>
+<details>
+<summary>Click</summary>
+
+The condition field is the second most important/complicated attribute type a skill can have. It determines the conditions required for the skill to activate, if any. If the logical expression listed in the condition field is TRUE (fulfilled), the skill will be able to activate.<br>
 
 The conditional field can be as complicated or simple as required, there are also often multiple ways to get the same result. It can involve multiple logical operators, such as AND, OR, NOT and more. The condition attribute can also be left empty if you’d like your skill to always be active - an empty conditional is typically used in stat boosting skills like Speed +3.<br>
 
@@ -277,9 +387,13 @@ Finally, you should understand why “Cannot Follow Up” must be enclosed with 
 So re-examining the translated conditional, in plain english it reads:<br>
 <p style="text-align: center;">If battle results in a break AND the unit does not have the skill “Cannot Follow Up”<br>
 If this condition is met, the skill will activate.</p>
+</details>
 
 ### Operation
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) If editing Skill.xml, ignore Value.
+<details>
+<summary>Click</summary>
+
+If editing Skill.xml, ignore Value.
 
 | Value | Term | Skill.xml Symbol |
 |-------|------|------------------|
@@ -289,8 +403,13 @@ If this condition is met, the skill will activate.</p>
 | 4 | Mul | * |
 | 5 | Div | / |
 
+</details>
+
 ### AroundCenter
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [s8] Defines the center of the skill’s area of effect (AOE), of where `AroundName`, `AroundOperation` and `AroundValue` will occur.
+<details>
+<summary>Click</summary>
+
+[s8] Defines the center of the skill’s area of effect (AOE), of where `AroundName`, `AroundOperation` and `AroundValue` will occur.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -299,8 +418,13 @@ If this condition is met, the skill will activate.</p>
 | 2 | Target | AOE centered around the enemy. |
 | 3 | Link | AOE centered around linked unit. See Attuned. |
 
+</details>
+
 ### AroundTarget
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [s8] Defines the target of skill’s area of effect (AOE)
+<details>
+<summary>Click</summary>
+
+[s8] Defines the target of skill’s area of effect (AOE)
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -309,20 +433,28 @@ If this condition is met, the skill will activate.</p>
 | 2 | Enemy | AOE only affects enemy units. |
 | 3 | Both | AOE affects all units within range. |
 
+</details>
+
 ### GiveTarget
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The target of `GiveCondition` & `GiveSids`.
+<details>
+<summary>Click</summary>
+
+The target of `GiveCondition`, `GiveSids` & `RemoveSids`.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Usually follows whatever the [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) of the skill is, if [`Target="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target), then the skill[s] within `GiveSids` are given to enemies, etc... |
-| 1 | Self | Skill is given to the current unit. |
-| 2 | Chain | Skill is given to units participating in user’s combat via chain attack. Used exclusively in ‘All for One [Dragon]’. |
-| 3 | Around | **Needs testing.** Gives skill to target (can be self), and those around target. Used in ‘Dreadful Aura’, ‘Attuned’ and ‘Racket of Solm’. |
-| 4 | Dance | **Needs testing.** Gives skill to target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
+| 0 | None | Usually follows whatever the [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) of the skill is, if [`Target="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target), then the skill[s] within `GiveSids` are given/removed to/form enemies, etc... |
+| 1 | Self | Skill is given/removed to/from the current unit. |
+| 2 | Chain | Skill is given/removed to/from units participating in user’s combat via chain attack. Used exclusively in ‘All for One [Dragon]’. Only works if `SID` has their [`Timing="5"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) |
+| 3 | Around | **Needs testing.** Gives/from skill to target (can be self), and those around target. Used in ‘Dreadful Aura’, ‘Attuned’ and ‘Racket of Solm’. |
+| 4 | Dance | **Needs testing.** Gives/removes skill to target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
+
+</details>
 
 ### Class Skill Attributes
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields)
-Class Skill Attributes
+<details>
+<summary>Click</summary>
+
 Skills defined under these attributes will overwrite the parent skill, dependent on the unit type (battle style). This generally applies to Engage skills and Engage attacks, though Dragon Veins are an example outside this general situation (though they are both Sync skills).
 
 The following attributes overwrite the parent skill with their specific variant: 
@@ -338,10 +470,301 @@ The following attributes overwrite the parent skill with their specific variant:
 | PranaSkill | Qi-Adept |
 | DragonSkill | Dragon |
 
-If you want the "Type Bonus!" text to display with inherited skills, use the appropiate `SyncConditions` to sync to the class type bonus skills that have higher `Priority`. Then, have a dummy skill (which doesn't need to be connected to the base skill) that has the class type bonus skills in the correct `ClassTypeSkill` identifier. Click [here](https://discord.com/channels/1081322520516493384/1261795133230153728/1411289877248475189) to see example (scroll down) Thanks `Alphys`!
+If you want the "Type Bonus!" text to display with inherited skills, use the appropiate `SyncConditions` to sync to the class type bonus skills that have higher `Priority`. Then, have a dummy skill (which doesn't need to be connected to the base skill) that has the class type bonus skills in the correct `ClassTypeSkill` identifier. See data block below if confused. Found by `Alphys`.
+
+Made by `Alphys`.
+
+```
+			<Param Out="" Sid="SID_重唱" Name="MSID_Echo" Help="MSID_H_Echo" CommandName="MSID_Echo" CommandHelp="MSID_H_Echo_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="21" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_重唱_発動演出;SID_魔法ダメージ５０％;" RemoveSids="" SyncConditions="戦闘スタイル == 魔法スタイル;戦闘スタイル == 竜族スタイル;" SyncSids="SID_重唱_魔法;SID_重唱_竜族;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="33554432" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="959" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エンゲージスキル" InheritanceCost="1000" InheritanceSort="100" />
+			<Param Out="" Sid="SID_重唱_魔法" Name="MSID_Echo" Help="MSID_H_Echo_Magic" CommandName="MSID_Echo" CommandHelp="MSID_H_Echo_Magic_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="重唱" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="21" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_重唱_発動演出;SID_魔法ダメージ６０％;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="33554432" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="959" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エンゲージスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_重唱_竜族" Name="MSID_Echo" Help="MSID_H_Echo_Dragon" CommandName="MSID_Echo" CommandHelp="MSID_H_Echo_Dragon_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="重唱" IconBmap="" Priority="3" Layer="0" Order="0" Cycle="0" Life="0" Timing="21" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_重唱_発動演出;SID_魔法ダメージ６０％;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="33554432" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="959" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エンゲージスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_重唱_Dummy" Name="MSID_Echo" Help="MSID_H_Echo" CommandName="MSID_Echo" CommandHelp="MSID_H_Echo_CMD" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="重唱" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="SID_重唱_魔法" PranaSkill="" DragonSkill="SID_重唱_竜族" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+</details>
+
+### Range.xml
+<details>
+<summary>Click</summary>
+
+Range.xml visual representation using the eight value parameters for each row. Thanks `ZS`!
+
+1 - self, tile that in base game isn't affected by attack or terrain effect.
+
+2 - enemy, tile that typically is the target of an attack or terrain effect (generally flames, water, ice pillar).
+
+3 - friend, tile that in base game is the target of a non-offensive terrain effect.
+
+4 - both, tile that in base game is used as a centre tile affected by attack or terrain effect
+
+N.B. for some reason the Glow overlap range for Dark Inferno is classified as type 2, but that may be because it's paired with the attacking range of Dark Inferno
+
+```
+Roy Blazing Lion Attack
+22200000
+01000000
+
+Roy Blazing Lion Attack (Dragon)
+22200000
+22200000
+01000000
+
+Roy Blazing Lion [Flames] Terrain
+22200000
+22200000
+22200000
+01000000
+
+Roy Blazing Lion [Flames] Terrain (Mystical)
+22222000
+22222000
+02220000
+00100000
+
+Ike Great Aether Endurance Attack
+00200000
+02220000
+22122000
+02220000
+00200000
+
+Ike Great Aether Endurance Range [Terrain Clearing]
+00200000
+02220000
+22422000
+02220000
+00200000
+
+Corrin Dragon Vein (Backup) [Stone Pillars]
+33300000
+34300000
+33300000
+
+Corrin Dragon Vein (Cavalry) [Water]
+02020000
+20202000
+02020000
+20202000
+00100000
+
+Corrin Dragon Vein (Covert) [Fog]
+33300000
+34300000
+33300000
+
+Corrin Dragon Vein (Armored) [Vines]
+33300000
+34300000
+33300000
+
+Corrin Dragon Vein (Flying) [Glow]
+00300000
+03330000
+33433000
+03330000
+00300000
+
+Corrin Dragon Vein (Mystical) [Flames]
+02220000
+02220000
+02220000
+00200000
+00100000
+
+Corrin Dragon Vein (Qi Adept) [Ice Pillar]
+22200000
+22200000
+01000000
+
+Corrin Torrential Roar Attack [Water]
+20000000
+20000000
+20000000
+10000000
+
+Corrin Torrential Roar Attack (Dragon) [Water]
+20000000
+20000000
+20000000
+20000000
+10000000
+
+Flame Cannon Attack Range [Flames]
+00200000
+02220000
+22422000
+02220000
+00200000
+
+Let Fly [Cannoneer]
+00200000
+02420000
+00200000
+
+Sample 1 [unused?]
+22222000
+02220000
+00200000
+00100000
+
+Sample 2 [unused?]
+00200000
+02220000
+22122000
+02220000
+00200000
+
+Adjacent [used for Clear the Way]
+00200000
+02420000
+00200000
+
+Diagonal [used for Piercing Glare]
+02020000
+00400000
+02020000
+
+Individual [used for Book of Worlds - Book II: Flame, Groundswell, and the terrain effect of Miasma Breath]
+00400000
+
+Flame Gambit [Flames]
+02220000
+02420000
+02220000
+
+Camilla Dragon Vein (Backup) [Stone Pillars]
+03330000
+03330000
+03330000
+00400000
+
+Camilla Dragon Vein (Cavalry) [Water]
+00200000
+02220000
+22422000
+02220000
+00200000
+
+Camilla Dragon Vein (Covert) [Smoke]
+02220000
+02220000
+02220000
+00400000
+
+Camilla Dragon Vein (Armored) [Vines]
+03330000
+03330000
+03330000
+00400000
+
+Camilla Dragon Vein (Flying) [Glow]
+33333000
+03330000
+00300000
+00400000
+
+Camilla Dragon Vein (Mystical) [Flames]
+00200000
+02220000
+22422000
+02220000
+00200000
+
+Camilla Dragon Vein (Qi Adept) [Frost]
+03330000
+00100000
+
+Tiki Breath Extra Attack
+02220000
+00000000
+00100000
+
+Tiki Breath Terrain Placement [Flames]
+00200000
+00100000
+
+Tiki Breath Terrain Placement (Dragon) [Fog]
+20002000
+02020000
+00100000
+
+Tiki Breath Extra Attack (Flying)
+02220000
+02220000
+00000000
+00100000
+
+Tiki Breath Terrain Placement (Flying) [Flames]
+00200000
+00200000
+00100000
+
+Soren Cataclysm
+00200000
+02420000
+00200000
+
+Soren Cataclysm+
+02220000
+02420000
+02220000
+
+Camilla Dark Inferno [Flames]
+02020200
+00202000
+02010200
+00202000
+02020200
+
+Camilla Dark Inferno (Dragon) [Flames]
+02020200
+00222000
+02212200
+00222000
+02020200
+
+Camilla Dark Inferno+ [Flames]
+02222200
+02202200
+02010200
+02202200
+02222200
+
+Camilla Dark Inferno+ (Dragon) [Flames]
+02222200
+02222200
+02212200
+02222200
+02222200
+
+Camilla Dark Inferno Glow Placement (Qi Adept)
+00200000
+02120000
+00200000
+
+Miasma Domain [Miasma]
+00022000
+00222200
+02222220
+02242220
+00222200
+00022000
+
+Frost Domain [Frost]
+00020000
+00222000
+02242200
+00222000
+00020000
+```
+
+</details>
 
 ### ZocType
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The enum that determines what happens in `ZocRange`.
+<details>
+<summary>Click</summary>
+
+The enum that determines what happens in `ZocRange`.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -350,18 +773,30 @@ If you want the "Type Bonus!" text to display with inherited skills, use the app
 | 2 | CostMax | Unsure if this sets the zone of control to have movement costs be an absurdly high value of say 100, or something else. |
 | 3 | NotMove | Prevents enemies moving to the spaces of the zone of control. See Piercing Gaze. |
 
+</details>
+
 ### Work
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) This value determines what will be done by `WorkOperation` and `WorkValue`.
+<details>
+<summary>Click</summary>
+
+This value determines what will be done by `WorkOperation` and `WorkValue`.
 
 | Value | Term | Description |
 |-------|------|-------------|
 | 0 | None | Likely does nothing. |
 | 1 | ItemHealScale | Modifies healing done by items **(or skills? Needs Testing).** Used exclusively in Celine’s ‘Gentle Flower’. |
-| 2 | JobGrowChange | Modifies growth rates given by the unit's class. Used exclusively in Jean’s ‘Expertise’. |
+| 2 | JobGrowChange | Modifies growth rates given by the unit's class. Used exclusively in Jean’s ‘Expertise’.<br><br> Interacts weirdly if unit also has skill with `EnhanceLevel` above 1 & with BasisSkill [Flag](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) set. Will show some [`EnhanceValue.`Stats](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements) as blue numbers with blue arrows beside them in Unit Details, if unit has high enough growth rates in those [`EnhanceValue.`Stats?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements) See picture below. |
 | 3 | TotalGrowChange | Modifies either personal growth rates or combined personal+class growth rates (super likely to be the latter but requires research for confirmation). Used exclusively in Tiki’s ‘Starsphere’. |
 
+<img width="1280" height="720" alt="Interaction - JobGrowChange - BasisSkill - EnhanceLevel" src="https://github.com/user-attachments/assets/8000ad2e-9ffa-4257-bbd6-137ceb28c079" />
+
+</details>
+
 ### Power
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Said to increase damage for engage attacks but changing the `Power` value doesn't change the damage? Also set for skills that don't affect damage, which don't seem to affect those types of skills anyway. Maybe the game devs had previous plans for these skills, scrapped them, then forgot to make the `Power="0"` again?
+<details>
+<summary>Click</summary>
+
+Said to increase damage for engage attacks but changing the `Power` value doesn't change the damage? Also set for skills that don't affect damage, which don't seem to affect those types of skills anyway. Maybe the game devs had previous plans for these skills, scrapped them, then forgot to make the `Power="0"` again?
 
 The skills below have `Power` that isn't 0.
 
@@ -375,8 +810,13 @@ The skills below have `Power` that isn't 0.
 | 6 | Override, Quadruple Hit, Twin Strike. |
 | 7 | Warp Ragnarok, Blazing Lion, Astra Storm, Torrential Roar. |
 
+</details>
+
 ### RangeTarget
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The weapon `Kind` that will be targeted by `RangeAdd` and `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+<details>
+<summary>Click</summary>
+
+The weapon `Kind` that will be targeted by `RangeAdd` and `RangeExtend`. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
 
 | Number | Weapon |
 |--------|--------|
@@ -390,8 +830,13 @@ The skills below have `Power` that isn't 0.
 | 8 | Fist (Arts) |
 | 9 | Special (Cannonballs, Dragonstones, Tiki's weapons, enemy Dragon Breaths) |
 
+</details>
+
 ### Flag
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself. Flags can be combined.
+<details>
+<summary>Click</summary>
+
+A value used to determine various effects, uses and properties of skills. Typos in flag names such as `OnlyRecvoerRod` are intentional and are representative of what is obtained from the game itself. Flags can be combined.
 
 | Value | Term | Description |
 |-------|------|-------------|
@@ -417,10 +862,10 @@ The skills below have `Power` that isn't 0.
 | 524288 | SwapOrder | This flag is set on Leif’s Vantage, Lyn’s Alacrity, and Hector’s Storm’s Eye+ (the Vantage effect specifically).<br><br>Needs a bit more research to confirm, but it appears to reverse the intended order of upcoming attack progression (Vantage activates at battle start, while Alacrity activates at the end of the attacking unit’s first attack). |
 | 1048576 | InterruptOrder | This flag is set on Marth’s Break Defenses.<br><br>The exact function needs more research; in lieu of the skill itself adding an extra combat round, is it forcing an additional combat round of the attacking unit’s before combat progression continues as expected? |
 | 2097152 | ContinueBattle | This flag is currently unused, and needs more research regardless. **Forces the current combat to occur again, respecting the Condition field of the skill the flag is on. Unit and foe attack again using current stats, and prevents either from dying during the “first” combat, allowing them to attack during the Continued combat even after taking a fatal blow. Skills that reference a certain attack number will not trigger again in this combat, since the attack counts are also continued from the first combat. Only one skill can Continue a battle each combat, and the rest will simply not trigger, even if they would also do something else alongside Continuing the battle. Confirmation on all of this would be nice, as these are just my findings. ~Erin Rose** |
-| 4194304 | ForceLateOrder | This flag is set on the スマッシュ Smash property skill (that great weapons have) and Tiki Breath skills; these all have the 追撃不可 Cannot Followup property skill. As per description, this forces the unit with this skill to always attack last in combat if the user initiates combat.<br><br>For some reason, having this flag enabled in the Smash property skill causes the game to always follow the rules of the スマッシュ skill if the Smash effect is used elsewhere. You can remove this restriction by editing `SID_スマッシュ`, remove the flag and insert a skill with this flag using [`GiveTarget="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) & `GiveSids`.<br><br>Credits to Deklou for [finding](https://gamebanana.com/mods/488454) this. |
+| 4194304 | ForceLateOrder | This flag is set on the スマッシュ Smash property skill (that great weapons have) and Tiki Breath skills; these all have the 追撃不可 Cannot Followup property skill. As per description, this forces the unit with this skill to always attack last in combat if the user initiates combat.<br><br>For some reason, having this flag enabled in the Smash property skill causes the game to always follow the rules of the スマッシュ skill if the Smash effect is used elsewhere. You can remove this restriction by editing `SID_スマッシュ`, remove the flag and insert a skill with this flag using [`GiveTarget="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) & `GiveSids`. [Example.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ForceLateOrder-Data-Block)<br><br>Credits to Deklou for finding this, they applied it [here.](https://gamebanana.com/mods/488454) |
 | 8388608 | EachSupport | This flag is set on Vander’s Alabaster Duty, Clanne’s Verdant Faith & Framme’s Crimson Cheer.<br><br>It appears to function as follows: if the unit with the flag-active skill gives another unit another skill via GiveSids, the unit giving the skill will also receive it. If one unit gives another unit a skill through GiveSids, gives skill to both units (Vander/Clanne/Framme personals)<br><br>Doesn't share [`EfficacyIgnore`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Efficacy) |
-| 16777216 | Reactable | This flag is set on Edelgard’s Raging Storm (the trigger effect) and Houses Unite+ (the move again effect). Think of it as a Galeforce enabling flag.<br><br>If a unit has a [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) 21 or 24 skill that gives a Reactable skill & a [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill with that gives different skills active at the same time, the [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill won't give skills. |
-| 33554432 | Remagicable | This flag is set on Celica’s Echo. Allows a second combat action but second action forces unit to use to use tomes. |
+| 16777216 | Reactable | This flag is set on Edelgard’s Raging Storm (the trigger effect) and Houses Unite+ (the move again effect). Think of it as a Galeforce enabling flag.<br><br>When this flag activates/is active, it prevents [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) 25-26 skills from triggering, it may be more accurate to say your action is prolonged rather than being granted another action.<br><br>If a unit has a [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) 21 or 24 skill that gives a Reactable skill & a [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill with that gives different skills active at the same time, the [`Timing="26"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) skill won't give skills. |
+| 33554432 | Remagicable | This flag is set on Celica’s Echo. Allows a second combat action but second action forces unit to use to use tomes.<br><br>Echo command will show when foe is within equippable weapon range, but when `RootCommandSid` is set, Command will show constantly when `RootCommandSid` is selected. You can likely bring this property back with skill commands.|
 | 67108864 | BeforeMove | This flag is set on Roy’s Advance. This appears to allow movement prior to combat (as opposed to say the Swordmaster’s Run Through or Dimitri Bond Ring’s Paraselene). |
 | 134217728 | AllowChainAttack | This flag is set on the チェインアタック許可 Can Chain Attack property skill. Pretty straightforward. |
 | 268435456 | AllowChainGuard | This flag is set on the チェインガード許可 Can Chain Guard property skill. No prizes for guessing what this does.<br><br>When Chain Guard triggers, the Calculator.xml `Param` `チェインガードダメージ` executes its `Function`.  |
@@ -433,14 +878,14 @@ The skills below have `Power` that isn't 0.
 | 34359738368 | MoveEnemyPass | This flag is set on the Thief’s Pass, and like its namesake allows a unit to pass through enemies. |
 | 68719476736 | ResetDisorder | This flag is set on Tiki’s Lifesphere and Qi Adept type Divine Blessing, as a means to reset negative status effects. Bizarrely it’s not used in Micaiah’s Qi Adept type Great Sacrifice… |
 | 137438953472 | ItemHealAround | This flag is set on Citrinne’s Generosity. Needs more research, but appears to give the effect of a healing item to surrounding units (as defined by the `RangeI` & `RangeO` parameters).|
-| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a `GiveSids` parameter specifically) after using a healing item.<br><br>If this skill is the start of a "skill bloodline" and a skill with the Reactable flag enabled is in `GiveSids`, it won't work unless you're beside Alear. When you're beside Alear & it activates, it can constantly give you an extra action until your HP becomes full & items that heal HP can no longer be used.<br><br>You can get it to function like expected, [with something like this.](https://discord.com/channels/1081322520516493384/1261795133230153728/1361917530473496586) |
+| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a `GiveSids` parameter specifically) after using a healing item.<br><br>If this skill is the start of a "skill bloodline" and a skill with the Reactable flag enabled is in `GiveSids`, it won't work unless you're beside Alear. When you're beside Alear & it activates, it can constantly give you an extra action until your HP becomes full & items that heal HP can no longer be used.<br><br>You can get it to function like expected, [with something like this.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ItemHealGive-Flag-Data-Block) |
 | 549755813888 | SelfHealRod | This flag is set on the High Priest’s Self-Healing, and likely enables staff users to target themselves with healing staves. |
 | 1099511627776 | OnlyRecvoerRod | This flag is set on Hortensia’s Big Personality. While the description says it only affects healing staves, it affects all staves except Rescue. Grants +1 vision bonus when Illume is used. [Source of Illume info.](https://fireemblemwiki.org/wiki/Big_Personality) |
-| 2199023255552 | DecayEnhance | This flag is set on skill effects that have a decaying stat boost or penalty that is reduced by 1 each time a [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is removed, which is eventually gone when [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is 0.<br><br>Flag is used in the effect of Pure Water, Seal X skills, & Draconic Hex. |
+| 2199023255552 | DecayEnhance | This flag is set on skill effects that have a decaying stat boost or penalty that is reduced by 1 each turn if [`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) is 2 or 3, if it's not, then it will reduce by 1 on it's last [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) if [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is more than 1, which is fully gone when [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is 0.<br><br>Flag is used in the effect of Pure Water, Seal X skills, & Draconic Hex. |
 | 4398046511104 | SubEngageCountLimit | This flag is set on the Divine Dragon’s Divine Spirit, and appears to have the same effect as the Deep Synergy bonus from Bond 20 with Emblems - that is, reducing the maximum engage meter count by 1. |
 | 8796093022208 | ReverseCount | This flag is set on Timerra’s Racket of Solm. Its actual function is unknown and needs more research. |
 | 17592186044416 | ReCooking | This flag is set on Bunet’s Seconds?. Needs more research, but appears to trigger specifically after eating a Meal. |
-| 35184372088832 | BasisSkill | Skill’s modifiers to HP, Str, Mag, Dex, Spd, Def, Res, Lck, Bld, Mov, Hit, Crit, Avoid, Dodge do not apply a blue/red color on the stat and do not display as an effect granted by a Skill. (Used on the -10 Hit/Avoid and -20 Hit/Avoid Skills granted to enemies on Normal Mode) |
+| 35184372088832 | BasisSkill | Skill’s modifiers to HP, Str, Mag, Dex, Spd, Def, Res, Lck, Bld, Mov, Hit, Crit, Avoid, Dodge do not apply a blue/red color on the stat and do not display as an effect granted by a Skill. (Used on the -10 Hit/Avoid and -20 Hit/Avoid Skills granted to enemies on Normal Mode)<br><br>BasisSkill Flag only works with skills gained during chapters/skirmishes or if it's set in a Person.xml's _`Sids`. Will not work if only EnhanceLevel is affected. |
 | 70368744177664 | Unstoppable | Used for many skills but unknown what it actually does; the status effect skills (three poisons, silence, freeze, 'weaken', broken, 'enhanced'), null damage, Sombron's barrier effect to reduce damage, Perceptive, Covert Divine Speed poison effect, & the Decoy flag. |
 | 140737488355328 | HideChangeGod | Used on Eirika and Ephraim’s Night and Day. |
 | 281474976710656 | OverExpChange | Used on Veronica’s SP conversion. Possibly contains the entire function of the skill? |
@@ -457,30 +902,63 @@ The skills below have `Power` that isn't 0.
 | 2305843009213693952 | HasCondition |  |
 | 4611686018427387904 | HasEnhance |  |
 | -9223372036854775808 | HasRangeTarget |  |
-| 127168 | IgnoreMask | Combines IgnoreSimulation, IgnoreTraial, IgnoreTraining, IgnoreMultiAttacking, IgnoreAlone, IgnoreNoEngageAttacking, & IgnoreEngageAttacking? |
+| 127168 | IgnoreMask | Combines IgnoreSimulation, IgnoreTraial, IgnoreTraining, IgnoreMultiAttacking, IgnoreAlone, IgnoreNoEngageAttacking, & IgnoreEngageAttacking? Doesn't do anything when `Flag` is set on its own ingame, must have another flag to set in order to work, like HauntChainAttack? |
+
+
+###### ForceLateOrder Flag Data Block
+Originally made by `Deklou`, then edited.
+```
+			<Param Out="" Sid="SID_スマッシュ" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="3" Target="0" Frequency="0" Stand="1" Action="0" Condition="" ActNames="吹き飛ばし率;吹き飛ばし距離;" ActOperations="=;+;" ActValues="100;1;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_最後の攻撃;" RemoveSids="" SyncConditions="" SyncSids="SID_追撃不可;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_最後の攻撃" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="3" Target="0" Frequency="0" Stand="1" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="4194369" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+###### ItemHealGive Flag Data Block
+Originally made by `Erin Rose`, then edited.
+When unit recovers HP using an item, grants another action only once per phase. Also grants Str+2, Build+2, Crit+5 for 2 turn.
+
+```
+			<Param Out="" Sid="SID_筋肉増強剤" Name="MSID_PrivateSkill_Atie" Help="MSID_H_PrivateSkill_Atie" CommandName="MSID_PrivateSkill_Atie" CommandHelp="MSID_H_PrivateSkill_Atie" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="筋肉増強剤" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="20" Target="0" Frequency="0" Stand="0" Action="0" Condition="スキル所持( &quot;AtieSecondTurnBurnout&quot; ) == 0" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_AtieEatingTime;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_AtieEatingTime" Name="MSID_PrivateSkill_Atie" Help="MSID_H_PrivateSkill_Atie" CommandName="MSID_PrivateSkill_Atie" CommandHelp="MSID_H_PrivateSkill_Atie" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="筋肉増強剤" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_AtieSecondTurn;SID_AtieSecondTurnBurnout;SID_筋肉増強剤_効果;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="274877923328" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_AtieSecondTurn" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="筋肉増強剤" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="4" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="16777217" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_AtieSecondTurnBurnout" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="筋肉増強剤" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="3" Life="1" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_筋肉増強剤_効果" Name="MSID_PrivateSkill_Atie" Help="MSID_H_PrivateSkill_Atie" CommandName="MSID_PrivateSkill_Atie" CommandHelp="MSID_H_PrivateSkill_Atie" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="筋肉増強剤" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="2" Life="2" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="5;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="2" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="2" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+```
+
+</details>
 
 ### Efficacy
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Grants effectiveness to a certain enemy type. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+<details>
+<summary>Click</summary>
+
+Grants effectiveness to a certain enemy type. See [Common Flags/Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) for these values.
+</details>
 
 ### BadIgnore
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Grants immunity to this value of `BadState`.
+<details>
+<summary>Click</summary>
+
+Grants immunity to this value of `BadState`.
+
+</details>
 
 ### BadState
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields)
+<details>
+<summary>Click</summary>
+
 This value sets status conditions if the skill is present on a unit. Some for sure & maybe all `BadState`s can be combined together?
 
 | Value | Term | Description |
 |-------|------|-------------|
 | 0 | None | Needs testing. Likely does nothing. |
-| 1 | Poison | Poison effect. Adds an additional point of damage to DMG result if the inflicted unit takes additional DMG. |
-| 2 | SeverePoison | Poison effect - two stacks. Adds two additional points of damage to DMG result if the inflicted unit takes additional DMG. |
-| 4 | DeadlyPoison | Poison effect - three stacks. Adds three additional points of damage to DMG result if the inflicted unit takes additional DMG. |
+| 1 | Poison | Poison effect. Adds an additional point of damage to DMG result if the inflicted unit takes additional DMG. Comes with [skull with 1 x `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
+| 2 | SeverePoison | Poison effect - two stacks. Adds two additional points of damage to DMG result if the inflicted unit takes additional DMG. Comes with [skull with 3 x's `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
+| 4 | DeadlyPoison | Poison effect - three stacks. Adds three additional points of damage to DMG result if the inflicted unit takes additional DMG. [Comes with skull with 5 x's `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
 | 7 | PoisonMask | **Needs testing.** Is the combination of all three poison flags? (1+2+4) |
 | 8 | Heal | **Needs testing.** Used on Unyielding skills and Renewal. Triggers auto healing/start of turn recovery. |
 | 16 | Sleep | **Needs testing.** When unit is inflicted, unit will have their action removed start of turn, but can be refreshed through Dances? Also, while unit's oBody model will get its color back, unit cannot fight back in opposite phase? |
 | 32 | Silence | Silence effect. Stops unit from using tomes or staves. |
 | 64 | Charm | **Needs testing.** Unused in version 2.0.0. When unit is inflicted, unit tries to move toward allies & fight them? When 2 or more allies are inflicted, they will move towards & try to battle each other? |
-| 128 | Confusion | **Needs testing.** Causes units on the same team to attack other units on the same team.  |
+| 128 | Confusion | **Needs testing.** Causes units on the same team to attack other units on the same team.<br><br>If unit is confused &/or charmed and is constantly synced to a skill with Reactable [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag), unit has action cap in Enemy Phase. What is the action cap? If more than one unit is synced with Reactable [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag), a unit will act, then the other unit with act. |
 | 256 | Freeze | Freeze effect. Stops unit from moving. Disable's skills with `Removable` values higher than 0, like Canter. |
 | 512 | Weakness | **Needs testing.** Allows items with Item.xml [`UseType="18"` &/or `AddType="18"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) to get rid of skill. Enables a small red arrow that is placed in the bottom right of the tile the unit's map model is on. Usually used in skills with their [`EnhanceValue.`Stats](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements) as negative integers. |
 | 1024 | Stun | Break effect. Stops unit from counter attacking.<br><br>When unit has this Flag in their `BadIgnore`, unit can still be selected by foe's Fracture staff but is still immune from Break.<br><br>Weapon triangle induced breaks only last for one battle while skill induced breaks can last longer.<br><br>You're able to edit the game so that players are broken in player phase & enemies are broken in enemy phase. This will cause some issues, such as...<br><br>If the user used Call Doubles & initates attack, the doubles will deal damage, but it will only show in the battle forecast before you fight the enemy.<br><br>You're able to attack but you won't deal damage & will experience many animation issues. Such as T posing, camera zooms, model freezes, etc.<br><br>You can sync to skills that affect each [`RangeTarget`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#RangeTarget) that have their `RangeI="255"` to disable the Attack command for all teams. When this is set enemy & ally team won't act & move.<br><br>The beginning of All for One's animation will play without the attacker having a weapon, then fade to black. These issues require you to skip the animation to proceed. Only Micaiah's, Byleth's, Tiki's Engage Attack animation will run properly. With Combat Animations on, the Engage Link between Emblem Edelgard & Byleth softlock the game. To remedy this, you can disable Engage Attacks from showing up in the Command Menu by having their skill `Condition`s check if unit isn't broken, skill is able to be selected.<br><br>You won't be able to Chain Guard, Bonded Shield, Dance or Contract.<br><br>When enemies are broken going into enemy phase with break still active, the UI will act as if break status has been removed when it has not.<br><br>If edited, can be inflicted even if unit misses.<br><br>Status can be cleared with items with [`UseType="18"` &/or `AddType="18"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata)<br><br>If there's stuff missing regarding this topic, click [here](https://discord.com/channels/1081322520516493384/1261795133230153728/1372741460776194230). |
@@ -492,10 +970,15 @@ This value sets status conditions if the skill is present on a unit. Some for su
 | 262144 | NotMove | Like Freeze, but there's some differences. There's no icon, it can't be Restored, or be removed by Headlong Rush. |
 | 524288 | NotWeaponWeight | Sets all weapon weight to 0. |
 | 1048576 | NotChainAttacked | Foes can't chain attack. Is there a difference between this & giving foe a skill with `Timing="5" GiveTarget="2" RangeI="1" RangeO="99"` that gives their chain attacking allies `Timing="7" ActNames="攻撃回数;" ActOperations="=;" ActValues="0;"` with the EnableChaining [`Flag`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag)? |
-| -2147483648 | IgnoreDebug |  |
+| -2147483648 | IgnoreDebug | Does nothing on its own? Is it like HauntChainAttack where other `Flag`s needs to be set to see effect in game? |
+
+</details>
 
 ### WeaponProhibit
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Prohibits the use of certain weapon types for the skill. Commonly used to limit weapons for Engage Attacks. Values can be combined.
+<details>
+<summary>Click</summary>
+
+Prohibits the use of certain weapon types for the skill. Commonly used to limit weapons for Engage Attacks. Values can be combined.
 
 | Value | Weapon |
 |-------|--------|
@@ -512,8 +995,13 @@ This value sets status conditions if the skill is present on a unit. Some for su
 
 Add the relevant weapon flags to disable; the 1 / None flag is also added in any restriction of weapon types.
 
+</details>
+
 ### Stat Enhancements
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Increases or decreases the value of stats. In the base game this increase is limited to 20 from all sources, but the value can be any integer between -40 to 40. A number like -21 can remove a +20 boost, -1 more of the same stat.
+<details>
+<summary>Click</summary>
+
+Increases or decreases the value of stats. In the base game this increase is limited to 20 from all sources, but the value can be any integer between -40 to 40. A number like -21 can remove a +20 boost, -1 more of the same stat.
 
 `EnhanceLevel` increases the effective level of the unit. Used in Roy's Rise Up skill. `EnhanceLevel` can't be a negative integer, despite it's `Min="-40"`.
 
@@ -533,12 +1021,13 @@ Doesn't need to have [`Timing="1"`.](https://github.com/DivineDragonFanClub/Lyth
 | EnhanceValue.Phys | Build |
 | EnhanceValue.Mov | Movement |
 
+</details>
+
 ### Weapon Level Buffs
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Increases the weapon level of `Weapon`. This can allow units to use weapons they can't wield due to their class weapon restrictions & class weapon ranks. Used in Micaiah's Cleric skill. Any integer above 1 will only work if skill is 1st generation, cannot be given or synced to.
+<details>
+<summary>Click</summary>
 
-If a Item.xml `WeaponLevel` is edited to be higher than a Job.xml `MaxWeaponLevel.`Weapon, it causes units to have those weapons unequipped before the chapter/skirmish starts. They won't be able to equip them, basically becoming statues.
-
-The most clean way to fix this issue with just XML edits is to have a skill set for all Job.xml `Style`s, `Skills`, excluding None Style, which can be connected through a dummy skill. This skill must have lower `Priority` skill that sets all WeaponLevel except `WeaponLevel.None` to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a dummy skill with higher `Priority`. Like the skill [linked here.](https://discord.com/channels/1081322520516493384/1154934346520739860/1375507643715817544)
+Increases the weapon level of `Weapon`. This can allow units to use weapons they can't wield due to their class weapon restrictions & class weapon ranks. Used in Micaiah's Cleric skill. Any integer above 1 will only work if skill is 1st generation, cannot be given or synced to.
 
 `WeaponLevel.`Weapon`="1"` = D<br>`WeaponLevel.`Weapon`="2"` = C<br>`WeaponLevel.`Weapon`="3"` = B<br>`WeaponLevel.`Weapon`="4"` = A<br>`WeaponLevel.`Weapon`="5"` = S
 
@@ -555,14 +1044,71 @@ The most clean way to fix this issue with just XML edits is to have a skill set 
 | WeaponLevel.Fist | Unused. Lets unit wield arts. |
 | WeaponLevel.Special | Unused. Lets unit wield weapons like Cannonballs, Dragonstones, Tiki's weapons, enemy Dragon Breaths, etc. |
 
+If a Item.xml `WeaponLevel` is edited to be higher than a Job.xml `MaxWeaponLevel.`Weapon, it causes units to have those weapons unequipped before the chapter/skirmish starts. They won't be able to equip them, basically becoming statues.
+
+<img width="1280" height="720" alt="No Skill - Help Foes ReEquip Weapons" src="https://github.com/user-attachments/assets/325acb7d-30ac-4cc1-8807-e49c90bad192" />
+
+The most clean way to fix this issue with just XML edits is to have a skill set for all Job.xml `Style`s, `Skills`, excluding None Style, which can be connected through a dummy skill. This skill must have lower `Priority` skill that sets all WeaponLevel to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a dummy skill with higher `Priority`. For reasons wexiyeb618 doesn't know [`Cycle="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki) won't work so we use `ターン == 0` & everyone needs to have these `SID`s 
+
+We'll use a dummy parent skill to insert into Job.xml since it's an easy way for you to test your skills in general & if you ever decide that there's certain skills you want everyone to have, you can just sync them to the dummy parent `SID` in Job.xml.
+
+Job.xml
+
+```
+			<Param Out="" Style="スタイル無し" Name="MBSID_None" Help="MBSID_H_None" Skills="SID_SkillsForAll;" />
+			<Param Out="" Style="連携スタイル" Name="MBSID_Cooperation" Help="MBSID_H_Cooperation" Skills="SID_チェインアタック許可;SID_SkillsForAll;" />
+			<Param Out="" Style="騎馬スタイル" Name="MBSID_Horse" Help="MBSID_H_Horse" Skills="SID_SkillsForAll;" />
+			<Param Out="" Style="隠密スタイル" Name="MBSID_Covert" Help="MBSID_H_Covert" Skills="SID_地形回避有利時２倍;SID_SkillsForAll;" />
+			<Param Out="" Style="重装スタイル" Name="MBSID_Heavy" Help="MBSID_H_Heavy" Skills="SID_相性ブレイク無効;SID_SkillsForAll;" />
+			<Param Out="" Style="飛行スタイル" Name="MBSID_Fly" Help="MBSID_H_Fly" Skills="SID_SkillsForAll;" />
+			<Param Out="" Style="魔法スタイル" Name="MBSID_Magic" Help="MBSID_H_Magic" Skills="SID_相手の地形回避有利時０;SID_SkillsForAll;" />
+			<Param Out="" Style="気功スタイル" Name="MBSID_Prana" Help="MBSID_H_Prana" Skills="SID_チェインガード許可;SID_SkillsForAll;" />
+			<Param Out="" Style="竜族スタイル" Name="MBSID_Dragon" Help="MBSID_H_Dragon" Skills="SID_SkillsForAll;" />
+```
+
+Skill.xml
+
+```
+			<Param Out="" Sid="SID_SkillsForAll" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_AllWeaponLevels_Max_NotForPlayers_1;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_AllWeaponLevels_Max_NotForPlayers_1" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="ターン == 0 || 軍 == １軍;" SyncSids="SID_AllWeaponLevels_Max_NotForPlayers_2;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="5" WeaponLevel.Sword="5" WeaponLevel.Lance="5" WeaponLevel.Axe="5" WeaponLevel.Bow="5" WeaponLevel.Dagger="5" WeaponLevel.Magic="5" WeaponLevel.Rod="5" WeaponLevel.Fist="5" WeaponLevel.Special="5" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_AllWeaponLevels_Max_NotForPlayers_2" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+Units will now reequip their weapons.
+
+<img width="1280" height="720" alt="With Skill - Help Foes ReEquip Weapons" src="https://github.com/user-attachments/assets/fb3d7b09-c6c0-4d62-b2e8-8be6e7a987e8" />
+
+There's still issues with this skill.
+
+<img width="1280" height="720" alt="ReEquip Skill - Problem 1" src="https://github.com/user-attachments/assets/6e01cb69-f8b6-4c32-93fb-95016d587a04" />
+
+For units not selected, they're able to equip weapons they normally can't by putting in their inventory then Trading.
+
+<img width="1280" height="720" alt="ReEquip Skill - Problem 2" src="https://github.com/user-attachments/assets/7b8d2386-5d4f-4fe0-9221-57f2c9212315" />
+
+With the weapon greyed out, if you even switch to a different weapon outisde of [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) 21-22 skills that change `EquipIids`, you won't be able to attack with the weapon (unless you get an `SID` that allows you again.)
+
+However, if you leave it, you can still enemy phase with it.
+
+<img width="1280" height="720" alt="ReEquip Skill - Problem 3" src="https://github.com/user-attachments/assets/bcedfca7-c568-4bfa-abbe-8cf2af154828" />
+
+You can do the same thing with weapons unit can't normally use if for example, you have a skill that allows unit to wield all weapons if their engaged with Leif.
+
+Here's what happens when a flying unit performs their critical animation with arts equipped:
+
+<img width="1280" height="720" alt="ReEquip Skill - Problem 4" src="https://github.com/user-attachments/assets/fc266569-e55c-4977-83ae-0596168d5fcf" />
+</details>
+
 ### Effect
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) [String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. General, Synchro & Engage effects differences unknown. While many Effects are unused in Skill.xml, they can all be used in it. They likely can't be used with all [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s. Can also be used in [Chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
+<details>
+<summary>Click</summary>
 
-Table of existing skill effects from Effect.xml (Translations are from [DeepL.](https://www.deepl.com/en/translator)
+[String] The effect that is displayed when the skill is active during a battle. Controls visual/sound effects for the skill, which can play on skill activation, shoot and hit. These are controlled in effect.xml, which you can modify to create your own ‘custom’ (to an extent) effects. General, Synchro & Engage effects differences unknown. While many Effects are unused in Skill.xml, they can all be used in it. They likely can't be used with all [`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s. Can also be used in [Chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
 
-[Linked](https://vimeo.com/1115247180) is a video showcasing some of these `Effect`s outside of combat. Video made using [Test Skill Effects.zip](https://github.com/user-attachments/files/22506574/Test.Skill.Effects.zip)
+Table of existing skill effects from Effect.xml (Translations are from [DeepL.)](https://www.deepl.com/en/translator)
 
-[To run the zip.](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
+[Linked](https://vimeo.com/1115247180) is a video showcasing some of these `Effect`s outside of combat. Video made using entries from
+[Test Skill Effects.zip](https://github.com/user-attachments/files/23143375/Test.Skill.Effects.zip). Zip is incomplete, you'll have to add/match the entries to a proper Job.xml & Skill.xml.
 
 :white_check_mark: = Effect can be played, :x: = Effect can't be played
 
@@ -573,7 +1119,7 @@ Table of existing skill effects from Effect.xml (Translations are from [DeepL.](
 | 汎用ヒットスキル | General Hit Skill | Unused in Skill.xml & Chapter scripts. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180) | :white_check_mark: 24<br>:x: |
 | シンクロスキル | Synchronization Skill | Used for Emblem sync skills. | :white_check_mark:<br>:x: 24 |
 | エンゲージスキル | Engage Skill | Used in skills active when engaged with Emblems. | :white_check_mark:<br>:x: 24 |
-| 毒ヒットスキル | Poison Hit Skill | Used in `SID_毒`, `SID_猛毒` & `SID_沈黙`. These skills are found weapons & skills that gives foes poison, a.k.a. in Item.xml `GiveSids`. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=2s) | :white_check_mark: 10, 24<br>:x: |
+| 毒ヒットスキル | Poison Hit Skill | Used in `SID_毒`, `SID_猛毒` & `SID_沈黙`. These skills are found weapons & skills that gives foes poison, a.k.a. in Item.xml `GiveSids`. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=2s) | :white_check_mark: 10-12, 18, 24<br>:x: |
 | 汎用ステータス上昇 | General Status Increase | Used in Instruct, Rally Spectrum & Assign Decoy. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=7s) | :white_check_mark: 22, 24<br>:x: |
 | 汎用ステータス下降 | General Status Decrease | Unused in Skill.xml & Chapter scripts. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=11s). | :white_check_mark: 24<br>:x: |
 | 汎用回復スキル | General Recovery Skill | Unused in Skill.xml & Chapter scripts. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=14s) | :white_check_mark: 24<br>:x: |
@@ -633,36 +1179,121 @@ Table of existing skill effects from Effect.xml (Translations are from [DeepL.](
 | 水球 | Water Polo | Unused in Skill.xml & Chapter scripts. <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=1m28s) | :white_check_mark: 24<br>:x: |
 | 起動盤 | Startup disk | Unused in Skill.xml but used in `0100A6301214E000\romfs\Data\StreamingAssets\aa\Switch\fe_assets_scripts\g003.txt.bundle` <br>[Effect in action outside of combat.](https://vimeo.com/1115247180#t=1m32s) | :white_check_mark: 24<br>:x: |
 
+With just XML edits, if you're trying to get Hit Effects to play when you hit others but only when your skill procs, see example below.
+
+```
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_1" Name="MSID_PrivateSkill_TharjaAwakening" Help="MSID_H_PrivateSkill_TharjaAwakening" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_1;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="39" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_2" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_2;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_3" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="3" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_3;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_4" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="4" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_4;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_5" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="5" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_5;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_6" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="6" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_6;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_7" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="7" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_7;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_8" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="8" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_8;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_PrivateSkill_TharjaAwakening_9" Name="MSID_PrivateSkill_TharjaAwakening" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="執着" IconBmap="" Priority="9" Layer="0" Order="0" Cycle="0" Life="0" Timing="8" Target="0" Frequency="0" Stand="0" Action="1" Condition="スキル確率( 技 * 2) &amp;&amp; (MaxHP - HP) &gt; 0" ActNames="威力;" ActOperations="+;" ActValues="(MaxHP - HP) / 2;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_9;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0"/>
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_1" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_1;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_1" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_2;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_2" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_2;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_2" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_3;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_3" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_3;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_3" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_4;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_4" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_4;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_4" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_5;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_5" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_5;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_5" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_6;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_6" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_6;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_6" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_7;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_7" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_7;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_7" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_8;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_8" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_8;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_IfFoeHit_FoeCoveredIn_PoisonEffect_8" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="12" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_PrivateSkill_TharjaAwakening_9;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IfFoeHit_FoeCoveredIn_PoisonEffect_9" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="11" Target="0" Frequency="0" Stand="0" Action="2" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="毒ヒットスキル" InheritanceCost="0" InheritanceSort="0" />
+```
+
+Since it's just XML edits, we are forced to have have these many `SID`s, because...
+
+You're not able to `RemoveSIDs` during battle, but we can use `GiveSids`.
+
+`SID`s given in battle are permanent just for the battle, if [`Cycle="0"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) so we use `Priority` 1-50 to nullify skills.
+
+`SID_Remove_IfFoeHit...` & `SID_IfFoeHit...` are in their own `Priority` 1-50 chains because you can only give others 1 SID in a `Priority` 1-50 chain during battle.
+
+Units are able to perform a maximum of 9 atttacks in vanilla by using Loderstar Rush while in the Dragon class type.
+
+Unique sets consisting 3 `SID`s are required for each attack, -1 for the last attack. 3*9-1=26.
+
+A proc skill which gives other unit poison hit effect.<br>
+A skill that plays the poison hit effect while hit while giving self the `SID` that overrides the poison hit effect skill.<br>
+A skill that gives foe the proc skill again but with higher `Priority` in the 1-50 range so the proc doesn't stack with itself & to restart the chain.
+
+</details>
+
 # Miscellaneous
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Various resources for aspects of the skills file. In most cases meant to only be refreshers, not to teach you to understand their full use.
+<details>
+<summary>Click</summary>
+
+Various resources for aspects of the skills file. In most cases meant to only be refreshers, not to teach you to understand their full use.
+
+</details>
 
 ## Skill Commands
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Skill Commands are the basis of skill modification. In simple terms, most, but not all, of these can be put into `Condition`, `GiveCondition`, `SyncConditions` `ActNames` & `ActValues`. This data primarily comes from `triabolical`, so thanks to them for compiling this data. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
+
+<details>
+<summary>Click</summary>
+
+Skill Commands are the basis of skill modification. In simple terms, most, but not all, of these can be put into `Condition`, `GiveCondition`, `SyncConditions` `ActNames` & `ActValues`. This data primarily comes from `triabolical`, so thanks to them for compiling this data. For more detail, check out the [Engage Skill Commands Google Sheet](https://docs.google.com/spreadsheets/d/10csLzRQrtT3fhB7hSSR7oQRxzUdnLFi9LQOj_08lJlQ/edit?gid=0#gid=0).
 
 You can't always copy & paste command names & expect them to work, you should search them in Skill.xml to see how they're written. Not all of these Skill Commands are used but they may be used in other people's edited Skill.xmls so search those too.
 
 There are more skill commands [here.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
 
+When a skill command uses `(&quot;Portion_Of_String&quot;)` it will look for whatever ID has that portion of string, it doesn't matter if in it's in the middle of the string. An [example](https://youtu.be/CfZ6_O7IE9Q) of this ingame is Chrom allowing Alfred to chain attack twice when the skill was intended to just activate for Robin.
+
+Many of the below commads can have `相手の` as a prefix. `相手の` basically means other, which could be Ally or Foe or both depending on rest of skill.
+
 :white_check_mark: = Skill Command can be used, :x: = Skill Command can't be used
 
 | Class Name                       | Name(s)     | [Timing](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s | Notes |
 |----------------------------------|-------------|------------------------------------------------------------------------------------|-------| 
-| PosXCommand                      | X           | :white_check_mark: 2<br>:x: |
-| PosZCommand                      | Z           | :white_check_mark: 2<br>:x: |
-| PosLowXCommand                   | x           | :white_check_mark:<br>:x: |
-| PosLowZCommand                   | z           | :white_check_mark:<br>:x: |
-| ForceCommand                     | 軍           | :white_check_mark: 0, 3<br>:x: |
+| MoveDistanceCommand              | 移動距離        | :white_check_mark: 3, 7<br>:x: |
+| MoveCostCommand                  | 移動コスト   | :white_check_mark: 2<br>:x: |
+| MoveTypeCommand                  | 移動タイプ       | :white_check_mark: 2<br>:x: |
+| PosXCommand                      | X           | :white_check_mark: 2<br>:x: | X on its own represents all tiles in the X axis. |
+| PosZCommand                      | Z           | :white_check_mark: 2<br>:x: | Z on its own represents all tiles in the Y axis. |
+| PosLowXCommand                   | x           | :white_check_mark:<br>:x: | What's the difference between this & non low version? |
+| PosLowZCommand                   | z           | :white_check_mark:<br>:x: | What's the difference between this & non low version? |
+| ForceCommand                     | 軍           | :white_check_mark: 0, 3, 15<br>:x: | Checks what team units are in. |
+| Force1stCommand                  | １軍          | :white_check_mark: 0, 3, 15<br>:x: | Player team. |
+| Force2ndCommand                  | ２軍          | :white_check_mark: 0<br>:x: | Enemy team. If Red Enemy Team unit gains a skill in battle that persists after battle, it will display in the Skills container while they still have it. [Picture.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#UnitStatus) |
+| Force3rdCommand                  | ３軍          | :white_check_mark:<br>:x: | Ally team but also could mean additional yellow enemy team, as seen in Fell Xenologue 4. |
+| MapPhaseCommand                  | フェイズ       | :white_check_mark:<br>:x: |
+| PhaseCurrentCommand              | 自軍          | :white_check_mark:<br>:x: |
+| PhaseOtherCommand                | 他軍          | :white_check_mark:<br>:x: |
 | GenderCommand                    | 性別          | :white_check_mark: 3, 20<br>:x: |
-| MapPhaseCommand                  | フェイズ        | :white_check_mark:<br>:x: |
+| GenderMaleCommand                | 男性          | :white_check_mark: 3, 20<br>:x: |
+| GenderFemaleCommand              | 女性          | :white_check_mark: 3, 20<br>:x: |
 | UnitIdentCommand                 | 識別子         | :white_check_mark: 20<br>:x: |
 | LevelCommand                     | レベル         | :white_check_mark: 3, 5 <br>:x: |
-| InternalLevelCommand             | 内部レベル       | :white_check_mark:<br>:x: |
-| JobInternalLevelCommand          | 兵種の内部レベル    | :white_check_mark:<br>:x: |
+| InternalLevelCommand             | 内部レベル     | :white_check_mark:<br>:x: |
+| JobInternalLevelCommand          | 兵種の内部レベル | :white_check_mark:<br>:x: |
 | TotalLevelCommand                | 総レベル        | :white_check_mark:<br>:x: |
 | GodLevelCommand                  | 神将レベル       | :white_check_mark: 20<br>:x: |
-| GodGoodWeaponCommand             | 紋章士の得意武器    | :white_check_mark: 8<br>:x: |
+| GodGoodWeaponCommand             | 紋章士の得意武器  | :white_check_mark: 8<br>:x: |
 | GodEngagingCommand               | エンゲージ中      | :white_check_mark: 0, 8, 12, 21, 27<br>:x: |
+| EngageCountCommand               | エンゲージカウント   | :white_check_mark: 18, 27<br>:x: |
+| EngageCountLimitCommand          | エンゲージカウント限界 | :white_check_mark: 18, 27<br>:x: |
 | ExpCommand                       | 経験値         | :white_check_mark:<br>:x: |
+| RodExpCommand                    | 杖経験値        | :white_check_mark:<br>:x: |
+| GainExpCommand                   | 取得経験        | :white_check_mark: 17<br>:x: |
+| ExpBattleGiveCountCommand        | 与戦闘経験累積数    | :white_check_mark:<br>:x: |
+| ExpDestroyCountCommand           | 撃破経験累積数     | :white_check_mark:<br>:x: |
+| ExpRodCountCommand               | 杖経験取累積数     | :white_check_mark:<br>:x: |
+| ExpInterferenceCountCommand      | 妨害杖経験累積数    | :white_check_mark:<br>:x: | Affects all staves labeled as Offensive staves [here?](https://fireemblemwiki.org/wiki/Staff#Offensive_staves) |
+| ExpDanceCountCommand             | 踊り経験累積数     | :white_check_mark:<br>:x: |
+| GainGoldCommand                  | 取得ゴールド      | :white_check_mark:<br>:x: |
+| ItemIndexCommand                 | アイテム        | :white_check_mark:<br>:x: |
+| DropItemRatioCommand             | アイテム落下率     | :white_check_mark:<br>:x: |
+| PickupItemCommand                | 拾得アイテム      | :white_check_mark: 16-17<br>:x: |
 | HPCommand                        | HP          | :white_check_mark: 0-1, 3-5, 9, 12, 18, 24-27<br>:x: |
 | MaxHPCommand                     | MaxHP       | :white_check_mark: 0-1, 3-5, 12, 18, 24-27<br>:x: |
 | StrCommand                       | 力           | :white_check_mark: 2-3, 7-8, 10, 18<br>:x: |
@@ -682,106 +1313,30 @@ There are more skill commands [here.](https://github.com/AraragiHoozuki/FE-Engag
 | LinkMdefCommand                  | 連動の魔防       | :white_check_mark:<br>:x: |
 | LinkPhysCommand                  | 連動の体格       | :white_check_mark:<br>:x: |
 | JobRankCommand                   | 兵種ランク       | :white_check_mark: 5<br>:x: |
+| JobRankLowCommand                | 下級職         | :white_check_mark:<br>:x: |
+| JobRankHighCommand               | 上級職         | :white_check_mark: 5<br>:x: |
+| OverlapCanRemoveCommand          | 配置除去可能      | :white_check_mark: 26-27<br>:x: 0-25? |
+| TerrainDefenseCommand            | 地形防御        | :white_check_mark: 3<br>:x: 22 | Name can't have `相手の` as a prefix? Instead, have [`Action="2"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
+| TerrainAvoidCommand              | 地形回避        | :white_check_mark: 3<br>:x: 22 |
+| WeaponAvoidCommand               | 武器回避        | :white_check_mark:<br>:x: |
+| WeaponHitCommand                 | 武器命中        | :white_check_mark:<br>:x: |
+| WeaponCriticalCommand            | 武器必殺        | :white_check_mark:<br>:x: |
+| WeaponSecureCommand              | 武器必殺回避      | :white_check_mark:<br>:x: |
 | WeaponWeightCommand              | 武器の重さ       | :white_check_mark: 3<br>:x: |
-| WeaponKindCommand                | 武器の種類       | :white_check_mark: 0, 3-5, 8, 10-12<br>:x: |
 | WeaponExpendCommand              | 武器の消費       | :white_check_mark: 3-4, 16-17<br>:x: | Can't affect weapons with unlimited uses. |
 | WeaponEnduranceCommand           | 武器の耐久値      | :white_check_mark:<br>:x: |
 | WeaponAttackCommand              | 武器攻撃力       | :white_check_mark: 3, 5, 8, 18<br>:x: |
 | WeaponEfficacyCommand            | 武器特効        | :white_check_mark: 8<br>:x: |
-| RodTypeCommand                   | 杖の種類        | :white_check_mark: 3<br>:x: |
-| RodExpCommand                    | 杖経験値        | :white_check_mark:<br>:x: |
-| TerrainDefenseCommand            | 地形防御        | :white_check_mark: 3<br>:x: 22 | Name can't have `相手の` as a prefix? Instead, have [`Action="2"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
-| WeaponHitCommand                 | 武器命中        | :white_check_mark:<br>:x: |
-| WeaponAvoidCommand               | 武器回避        | :white_check_mark:<br>:x: |
-| WeaponInteractCommand            | 武器相性        | :white_check_mark: 3-5, 11<br>:x: |
+| WeaponInteractCommand            | 武器相性        | :white_check_mark: 3-5, 11<br>:x: | Checks if unit has weapon advantage. |
+| GoodCommand                      | 有利          | :white_check_mark: 3, 5, 11<br>:x: | Weapon advantage. |
+| BadCommand                       | 不利          | :white_check_mark: 3, 5, 11<br>:x: | Weapon disadvantage. |
 | WeaponLevelCommand               | 武器レベル       | :white_check_mark: 3<br>:x: |
-| AttackAttributeCommand           | 攻撃属性        | :white_check_mark: 3, 8, 12<br>:x: |
-| WeaponAttributeCommand           | 武器属性        | :white_check_mark: 11<br>:x: |
-| UnitAttributeCommand             | ユニット属性      | :white_check_mark:<br>:x: |
-| SupportHitCommand                | 支援命中        | :white_check_mark:<br>:x: |
-| SupportAvoidCommand              | 支援回避        | :white_check_mark:<br>:x: |
-| TerrainAvoidCommand              | 地形回避        | :white_check_mark: 3<br>:x: 22 |
-| WeaponCriticalCommand            | 武器必殺        | :white_check_mark:<br>:x: |
-| WeaponSecureCommand              | 武器必殺回避      | :white_check_mark:<br>:x: |
-| SupportCriticalCommand           | 支援必殺        | :white_check_mark:<br>:x: |
-| SupportSecureCommand             | 支援必殺回避      | :white_check_mark:<br>:x: |
-| SupportLevelCommand              | 支援レベル       | :white_check_mark:<br>:x: |
-| MoveDistanceCommand              | 移動距離        | :white_check_mark: 3, 7<br>:x: |
-| MoveTypeCommand                  | 移動タイプ       | :white_check_mark: 2<br>:x: |
-| RangeUnitCountCommand            | 周囲のユニット数    | :white_check_mark: 3<br>:x: |
-| RangeFriendCountCommand          | 周囲の味方数      | :white_check_mark: 0, 3, 12, 18, 20, 27<br>:x: |
-| RangeEnemyCountCommand           | 周囲の敵数       | :white_check_mark: 0, 3<br>:x: |
-| FixedFriendCountCommand          | 行動済みの味方数    | :white_check_mark: 3<br>:x: |
-| FixedEnemyCountCommand           | 行動済みの敵数     | :white_check_mark:<br>:x: |
-| RangeGenderCountCommand          | 周囲の性別数      | :white_check_mark: 20<br>:x: |
-| AroundGenderCountCommand         | 周囲の隣接男女数    | :white_check_mark: 3<br>:x: |
-| UnitAroundCountdCommand          | 隣接ユニット数     | :white_check_mark: 5<br>:x: |
-| RelianceAroundTotalCommand       | 隣接支援合計値     | :white_check_mark: 3<br>:x: |
-| BattleSideCommand                | 立場          | :white_check_mark: 7, 12, 19<br>:x: |
-| BattleCountCommand               | 総戦闘回数       | :white_check_mark:<br>:x: |
-| BattleDistanceCommand            | 戦闘距離        | :white_check_mark: 3, 11-12<br>:x: |
-| BattlePinchingCommand            | 挟撃中         | :white_check_mark: 4-5<br>:x: |
-| BattleEscortCommand              | 護衛中         | :white_check_mark: 3<br>:x: |
-| BattleArenaCommand               | 闘技場中        | :white_check_mark: 12<br>:x: | Is `闘技場中 = 0` the same as setting the IgnoreTraial [`Flag`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) |
-| OverlapCanRemoveCommand          | 配置除去可能      | :white_check_mark: 26<br>:x: 23|
-| BattleSceneResultMissCommand     | ミス          | :white_check_mark: 9, 11-12<br>:x: |
-| BattleSceneResultHitCommand      | ヒット         | :white_check_mark: 9<br>:x: |
-| BattleSceneResultCriticalCommand | 必殺          | :white_check_mark: 12, 18<br>:x: |
-| BattleSceneResultBreakCommand    | ブレイク        | :white_check_mark: 8, 13<br>:x: |
-| BattleSceneResultEfficacyCommand | 特効          | :white_check_mark: 12<br>:x: |
-| BattleSceneResultCommand         | 攻撃結果        | :white_check_mark: 9, 11-13<br>:x: | Name can't have `相手の` as a prefix? Instead, have [`Action="2"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
-| BattleChainAttackCountCommand    | チェインアタック回数  | :white_check_mark: 6<br>:x: |
-| BattleChainGuardCountCommand     | チェインガード回数   | :white_check_mark:<br>:x: |
-| BattleChainAttackDefeatCommand   | チェインアタック撃破数 | :white_check_mark:<br>:x: |
-| UnitAttackCommand                | ユニット攻撃力     | :white_check_mark: 3, 6-8<br>:x: |
-| UnitDefenseCommand               | ユニット防御力     | :white_check_mark:<br>:x: |
-| AttackCommand                    | 攻撃力         | :white_check_mark: 3, 7<br>:x: |
-| DefenseCommand                   | 防御力         | :white_check_mark:<br>:x: |
-| HitCommand                       | 命中値         | :white_check_mark: 3, 5<br>:x: |
-| CriticalCommand                  | 必殺値         | :white_check_mark: 3<br>:x: |
-| AvoidCommand                     | 回避値         | :white_check_mark: 3, 5<br>:x: |
-| SecureCommand                    | 必殺回避        | :white_check_mark: 3<br>:x: |
-| ContinuousCommand                | 攻撃速度        | :white_check_mark: 2, 15<br>:x: |
-| SkillCorrectCommand              | スキル確率補正     | :white_check_mark: 3<br>:x: | This as an `ActName` doesn't affect skills that use ProbabilitySkill that are just [`Flag`s?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) Those being Bonded Shield, Dual Assist(+), Seconds?, Lost & Found. Doesn't affect the chances of skills with GodSkillCorrectCommand as a `Condition`.  |
-| GodSkillCorrectCommand           | 神将スキル確率補正   | :white_check_mark: 3<br>:x: | Only used in Divine Pulse(+) in vanilla. |
-| ProbabilitySkillCommand          | スキル確率       | :white_check_mark: 0, 3, 6, 8-12 17-18 26-27<br>:x: |
-| ProbabilityGodSkillCommand       | 神将スキル確率     | :white_check_mark: 9<br>:x: |
-| SimplePowerCommand               | 威力          | :white_check_mark: 3, 5-8, 10<br>:x: 11, 12 | If any skill is causing SimplePower to go below 1, even if the minimum is set to 1 in Calculator.xml, enemies will ignore you in Maddening. You'll also need those skills' [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & have the max [Function](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) & the number 1 in `ActValues` . |
-| SimpleHitCommand                 | 命中率         | :white_check_mark: 3, 7, 12<br>:x: | Maddening mode enemies will attack if the minimum in Calculator.xml is 1. |
-| SimpleCriticalCommand            | 必殺率         | :white_check_mark: 3, 7, 12<br>:x: | [`ActOperations="-;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) doesn't affect Command? |
-| DamageCommand                    | ダメージ        | :white_check_mark: 11-12<br>:x: | Name on its own affects damage taken. Name with `相手の` prefix, `相手のダメージ`, affects damage dealt. |
-| HealCommand                      | 回復          | :white_check_mark: 12<br>:x: |
-| BattleTimesCommand               | 手番回数        | :white_check_mark: 3-6, 11-13, 15<br>:x: 1, 2 |
-| TotalOrderCommand                | 総手番回数       | :white_check_mark: 6-7, 11-12<br>:x: |
-| TotalActionCommand               | 総行動回数       | :white_check_mark: 7, 11<br>:x: |
-| TotalAttackCommand               | 総攻撃回数       | :white_check_mark: 11-12<br>:x: |
-| TotalDamageCommand               | 総ダメージ       | :white_check_mark:<br>:x: |
-| TotalResultCommand               | 総攻撃結果       | :white_check_mark: 12, 18<br>:x: |
-| TemporaryCommand                 | 一時変数        | :white_check_mark: 8, 12, 18<br>:x: |
-| GainExpCommand                   | 取得経験        | :white_check_mark: 17<br>:x: |
-| GainGoldCommand                  | 取得ゴールド      | :white_check_mark:<br>:x: |
-| DropItemRatioCommand             | アイテム落下率     | :white_check_mark:<br>:x: |
-| PickupItemCommand                | 拾得アイテム      | :white_check_mark: 16-17<br>:x: |
-| ActionCountCommand               | 行動回数        | :white_check_mark: 3, 5-6, 11<br>:x: |
-| AttackCountCommand               | 攻撃回数        | :white_check_mark: 3, 5-7, 11<br>:x: |
-| BlowRatioCommand                 | 吹き飛ばし率      | :white_check_mark: 3<br>:x: | Always set to 100 in vanilla, but can be changed. |
-| BlowDistanceCommand              | 吹き飛ばし距離     | :white_check_mark: 3, 10<br>:x: | All that is required is that SimplePower is at least 1. `相手のダメージ` can be 0. If edited, can be inflicted even if unit misses. |
-| UnitPersonCommand                | 個人判定        | :white_check_mark: 3, 20, 27<br>:x: |
-| UnitJobCommand                   | 兵種判定        | :white_check_mark: 24<br>:x: |
-| UnitGodCommand                   | 紋章士判定       | :white_check_mark:<br>:x: |
-| UnitSkillCommand                 | スキル所持       | :white_check_mark: 0, 3-6, 8-12, 15, 18-19, 24, 27<br>:x: 20-22 | There may be a limit to how much you can repeat this in any `Condition` field. If you need to repeat this just have this command check for a dummy skill instead. Can't check during battle for skills self or other gain during battle. |
-| ExpBattleGiveCountCommand        | 与戦闘経験累積数    | :white_check_mark:<br>:x: |
-| ExpDestroyCountCommand           | 撃破経験累積数     | :white_check_mark:<br>:x: |
-| ExpRodCountCommand               | 杖経験取累積数     | :white_check_mark:<br>:x: |
-| ExpInterferenceCountCommand      | 妨害杖経験累積数    | :white_check_mark:<br>:x: |
-| ExpDanceCountCommand             | 踊り経験累積数     | :white_check_mark:<br>:x: |
-| ReciveAttackCountCommand         | 被攻撃累積数      | :white_check_mark: 7<br>:x: |
-| BattleLastTargetCommand          | 最終戦闘相手      | :white_check_mark: 3<br>:x: | Only checks if regular attack was dealt, does not include engage attacks or chain attacks even if those [`Flag`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) were set. |
-| EngageCountCommand               | エンゲージカウント   | :white_check_mark: 18, 27<br>:x: |
-| EngageCountLimitCommand          | エンゲージカウント限界 | :white_check_mark: 18, 27<br>:x: |
-| BattleDeadCommand                | 死亡          | :white_check_mark:<br>:x: |
-| BattleAliveCommand               | 生存          | :white_check_mark: 17-18<br>:x: |
-| BattleReviveCommand              | 復活          | :white_check_mark:<br>:x: |
+| WeaponLevelSCommand              | Ｓ           | :white_check_mark:<br>:x: |
+| WeaponLevelACommand              | Ａ           | :white_check_mark:<br>:x: |
+| WeaponLevelBCommand              | Ｂ           | :white_check_mark:<br>:x: |
+| WeaponLevelCCommand              | Ｃ           | :white_check_mark:<br>:x: |
+| WeaponLevelDCommand              | Ｄ           | :white_check_mark:<br>:x: |
+| WeaponKindCommand                | 武器の種類       | :white_check_mark: 0, 3-5, 8, 10-12<br>:x: |
 | ItemKindSwordCommand             | 剣           | :white_check_mark: 3, 8, 10-11<br>:x: |
 | ItemKindLanceCommand             | 槍           | :white_check_mark: 3<br>:x: |
 | ItemKindAxeCommand               | 斧           | :white_check_mark: 3<br>:x: |
@@ -791,48 +1346,14 @@ There are more skill commands [here.](https://github.com/AraragiHoozuki/FE-Engag
 | ItemKindRodCommand               | 杖           | :white_check_mark: 3-4, 12<br>:x: |
 | ItemKindFistCommand              | 拳           | :white_check_mark: 3<br>:x: |
 | ItemKindSpecialCommand           | 特殊          | :white_check_mark: 3<br>:x: |
-| RodTypeBasicCommand              | 基本杖         | :white_check_mark:<br>:x: |
+| RodTypeCommand                   | 杖の種類        | :white_check_mark: 3<br>:x: |
+| RodTypeBasicCommand              | 基本杖         | :white_check_mark:<br>:x: | Represents all the other staffs that aren't offensive & don't heal HP? |
 | RodTypeHealCommand               | 回復杖         | :white_check_mark:<br>:x: |
-| RodTypeInterferenceCommand       | 妨害杖         | :white_check_mark: 3<br>:x: |
-| DifficultyCommand                | 難易度         | :white_check_mark:<br>:x: |
-| DifficultyNormalCommand          | ノーマル        | :white_check_mark:<br>:x: |
-| DifficultyHardCommand            | ハード         | :white_check_mark:<br>:x: |
-| DifficultyLunaticCommand         | ルナティック      | :white_check_mark:<br>:x: |
-| GameModeCommand                  | ゲームモード         | :white_check_mark:<br>:x: |
-| GameModeCasualCommand            | カジュアル       | :white_check_mark:<br>:x: |
-| GameModeClassicCommand           | クラシック       | :white_check_mark:<br>:x: |
-| Force1stCommand                  | １軍          | :white_check_mark: 0, 3<br>:x: |
-| Force2ndCommand                  | ２軍          | :white_check_mark: 0<br>:x: |
-| Force3rdCommand                  | ３軍          | :white_check_mark:<br>:x: |
-| GoodCommand                      | 有利          | :white_check_mark: 3, 5, 11<br>:x: |
-| BadCommand                       | 不利          | :white_check_mark: 3, 5, 11<br>:x: |
-| JobRankLowCommand                | 下級職         | :white_check_mark:<br>:x: |
-| JobRankHighCommand               | 上級職         | :white_check_mark: 5<br>:x: |
-| GenderMaleCommand                | 男性          | :white_check_mark: 3, 20<br>:x: |
-| GenderFemaleCommand              | 女性          | :white_check_mark: 3, 20<br>:x: |
-| WeaponLevelSCommand              | Ｓ           | :white_check_mark:<br>:x: |
-| WeaponLevelACommand              | Ａ           | :white_check_mark:<br>:x: |
-| WeaponLevelBCommand              | Ｂ           | :white_check_mark:<br>:x: |
-| WeaponLevelCCommand              | Ｃ           | :white_check_mark:<br>:x: |
-| WeaponLevelDCommand              | Ｄ           | :white_check_mark:<br>:x: |
-| PhaseCurrentCommand              | 自軍          | :white_check_mark:<br>:x: |
-| PhaseOtherCommand                | 他軍          | :white_check_mark:<br>:x: |
-| BattleSideOffenseCommand         | 攻め          | :white_check_mark:<br>:x: |
-| BattleSideDefenseCommand         | 受け          | :white_check_mark: 19<br>:x: |
-| BattleSideChainOffenseCommand    | 援護          | :white_check_mark: 7, 12<br>:x: |
-| BattleSideChainDefenseCommand    | 救援          | :white_check_mark:<br>:x: |
-| PersonIndexCommand               | 個人          | :white_check_mark:<br>:x: |
-| JobIndexCommand                  | 兵種          | :white_check_mark:<br>:x: |
-| ItemIndexCommand                 | アイテム        | :white_check_mark:<br>:x: |
+| RodTypeInterferenceCommand       | 妨害杖         | :white_check_mark: 3<br>:x: | Staves labeled as Offensive staves [here?](https://fireemblemwiki.org/wiki/Staff#Offensive_staves) |
+| AttackAttributeCommand           | 攻撃属性        | :white_check_mark: 3, 8, 12<br>:x: |
 | PhysicalAttributeCommand         | 物理属性        | :white_check_mark: 3, 8, 12<br>:x: |
 | MagicAttributeCommand            | 魔法属性        | :white_check_mark: 3, 8, 12<br>:x: |
-| WalkAttributeCommand             | 歩行属性        | :white_check_mark:<br>:x: |
-| HorseAttributeCommand            | 騎馬属性        | :white_check_mark:<br>:x: |
-| HeavyAttributeCommand            | 重装属性        | :white_check_mark:<br>:x: |
-| FlyAttributeCommand              | 飛行属性        | :white_check_mark:<br>:x: |
-| DragonAttributeCommand           | 竜族属性        | :white_check_mark:<br>:x: |
-| EvilAttributeCommand             | 邪竜属性        | :white_check_mark:<br>:x: |
-| MorphAttributeCommand            | 異形属性        | :white_check_mark:<br>:x: |
+| WeaponAttributeCommand           | 武器属性        | :white_check_mark: 11<br>:x: |
 | NoneAttributeCommand             | 無属性         | :white_check_mark:<br>:x: |
 | FireAttributeCommand             | 炎属性         | :white_check_mark: 11<br>:x: |
 | ThunderAttributeCommand          | 雷属性         | :white_check_mark: 11<br>:x: |
@@ -840,13 +1361,106 @@ There are more skill commands [here.](https://github.com/AraragiHoozuki/FE-Engag
 | IceAttributeCommand              | 氷属性         | :white_check_mark:<br>:x: |
 | LightAttributeCommand            | 光属性         | :white_check_mark:<br>:x: |
 | DarkAttributeCommand             | 闇属性         | :white_check_mark:<br>:x: |
+| UnitAttributeCommand             | ユニット属性      | :white_check_mark:<br>:x: |
+| WalkAttributeCommand             | 歩行属性        | :white_check_mark:<br>:x: |
+| HorseAttributeCommand            | 騎馬属性        | :white_check_mark:<br>:x: |
+| HeavyAttributeCommand            | 重装属性        | :white_check_mark:<br>:x: |
+| FlyAttributeCommand              | 飛行属性        | :white_check_mark:<br>:x: |
+| DragonAttributeCommand           | 竜族属性        | :white_check_mark:<br>:x: |
+| EvilAttributeCommand             | 邪竜属性        | :white_check_mark:<br>:x: |
+| MorphAttributeCommand            | 異形属性        | :white_check_mark:<br>:x: |
+| SupportHitCommand                | 支援命中        | :white_check_mark:<br>:x: |
+| SupportAvoidCommand              | 支援回避        | :white_check_mark:<br>:x: |
+| SupportCriticalCommand           | 支援必殺        | :white_check_mark:<br>:x: |
+| SupportSecureCommand             | 支援必殺回避      | :white_check_mark:<br>:x: |
+| SupportLevelCommand              | 支援レベル       | :white_check_mark:<br>:x: |
+| RangeUnitCountCommand            | 周囲のユニット数    | :white_check_mark: 0, 3, 24<br>:x: |
+| RangeFriendCountCommand          | 周囲の味方数      | :white_check_mark: 0, 3, 5, 12, 18, 20, 27<br>:x: |
+| RangeEnemyCountCommand           | 周囲の敵数       | :white_check_mark: 0, 3, 21, 24<br>:x: |
+| FixedFriendCountCommand          | 行動済みの味方数    | :white_check_mark: 3<br>:x: |
+| FixedEnemyCountCommand           | 行動済みの敵数     | :white_check_mark:<br>:x: |
+| RangeGenderCountCommand          | 周囲の性別数      | :white_check_mark: 20<br>:x: |
+| AroundGenderCountCommand         | 周囲の隣接男女数    | :white_check_mark: 3<br>:x: |
+| UnitAroundCountdCommand          | 隣接ユニット数     | :white_check_mark: 5<br>:x: |
+| RelianceAroundTotalCommand       | 隣接支援合計値     | :white_check_mark: 3<br>:x: |
+| BattleSideCommand                | 立場          | :white_check_mark: 7, 12, 19<br>:x: |
+| BattleSideOffenseCommand         | 攻め          | :white_check_mark:<br>:x: |
+| BattleSideDefenseCommand         | 受け          | :white_check_mark: 19<br>:x: |
+| BattleSideChainOffenseCommand    | 援護          | :white_check_mark: 7, 12<br>:x: |
+| BattleSideChainDefenseCommand    | 救援          | :white_check_mark:<br>:x: |
+| BattleCountCommand               | 総戦闘回数       | :white_check_mark:<br>:x: |
+| BattleDistanceCommand            | 戦闘距離        | :white_check_mark: 3, 11-12<br>:x: |
+| BattlePinchingCommand            | 挟撃中         | :white_check_mark: 4-5<br>:x: |
+| BattleEscortCommand              | 護衛中         | :white_check_mark: 3<br>:x: |
+| BattleArenaCommand               | 闘技場中        | :white_check_mark: 12<br>:x: | Is `闘技場中 = 0` the same as setting the IgnoreTraial [`Flag`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) |
+| BattleSceneResultCommand         | 攻撃結果        | :white_check_mark: 9, 11-13<br>:x: | Name can't have `相手の` as a prefix? Instead, have [`Action="2"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
+| TotalResultCommand               | 総攻撃結果       | :white_check_mark: 12, 18<br>:x: |
+| BattleSceneResultMissCommand     | ミス          | :white_check_mark: 9, 11-12<br>:x: |
+| BattleSceneResultHitCommand      | ヒット         | :white_check_mark: 9<br>:x: |
+| BattleSceneResultCriticalCommand | 必殺          | :white_check_mark: 12, 18<br>:x: |
+| BattleSceneResultBreakCommand    | ブレイク        | :white_check_mark: 8, 13<br>:x: |
+| BattleSceneResultEfficacyCommand | 特効          | :white_check_mark: 12<br>:x: |
+| BattleChainAttackCountCommand    | チェインアタック回数  | :white_check_mark: 6<br>:x: 5 |
+| BattleChainGuardCountCommand     | チェインガード回数   | :white_check_mark:<br>:x: |
+| BattleChainAttackDefeatCommand   | チェインアタック撃破数 | :white_check_mark:<br>:x: |
+| UnitAttackCommand                | ユニット攻撃力     | :white_check_mark: 3, 6-8<br>:x: |
+| UnitDefenseCommand               | ユニット防御力     | :white_check_mark:<br>:x: |
+| AttackCommand                    | 攻撃力         | :white_check_mark: 3, 7<br>:x: |
+| DefenseCommand                   | 防御力         | :white_check_mark:<br>:x: |
+| HitCommand                       | 命中値         | :white_check_mark: 3, 5<br>:x: | Pre calc hit. |
+| CriticalCommand                  | 必殺値         | :white_check_mark: 3<br>:x: | Pre calc crit. |
+| SimplePowerCommand               | 威力          | :white_check_mark: 3, 5-8, 10<br>:x: 11, 12 | Mid calc. Commonly referred to as true damage when `ActOperations="+;" & true defense when `ActOperations="-;".  If unit has + as it's act operations, it usually means they will deal + whatever number is inserted in `ActValues`.<br><br>DamageCommand however has final say in what the damage turns out to be.<br><br>If any `SID` is causing SimplePower to go below 1, even if the minimum is set to 1 in Calculator.xml, enemies will ignore you in Maddening. You'll also need those skills' [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & have the max [Function](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) & the number 1 in `ActValues` . |
+| SimpleHitCommand                 | 命中率         | :white_check_mark: 3, 7, 12<br>:x: | Post calc hit. Maddening mode enemies will attack if the minimum in Calculator.xml `Param 命中率計算` is 1. |
+| SimpleCriticalCommand            | 必殺率         | :white_check_mark: 3, 7, 12<br>:x: | Post calc crit. [`ActOperations="-;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) doesn't affect Command? Instead you can have [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & subtract it in `ActValues`. |
+| AvoidCommand                     | 回避値         | :white_check_mark: 3, 5<br>:x: |
+| SecureCommand                    | 必殺回避        | :white_check_mark: 3<br>:x: | Affects Dodge. |
+| ContinuousCommand                | 攻撃速度        | :white_check_mark: 2, 15<br>:x: |
+| HealCommand                      | 回復          | :white_check_mark: 12<br>:x: |
+| DamageCommand                    | ダメージ        | :white_check_mark: 11-12<br>:x: | Has final say in what the damage will be. If it equals 0, then that means damage will likely be 0.<br><br>Name on its own affects damage taken. Name with `相手の` prefix, `相手のダメージ`, affects damage dealt. |
+| BattleTimesCommand               | 手番回数        | :white_check_mark: 3-6, 11-13, 15<br>:x: 1, 2 | Affects Order. |
+| ActionCountCommand               | 行動回数        | :white_check_mark: 3, 5-6, 11<br>:x: |
+| AttackCountCommand               | 攻撃回数        | :white_check_mark: 3, 5-7, 11<br>:x: |
+| TotalDamageCommand               | 総ダメージ       | :white_check_mark:<br>:x: |
+| TotalOrderCommand                | 総手番回数       | :white_check_mark: 6-7, 11-12<br>:x: |
+| TotalActionCommand               | 総行動回数       | :white_check_mark: 7, 11<br>:x: |
+| TotalAttackCommand               | 総攻撃回数       | :white_check_mark: 11-12<br>:x: |
+| TemporaryCommand                 | 一時変数        | :white_check_mark: 8, 12, 18<br>:x: | Used as a temporary variable. |
 | SkillIndexCommand                | スキル         | :white_check_mark:<br>:x: |
-| MoveCostCommand                  | 移動コスト       | :white_check_mark: 2<br>:x: |
+| UnitSkillCommand                 | スキル所持       | :white_check_mark: 0, 3-6, 8-12, 15, 18-19, 24, 27<br>:x: 20-22 | There may be a limit to how much you can repeat this in any `Condition` field. If you need to repeat this just have this command check for a dummy skill instead.<br><br>Is able to check during battle for skills self or other gain during battle (see Hobble), but is very limited in its ability to do so? |
+| SkillCorrectCommand              | スキル確率補正     | :white_check_mark: 3<br>:x: | This as an `ActName` doesn't affect skills that use ProbabilitySkill that are just [`Flag`s?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) Those being Bonded Shield, Dual Assist(+), Seconds?, Lost & Found. Doesn't affect the chances of skills with GodSkillCorrectCommand as a `Condition`.  |
+| GodSkillCorrectCommand           | 神将スキル確率補正   | :white_check_mark: 3<br>:x: |
+| ProbabilitySkillCommand          | スキル確率       | :white_check_mark: 0, 3, 6, 8-12 17-18 26-27<br>:x: |
+| ProbabilityGodSkillCommand       | 神将スキル確率     | :white_check_mark: 9<br>:x: | Only used in Divine Pulse(+) in vanilla. |
+| BlowRatioCommand                 | 吹き飛ばし率      | :white_check_mark: 3<br>:x: | Always set to 100 in vanilla, but can be changed. |
+| BlowDistanceCommand              | 吹き飛ばし距離     | :white_check_mark: 3, 10<br>:x: | All that is required is that SimplePower is at least 1. `相手のダメージ` can be 0. If edited, can be inflicted even if unit misses. |
+| PersonIndexCommand               | 個人          | :white_check_mark:<br>:x: |
+| UnitPersonCommand                | 個人判定        | :white_check_mark: 3, 20, 27<br>:x: | Checks for PID. |
+| JobIndexCommand                  | 兵種          | :white_check_mark:<br>:x: |
+| UnitJobCommand                   | 兵種判定        | :white_check_mark: 0, 24<br>:x: | Checks which class unit is in, specifically JID. |
+| UnitGodCommand                   | 紋章士判定       | :white_check_mark:<br>:x: | Checks for specific emblem, specifically GID? |
+| ReciveAttackCountCommand         | 被攻撃累積数      | :white_check_mark: 7<br>:x: | Used exclusively in Great Aether Dragon class type version. |
+| BattleLastTargetCommand          | 最終戦闘相手      | :white_check_mark: 3<br>:x: | Only checks if regular attack was dealt, does not include engage attacks or chain attacks even if those [`Flag`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) were set. |
+| BattleDeadCommand                | 死亡          | :white_check_mark:<br>:x: |
+| BattleAliveCommand               | 生存          | :white_check_mark: 17-18<br>:x: |
+| BattleReviveCommand              | 復活          | :white_check_mark:<br>:x: |
+| DifficultyCommand                | 難易度         | :white_check_mark:<br>:x: |
+| DifficultyNormalCommand          | ノーマル        | :white_check_mark:<br>:x: |
+| DifficultyHardCommand            | ハード         | :white_check_mark:<br>:x: |
+| DifficultyLunaticCommand         | ルナティック      | :white_check_mark:<br>:x: |
+| GameModeCommand                  | ゲームモード         | :white_check_mark:<br>:x: |
+| GameModeCasualCommand            | カジュアル       | :white_check_mark:<br>:x: |
+| GameModeClassicCommand           | クラシック       | :white_check_mark:<br>:x: |
 | VsyncCommand                     | vsync         | :white_check_mark:<br>:x: |
 | TurnCommand                      | ターン          | :white_check_mark: 0, 27<br>:x: |
 
+<img width="1280" height="720" alt="Enemy Team Unit - Shows Skill Gained During Battle In UI - After Battle" src="https://github.com/user-attachments/assets/abd235fd-ccfa-486a-abd7-e037daa3b156" />
+
+</details>
+
 ### UnitStatus
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) 
+<details>
+<summary>Click</summary>
+
 A list made for use with [Bad's Skill Commands Plugin](https://gamebanana.com/mods/574346), this is a list of potentially usable states that can be checked for.
 
 Ignore if not using the above plugin, or if you are not [code modding](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading).
@@ -917,12 +1531,21 @@ Ignore if not using the above plugin, or if you are not [code modding](https://g
 | CannonMask                       | 30064771072           |
 | ReactionMask                     | 1835008           |
 | SaveMask                         | -1           |
+</details>
 
 ## Noteworthy Skills
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are a list of noteworthy skills that the game uses in Engage attacks, status application, etc. 
+<details>
+<summary>Click</summary>
+
+The following are a list of noteworthy skills that the game uses in Engage attacks, status application, etc.
+
+</details>
 
 ### Engage Attacks
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) `SID_エンゲージ技_汎用設定` | Generic Engage Attack Settings<br>
+<details>
+<summary>Click</summary>
+
+`SID_エンゲージ技_汎用設定` | Generic Engage Attack Settings<br>
 Sets the following default values for engage attacks:
 |||
 |-|-|
@@ -933,8 +1556,15 @@ Sets the following default values for engage attacks:
 | Actions (Number of attacks per attack i.e. brave): | 1 |
 | Opponent Moves (Counters): | 0 |
 
+`SID`s in God.xml `EngageAttack` are able to show up as commands regardless of [`Timing`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)
+
+</details>
+
 ### Not Dummy Skills
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) All? of these skills appear to be dummy skills but are actually not. The game searches for the string within `SID` to execute their function somewhere else.
+<details>
+<summary>Click</summary>
+
+All? of these skills appear to be dummy skills but are actually not. The game searches for the string within `SID` to execute their function somewhere else.
 | Skill.xml Name | Name Ingame or [DeepL Translation](https://www.deepl.com/en/translator) | Description |
 |-|-|-|
 | SID_主人公 | SID_Protagonist | Set in Person.xml, in Alear's `CommonSids`. |
@@ -949,16 +1579,33 @@ Sets the following default values for engage attacks:
 | SID_地形ダメージ無効 | SID_Terrain Damage Immunity | When units with Armored class type are engaged with Emblem Tiki, they gain this skill. |
 | SID_異形兵 | SID_Abnormal Soldier | Likely related to the Corrupted. |
 | SID_大好物 | Favorite Food | Allows unit to gain full Engage Charge after unit consumes item. May only work if Meal's Item.xml `UseType="2"`. |
-| SID_竜石装備 | SID_Dragon Stone Equipment | This skill must be set in Job.xml `Skills` so units can use Dragonstones. |
-| SID_弾丸装備 | SID_Bullet Equipment | This skill must be set in Job.xml `Skills` so units can use Cannonballs. |
+| SID_竜石装備 | SID_Dragon Stone Equipment | This skill must be set in Job.xml `Skills` so units can use Dragonstones. You'll also need Person.xml entries for every person you want to be able to transform as well as AssetTable.xml entries. Attached is an incomplete zip: [Dragonstones Animations For Everyone.zip](https://github.com/user-attachments/files/23143760/Dragonstones.Animations.For.Everyone.zip) You'll need to put the XML entries into proper XML files. |
+| SID_弾丸装備 | SID_Bullet Equipment | This skill must be set in Job.xml `Skills` so units can use Cannonballs.<br><br> If you want units to use Cannonballs & Dragonstones but under certain conditons, you have to be very specific.<br><br>For example, if you want it so that `SID_竜石装備` & `SID_弾丸装備` is disabled when unit isnt engaged with a specific emblem, you have to have a specific `SID` written in God.xml `EngageSkills` that the `SyncConditions` of `SID_竜石装備` & `SID_弾丸装備` refer to when syncing to a skill with higher `Priority`. Check data block below. |
 | SID_契約 | Contract | Allows unit to use Contract, gained when engaged with Emblem Veronica. |
 | SID_エンチャント | SID_Enchant | Allows unit to use Weapon/Item Surge. Enchanter skill.|
 | SID_輸送隊 | Convoy | Allows unit to access Convoy. Enchanter skill. |
 | SID_追加アイテム1 | SID_Additional Item 1 | Set in Item.xml `EquipSids` of Dragonstones & Nel's Fell Xenologue's dragon breaths. |
 | SID_三級長_アラドヴァル | SID_Third-Grade Leader_Aradval | Set in Item.xml in the `EquipSids` of Areadbhar. |
 
+Skill below also checks if units are in a specific class.
+
+```
+			<Param Out="" Sid="SID_Engaged_With_Leif" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_敵エンゲージ技ダメージ軽減;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_竜石装備" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="スキル所持(&quot;Engaged_With_Leif&quot;) == 0 &amp;&amp; 兵種判定(&quot;マージカノン&quot;);" SyncSids="SID_Disable_Equip_Dragonstones;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Disable_Equip_Dragonstones" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_弾丸装備" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="スキル所持(&quot;Engaged_With_Leif&quot;) == 0 &amp;&amp; (兵種判定(&quot;裏邪竜ノ娘&quot;) || 兵種判定(&quot;裏邪竜ノ子&quot;));" SyncSids="SID_Disable_Equip_Cannonballs;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Disable_Equip_Cannonballs" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+`SID_Engaged_With_Leif` is synced to `SID_敵エンゲージ技ダメージ軽減` because God.xml `EngageSkills` has a hardcoded limit of 2 `SID`s.
+
+</details>
+
 ## To Do List/Need Testing
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Will fill this list out eventually, but things that require testing or research are currently marked as such. 
+<details>
+<summary>Click</summary>
+
+Will fill this list out eventually, but things that require testing or research are currently marked as such. 
 
 Identifying terminology:
 
@@ -967,8 +1614,72 @@ Identifying terminology:
 | **Needs research**| The specific changes, or full extent of changes, made by a certain value are unknown. |
 | **Needs testing** | The specific changes made by a certain value are generally understood, but require further testing to be confirmed. |
 
+Here are two skills that confuse wexiyeb618, taken from their gamedata edit pack. Can they reach their full intention with just XML edits?
+
+```
+[MSID_H_StaffChip]
+Each time unit uses staff on
+self/allies/foes, foe & their
+adjacent allies' HP are
+reduced by their Max HP * 0.2.
+Foe's HP can't go below 1.
+```
+
+Note that everyone in wexiyeb618's gamedata editpack has Self Healing as in innate skill.
+
+```
+			<Param Out="" Sid="SID_StaffChip_Trigger_WithFoe" Name="MSID_StaffChip" Help="MSID_H_StaffChip" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="自己回復" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="4" Target="1" Frequency="0" Stand="0" Action="1" Condition="武器の種類 == 杖" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IsFoe_Was_StaffChip_Triggered;" RemoveSids="" SyncConditions="" SyncSids="SID_StaffChip_Trigger_WithAlly;SID_Give_ToFoes_If_Foe_Had_StaffChip_Minus_20Percent_MaxHP_ToAllies_AndSelf;SID_Give_ToAllies_If_Ally_Had_StaffChip_Minus_20Percent_MaxHP_ToFoes;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="2048" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_StaffChip_Trigger_WithAlly" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="自己回復" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="4" Target="2" Frequency="0" Stand="0" Action="1" Condition="武器の種類 == 杖" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_IsAlly_Was_StaffChip_Triggered;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="2048" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IsFoe_Was_StaffChip_Triggered" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="1" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_IsAlly_Was_StaffChip_Triggered" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="1" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Give_ToFoes_If_Foe_Had_StaffChip_Minus_20Percent_MaxHP_ToAllies_AndSelf" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="20" Target="1" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_If_Foe_Had_StaffChip_Minus_20Percent_MaxHP_ToAllies_AndSelf;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Give_ToAllies_If_Ally_Had_StaffChip_Minus_20Percent_MaxHP_ToFoes" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="20" Target="2" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="SID_If_Ally_Had_StaffChip_Minus_20Percent_MaxHP_ToFoes;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_If_Foe_Had_StaffChip_Minus_20Percent_MaxHP_ToAllies_AndSelf" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="18" Target="0" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;IsFoe_Was_StaffChip_Triggered&quot;)" ActNames="HP;" ActOperations="=;" ActValues="max(HP - 相手のMaxHP*0.2, 1);" AroundCenter="1" AroundTarget="1" AroundCondition="" AroundName="相手のHP" AroundOperation="=" AroundValue="max(相手のHP - 相手のMaxHP*0.2, 1)" GiveTarget="1" GiveCondition="" GiveSids="" RemoveSids="IsFoe_Was_StaffChip_Triggered;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="1" RangeAdd="0" RangeExtend="0" Flag="2049" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_If_Ally_Had_StaffChip_Minus_20Percent_MaxHP_ToFoes" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="18" Target="0" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;IsAlly_Was_StaffChip_Triggered&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="2" AroundCondition="" AroundName="相手のHP" AroundOperation="=" AroundValue="max(相手のHP - 相手のMaxHP*0.2, 1)" GiveTarget="1" GiveCondition="" GiveSids="" RemoveSids="IsAlly_Was_StaffChip_Triggered;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="1" RangeAdd="0" RangeExtend="0" Flag="2049" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
+
+When staves like Fortify & Nodus are used, the staff chip will only be applied against one foe. The foe that gets their HP chipped is priortized by being beside the ally with the least amount of HP. What happens when two allies have the least amount of HP? Why does this happen?
+
+```
+[MSID_H_PrivateSkill_El]
+Every time foe initiates combat against
+ally Nel can support with, grants
+Crit+17 to unit (max Crit+102).
+Effect lasts for one battle.
+Skill icon pops up start of phase
+& during battle if effect is active.
+```
+
+###### Timing 19 Data Block
+
+```
+			<Param Out="" Sid="SID_守護者" Name="MSID_PrivateSkill_El" Help="MSID_H_PrivateSkill_El" CommandName="MSID_PrivateSkill_El" CommandHelp="MSID_H_PrivateSkill_El" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;) || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;Nel_Has_Crit_FromPersonal&quot;) == 0" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果;SID_守護者2;" RemoveSids="SID_守護者;" SyncConditions="" SyncSids="SID_Remove_Nel_PersonallSkillPlus_Give_Base;SID_守護者_アイコン表示判定用_T27;SID_守護者_アイコン表示判定用_T5;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者2" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;)  || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;守護者_効果&quot;) == 1" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果2;SID_守護者3;" RemoveSids="SID_守護者2;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者3" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;)  || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;守護者_効果2&quot;) == 1" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果3;SID_守護者4;" RemoveSids="SID_守護者3;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者4" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;)  || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;守護者_効果3&quot;) == 1" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果4;SID_守護者5;" RemoveSids="SID_守護者4;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者5" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;)  || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;守護者_効果4&quot;) == 1" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果5;SID_守護者6;" RemoveSids="SID_守護者5;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者6" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="19" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="1" AroundTarget="1" AroundCondition="相手の立場 == 受け &amp;&amp; (相手の個人判定(&quot;ディアマンド&quot;) || 相手の個人判定(&quot;ミスティラ&quot;) || 相手の個人判定(&quot;ヴェイル&quot;) || 相手の個人判定(&quot;セレスティア&quot;) || 相手の個人判定(&quot;リュール&quot;)  || 相手の個人判定(&quot;ラファール&quot;) || 相手の個人判定(&quot;イル&quot;)) &amp;&amp; スキル所持(&quot;守護者_効果5&quot;) == 1" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者_効果6;SID_守護者;" RemoveSids="SID_守護者6;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="1" RangeO="99" RangeAdd="0" RangeExtend="0" Flag="16384" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Nel_Has_Crit_FromPersonal" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="0" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="1" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="17;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果2" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="2" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="34;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果3" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="3" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="51;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果4" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="4" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="68;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果5" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="5" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="85;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_効果6" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="6" Layer="0" Order="0" Cycle="6" Life="1" Timing="3" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="必殺値;" ActOperations="+;" ActValues="102;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="SID_Nel_Has_Crit_FromPersonal;" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="65" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="65536" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="エフェクト無し" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Remove_Nel_PersonallSkillPlus_Give_Base" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="18" Target="0" Frequency="0" Stand="2" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_守護者;" RemoveSids="SID_守護者2;SID_守護者3;SID_守護者4;SID_守護者5;SID_守護者6;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_アイコン表示判定用_T27" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="27" Target="0" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;Nel_Has_Crit_FromPersonal&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="" RemoveSids="SID_個人ダミー;" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="0" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_守護者_アイコン表示判定用_T5" Name="MSID_PrivateSkill_El" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="守護者" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="5" Target="0" Frequency="0" Stand="0" Action="0" Condition="スキル所持(&quot;Nel_Has_Crit_FromPersonal&quot;)" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="64" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="汎用スキル" InheritanceCost="0" InheritanceSort="0" />
+```
+
+Why is it that when an ally doesn't defeat a foe who initiated, then can't defeat another foe who initiated within the same enemy phase, `IconLabel` pops up more than once & unit gains more than one buff?
+
+</details>
+
 ### XML Symbols
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Certain special symbols are not translated when viewing the raw text of an XML document. This is not an issue if you are using EngageXml to view the files in an xlsx document. 
+<details>
+<summary>Click</summary>
+
+Certain special symbols are not translated when viewing the raw text of an XML document. This is not an issue if you are using EngageXml to view the files in an xlsx document. 
 
 These are the symbols and their definitions: 
 | Special Character | Format |
@@ -983,10 +1694,14 @@ It should be noted that this is still easily readable, as all symbols are just t
 
 Inequality symbols may also be combined with ‘=’ like so:<br>
 &amp;lt;=	| <=<br>
-&amp;lt;=	| >= 
+&amp;lt;=	| >=
+</details>
 
 ### Basic Terminology
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are **brief** descriptions of basic terminology/concepts that you should understand to take full advantage of the skills document.
+<details>
+<summary>Click</summary>
+
+The following are **brief** descriptions of basic terminology/concepts that you should understand to take full advantage of the skills document.
 
 **Boolean** - A data type in programming that can only be true or false. 
 
@@ -994,8 +1709,13 @@ Inequality symbols may also be combined with ‘=’ like so:<br>
 
 **Operand** - Any value/variable that is manipulated by an operator. 
 
+</details>
+
 ### Operators
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) There are various operators you can use in conditions and/or skill functions.
+<details>
+<summary>Click</summary>
+
+There are various operators you can use in conditions and/or skill functions.
 
 Including the operators in [Operation](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation), you can use % & these logical operators.
 
@@ -1012,8 +1732,13 @@ Including the operators in [Operation](https://github.com/DivineDragonFanClub/Ly
 | <= | Less Than/Equal To | If the left operand is less than or equal to the right operand, returns true. |
 | !=  | Not Equal To | If the left operand is not equal to the right operand, equals true. |
 
+</details>
+
 ### Common Math Functions
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Here are some very basic explanations of common math commands you may see or are usable in the skills file. Mainly for people who are familiar with the mathematical concepts, but not with the programming terminology. If you don’t understand any of them, look for resources online. 
+<details>
+<summary>Click</summary>
+
+Here are some very basic explanations of common math commands you may see or are usable in the skills file. Mainly for people who are familiar with the mathematical concepts, but not with the programming terminology. If you don’t understand any of them, look for resources online. 
 
 x etc can be a number, or an expression that is calculated before the function is performed.
 
@@ -1031,15 +1756,20 @@ x etc can be a number, or an expression that is calculated before the function i
 | `strlen([string])` | Returns the length of the string. |
 | `rand(x, y)` | Returns a random number where x and y are the range. (Inclusive) |
 
+</details>
+
 ### Common Skill Data Types
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) The following are the (thus far undefined) data types that you’ll run into in the skills file. These are the data-types defined found in the header table at the top of the file.
+<details>
+<summary>Click</summary>
+
+The following are the (thus far undefined) data types that you’ll run into in the skills file. These are the data-types defined found in the header table at the top of the file.
 
 PublicFile -<br>
 PublicString - I may not bother defining these there’s not much point.
 
 **String** - A data type that represents a sequence of characters, typically enclosed with `""`. Often used for names and other values that need to be represented with text. 
 
-**String []</strong> - An array data type that can hold multiple strings. Each string must end in `;`.
+**String []** - An array data type that can hold multiple strings. Each string must end in `;`.
 
 **Float** - A data type that represents a floating-point number (i.e. a number with a decimal point). Can be positive or negative. 
 
@@ -1066,16 +1796,30 @@ u32 = 0 - 4,294,967,295
 s8 = -128 - 127<br>
 s16 = -32768 - 32767<br>
 s32 = -2,147,483,648 - 2,147,483,648
+</details>
 
 ### Skill Command Translations
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Provided by Araragi [here.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
+<details>
+<summary>Click</summary>
+
+Provided by Araragi [here.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
+
+</details>
 
 ## Credits
-[Back to Fields.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Fields) Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
+<details>
+<summary>Click</summary>
+
+Portions of this page was written with information from community documentation [found here.](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd)
 
 Originally authored by Draz, the original credits have been appended here. Some contributors from this document may not be properly credited and are encouraged to add their names and contributions to these credits if desired.
 
+</details>
+
 ### Community Documentation Credits
+<details>
+<summary>Click</summary>
+
 * Author: `Draz`
 
 Thanks to the following contributors:
@@ -1092,3 +1836,5 @@ Thanks to the following contributors:
 Everyone else who fixed mistakes in the [Google Doc](https://docs.google.com/document/d/1Oix1sVU-tN-hMYy1O7wRCTykntiuuBcYJSxm-sZeerc/edit#heading=h.sb0nhpe8owkd) & to all who helped who remain anonymous.
 
 With information from Araragi’s [Skill Enums](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/Enums.md) & [Skill Acts documentation.](https://github.com/AraragiHoozuki/FE-Engage-mods/blob/main/SkillActs.yaml)
+
+</details>
