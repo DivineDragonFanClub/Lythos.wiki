@@ -36,7 +36,7 @@ When you're adding new skills & they don't need to be anywhere else, to make it 
 | Group | Fields | 
 |-------|--------|
 | Naming | `Out` - Unknown & unused, its data type is PublicFile.<br><br>`SID` - A unique ID to identify and assign skills. If within the string after `SID_` matches the name of an `IconLabel`, that becomes the `IconLabel` of the skill.<br><br>**Total Possible Unique Skill/`SID`s: 4096**<br><br>`Name` - A Message ID to give the skill a name that will be displayed on UI. If you want your `IconLabel` to pop up during activation, all that is required is that a string is within `Name`, doesn't matter if Message ID doesn't exist. Time Crystal & just the [Battle Info Command Window](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/216994/), (not the Action Command Window) use this string.<br><br>`Help` - A Message ID to give the skill help text displayed to describe the skill's effects.<br><br>`CommandName` - A Message ID to give the skill a name in the Action Command Window (alongside Wait, Engage, etc) during battle.<br><br>`CommandHelp` - A Message ID to give the skill a brief description in the Action Command Window.<br><br>`CommandWarning` - A Message ID to give a notification when a command is selected and cannot be activated. Used for Hector's Piercing Glare. Only works with `Timing` 22 & 24.<br><br>[Click here to see how you get `Name`, `Help`, `CommandName`, `CommandHelp`, `CommandWarning` to show ingame.](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) |
-| Grouping | `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins. You select this skill command to access the branch skill commands which contain the actual skill affects. Mostly a dummy skill.<br><br>This skill will not show in the command menu if unit doesn't have at least 1 sub command.<br><br>Only works with `Timing` 21-23. Cannot have a `RootCommandSid` within a `RootCommandSid`.<br><br>There's a difference between obtaining the `RootCommandSid` that syncs to the Branch Command `SID`s & just the Branch Command `SID`s via Item.xml `PassiveSids`.<br><br>For reasons currently unknown, when you obtain a `RootCommandSid` that syncs to their Branch Command `SID`s, you are able to use [Range_CountCommands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) & it will work just fine.<br><br> When you obtain just Branch Commands & you have the `RootCommandSid`, you're forced to use [UnitSkillCommand](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) if you want to emulate [Range_CountCommands.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) |
+| Grouping | `RootCommandSid` - The root command of a skill. Used for Corrin/Camilla's Dragon Veins. You select this skill command to access the branch skill commands which contain the actual skill affects. Mostly a dummy skill.<br><br>This skill will not show in the command menu if unit doesn't have at least 1 sub command.<br><br>Only works with `Timing` 21-23. Cannot have a `RootCommandSid` within a `RootCommandSid`.<br><br>If branch commands `SID`s are obtained through Skill.xml, may only show those commands if inserted in `SyncConditions`.<br><br>There's a difference between obtaining the `RootCommandSid` that syncs to the Branch Command `SID`s & just the Branch Command `SID`s via Item.xml `PassiveSids`.<br><br>For reasons currently unknown, when you obtain a `RootCommandSid` that syncs to their Branch Command `SID`s, you are able to use [Range_CountCommands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) & it will work just fine.<br><br> When you obtain just Branch Commands & you have the `RootCommandSid`, you're forced to use [UnitSkillCommand](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) if you want to emulate [Range_CountCommands.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Skill-Commands) |
 | Icons | [`IconKind`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconKind) & [`IconLabel`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#IconLabel)<br><br>`IconBmap` - The icon used in the battle map on the bottom right of the tile the map character model is on. The same place where Poison icons are placed. The game just uses the pictures labeled as Effect Icons located [here](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/sheet/210389/) as `IconBmap`'s, but anything can be used as an `IconBmap`. As long as you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites). |
 | Basic [Enums](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Enums) | `Priority` - There are two ranges of `Priority` which do two different things & have different properties. If you edit the `Priority` of a skill currently active in a map, then [Reload game data,](https://github.com/Raytwo/Cobalt/wiki/Game-data-reload) then go back to the map, the game will freeze.<br><br>**`Priority` 1-50** - Skills like Speedtaker & Level Boost swap out sub-skills to increase in power work by being next to each other and in ascending priority order in Skill.xml.<br><br>Skills with higher priorities will override skills above it that have lower priority that isn't 0.<br><br>Used for upgrading skills such as Vantage to Vantage+. Leave at `0` if skill does not have an upgrade.<br><br>Individiual `SID`s are unable to `GiveSids` & `RemoveSids` at the same time if they belong to the same `Priority` group.<br><br>**Maximum Number Skill Groups: 255**<br><br>**`Priority` 100-255** - Used by Veronica's Book of Worlds. Allows skills to stack on top of each other instead of overriding the previous one.<br><br>[`Layer`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Layer) [`Order`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Order)<br><br>[`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) & [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life)<br><br>[`Timing`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) [`Frequency`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Frequency) [`Stand`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Stand) [`Action`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
 | [Conditionals](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Conditionals) | `Condition` - What needs to be fulfilled in order for the skill to take effect. The game doesn't accept `Condition`s like these, maybe because the game can't check if two different Skill acts added together are greater than something? `(技 + 幸運) &gt;= 50`.<br><br>If you put a skill command in any type of `Condition` which is incomptible with the `Timing` or write it incorrectly, the skill will trigger/give/sync regardless. |
@@ -85,7 +85,7 @@ The type of icon, the default value is `0`. Used for effectiveness at a value of
 
 The icon the skill will use. Icons are automatically assigned by `SID` but this field can give a skill a different icon. Anything can be used as `IconLabel`, as long as its `IconKind="0"` and you follow the [rules](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites).
 
-If red Enemy Team gains skills with non-invisible `IconLabel`s during battle, if they have room for it, it will show in the UI while they have it. Max 4.
+If red Enemy Team gains skills with visible `IconLabel`s during battle, if they have room for it, it will show in the UI while they have it. Max 4.
 
 <img alt="Enemy Team Obtaining Skill Icons" src="https://github.com/user-attachments/assets/5e83d607-9f43-400a-ba0b-85a685e73a53" />
 
@@ -164,7 +164,7 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | If `Condition` is fulfilled, skill is also active outside of chapters/skirmishes. If skill with this `Cycle` is gained outside of combat (& staff use/dance?), skill will persist after chapter/skirmish is complete. |
+| 0 | None | If gained during chapter/skirmish, & ?`Priority` is below 0? skill can persist after chapter/skirmish is complete. |
 | 1 | Map | Refers to the duration of a chapter. |
 | 2 | PhaseBefore | Counter goes up at the beginning of turn. |
 | 3 | PhaseAfter | Counter goes up at the end of turn. Is there a significant difference between `Cycle="2"` & `Cycle="3"`? |
@@ -187,7 +187,7 @@ During combat (& staff/dance?) animation, a maximum of 6 `IconLabel`s can pop up
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | Unknown/**Needs Testing** - The only significant difference known between this `Timing` & `Timing` 1 is that this Timing can be used as a [AssetTable condition.](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable#common-conditions) |
+| 0 | None | Unknown/**Needs Testing** - The only significant difference known between this `Timing` & `Timing` 1 is that this Timing can be used as a [AssetTable condition?](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable#common-conditions) |
 | 1 | Always | Skill is always active. Used in skills that affect [`EnhanceValue.`Stats](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#stat-enhancements), skills that sync to skills that affect [`BadIgnore`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#BadIgnore) & Wind God. It doesn't seem `Timing="1"` is necessary for those type of skills to work.<br><br>Can't give skills to others in map. |
 | 2 | BattleBefore | Skill can activate before battle calculations are taken into effect, and specifically used for Attack Speed related skills, such as Air Raid, Chaos Style, and the enemy-only Darting Blow and Darting Stance. |
 | 3 | BattleDetail | Skill can activate just before battle calculations are done for the pre-battle information screen. Used for many skills, including Fairy-Tale Folk, Fair Fight, Share Spoils, etc. |
@@ -208,7 +208,7 @@ During combat (& staff/dance?) animation, a maximum of 6 `IconLabel`s can pop up
 | 18 | BattleAfter | Usually used for skills that have after battle effects like Draconic Hex, Dreadful Aura, and Savage Blow. Can execute `ActNames` & `AroundName` at the same time. |
 | 19 | Around | Skill activates when condition occurs around the unit after battle/staff use. Used in skills such as ‘Get Behind Me’.<br><br>If you want to make a skill like Speedtaker using this `Timing`, you have to give a near copy of this skill, (it still needs a different `SID`) & the stat buff for each copy. [Example.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-19-Data-Block)<br><br> The skill can trigger up to 6 times in a phase.<br><br>Can't execute `ActNames` & `AroundName` at the same time, if both can execute, will only execute `ActNames`. |
 | 20 | Support | Skill is active constantly (assuming conditions are fulfilled), providing support to nearby allies. Used in skills such as ‘Mentorship’.<br><br>A maximum of 11 Skill Effect Icons can be shown at a time. [Picture.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-20-Picture)<br><br>Skills given only if unit[s] are within range, if not in range, then no more given skill.<br><br>The game will prioritize showing skill icons that are located higher in the Skill.xml file, if you go over 11 Skill Effect icons.<br><br> Cannot give a skill with a `Timing` of 20 or over.<br><br>In order for a Skill Effect Icon to show up on the top left, a skill with `Timing="20"` has to have a skill in its `GiveSids`. The skill given can be a skill that does nothing.<br><br>In order to show Skill Effect icon when Item with Item.xml [`UseType="31"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) is used, the `Timing="20"` `SID` must be written in that item's Item.xml `GiveSids`. Can't show Skill Effect icon when obtained through this method by `GiveSids` or `SyncSids` in Skill.xml.|
-| 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’.<br><br>If you want to give skills that last more than a battle, you need the skill within the `GiveSids` of the `Timing="21"` skill to be the skill that gives the skill that lasts more than just a battle. |
+| 21 | BattleCommand | Skill is activated when using a specific command menu selection that affects combat. Typically for combat art skills and gambits. Used in skills such as ‘Echo’, ‘Flame Gambit’ and ‘Run Through’.<br><br>If you want to give skills that last more than a battle, you need the skill within the `GiveSids` of the `Timing="21"` skill to be the skill that gives the skill that lasts more than just a battle. [Example.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-21-Data-Block) |
 | 22 | ActionCommand | Skill is activated when using a specific command menu selection that forces the unit to commit an action. Another unit must be in range in order for command to show up. Typically for movement/reposition skills. Used in skills such as Swap, Shove & Pivot.<br><br>When [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) doesn't equal 1 or 2, the skill can be used against anyone & the battle forecast will show the combat forecast against that unit, but they don't actually fight. You can't disable this through XML edits but you can make the skill so that the forecast doesn't show them fighting each other. This is through giving the unit themselves a skill that affects the battle forecast. This seems to be the only type of skill that can be given to self using this `Timing`.<br><br>Can't check if stats like Defense are specific range of numbers? |
 | 23 | OverlapCommand | **Needs testing.** Skill is activated when using a specific command menu selection that affects nearby tiles. Used in Corrin/Camilla’s Dragon Veins.<br><br>Can't give skills using this `Timing`. Can't be used if `OverlapRange` has Emblem Energy tile within range.<br><br>Only checks for `Condition`s if https://github.com/UndertaleAlphys/DragonVeinFix is installed. |
 | 24 | SupportCommand | Skills with this `Timing` must have their [`Target="2"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) in order to work. With workarounds, just with XML edits, we're able to give skills to foes.<br><br>[An example that mantains the range preview while only giving skills to foes after use.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-24-Data-Block-1)<br><br>[An example that maintains the range preview while only giving skills to foes & allies after use.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing-24-Data-Block-2)<br><br>Skill is activated when using a specific command menu selection that affects the unit &/or nearby allies. Even if [`GiveTarget="1"`,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#GiveTarget) will give skills to allies if `RangeO` is at least 1.<br><br>Used in Byleth’s ‘Instruct’ skills & ‘Shield Gambit’. |
@@ -220,6 +220,16 @@ During combat (& staff/dance?) animation, a maximum of 6 `IconLabel`s can pop up
 
 A maximum of 11 Skill Effect Icons can be on screen per unit.
 <img alt="Timing 20 Max Skill Icons" src="https://github.com/user-attachments/assets/a67b447d-9c42-4020-8d77-0d859c0976a6" />
+
+###### Timing 21 Data Block
+
+`SID_Plus5Speed_ThenGive_Minus5Speed__For1Turn_AfterBattle` is the `SID` that gives the skill that lasts more than the battle, not `SID_BattleCommand_Plus5Speed_ThenGive_Minus5Speed_For1Turn_AfterBattle`.
+
+```
+			<Param Out="" Sid="SID_BattleCommand_Plus5Speed_ThenGive_Minus5Speed_For1Turn_AfterBattle" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="21" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Plus5Speed_ThenGive_Minus5Speed__For1Turn_AfterBattle;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Plus5Speed_ThenGive_Minus5Speed__For1Turn_AfterBattle" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="0" Life="0" Timing="2" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="攻撃速度;" ActOperations="+;" ActValues="5;" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="1" GiveCondition="" GiveSids="SID_Minus5Speed_For1Turn;" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="0" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="0" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+			<Param Out="" Sid="SID_Minus5Speed_For1Turn" Name="" Help="" CommandName="" CommandHelp="" CommandWarning="" RootCommandSid="" IconKind="0" IconLabel="" IconBmap="" Priority="0" Layer="0" Order="0" Cycle="2" Life="1" Timing="1" Target="0" Frequency="0" Stand="0" Action="0" Condition="" ActNames="" ActOperations="" ActValues="" AroundCenter="0" AroundTarget="0" AroundCondition="" AroundName="" AroundOperation="" AroundValue="" GiveTarget="0" GiveCondition="" GiveSids="" RemoveSids="" SyncConditions="" SyncSids="" RebirthSid="" EngageSid="" ChangeSids="" CooperationSkill="" HorseSkill="" CovertSkill="" HeavySkill="" FlySkill="" MagicSkill="" PranaSkill="" DragonSkill="" AttackRange="" OverlapRange="" OverlapTerrain="" ZocRange="" ZocType="0" Work="0" WorkOperation="" WorkValue="0" Power="0" Rewarp="0" Removable="0" VisionCount="0" Cost="0" MoveSelf="0" MoveTarget="0" RangeTarget="0" RangeI="0" RangeO="0" RangeAdd="0" RangeExtend="0" Flag="1" Efficacy="0" EfficacyValue="0" EfficacyIgnore="0" BadState="512" BadIgnore="0" WeaponProhibit="0" EnhanceLevel="0" EnhanceValue.Hp="0" EnhanceValue.Str="0" EnhanceValue.Tech="0" EnhanceValue.Quick="-5" EnhanceValue.Luck="0" EnhanceValue.Def="0" EnhanceValue.Magic="0" EnhanceValue.Mdef="0" EnhanceValue.Phys="0" EnhanceValue.Move="0" WeaponLevel.None="0" WeaponLevel.Sword="0" WeaponLevel.Lance="0" WeaponLevel.Axe="0" WeaponLevel.Bow="0" WeaponLevel.Dagger="0" WeaponLevel.Magic="0" WeaponLevel.Rod="0" WeaponLevel.Fist="0" WeaponLevel.Special="0" EquipIids="" Effect="" InheritanceCost="0" InheritanceSort="0" />
+```
 
 ###### Timing 24 Data Block 1
 
@@ -443,8 +453,8 @@ The target of `GiveCondition`, `GiveSids` & `RemoveSids`.
 | 0 | None | Usually follows whatever the [`Target`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target) of the skill is, if [`Target="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Target), then the skill[s] within `GiveSids` are given/removed to/form enemies, etc... |
 | 1 | Self | Skill is given/removed to/from the current unit. |
 | 2 | Chain | Skill is given/removed to/from units participating in user’s combat via chain attack. Used exclusively in ‘All for One [Dragon]’. Only works if `SID` has their [`Timing="5"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) |
-| 3 | Around | **Needs testing.** Gives/from skill to target (can be self), and those around target. Used in ‘Dreadful Aura’, ‘Attuned’ and ‘Racket of Solm’. |
-| 4 | Dance | **Needs testing.** Gives/removes skill to target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
+| 3 | Around | **Needs testing.** Gives/removes skill to/from target (can be self), and those around target. Used in ‘Dreadful Aura’, ‘Attuned’ and ‘Racket of Solm’. |
+| 4 | Dance | **Needs testing.** Gives/removes skill to/from target if target is the recipient of a dance. Used exclusively in ‘Special Dance’. |
 
 </details>
 
@@ -869,13 +879,13 @@ A value used to determine various effects, uses and properties of skills. Typos 
 | 536870912 | AllowEngageGuard | This flag is set on Lucina’s Bonded Shield. As you’d expect, allows a unit to take a hit similar to Chain Guard, but with the Bonded Shield perk of taking no damage.<br><br>Can activate an unlimited number of times per turn. <br><br>Only active when the enemy initiates combat.<br><br>If unit that has the Bonded Shield skill has the skill active but is broken, skill can't activate.<br><br>If you edit the game so that you're able to be broken on player phase. Unit will not be able to access the Bonded Shield Command. Requires unit to be engaged (needs confirmation)<br><br>When Dual Guard triggers, the Calculator.xml `Param` `エンゲージガードダメージ` executes its `Function`.  |
 | 1073741824 | ForceChainAttack | This flag is set on the 強制チェインアタック１マス / ２マス / ３マス Force Chain Attack Within 1 / 2 / 3 Spaces skills, that are associated with Chrom’s Giga Levin Sword+ (the Chain Attack effect), and Lucina’s All For One (with the 3 range being specific to Dragon type).<br><br>This as expected forces all (allied) units within the defined radius to participate in a Chain Attack. |
 | 2147483648 | JoinChainAttack | This flag is set on Lucina’s Dual Assist, the Divine Paralogue specific version of Robin’s Other Half, and what appears to be a pack attack skill for Phantom Wolves.<br><br>This allows the unit with this flag-active skill to participate in a chain attack outside of their standard attack range (needs further testing when the Phantom Wolves arrive). Interestingly this doesn’t seem to be active on any skill or item relating to Lyn’s Doubles. |
-| 4294967296 | RangeReliance | This flag is set on Corrin’s Quality Time. Unsure what the Range part implies at this stage, since Quality Time only affects directly adjacent allies, but otherwise this flag allows support (Reliance) points to be gained. |
+| 4294967296 | RangeReliance | This flag is set on Corrin’s Quality Time. Unit gains supports points with allies that are within range set by `RangeI` & `RangeO`. |
 | 8589934592 | PickupReliance | This flag is set on Byleth’s Lost and Found. Basically contains the functioning of the skill. If Lost & Found is edited to activate all the time, who the skill holder gains support points with seems to be RNG that is generated at the start of the chapter/skirmish. Resetting the chapter resets this specific set of RNG? |
 | 17179869184 | MoveCostFree | This flag is set on Sigurd’s Covert type Gallop. It ignores all standard terrain movement costs (though will need a bit more research to double check if it affects otherwise impassable terrain). |
 | 34359738368 | MoveEnemyPass | This flag is set on the Thief’s Pass, and like its namesake allows a unit to pass through enemies. |
 | 68719476736 | ResetDisorder | This flag is set on Tiki’s Lifesphere and Qi Adept type Divine Blessing, as a means to reset negative status effects. Bizarrely it’s not used in Micaiah’s Qi Adept type Great Sacrifice… |
 | 137438953472 | ItemHealAround | This flag is set on Citrinne’s Generosity. Needs more research, but appears to give the effect of a healing item to surrounding units (as defined by the `RangeI` & `RangeO` parameters).|
-| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a `GiveSids` parameter specifically) after using a healing item.<br><br>If this skill is the start of a "skill bloodline" and a skill with the Reactable flag enabled is in `GiveSids`, it won't work unless you're beside Alear. When you're beside Alear & it activates, it can constantly give you an extra action until your HP becomes full & items that heal HP can no longer be used.<br><br>You can get it to function like expected, [with something like this.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ItemHealGive-Flag-Data-Block) |
+| 274877906944 | ItemHealGive | This flag is set on Etie’s Energized. Needs more research, but appears to to trigger the skill’s effect (though Energized uses a `GiveSids` parameter specifically) after using a healing item.<br><br>If this skill is the start of a "skill bloodline" and a skill with the Reactable flag enabled is in `GiveSids`, it won't work unless you're beside Alear. When you're beside Alear & it activates, it can constantly give you an extra action until your HP becomes full & items that heal HP can no longer be used.<br><br>You can get it to function like expected, [with something like this.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#ItemHealGive-Flag-Data-Block)<br><br>Doesn't follow other skill with `Priority`. If for example, skill with this `Flag` give the same speed buffs as Speedtaker, & unit already has Speedtaker buff, it will not grant the next speed buff down when `Flag` activates. |
 | 549755813888 | SelfHealRod | This flag is set on the High Priest’s Self-Healing, and likely enables staff users to target themselves with healing staves. |
 | 1099511627776 | OnlyRecvoerRod | This flag is set on Hortensia’s Big Personality. While the description says it only affects healing staves, it affects all staves except Rescue. Grants +1 vision bonus when Illume is used. [Source of Illume info.](https://fireemblemwiki.org/wiki/Big_Personality) |
 | 2199023255552 | DecayEnhance | This flag is set on skill effects that have a decaying stat boost or penalty that is reduced by 1 each turn if [`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) is 2 or 3, if it's not, then it will reduce by 1 on it's last [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) if [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is more than 1, which is fully gone when [`Life`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Life) is 0.<br><br>Flag is used in the effect of Pure Water, Seal X skills, & Draconic Hex. |
@@ -949,7 +959,7 @@ This value sets status conditions if the skill is present on a unit. Some for su
 | 0 | None | Needs testing. Likely does nothing. |
 | 1 | Poison | Poison effect. Adds an additional point of damage to DMG result if the inflicted unit takes additional DMG. Comes with [skull with 1 x `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
 | 2 | SeverePoison | Poison effect - two stacks. Adds two additional points of damage to DMG result if the inflicted unit takes additional DMG. Comes with [skull with 3 x's `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
-| 4 | DeadlyPoison | Poison effect - three stacks. Adds three additional points of damage to DMG result if the inflicted unit takes additional DMG. [Comes with skull with 5 x's `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
+| 4 | DeadlyPoison | Poison effect - three stacks. Adds three additional points of damage to DMG result if the inflicted unit takes additional DMG. Comes with [skull with 5 x's `IconBmap`.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
 | 7 | PoisonMask | **Needs testing.** Is the combination of all three poison flags? (1+2+4) |
 | 8 | Heal | **Needs testing.** Used on Unyielding skills and Renewal. Triggers auto healing/start of turn recovery. |
 | 16 | Sleep | **Needs testing.** When unit is inflicted, unit will have their action removed start of turn, but can be refreshed through Dances? Also, while unit's oBody model will get its color back, unit cannot fight back in opposite phase? |
@@ -1252,9 +1262,9 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 
 | Class Name                       | Name(s)     | [Timing](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)s | Notes |
 |----------------------------------|-------------|------------------------------------------------------------------------------------|-------| 
-| MoveDistanceCommand              | 移動距離        | :white_check_mark: 3, 7<br>:x: |
-| MoveCostCommand                  | 移動コスト   | :white_check_mark: 2<br>:x: |
-| MoveTypeCommand                  | 移動タイプ       | :white_check_mark: 2<br>:x: |
+| MoveDistanceCommand              | 移動距離        | :white_check_mark: 3, 7<br>:x: | Used exclusively in Momentum[+]. Checks how many tiles unit has moved. |
+| MoveCostCommand                  | 移動コスト   | :white_check_mark: 2<br>:x: | Used exclusively in Air Raid. Checks for movement cost.  |
+| MoveTypeCommand                  | 移動タイプ       | :white_check_mark: 2<br>:x: | Used exclusively in Air Raid. Checks for unit move type, like flying, cavalry, infantry. |
 | PosXCommand                      | X           | :white_check_mark: 2<br>:x: | X on its own represents all tiles in the X axis. |
 | PosZCommand                      | Z           | :white_check_mark: 2<br>:x: | Z on its own represents all tiles in the Y axis. |
 | PosLowXCommand                   | x           | :white_check_mark:<br>:x: | What's the difference between this & non low version? |
@@ -1269,7 +1279,7 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | GenderCommand                    | 性別          | :white_check_mark: 3, 20<br>:x: |
 | GenderMaleCommand                | 男性          | :white_check_mark: 3, 20<br>:x: |
 | GenderFemaleCommand              | 女性          | :white_check_mark: 3, 20<br>:x: |
-| UnitIdentCommand                 | 識別子         | :white_check_mark: 20<br>:x: |
+| UnitIdentCommand                 | 識別子         | :white_check_mark: 20<br>:x: | Used exclusively in Knightly Escort. |
 | LevelCommand                     | レベル         | :white_check_mark: 3, 5 <br>:x: |
 | InternalLevelCommand             | 内部レベル     | :white_check_mark:<br>:x: |
 | JobInternalLevelCommand          | 兵種の内部レベル | :white_check_mark:<br>:x: |
@@ -1277,8 +1287,8 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | GodLevelCommand                  | 神将レベル       | :white_check_mark: 20<br>:x: |
 | GodGoodWeaponCommand             | 紋章士の得意武器  | :white_check_mark: 8<br>:x: |
 | GodEngagingCommand               | エンゲージ中      | :white_check_mark: 0, 8, 12, 21, 27<br>:x: |
-| EngageCountCommand               | エンゲージカウント   | :white_check_mark: 18, 27<br>:x: |
-| EngageCountLimitCommand          | エンゲージカウント限界 | :white_check_mark: 18, 27<br>:x: |
+| EngageCountCommand               | エンゲージカウント   | :white_check_mark: 18, 27<br>:x: | Affects & checks for charges for Engage Meter. |
+| EngageCountLimitCommand          | エンゲージカウント限界 | :white_check_mark: 18, 27<br>:x: | Checks for maximum amount of charges Engage Meter can hold. |
 | ExpCommand                       | 経験値         | :white_check_mark:<br>:x: |
 | RodExpCommand                    | 杖経験値        | :white_check_mark:<br>:x: |
 | GainExpCommand                   | 取得経験        | :white_check_mark: 17<br>:x: |
@@ -1290,17 +1300,17 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | GainGoldCommand                  | 取得ゴールド      | :white_check_mark:<br>:x: |
 | ItemIndexCommand                 | アイテム        | :white_check_mark:<br>:x: |
 | DropItemRatioCommand             | アイテム落下率     | :white_check_mark:<br>:x: |
-| PickupItemCommand                | 拾得アイテム      | :white_check_mark: 16-17<br>:x: |
-| HPCommand                        | HP          | :white_check_mark: 0-1, 3-5, 9, 12, 18, 24-27<br>:x: |
+| PickupItemCommand                | 拾得アイテム      | :white_check_mark: 16-17<br>:x: | Lets unit obtain item in quotes. |
+| HPCommand                        | HP          | :white_check_mark: 0-1, 3-5, 9, 12, 18, 24-27<br>:x: | While HP can be changed to 0 in many [`Timing`s,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing), unit will not dissappear until after combat or staff use. |
 | MaxHPCommand                     | MaxHP       | :white_check_mark: 0-1, 3-5, 12, 18, 24-27<br>:x: |
 | StrCommand                       | 力           | :white_check_mark: 2-3, 7-8, 10, 18<br>:x: |
-| TechCommand                      | 技           | :white_check_mark: 2-3, 6, 8-9, 12<br>:x: |
-| QuickCommand                     | 速さ          | :white_check_mark: 2-3, 5, 11<br>:x: |
+| TechCommand                      | 技           | :white_check_mark: 2-3, 6, 8-9, 12<br>:x: | Dexterity. |
+| QuickCommand                     | 速さ          | :white_check_mark: 2-3, 5, 11<br>:x: | Speed. |
 | LuukCommand                      | 幸運          | :white_check_mark: 0, 2-3, 8-11, 17, 26<br>:x: |
 | DefCommand                       | 守備          | :white_check_mark: 2-3, 8<br>:x: | Doesn't consider TerrainDefense? |
 | MagicCommand                     | 魔力          | :white_check_mark: 2-3, 7, 8, 10, 18<br>:x: |
-| MdefCommand                      | 魔防          | :white_check_mark: 2-3<br>:x: | Doesn't consider TerrainDefense? |
-| PhysCommand                      | 体格          | :white_check_mark: 3-7, 22<br>:x: |
+| MdefCommand                      | 魔防          | :white_check_mark: 2-3<br>:x: | Resistance. Doesn't consider TerrainDefense? |
+| PhysCommand                      | 体格          | :white_check_mark: 3-7, 22<br>:x: | Build. |
 | LinkStrCommand                   | 連動の力        | :white_check_mark:<br>:x: |
 | LinkTechCommand                  | 連動の技        | :white_check_mark:<br>:x: |
 | LinkQuickCommand                 | 連動の速さ       | :white_check_mark:<br>:x: |
@@ -1374,21 +1384,21 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | RangeUnitCountCommand            | 周囲のユニット数    | :white_check_mark: 0, 3, 24<br>:x: |
 | RangeFriendCountCommand          | 周囲の味方数      | :white_check_mark: 0, 3, 5, 12, 18, 20, 27<br>:x: |
 | RangeEnemyCountCommand           | 周囲の敵数       | :white_check_mark: 0, 3, 21, 24<br>:x: |
-| FixedFriendCountCommand          | 行動済みの味方数    | :white_check_mark: 3<br>:x: |
-| FixedEnemyCountCommand           | 行動済みの敵数     | :white_check_mark:<br>:x: |
+| FixedFriendCountCommand          | 行動済みの味方数    | :white_check_mark: 3<br>:x: | Checks if allies have acted. |
+| FixedEnemyCountCommand           | 行動済みの敵数     | :white_check_mark:<br>:x: | Checks if foes have acted. |
 | RangeGenderCountCommand          | 周囲の性別数      | :white_check_mark: 20<br>:x: |
 | AroundGenderCountCommand         | 周囲の隣接男女数    | :white_check_mark: 3<br>:x: |
 | UnitAroundCountdCommand          | 隣接ユニット数     | :white_check_mark: 5<br>:x: |
 | RelianceAroundTotalCommand       | 隣接支援合計値     | :white_check_mark: 3<br>:x: |
-| BattleSideCommand                | 立場          | :white_check_mark: 7, 12, 19<br>:x: |
-| BattleSideOffenseCommand         | 攻め          | :white_check_mark:<br>:x: |
-| BattleSideDefenseCommand         | 受け          | :white_check_mark: 19<br>:x: |
+| BattleSideCommand                | 立場          | :white_check_mark: 7, 12, 19<br>:x: | Checks for others for specific battle parameters. |
+| BattleSideOffenseCommand         | 攻め          | :white_check_mark:<br>:x: | Opposite as below? |
+| BattleSideDefenseCommand         | 受け          | :white_check_mark: 19<br>:x: | Checks if foes have initiated attack against others. |
 | BattleSideChainOffenseCommand    | 援護          | :white_check_mark: 7, 12<br>:x: |
 | BattleSideChainDefenseCommand    | 救援          | :white_check_mark:<br>:x: |
 | BattleCountCommand               | 総戦闘回数       | :white_check_mark:<br>:x: |
 | BattleDistanceCommand            | 戦闘距離        | :white_check_mark: 3, 11-12<br>:x: |
-| BattlePinchingCommand            | 挟撃中         | :white_check_mark: 4-5<br>:x: |
-| BattleEscortCommand              | 護衛中         | :white_check_mark: 3<br>:x: |
+| BattlePinchingCommand            | 挟撃中         | :white_check_mark: 4-5<br>:x: | Used exclusively in Pincer Attack.  Checks if unit & ally are either above/below or left/right tile of foe. |
+| BattleEscortCommand              | 護衛中         | :white_check_mark: 3<br>:x: | Used exclusively in Alied Defense. Checks if unit & is between ally & foe. |
 | BattleArenaCommand               | 闘技場中        | :white_check_mark: 12<br>:x: | Is `闘技場中 = 0` the same as setting the IgnoreTraial [`Flag`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) |
 | BattleSceneResultCommand         | 攻撃結果        | :white_check_mark: 9, 11-13<br>:x: | Name can't have `相手の` as a prefix? Instead, have [`Action="2"`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Action) |
 | TotalResultCommand               | 総攻撃結果       | :white_check_mark: 12, 18<br>:x: |
@@ -1396,24 +1406,24 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | BattleSceneResultHitCommand      | ヒット         | :white_check_mark: 9<br>:x: |
 | BattleSceneResultCriticalCommand | 必殺          | :white_check_mark: 12, 18<br>:x: |
 | BattleSceneResultBreakCommand    | ブレイク        | :white_check_mark: 8, 13<br>:x: |
-| BattleSceneResultEfficacyCommand | 特効          | :white_check_mark: 12<br>:x: |
+| BattleSceneResultEfficacyCommand | 特効          | :white_check_mark: 12<br>:x: | Checks if unit deals effective damage. |
 | BattleChainAttackCountCommand    | チェインアタック回数  | :white_check_mark: 6<br>:x: 5 |
 | BattleChainGuardCountCommand     | チェインガード回数   | :white_check_mark:<br>:x: |
 | BattleChainAttackDefeatCommand   | チェインアタック撃破数 | :white_check_mark:<br>:x: |
 | UnitAttackCommand                | ユニット攻撃力     | :white_check_mark: 3, 6-8<br>:x: |
-| UnitDefenseCommand               | ユニット防御力     | :white_check_mark:<br>:x: |
+| UnitDefenseCommand               | ユニット防御力     | :white_check_mark: 7-8<br>:x: |
 | AttackCommand                    | 攻撃力         | :white_check_mark: 3, 7<br>:x: |
-| DefenseCommand                   | 防御力         | :white_check_mark:<br>:x: |
+| DefenseCommand                   | 防御力         | :white_check_mark: 3, 8<br>:x: |
 | HitCommand                       | 命中値         | :white_check_mark: 3, 5<br>:x: | Pre calc hit. |
 | CriticalCommand                  | 必殺値         | :white_check_mark: 3<br>:x: | Pre calc crit. |
-| SimplePowerCommand               | 威力          | :white_check_mark: 3, 5-8, 10<br>:x: 11, 12 | Mid calc. Commonly referred to as true damage when `ActOperations="+;" & true defense when `ActOperations="-;".  If unit has + as it's act operations, it usually means they will deal + whatever number is inserted in `ActValues`.<br><br>DamageCommand however has final say in what the damage turns out to be.<br><br>If any `SID` is causing SimplePower to go below 1, even if the minimum is set to 1 in Calculator.xml, enemies will ignore you in Maddening. You'll also need those skills' [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & have the max [Function](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) & the number 1 in `ActValues` . |
+| SimplePowerCommand               | 威力          | :white_check_mark: 3, 5-8, 10<br>:x: 11, 12 | Mid calc. Commonly referred to as true damage when `ActOperations="+;"` & true defense when `ActOperations="-;"`.  If unit has + as it's act operations, it usually means they will deal + whatever number is inserted in `ActValues`.<br><br>DamageCommand however has final say in what the damage turns out to be.<br><br>If any `SID` is causing SimplePower to go below 1, even if the minimum is set to 1 in Calculator.xml, enemies will ignore you in Maddening. You'll also need those skills' [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & have the max [Function](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Common-Math-Functions) & the number 1 in `ActValues` . |
 | SimpleHitCommand                 | 命中率         | :white_check_mark: 3, 7, 12<br>:x: | Post calc hit. Maddening mode enemies will attack if the minimum in Calculator.xml `Param 命中率計算` is 1. |
 | SimpleCriticalCommand            | 必殺率         | :white_check_mark: 3, 7, 12<br>:x: | Post calc crit. [`ActOperations="-;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) doesn't affect Command? Instead you can have [`ActOperations="=;"`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Operation) & subtract it in `ActValues`. |
 | AvoidCommand                     | 回避値         | :white_check_mark: 3, 5<br>:x: |
 | SecureCommand                    | 必殺回避        | :white_check_mark: 3<br>:x: | Affects Dodge. |
 | ContinuousCommand                | 攻撃速度        | :white_check_mark: 2, 15<br>:x: |
 | HealCommand                      | 回復          | :white_check_mark: 12<br>:x: |
-| DamageCommand                    | ダメージ        | :white_check_mark: 11-12<br>:x: | Has final say in what the damage will be. If it equals 0, then that means damage will likely be 0.<br><br>Name on its own affects damage taken. Name with `相手の` prefix, `相手のダメージ`, affects damage dealt. |
+| DamageCommand                    | ダメージ        | :white_check_mark: 11-12<br>:x: | Post calc. Has final say in what the damage will be. If it equals 0, then that means damage will likely be 0.<br><br>Name on its own affects damage taken, usually has [`Action="2"`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#action)<br><br>Name with `相手の` prefix, `相手のダメージ`, usually has [`Action="2"`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#action) affects damage dealt. |
 | BattleTimesCommand               | 手番回数        | :white_check_mark: 3-6, 11-13, 15<br>:x: 1, 2 | Affects Order. |
 | ActionCountCommand               | 行動回数        | :white_check_mark: 3, 5-6, 11<br>:x: |
 | AttackCountCommand               | 攻撃回数        | :white_check_mark: 3, 5-7, 11<br>:x: |
@@ -1436,7 +1446,7 @@ Many of the below commads can have `相手の` as a prefix. `相手の` basicall
 | UnitJobCommand                   | 兵種判定        | :white_check_mark: 0, 24<br>:x: | Checks which class unit is in, specifically JID. |
 | UnitGodCommand                   | 紋章士判定       | :white_check_mark:<br>:x: | Checks for specific emblem, specifically GID? |
 | ReciveAttackCountCommand         | 被攻撃累積数      | :white_check_mark: 7<br>:x: | Used exclusively in Great Aether Dragon class type version. |
-| BattleLastTargetCommand          | 最終戦闘相手      | :white_check_mark: 3<br>:x: | Only checks if regular attack was dealt, does not include engage attacks or chain attacks even if those [`Flag`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) were set. |
+| BattleLastTargetCommand          | 最終戦闘相手      | :white_check_mark: 3<br>:x: | Used in Simple Minded & Charmer. Only checks if regular attack was dealt, does not include engage attacks or chain attacks even if those [`Flag`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Flag) were set. |
 | BattleDeadCommand                | 死亡          | :white_check_mark:<br>:x: |
 | BattleAliveCommand               | 生存          | :white_check_mark: 17-18<br>:x: |
 | BattleReviveCommand              | 復活          | :white_check_mark:<br>:x: |
@@ -1551,7 +1561,7 @@ Sets the following default values for engage attacks:
 | Actions (Number of attacks per attack i.e. brave): | 1 |
 | Opponent Moves (Counters): | 0 |
 
-`SID`s in God.xml `EngageAttack` are able to show up as commands regardless of [`Timing`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing)
+`SID`s in God.xml `EngageAttack` are able to show up as commands regardless of [`Timing`?](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing), but need to be switch to normal command [`Timing`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Timing) outside of God.xml `EngageAttack`s.
 
 </details>
 
@@ -1573,7 +1583,7 @@ All? of these skills appear to be dummy skills but are actually not. The game se
 | SID_ブレス | SID_Breath | Set in Item.xml, in the `EquipSids` of various breath weapons, S level Cannonball & Fell Xenologue final boss weapon `EquipSids`. |
 | SID_地形ダメージ無効 | SID_Terrain Damage Immunity | When units with Armored class type are engaged with Emblem Tiki, they gain this skill. |
 | SID_異形兵 | SID_Abnormal Soldier | Likely related to the Corrupted. |
-| SID_大好物 | Favorite Food | Allows unit to gain full Engage Charge after unit consumes item. May only work if Meal's Item.xml `UseType="2"`. |
+| SID_大好物 | Favorite Food | Allows unit to gain full Engage Charge after unit consumes item. May only work if Meal's Item.xml [`UseType="2"`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#itemdata) |
 | SID_竜石装備 | SID_Dragon Stone Equipment | This skill must be set in Job.xml `Skills` so units can use Dragonstones. You'll also need Person.xml entries for every person you want to be able to transform as well as AssetTable.xml entries. Attached is an incomplete zip: [Dragonstones Animations For Everyone.zip](https://github.com/user-attachments/files/23143760/Dragonstones.Animations.For.Everyone.zip) You'll need to put the XML entries into proper XML files. |
 | SID_弾丸装備 | SID_Bullet Equipment | This skill must be set in Job.xml `Skills` so units can use Cannonballs.<br><br> If you want units to use Cannonballs & Dragonstones but under certain conditons, you have to be very specific.<br><br>For example, if you want it so that `SID_竜石装備` & `SID_弾丸装備` is disabled when unit isnt engaged with a specific emblem, you have to have a specific `SID` written in God.xml `EngageSkills` that the `SyncConditions` of `SID_竜石装備` & `SID_弾丸装備` refer to when syncing to a skill with higher `Priority`. Check data block below. |
 | SID_契約 | Contract | Allows unit to use Contract, gained when engaged with Emblem Veronica. |
@@ -1609,7 +1619,7 @@ Identifying terminology:
 | **Needs research**| The specific changes, or full extent of changes, made by a certain value are unknown. |
 | **Needs testing** | The specific changes made by a certain value are generally understood, but require further testing to be confirmed. |
 
-Here are two skills that confuse wexiyeb618, taken from their gamedata edit pack. Can they reach their full intention with just XML edits?
+Here are two skills that confuse wexiyeb618, taken from their [gamedata edit pack.](https://gamebanana.com/mods/495866) Can they reach their full intention with just XML edits?
 
 ```
 [MSID_H_StaffChip]
