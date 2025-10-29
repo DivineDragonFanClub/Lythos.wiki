@@ -164,7 +164,7 @@ Try adding +1 to `Life` if the skill isn't working the way the you want it to.
 
 | Value | Term | Description |
 |-------|------|-------------|
-| 0 | None | If gained during chapter/skirmish, & ?`Priority` is below 0? skill can persist after chapter/skirmish is complete. |
+| 0 | None | If gained during chapter/skirmish, & ?`Priority` is below 1? skill can persist after chapter/skirmish is complete. When skill is gained during combat, staff use & dance, skill will remove itself after battle. |
 | 1 | Map | Refers to the duration of a chapter. |
 | 2 | PhaseBefore | Counter goes up at the beginning of turn. |
 | 3 | PhaseAfter | Counter goes up at the end of turn. Is there a significant difference between `Cycle="2"` & `Cycle="3"`? |
