@@ -18,7 +18,7 @@ In `Item.xml`, staves have the following properties:
 * they have a `UseType` value that is dependent on their primary effect; Araragi's page on Engage Enums collates these nicely, though a table will be added to this page in the future.
 * they have a `RodExp` value defined for the experience given to the user of the staff.
 * they have a non-zero `Endurance` (i.e. durability) value. If it is less than `255`, the number of charges will go down until it reaches `0` and the staff breaks. If it is `255`, the staff will be unbreakable.
-* It seems like `EquipSids` only work if they are `Timing` 2-15, & `GiveSids` are given during those `Timing`s, but can't `GiveSids` with [`Cycle`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) below 1?
+* It seems like `EquipSids` only work if they are `Timing` 2-16, & `GiveSids` are given during those `Timing`s, but can only `GiveSids` with [Durations/`Cycle`s](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#Cycle) that are at least 1?
 
 In the `相性` (weapon triangle interactions) section of `Item.xml` and the `WeaponProhibit` field of `Skill.xml`, staves have a weapon flag of `128`.
 
