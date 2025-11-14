@@ -1055,7 +1055,7 @@ If a Item.xml `WeaponLevel` is edited to be higher than a Job.xml `MaxWeaponLeve
 
 <img alt="No Skill - Help Foes ReEquip Weapons" src="https://github.com/user-attachments/assets/325acb7d-30ac-4cc1-8807-e49c90bad192" />
 
-The most clean way to fix this issue with just XML edits is to have a skill set for all Job.xml `Style`s, `Skills`, excluding None Style, which can be connected through a dummy skill. This skill must have lower `Priority` skill that sets all WeaponLevel to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a dummy skill with higher `Priority`. For reasons wexiyeb618 doesn't know [`Cycle="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki) won't work so we use `ターン == 0` & everyone needs to have these `SID`s 
+The most clean way to fix this issue with just XML edits is to have a skill set for all Job.xml `Style`s, `Skills`, which can be connected through a dummy skill. This skill must have lower `Priority` skill that sets all WeaponLevel to 5 that has its `SyncConditions="ターン == 0 || 軍 == １軍;"`, syncing to a dummy skill with higher `Priority`. For reasons wexiyeb618 doesn't know [`Cycle="1"`](https://github.com/DivineDragonFanClub/Lythos/wiki) won't work so we use `ターン == 0` & everyone needs to have these `SID`s 
 
 We'll use a dummy parent skill to insert into Job.xml since it's an easy way for you to test your skills in general & if you ever decide that there's certain skills you want everyone to have, you can just sync them to the dummy parent `SID` in Job.xml.
 
