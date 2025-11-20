@@ -11,7 +11,10 @@ This page covers flags and enums used in Engage's XML data files.
 > If wanted to have someone with all weapon proficiencies, the resulting flag would be `1023` (multiplying 512 by 2 and subtracting 1).
 
 # Common Flags/Enums
-`WeaponMask` - used for weapon proficiencies (`Aptitude` and `SubAptiude`) in `PersonData` and weapon restrictions (`WeaponProhibit`) in `SkillData`. 
+<details>
+
+<summary><code>WeaponMask</code> - used for weapon proficiencies (<code>Aptitude</code> and <code>SubAptitude</code>) in <code>PersonData</code> and weapon restrictions (<code>WeaponProhibit</code>) in <code>SkillData</code>.</summary>
+
 ```csharp
 public WeaponMask.Flag 
 {
@@ -27,8 +30,10 @@ public WeaponMask.Flag
     Special = 512,
 }
 ```
+</details>
 
-`PersonData.Attrs`/`SkillData.Efficacy` - The effectiveness flags. `SkillData.EfficacyValue` is the effectiveness weapon might multiplier.
+<details>
+<summary><code>PersonData.Attrs/SkillData.Efficacy</code> - The effectiveness flags. <code>SkillData.EfficacyValue</code> is the effectiveness weapon might multiplier.</summary>
 
 ```csharp
 public PersonData.Attrs
@@ -55,8 +60,13 @@ public PersonData.Attrs
 	 Nemesis = 262144, 	 // Byleth
 }
 ```
+</details>
 
 # PersonData
+
+<details>
+<summary>Flags</summary>
+
 ```csharp 
 public PersonData.Flags
 {
@@ -71,7 +81,11 @@ public PersonData.Flags
 	SummonWarp = 256, 		
 }
 ```
-`PersonData.ExistDieTiming` controls when the character can die (defeated with a death quote). Paired with `PersonData.ExistDieCid` to specify the earliest chapter the character can die.
+</details>
+
+<details>
+<summary><code>PersonData.ExistDieTiming</code> controls when the character can die (defeated with a death quote). Paired with <code>PersonData.ExistDieCid</code> to specify the earliest chapter the character can die.</summary>
+
 ```csharp
 public enum PersonData.ExistDieTiming
 {
@@ -82,6 +96,10 @@ public enum PersonData.ExistDieTiming
 	Eternal = 4,			
 }
 ```
+</details>
+
+<details>
+<summary>Country</summary>
 
 ```csharp
 public enum PersonData.Country
@@ -95,6 +113,11 @@ public enum PersonData.Country
 	Gradlon = 6,
 }
 ```
+</details>
+
+<details>
+<summary>Colors</summary>
+
 ```csharp
 public enum PersonData.Colors
 {
@@ -104,7 +127,13 @@ public enum PersonData.Colors
 	Blue = 3,
 }
 ```
+</details>
+
 # JobData
+
+<details>
+<summary>Rank</summary>
+
 ```csharp
 public JobData.Rank
 {
@@ -112,6 +141,11 @@ public JobData.Rank
 	High = 1,		// Promoted or Advanced Class
 }
 ```
+</details>
+
+<details>
+<summary>Flags</summary>
+
 ```csharp
 public JobData.Flags
 {
@@ -121,7 +155,11 @@ public JobData.Flags
 	EncountMap = 8,		// Class can be used in skrimishes
 }
 ```
-`JobData.MoveType` determines the general terrain cost of the class.
+</details>
+
+<details>
+<summary><code>JobData.MoveType</code> determines the general terrain cost of the class.</summary>
+
 ```csharp
 public enum JobData.MoveTypes
 {
@@ -133,7 +171,44 @@ public enum JobData.MoveTypes
 	Pad = 5,
 }
 ```
+</details>
+
 # ItemData
+
+<details>
+<summary>Kinds</summary>
+
+```csharp
+public enum ItemData.Kinds
+    {
+        None = 0,
+        Sword = 1,
+        Lance = 2,
+        Axe = 3,
+        Bow = 4,
+        Dagger = 5,
+        Magic = 6,
+        Rod = 7,
+        Fist = 8,
+        Special = 9,
+        Tool = 10,
+        Shield = 11,
+        Accessory = 12,
+        Precious = 13,
+        RefineIron = 14,
+        RefineSteel = 15,
+        RefineSilver = 16,
+        PieceOfBond = 17,
+        Gold = 18,
+        Num = 19,
+        WeaponNum = 10
+    }
+```
+</details>
+
+<details>
+<summary>UseTypes</summary>
+
 ```csharp 
 public enum ItemData.UseTypes
 {
@@ -182,10 +257,65 @@ public enum ItemData.UseTypes
 	GainSkillPoint = 42,		// SP Gain. Amount of SP gain is 10 x ItemData.Power
 }
 ```
+</details>
 
-###### Interaction Data Flags
-These flags may not exist as a data type, but do as a value used in Item.xml `Flag`s. Probably done in code, & only the attacking weapon is referenced. Checks if unit can break foe in phase they can initiate.
+<details>
+<summary>WeaponAttrs</summary>
 
+```csharp
+public enum WeaponAttrs
+    {
+        None = 0,
+        Fire = 1,
+        Thunder = 2,
+        Wind = 3,
+        Ice = 4,
+        Light = 5,
+        Dark = 6
+    }
+```
+</details>
+
+<details>
+<summary>Flags</summary>
+
+```csharp 
+public enum ItemData.Flags
+{
+	Rarity = 1,
+	NotTrade = 2,
+	CanUse = 4,
+	OnlyChapter = 8,
+	OnlyEnemy = 16,
+	OnlyMale = 32,
+	OnlyFemale = 64,
+	Engage = 128,
+	IgnoreWeaponLevel = 256,
+	Unpublic = 512,
+	NotEntrust = 1024,
+	InvertInteract = 2048,
+	Download = 4096,
+	KeyDoor = 8192,
+	KeyTreasureBox = 16384,
+	AIUnequipable = 32768,
+	ReverseAttribute = 65536,
+	LunchBox = 131072,
+	SimpleHelp = 262144,
+	RangeTarget = 524288,
+	IgnoreCombat = 1048576,
+	ForcedCombat = 2097152,
+	Bless = 16777216,
+	Breath = 33554432,
+	Dragon = 67108864,
+	Bullet = 134217728,
+}
+```
+</details>
+
+<details>
+<summary>Interaction Data Flags</summary>
+
+These flags may not exist as a data type. Probably done in code, & only the attacking weapon is referenced. Checks if unit can break foe in phase they can initiate.
 ```
 1 - None
 2 - Sword
@@ -208,3 +338,39 @@ These flags may not exist as a data type, but do as a value used in Item.xml `Fl
 262144 - Reverse Arts
 524288 - Reverse Special
 ```
+</details>
+
+# Terrain Data
+
+<details>
+<summary>Flags</summary>
+
+```csharp
+public enum TerrainData.Flags
+{
+    Door = 1,
+    Treasure = 2,
+    Visit = 4,
+    BowCannon = 8,
+    MagicCannon = 16,
+    FireCannon = 32,
+    NoShadow = 128,
+    FootSmoke = 256,
+    FootPrint = 512,
+    Roof = 1024,
+    SightMasking = 2048,
+    NotStun = 4096,
+    NotEngageAdd = 8192,
+    FlyEnable = 16384,
+    EngageHeal = 32768,
+    NotTarget = 65536,
+    NotWarp = 131072,
+    DamageHalfDisplay = 262144,
+    HideBreakIcon = 524288,
+    ShowPhaseIcon = 1048576,
+    Immobile = 536870912,
+    Minimap = 1073741824,
+    HelpSpot = -2147483648,
+}
+```
+</details>
