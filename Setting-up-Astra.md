@@ -40,6 +40,12 @@ This may take a while depending on your machine. Be patient!
 </details>
 
 ## Setting up Astra
+<details>
+<summary>If you're editing scripts but don't know what to put for <code>Script Editor Command Args</code>, put <code>$FILE</code>.</summary>
+
+![SECA](https://github.com/user-attachments/assets/09378868-c22f-4d88-bcce-c595fa466571)
+</details>
+
 Astra is a powerful GUI tool for organizing Engage's ``romfs`` file data, allowing smooth editing of them, and automatically saves your edits in a Cobalt-compatible fashion.
 
 To start, unzip the downloaded folder and launch the executable inside it.
