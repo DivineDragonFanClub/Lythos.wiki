@@ -1,29 +1,92 @@
-# AI Flags
-These are set in Dispos xmls, in `AI_Flag`. `AI_Flag`'s data `Type="b32"`. Taken from [DogeThis,](https://discord.com/channels/608790115002875934/1065367882290176060/1125593763641819166) & edited.
+## Dispos Flags & Enums
+<details>
+<details>
+<summary>AI Flags</summary>
 
 ```csharp
-public enum AIFlags
-        {
-            NotActivateByAttacked = 1,
-            Dummy = 2,
-            ZeroAttack = 4,
-            Heal = 8,
-            Break = 16,
-            Chain = 32,
-            EquipShortAfterLongRange = 64,
-            MoveBreak = 128,
-            EngageAttackOnce = 256
-        }
+public DisposData.AIFlags
+{
+	NotActivateByAttacked = 1,
+	Dummy = 2,
+	ZeroAttack = 4,
+	Heal = 8,
+	Break = 16,
+	Chain = 32,
+	EquipShortAfterLongRange = 64,
+	MoveBreak = 128,
+	EngageAttackOnce = 256
+}
 ```
+</details>
+<details>
+<summary>Flags</summary>
+
+```csharp
+public DisposData.Flags
+{
+	Normal = 1;
+	Hard = 2;
+	Lunatic = 4;
+	Create = 8;
+	Leader = 16;
+	NotMove = 32;
+	Edge = 64;
+	Pos = 128;
+	Must = 256;
+	Fix = 512;
+	Guest = 1024;
+	MaskSortie = 896;
+	MaskDifficulty = 7;
+}
+```
+</details>
+
+<details>
+<summary>Directions</summary>
+
+```csharp
+public DisposData.Directions
+{
+	None = 0;
+	Up = 1;         // ⇑
+	UpperRight = 2; // ⇗
+	Right = 3;      // ⇒
+	LowerRight = 4; // ⇘
+	Down = 5;       // ⇓
+	LowerLeft = 6;  // ⇙
+	Left = 7;       // ⇐
+	UpperLeft = 8;  // ⇖
+}
+```
+</details>
+
+<details>
+<summary>States</summary>
+
+```csharp
+public DisposData.State
+{
+	Normal = 0;
+	Rampage = 1;
+	Keep = -1;
+}
+```
+</details>
+</details>
 
 # Enemy AI
+<details>
+
 AI for each enemy unit is determined both in dispos and by scripts. Fire Emblem Engage has a modular approach to AI, meaning the enemy AI consists of up to 4 components, as seen in dispos: Action, Mind, Attack, and Move.
 
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/b15aed88-b950-45ce-b4c9-2493f78fef84)
 
 Any AI sequence can be put into any of these fields, but usually Action determines when the unit "activates," and Mind, Attack, Move determines what the unit does. Usually, attack is battling or using staves, move is moving + waiting, and mind is other actions. What each of the AI sequences do is defined in AI.xml.
+</details>
 
 ## AI.xml
+<details>
+
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/048d428a-bb4b-41df-ac16-aa35d01c1eac)
 
 Each AI sequence is a list of commands. In the case of action commands (with code 3), the game will simply iterate though them in order and select the first action that can be performed. This is how each unit decides what to do each turn.
@@ -45,8 +108,11 @@ For instance, take "AI_AT_Attack" shown above, a very common AI sequence for reg
 First it's HE_MiddleLow. This means checking if it's appropriate to heal. If so, heal, otherwise move on to the next command which is MI_GuardBattleScore. This means checking if it's possible to chain guard and if it's smarter than attacking. If so, chain guard, otherwise move on to the next command, AT_Default. This one just checks if it's possible to attack an enemy. If not, move on to MI_Guard. Check if it's possible to chain guard an ally at all. If not, do nothing.
 
 Note that the MI_GuardNoMove command in this example is only to be attempted if the unit is inactive due to Active="-2", and the final command with Code="0" just signifies the end of the sequence. Also, this sequence, "AI_AT_Attack", is used by a wide variety of units, most of which cannot chain guard.
+</details>
 
 ### Action commands
+<details>
+
 Here's what each Mind value means for Code="3". Keep in mind the descriptions may be inaccurate, as this is just my conclusions from staring at disassembly code for a couple of hours.
 | Name | ID | Description |
 |-|-|-|
@@ -81,7 +147,7 @@ Here's what each Mind value means for Code="3". Keep in mind the descriptions ma
 | HE_MiddleLow | 41 | Use healing item or move toward heal tile if m_Think is not AttackHigh |
 | HE_NearingHero | 42 | Use healing item next to protag |
 | EG_Attack | 50 | Use engage attack on an enemy |
-| EG_Dance | 51 | Use dance engage attack on allies |
+| EG_Dance | 51 | Use dance engage attack on allies.<br><br>Within Engage Attack SID, the item's name in `EquipIids` must start with `IID_女神の舞`...<br>`IID_女神の舞`... must have its `Kind 7` aka must be a staff.<br>`IID_女神の舞`...  must have `RangeTarget` Flag enabled.<br>`IID_女神の舞`...  must have its `UseType 15`. |
 | EG_Vision | 52 | Create illusory doubles |
 | EG_Pierce | 53 | Use engage attack on allies as if it pierces (like override) |
 | EG_Bless | 54 | Use divine blessing on an ally |
@@ -150,12 +216,46 @@ Here's what each Mind value means for Code="3". Keep in mind the descriptions ma
 | VS_CS_Enchant | -10 | Enchant allies with any item |
 | VS_CS_EnchantHeal | -11 | Enchant allies with a healing item |
 | VS_CS_FullBullet | -12 | Use let fly on an enemy |
+</details>
 
 ### Custom AI Example
-<img width="1960" height="1042" alt="AI_AT_ALittle_Secret_AI" src="https://github.com/user-attachments/assets/5b776152-13d2-4820-b031-53b2f2f953cb" />
+<details>
 
-Lines above are from [here.](https://github.com/Nifyr/A-Little-Secret-Ingredient/releases/tag/v1.5.0) They're created when program randomizes & exports files.
+```
+			<Param Group="AI_AT_ALittle_Secret_AI" Active="" Code="" Mind="" StrValue0="" StrValue1="" Trans="" />
+			<Param Group="" Active="0" Code="3" Mind="-3" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="-10" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="118" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="110" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="117" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="12" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="0" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="-8" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="-12" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="52" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="24" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="66" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="119" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="120" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="114" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="-5" StrValue0="1" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="-5" StrValue0="0" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="30" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="20" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="21" StrValue0="1" StrValue1="1" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="23" StrValue0="1" StrValue1="1" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="71" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="41" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="108" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="86" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="82" StrValue0="V_Max" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="3" Mind="88" StrValue0="V_Max" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="-2" Code="3" Mind="74" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+			<Param Group="" Active="0" Code="0" Mind="0" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
+```
+Lines above are from [here](https://github.com/Nifyr/A-Little-Secret-Ingredient/releases/tag/v1.5.0) but slightly edited. They're created when program randomizes & exports files. Don't use as it as a randomizer, it's old. Use [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) instead.
 
-[Download lines.](https://github.com/user-attachments/files/22531646/AI_AT_ALittle_Secret_AI.xml) Copy paste into AI.xml. Then, in a Dispos.xml, have at least one `AI_AttackVal="AI_AT_ALittle_Secret_AI"` to try it out.
+Copy paste the lines into the AI section in Astra. Then, in a `Chapter` `Dispos`, have at least one `AI Attack Name` be `AI_AT_ALittle_Secret_AI` to try it out.
 
 With this knowledge we can now design our own AI sequences, and possibly even cram as much functionality as possible into one. The sequence shown above will make units attempt to use engage attacks, command skills, regular attacks, artillery, dancing, enchanting, offensive staves, healing staves, warp, rescue, chain guarding, healing items, rewarp, and also takes care of how they will move if they don't do any of those things. Great as a general-purpose enemy AI, if you need that for some reason...
+</details>
