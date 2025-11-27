@@ -45,7 +45,7 @@
     * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
   * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing) & [Skill Icons Repository](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository)
     * [The Art of Battle ‐ Skills and Combat](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
-  * [AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Enemy-AI)
+  * [Dispos/AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Dispos-Enemy-AI)
 * **Scripting**
   * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
