@@ -112,7 +112,7 @@ Can't inherit skills with Engage+ emblems & units can only increase in bond leve
 * A: Bond Level 20
 * Pact Ring: Bond Level 21
 
-You can only have one Pact Ring support for each save file. Whoever is the highest in the `Characters` list & has `SID_主人公` in their `Common Skills` is the sole person that can give the Pact Ring.
+You can only have one Pact Ring support for each save file. Whoever is the highest in the `Characters` list & has [`SID_主人公`](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#not-dummy-skills) in their `Common Skills` is the sole person that can give the Pact Ring.
 
 > **Warning**<br>
 > A PID can't be used as the Link for more than one emblem, otherwise your ring inventory will be empty. You can make [code mods](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading) to not deal with restrictions in general.
