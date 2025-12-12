@@ -1,12 +1,10 @@
-# Making an emblem
 <details>
-
 Work in progress.
 
 [Lip sync,](https://github.com/DivineDragonFanClub/Lythos/wiki/Fixing-Lip-Sync-Animations-for-uHeads) [sound banks,](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank) Bond conversations, incorporating a new Emblem Ring & Bond Level Up image, weren't covered.<br>
 Likely will be at a later date.
 
-The [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) may be of use to you when creating your emblem.
+The [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) may be of use to you when creating your emblem.
 
 You're likely going to be adding [custom sprites.](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
 
@@ -15,13 +13,13 @@ Here's how you make an emblem using Astra.
 
 ## God
 <details>
-
+<details>
 Click God in the navbar, then click the 3 dotted button that's at the left edge.
 
 ![God](https://github.com/user-attachments/assets/fb2a8c46-e7bd-4908-bbff-796928c6fa8f)
 
 > **Important**<br>
-> You'll need to add two items, due to a scrolling [bug as of writing.](https://github.com/thane98/Astra/issues/23)
+> You'll need to add two items right away, due to a scrolling [bug as of writing.](https://github.com/thane98/Astra/issues/23)
 
 First item is going to be the emblem equip. Give it a unique ID, name of emblem is best.
 
@@ -97,7 +95,28 @@ This is set for Eirika, for the Night and Day mechanic & for Edelgard. If there 
 </details>
 </details>
 
-**Link** is set for Emblem Alear, with Alear's PID written in the field. Enables person written in PID to be able to Engage+ with allies.
+<details>
+<summary><strong>Link</strong></summary>
+
+Set for Emblem Alear, with Alear's PID written in the field. Enables person written in PID to be able to Engage+ with allies, when you obtain the emblem that allows them to do so.
+
+If you'd like to have your Engage+ emblem show up in your emblem list without being able to equip that emblem, you need to give your emblem the Hero Flag, which is -2147483648. Emblem Alear doesn't need it as it gets added on when the data is proccessed, but your other Engage+ emblems will.
+
+As of writing, you can't add the Hero flag with Astra, you'll need a text editor to do so in the meantime.
+
+Can't inherit skills with Engage+ emblems & units can only increase in bond level through support levels with the unit that can initiate the Engage+.
+
+* None: Bond Level 1
+* C: Bond Level 5
+* B: Bond Level 10
+* A: Bond Level 20
+* Pact Ring: Bond Level 21
+
+You can only have one Pact Ring support for each save file. Whoever is the highest in the `Characters` list & has `SID_主人公` in their `Common Skills` is the sole person that can give the Pact Ring.
+
+> **Warning**<br>
+> A PID can't be used as the Link for more than one emblem, otherwise your ring inventory will be empty. You can make [code mods](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading) to not deal with restrictions in general.
+</details>
 
 **Engage Haunt** is only set for Chrom emblems and it refers to Robin's `PID`. Makes character written here show during chain attacks.
 
@@ -117,7 +136,7 @@ If your Emblem is a **Female**, have Female be 1, otherwise leave it as 0.
 <details>
 <summary><strong>Good Weapon</strong></summary>
 
-Checked for when `紋章士の得意武器` is used a skill check. This is used in [Weapon Sync[+].](https://serenesforest.net/engage/emblems/edelgard/)
+Checked for when `紋章士の得意武器` is used a skill check. This is used in [Weapon Sync[+].](https://fireemblemwiki.org/wiki/Weapon_Sync)
 
 Each emblem is assigned a Good Weapon value, here's what they mean & who has what in vanilla:
 
@@ -141,17 +160,21 @@ Each emblem is assigned a Good Weapon value, here's what they mean & who has wha
 
 <details>
 <summary><strong>Engage Attack Rampage</strong></summary>
-Replaces the Engage Attack when unit is Rampage mode, which means if they weren't able to before, they can spam their Engage Attack now? Enemies start being able to go into Rampage mode starting Chapter 14, is it because of something within the Chapter script?
 
-![Rampage 1](https://github.com/user-attachments/assets/f4f913b0-6969-4a99-aaec-f2b5352fbaba)
+Replaces the Engage Attack when unit is Rampage mode. When unit is in Rampage mode, their Bond Level with the emblem can only increase to 2. All this means in vanilla is that unit gains another weapon, but you can do more than that, whatever Bond Level permits.
 
-![Rampage 2](https://github.com/user-attachments/assets/0d14676b-d41f-42de-974c-551c6a612b78)
+Units enter Rampage mode through `Chapter` [`Dispos`](https://github.com/DivineDragonFanClub/Lythos/wiki/Dispos-Enemy-AI#dispos-flags--enums) files. Every unit on map starts in `State0`, which is likely always 0 in vanilla, but can be 1.
 
-In this gif, in God, `GID_M014_敵ベレト`'s Engage Attack Rampage was set to Lodestar Rush:
+After an HP bar is depleted, they enter the next State, `State1`. After another HP bar is depleted, unit reaches `State2`, etc... If the value is 1, the unit goes into Rampage. -1 means they keep the previous state the unit is in. The unit can go back & forth to normal mode, to Bond Level 1, if the next State is 0, then 1 to go to Rampage mode, etc... 
 
-![EngageAttackRampage](https://github.com/user-attachments/assets/f4d07199-2809-4b48-ac9c-5ee0c42fb0ee)
+In this gif, in M014.xml, `State0` is 1, & `State2` is 0. Lance/Axe/Tome breaker were added to Bond Level 2's `Synchro Skills`. `GID_M014_敵ベレト`'s Engage Attack Rampage was set to Lodestar Rush. You can use the Time Crystal to turn off the Rampage smoke when unit goes from Rampage mode to normal.
 
-This is empty for every emblem, & only applies to enemy specific emblems?, so you can leave it as empty for your equippable emblem.
+![Rampage](https://github.com/user-attachments/assets/0b6dc8d7-5360-4f18-a1d8-5f809f733f68)
+
+This is empty for every emblem. Ally Team can go into Rampage but can't access Engage skills in general. Player Team can't Rampage.
+
+> **Important**<br>
+> When recruiting a unit with an emblem that is affected by Rampage, the latest time you should remove the emblem is the end of the chapter. Keeping this type of emblem will freeze the game if you hover over it via unit when its equipped/emblem ring inventory list, etc...
 </details>
 
 **Engage Attack Link+** overrides the Engage Attack to a version that shows when adjacent to the **Link Emblem**. All DLC emblems except Veronica have one.
@@ -160,6 +183,7 @@ This is empty for every emblem, & only applies to enemy specific emblems?, so yo
 
 <details>
 <summary><strong>GBID</strong></summary>
+
 Every emblem must have a unique **GBID** -- The game use this to manage the bond level, and also, the skills for each level. If a GBID is not unique, something unexpected & bad could happen.
 
 It's named as `GBID_NameOfEmblem`. If your emblem is named Ephraim, you have it as `GBID_Ephraim`.
@@ -187,7 +211,7 @@ M000-M026 are internal names for Chapters 0-26.<br>
 S001-S015 are internal names for Paralogues 1-15.<br>
 G001-G006 are internal names for Divine Paralogues 1-6.<br>
 E001-E006 are internal names for Fell Xenologues 1-6.<br>
-[Link](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage) to list of all chapters.
+[Link](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage) to list of all chapters. 
 </details>
 
 **Synchro Bonuses** are usually set in chapter specific versions that buffs specific stats, but can be negative. Emblems you can equip have all of them set to 0.
@@ -218,7 +242,7 @@ Only **Engage Weapons** is checked off for Tiki. When checked off, unit is only 
 <details>
 <summary><strong>Armlet</strong></summary>
 
-Checked off for DLC Emblems. Removing it will affect DLC emblems outside of Tiki. While removed, emblem thumbnails use their bond ring version instead if they have it. Veronica uses the Lythos symbol for her thumbnail. It will also make their bracelets invisible, & choosing to polish them will blackout the screen, softlocking the game.
+Checked off for DLC Emblems. Removing it will affect DLC emblems. While removed, emblem thumbnails use their bond ring version instead if they have it. Veronica uses the Lythos symbol for her thumbnail. It will also make their bracelets invisible, & choosing to polish them will blackout the screen, softlocking the game.
 
 > **Important**<br>
 > If your emblem is within a bracelet, you should check this off to avoid these issues.
@@ -227,20 +251,20 @@ Checked off for DLC Emblems. Removing it will affect DLC emblems outside of Tiki
 
 <details>
 <summary><strong>AI Engage Attack Type</strong></summary>
-Unknown what this does, but this is who has what in vanilla:
+Allows AI units equipped with emblems online to use the correct engage attack. Match the value with whatever engage attack most resembles the one for your custom emblem.
 
-| Value | Emblem |
-|-|-|
-| 0 | Ephraim, Alear, Robin, all the chapter specific versions of emblems. |
-| 1 | Marth, Celica, Roy, Leif, Lucina, Lyn, Corrin, Eirika, Edelgard, Dimitri, Claude, Soren, Chrom  |
-| 2 | Sigurd |
-| 3 | Ike |
-| 4 | Micaiah |
-| 5 | Byleth |
-| 6 | Tiki |
-| 7 | Hector |
-| 8 | Camilla |
-| 9 | Veronica |
+| Value | Term | Emblem |
+|-------|------|--------|
+| 0 | None | Ephraim, Alear, Robin, all the chapter specific versions of emblems. |
+| 1 | Attack | Marth, Celica, Roy, Leif, Lucina, Lyn, Corrin, Eirika, Edelgard, Dimitri, Claude, Soren, Chrom  |
+| 2 | AttackPierce | Sigurd |
+| 3 | AttackCharge | Ike |
+| 4 | Heal | Micaiah |
+| 5 | Dance | Byleth |
+| 6 | Bless | Tiki |
+| 7 | AttackWait | Hector |
+| 8 | Overlap | Camilla |
+| 9 | Summon | Veronica |
  
 Whatever your Engage Attack is closest to, match it to that to be safe.
 </details>
@@ -290,6 +314,7 @@ Usually emblems follow a pattern of Level 1, 10, & 15 each granting a new Engage
 
 Once you are done with Level Data, use Insert Below to put it at the bottom.
 </details>
+</details>
 
 ## Items
 <details>
@@ -323,6 +348,7 @@ Once you're done making your items, you can put in the God Level Data section.
 
 ## Characters
 <details>
+<details>
 
 ![Characters](https://github.com/user-attachments/assets/b93f99c5-7c73-423b-89b2-13041abd6a65)
 
@@ -332,9 +358,9 @@ If you want, you can have an icon specifically for your emblem. Characters icon 
 
 | Male | Female |
 |-|-|
-| CharacterIconID_ClassUnitIcon(M)_ClassIconWeapon | CharacterIconID_ClassUnitIcon(F)_ClassIconWeapon |
+| `CharacterIconID_ClassUnitIcon(M)_ClassIconWeapon` | `CharacterIconID_ClassUnitIcon(F)_ClassIconWeapon` |
 
-Rosado uses female icons/animations because he has the Crossdress Flag enabled in Characters.
+Rosado uses female icons/bodies/animations because he has the Crossdress Flag enabled in Characters.
 
 The ClassIconWeapon field is usually set as `NoWeapon`, but can set to a different default icon if desired.
 
@@ -376,8 +402,10 @@ What each **Summon Rank** represents: ![Summon Rank](https://github.com/user-att
 
 Make sure they have an `AID` set, `AID`'s for Emblems are set as `AID_Person_GID`.<br>Summonable Marth's `AID` is set as `AID_Person_マルス`.
 </details>
+</details>
 
 ## Asset Table
+<details>
 <details>
 
 You also have to assign multiple AssetTable entries for the emblem. If you're incorporating multiple **Changed** fields, don't forget to make entries for the emblem swap partner.
@@ -459,6 +487,7 @@ You need two entries, for Mode 1 & Mode 2.
 </details>
 
 Once you're done with all of that, save!
+</details>
 
 ## Ring
 <details>
@@ -499,6 +528,38 @@ Astra is not used in this section. You can likely use Unity for this section, & 
 
 > **Note**<br>
 > If you don't hover the original ring when choosing to polish a ring, during ring polish, the added ring will be invisible. However there's no more softlock.
+</details>
+
+## Obtaining emblems
+<details>
+
+You obtain emblems through Lua scripts. You can use `UnitCreateGodUnit(pid, gid)` or [other methods,](https://docs.google.com/document/d/1uhYJ8Z9vgO11kLbM8P6ly0RyOTnntT910cUAJGCJN8k/edit?tab=t.0#heading=h.mr70n5yxy74c) along with other methods if desired, potentially [custom ones](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions) to obtain emblems.
+
+It can be through [custom Lua scripts that execute when you enter the somniel.](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel) Example below will grant you an emblem when you complete Chapter 3, only once.
+
+```
+function Obtain_Emblem_Once()
+	    if HubIsCompleteChapter("M003") and VariableGet("G_Obtain_Emblem_Once") == 0 then
+		VariableEntry("G_Obtain_Emblem_Once", 1)
+	    GodUnitCreate("GID_Ephraim")
+		CobaltNotice("Obtained Emblem Ephraim.")
+	end
+end
+```
+
+`VariableGet` checks for variable, `VariableEntry` is used for new variables. Both are used so the emblem is only obtained once.
+
+<details>
+<summary>Script names for chapters & link to list of all chapters.</summary>
+
+M000-M026 are internal names for Chapters 0-26.<br>
+S001-S015 are internal names for Paralogues 1-15.<br>
+G001-G006 are internal names for Divine Paralogues 1-6.<br>
+E001-E006 are internal names for Fell Xenologues 1-6.<br>
+[Link](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage) to list of all chapters. 
+</details>
+
+You can also obtain emblems through [chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
 </details>
 
 ## Examples
