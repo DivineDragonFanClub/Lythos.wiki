@@ -177,9 +177,16 @@ This is empty for every emblem. Ally Team can go into Rampage but can't access E
 > When recruiting a unit with an emblem that is affected by Rampage, the latest time you should remove the emblem is the end of the chapter. Keeping this type of emblem will freeze the game if you hover over it via unit when its equipped/emblem ring inventory list, etc...
 </details>
 
-**Engage Attack Link+** overrides the Engage Attack to a version that shows when adjacent to the **Link Emblem**. All DLC emblems except Veronica have one.
+<details>
+<summary><strong>Engage Attack Link</strong></summary>
 
-[Link](https://www.youtube.com/@BuffMaister/search?query=Fire%20Emblem%20Engage%20Link) to videos of all the Engage Attack Link effects & animations in vanilla.
+Overrides Engage Attack to a version that shows when adjacent to the **Link Emblem** if there is one set, like all DLC emblems except Veronica. If **Link Emblem** not set & Emblem can Engage+ like for Emblem Alear, Engage Attack is overrided when Engage+ link partners are adjacent.
+
+> **Note**<br>
+> When emblem can Engage+, has Link Emblem set & Engage+ partners are beside each other when Engage Attack is used, the "Link! Alear & Another Emblem's Bond" will appear even if the unit with the Link Emblem isn't adjacent.
+
+[Link](https://youtu.be/uUpwLcbrAVc) to Emblem Alear Engage Attack Link video.<br>[Link](https://www.youtube.com/@BuffMaister/search?query=Fire%20Emblem%20Engage%20Link) to videos of all the Engage Attack Link effects & animations in vanilla.
+</details>
 
 <details>
 <summary><strong>GBID</strong></summary>
