@@ -28,7 +28,7 @@ Further detail into these timings will be highlighted in the [Skill Editing page
 What are these strange terms referring to? Here's a picture to help.
 ![Picture Guide - Order - Action - Attack](https://github.com/user-attachments/assets/4d6cddb8-3375-4c3c-ad26-70c2b62e6638)
 > [!Note]
-> The multiplication in this battle forecast means Action as it is a brave weapon, but in vanilla Engage Attacks, only Attack is used.
+> The multiplication in this battle means Action is multiplied by 2 for each attack, but in vanilla Engage Attacks, Attacks only have 1 action.
 
 Explaining them in more detail by using familiar Fire Emblem terminology:
 
