@@ -411,7 +411,7 @@ Make sure they have an `AID` set, `AID`'s for Emblems are set as `AID_Person_GID
 </details>
 </details>
 
-## Asset Table
+## [Asset Table](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
 <details>
 <details>
 
@@ -574,5 +574,5 @@ You can also obtain emblems through [chapter scripts.](https://github.com/Divine
 
 If you've ever stuck, you can always look at these examples.
 
-[Emblem Mia](https://gamebanana.com/mods/570477) [Emblem Shez](https://gamebanana.com/mods/559134) [Emblem Reinhardt](https://gamebanana.com/mods/508234) [Emblem Ophelia](https://gamebanana.com/mods/609044)
+[Emblem Mia](https://gamebanana.com/mods/570477) [Emblem Shez](https://gamebanana.com/mods/559134) [Emblem Reinhardt](https://gamebanana.com/mods/508234) [Emblem Ophelia](https://gamebanana.com/mods/609044) [Astral Paralogues](https://gamebanana.com/wips/92384)
 </details>
