@@ -382,6 +382,30 @@ public PersonData.Ranks
 ```
 </details>
 
+<details>
+<summary>Asset Force</summary>
+
+```csharp
+public Force.Type
+{
+    Player = 0;
+    Enemy = 1;
+    Ally = 2;
+    Absent = 3;
+    Dead = 4;
+    Lost = 5;
+    Temporary = 6;
+    Empty = 7;
+    Num = 8;
+    F1st = 0;
+    F2nd = 1;
+    F3rd = 2;
+    MapNum = 3;
+    UsedNum = 7;
+}
+```
+</details>
+
 # The Rest
 <details>
 
