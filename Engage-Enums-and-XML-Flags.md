@@ -896,6 +896,58 @@ public FriendListData.States
 ```
 </details>
 
+# God
+
+<details>
+<summary>Main - Flags</summary>
+
+```csharp
+public GodData.Flags
+{
+	NoAddExp = 1;
+	EnableRingList = 2;
+	UnitIconDarkness = 4;
+	GaugeDarkness = 8;
+	OnlyEngageWeapon = 16;
+	Armlet = 32;
+	Hero = -2147483648;
+}
+```
+</details>
+
+<details>
+<summary>Main - AI Engage Attack Types</summary>
+
+```csharp
+public GodData.AIEngageAttackTypes
+{
+	None = 0;
+	Attack = 1;
+	AttackPierce = 2;
+	AttackCharge = 3;
+	Heal = 4;
+	Dance = 5;
+	Bless = 6;
+	AttackWait = 7;
+	Overlap = 8;
+	Summon = 9;
+}
+```
+</details>
+
+<details>
+<summary>Level Data - Flags</summary>
+
+```csharp
+public GodGrowthData.Flags
+{
+	UnlockSkillInheritance = 1;
+	AddEngageTurnLimit = 2;
+	SubEngageCountLimit = 4;
+}
+```
+</details>
+
 # Hub Spawn
 
 <details>
