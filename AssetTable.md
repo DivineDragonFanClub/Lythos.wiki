@@ -124,8 +124,8 @@ WIP
 | Seadall | PID_セアダス | MPID_Seadas | 403 |
 | Timerra | PID_ミスティラ | MPID_Misutira | 450 |
 | Seforia | PID_スフォリア | MPID_Sfoglia | 451 |
-| Panette | PID_パネトネ | MPID_Panetone | 452 |
-| Merrin | PID_メリン | MPID_Merin | 453 |
+| Merrin | PID_メリン | MPID_Merin | 452 |
+| Panette | PID_パネトネ | MPID_Panetone | 453 |
 | Vander | PID_ヴァンドレ | MPID_Vandre | 500 |
 | Clanne | PID_クラン | MPID_Clan | 501 |
 | Mauvier | PID_モーヴ | MPID_Mauve | 502 |
