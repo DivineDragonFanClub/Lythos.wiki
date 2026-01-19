@@ -1324,7 +1324,7 @@ For future editors, do not just move `Timings` into other sections, actually che
 | IceAttributeCommand              | 氷属性         | :white_check_mark:<br>:x: |
 | LightAttributeCommand            | 光属性         | :white_check_mark:<br>:x: |
 | DarkAttributeCommand             | 闇属性         | :white_check_mark:<br>:x: |
-| UnitAttributeCommand             | ユニット属性      | :white_check_mark:<br>:x: |
+| UnitAttributeCommand             | ユニット属性    | :white_check_mark:<br>:x: |
 | WalkAttributeCommand             | 歩行属性        | :white_check_mark:<br>:x: |
 | HorseAttributeCommand            | 騎馬属性        | :white_check_mark:<br>:x: |
 | HeavyAttributeCommand            | 重装属性        | :white_check_mark:<br>:x: |
@@ -1336,12 +1336,12 @@ For future editors, do not just move `Timings` into other sections, actually che
 | NoneClassTypeCommand             | スタイル無し    | :white_check_mark:<br>:x:  |  
 | BackupClassTypeCommand           | 連携スタイル    | :white_check_mark:<br>:x:  |
 | CavalryClassTypeCommand          | 騎馬スタイル    | :white_check_mark:<br>:x:  |
-| CovertClassTypeCommand           | 隠密スタイル    | :white_checkmark:<br>:x:  |
-| ArmoredClassTypeCommand          | 重装スタイル    | :white_checkmark:<br>:x:  |
-| FlierClassTypeCommand            | 飛行スタイル    | :white_checkmark:<br>:x:  |
-| MysticalClassTypeCommand         | 魔法スタイル    | :white_checkmark:<br>:x:  |
-| QiAdeptClassTypeCommand          | 気功スタイル    | :white_checkmark:<br>:x:  |
-| DragonClassTypeCommand           | 竜族スタイル    | :white_checkmark:<br>:x:  |
+| CovertClassTypeCommand           | 隠密スタイル    | :white_check_mark:<br>:x:  |
+| ArmoredClassTypeCommand          | 重装スタイル    | :white_check_mark:<br>:x:  |
+| FlierClassTypeCommand            | 飛行スタイル    | :white_check_mark:<br>:x:  |
+| MysticalClassTypeCommand         | 魔法スタイル    | :white_check_mark:<br>:x:  |
+| QiAdeptClassTypeCommand          | 気功スタイル    | :white_check_mark:<br>:x:  |
+| DragonClassTypeCommand           | 竜族スタイル    | :white_check_mark:<br>:x:  |
 | SupportHitCommand                | 支援命中        | :white_check_mark:<br>:x: |
 | SupportAvoidCommand              | 支援回避        | :white_check_mark:<br>:x: |
 | SupportCriticalCommand           | 支援必殺        | :white_check_mark:<br>:x: |
