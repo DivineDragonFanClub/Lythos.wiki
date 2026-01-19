@@ -1332,7 +1332,7 @@ For future editors, do not just move `Timings` into other sections, actually che
 | DragonAttributeCommand           | 竜族属性        | :white_check_mark:<br>:x: |
 | EvilAttributeCommand             | 邪竜属性        | :white_check_mark:<br>:x: |
 | MorphAttributeCommand            | 異形属性        | :white_check_mark:<br>:x: |
-| CheckClassTypeCommand            | 戦闘スタイル    | :white_check_mark<br>:x:  |
+| CheckClassTypeCommand            | 戦闘スタイル    | :white_check_mark:<br>:x:  |
 | NoneClassTypeCommand             | スタイル無し    | :white_check_mark:<br>:x:  |  
 | BackupClassTypeCommand           | 連携スタイル    | :white_check_mark:<br>:x:  |
 | CavalryClassTypeCommand          | 騎馬スタイル    | :white_check_mark:<br>:x:  |
