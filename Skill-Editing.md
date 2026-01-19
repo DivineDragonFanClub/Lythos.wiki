@@ -1332,6 +1332,16 @@ For future editors, do not just move `Timings` into other sections, actually che
 | DragonAttributeCommand           | 竜族属性        | :white_check_mark:<br>:x: |
 | EvilAttributeCommand             | 邪竜属性        | :white_check_mark:<br>:x: |
 | MorphAttributeCommand            | 異形属性        | :white_check_mark:<br>:x: |
+| CheckClassTypeCommand            | 戦闘スタイル    | white_check_mark<br>:x:  |
+| NoneClassTypeCommand             | スタイル無し    | :white_check_mark:<br>:x:  |  
+| BackupClassTypeCommand           | 連携スタイル    | :white_check_mark:<br>:x:  |
+| CavalryClassTypeCommand          | 騎馬スタイル    | :white_check_mark:<br>:x:  |
+| CovertClassTypeCommand           | 隠密スタイル    | :white_checkmark:<br>:x:  |
+| ArmoredClassTypeCommand          | 重装スタイル    | :white_checkmark:<br>:x:  |
+| FlierClassTypeCommand            | 飛行スタイル    | :white_checkmark:<br>:x:  |
+| MysticalClassTypeCommand         | 魔法スタイル    | :white_checkmark:<br>:x:  |
+| QiAdeptClassTypeCommand          | 気功スタイル    | :white_checkmark:<br>:x:  |
+| DragonClassTypeCommand           | 竜族スタイル    | :white_checkmark:<br>:x:  |
 | SupportHitCommand                | 支援命中        | :white_check_mark:<br>:x: |
 | SupportAvoidCommand              | 支援回避        | :white_check_mark:<br>:x: |
 | SupportCriticalCommand           | 支援必殺        | :white_check_mark:<br>:x: |
