@@ -7,6 +7,7 @@
 
 * **Game data**
   * [Setting up Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra)
+    * [Making a character](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)
     * [Making an emblem](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-emblem)
 * **Models and Unity**
   * [Setting up Unity for Engage modding](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
