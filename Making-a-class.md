@@ -162,9 +162,8 @@ A **Mode** `2` item
 
 For class outfits, you put...
 
-`JID_NameOfClass;男装` in the **Conditions** for guys & girls with Crossdress **Flag** checked.<br>
-`JID_NameOfClass;女装` in the **Conditions** for girls & guys with Crossdress **Flag** checked.
-
+`JID_NameOfClass;男装` in the **Conditions** for guys & girls with Crossdress **Flag** checked. [Click & CTRL+F `Crossdress`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)<br>
+`JID_NameOfClass;女装` in the **Conditions** for girls & guys with Crossdress **Flag** checked. [Click & CTRL+F `Crossdress`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)
 <details><summary>Generally here's what fields each <strong>Mode</strong> edits regarding Classes.</summary>
 
 | **Mode** `1` | **Mode** `2` |
