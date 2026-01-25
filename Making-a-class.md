@@ -1,13 +1,14 @@
-<details><details>You can also give your unit a unique class if you'd like.
+<details>
 
-Add a new class like how you did before.
+If this page can be improved, anyone with a Github account can edit any Lythos wiki page.
+
+To add a new class, click `Classes` in the nav bar,  then click the top left tiny gray square with dots (`...`), after click `+ Add Item`.
 
 ![Add Class](https://github.com/user-attachments/assets/74394723-0aca-4361-ad4b-04a31188a7b0)
 
-Now to explain the fields.</details>
+Naming it `JID_NameOfClass` (replace `NameOfClass` with actual name of class) is a good choice.</details>
 
-##### Fields
-<details>
+# Fields - Explanations & their functions
 
 ###### Top Right Stats
 <details>
@@ -64,11 +65,11 @@ Here who has what in vanilla & what each **Short Name** likely stands for.
 **Sort** - Effect of field is shown when you select Inventory, a unit next, then Change Class. This affects where the class is placed in the class change list. The higher the **Sort**, the lower it's placed in the list.
 <details><summary><strong>Flag</summary></strong>
 
-**Can Class Change** checks allows character to use items with [UseTypes 23-25 & 40-41](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags) with that class.
+**Can Class Change** checks allows character in that class to use items with [UseTypes 23-25 & 40-41.](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags)
 
 **Common Class** checked means anyone can class change into that class. Unchecked means that the unit must join or be in that class tree to be able to reclass to it later if they switch classes after unit joins.
 
-**Female Only** means that characters whose **Gender** is set to Female are the only ones that be in that class. [Male Locked Classes](https://gamebanana.com/mods/593718) allows classes to only be for Males.
+**Female Only** means that characters whose **Gender** is set to Female are the only ones that be in that class. The [Male Locked Classes](https://gamebanana.com/mods/593718) mod allows you to have some classes only be for Males.
 
 **Can Appear in Encounters** checked means that foes can be in that class in skirmishes.</details>
 
@@ -81,9 +82,9 @@ Here who has what in vanilla & what each **Short Name** likely stands for.
 
 **Max Level** is the level cap. If class is [Base](https://fe17.triangleattack.com/classes#base) **Rank** & **Max Level** is greater than 20, class becomes [Special](https://fe17.triangleattack.com/classes#special) rank.
 
-**Internal Level** is added to the units **Internal Level**. **Level** + **Internal Level** = Total Level. The higher the Total Level the lower the exp gain.
+**Internal Level** from the class is added to the characters own **Internal Level** if reclassed/joined in. **Level** + **Internal Level** = Total Level. The higher the Total Level the lower the exp gain.
 
-**[Advanced Class](https://fe17.triangleattack.com/classes#advanced) 1** & sometimes **[Advanced Class](https://fe17.triangleattack.com/classes#advanced) 2** are set using JIDs for **[Base Classes.](https://fe17.triangleattack.com/classes#base)** When unit join in **[Base Class](https://fe17.triangleattack.com/classes#base)**, this allows unit to use items like Master Seal to class change to either class. [Link](https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem_Engage) to class chart that lets you easily see original class trees (click Changes to).
+**[Advanced Class](https://fe17.triangleattack.com/classes#advanced) 1** & sometimes **[Advanced Class](https://fe17.triangleattack.com/classes#advanced) 2** are set using JIDs for **[Base Classes.](https://fe17.triangleattack.com/classes#base)** When unit join in **[Base Class](https://fe17.triangleattack.com/classes#base)**, this allows unit to use items like Master Seal to class change to either class if they have the proper [proficiencies.](https://fireemblemwiki.org/wiki/Proficiency) [Link](https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem_Engage) to class chart that lets you easily see original class trees (click Changes to).
 <details><summary><strong>Base Class</strong> is set for classes that are Advanced.</summary>
 
 It uses name addresses. The name addresses can be found either in the Classes section or in the Text section, when you search for `Sortie` in the top left field bar.
@@ -102,7 +103,7 @@ For **[Advanced classes](https://fe17.triangleattack.com/classes#advanced)** whi
 
 | Left fields | Right fields |
 | - | - |
-| Sets which [proficiencies](https://fireemblemwiki.org/wiki/Proficiency) are required to change into that class except Tool. Even though Astra as of writing lets values be more than 0, 1, 2 or 3, they can only be those values. Those values each do different things.<br><br>0 means you don't need to it change into that class.<br><br>1 means you need that [proficiency](https://fireemblemwiki.org/wiki/Proficiency) to change into that class, & if that class has multiple versions you can reclass into, all of them can use those weapons.<br><br>2's are set to more than one weapon type. When accessing the class change list, there will be a copy for every weapon type that is set to 2.<br><br>List of classes in vanilla that have weapons set to 2:<br>`JID_ブレイブヒーロー // Hero`<br>`JID_ボウナイト // Bow Knight`<br>`JID_ジェネラル // General`<br>`JID_パラディン // Paladin`<br>`JID_ウルフナイト // Wolf Knight`<br>`JID_マージナイト // Mage Knight`<br>`JID_グリフォンナイト // Griffon Knight`<br><br>3's are set to more than one weapon type. When accessing the class change list, there will be a copy for every weapon type pair combination that is to 3.<br><br>List of classes in vanilla that have weapons set to 3:<br>`JID_グレートナイト // Great Knight`<br>`JID_ドラゴンナイト // Wyvern Knight` | These fields set the max weapon level the class can normally wield. If a max weapon level is `_+` that means if unit has a primary [proficiency](https://fireemblemwiki.org/wiki/Proficiency) in that area, the unit will be able to wield weapons a level higher than normal.<br><br>For example, if a class had A+ max weapon level for swords, but a character has a primary [proficiency](https://fireemblemwiki.org/wiki/Proficiency) in swords, they would be able to equip up to S rank swords if changed into that class.|
+| Sets which [proficiencies](https://fireemblemwiki.org/wiki/Proficiency) are required to change into that class except Tool. Even though Astra as of writing lets values be more than 0, 1, 2 or 3, they can only be those values. Those values each do different things.<br><br>0 means you don't need to it change into that class.<br><br>1 means you need that [proficiency](https://fireemblemwiki.org/wiki/Proficiency) to change into that class, & if that class has multiple versions you can reclass into, all of them can use those weapons.<br><br>2's are set to more than one weapon type. When accessing the class change list, there will be a copy for every weapon type that is set to 2.<br><br>List of classes in vanilla that have weapons set to 2:<br>`JID_ブレイブヒーロー // Hero`<br>`JID_ボウナイト // Bow Knight`<br>`JID_ジェネラル // General`<br>`JID_パラディン // Paladin`<br>`JID_ウルフナイト // Wolf Knight`<br>`JID_マージナイト // Mage Knight`<br>`JID_グリフォンナイト // Griffon Knight`<br><br>3's are set to more than one weapon type. When accessing the class change list, there will be a copy for every weapon type pair combination that is set to 3.<br><br>List of classes in vanilla that have weapons set to 3:<br>`JID_グレートナイト // Great Knight`<br>`JID_ドラゴンナイト // Wyvern Knight` | These fields set the max weapon level the class can normally wield. If a max weapon level is `_+` that means if unit has a primary [proficiency](https://fireemblemwiki.org/wiki/Proficiency) in that area, the unit will be able to wield weapons a level higher than normal.<br><br>For example, if a class had A+ max weapon level for swords, but a character has a primary [proficiency](https://fireemblemwiki.org/wiki/Proficiency) in swords, they would be able to equip up to S rank swords if changed into that class.|
 </details>
 
 ###### Skills
@@ -142,9 +143,8 @@ For **[Advanced classes](https://fe17.triangleattack.com/classes#advanced)** whi
 </details></details></details></details></details>
 
 ## [Asset Table](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
-<details>
 
-Things will make more sense if you click the heading above. You may not need to read this section if you used [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) to make your character.
+Things will make more sense if you click the heading above. You may not need to read this section if you used [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) to make your class.
 
 [If you want to make a custom model...](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
 
@@ -154,23 +154,28 @@ Many of the fields work in multiple or all Modes but in this guide we'll be desc
 
 **Comment** doesn't do anything ingame, but setting one would be a good choice anyway to remember what that specific Asset Table item does.
 
-###### Class
-<details>You'll need to add two items if you made a class & if made a new outfit for it.
-
 A **Mode** `1` item<br>
 A **Mode** `2` item
 
+<details><summary>The visual difference between <strong>Mode</strong> <code>1</code> & <strong>Mode</strong> <code>2</code></summary>
+
+| | **Mode** `1` | **Mode** `2` |
+|-|--------|--------|
+| **女装** | ![oBody female](https://github.com/user-attachments/assets/9806cbc7-9841-414c-aa0f-3669db0f1dc5) | ![uBody female](https://github.com/user-attachments/assets/d65afe77-6c85-4530-ade4-73feea7c847b) |
+| **男装** | ![oBody male](https://github.com/user-attachments/assets/bcc144cd-db97-4d6e-aebd-cb1231b61cd8) | ![uBody male](https://github.com/user-attachments/assets/1182eafc-f2fb-4eec-977c-bb5efabe35eb) |
+</details>
+
 For class outfits, you put...
 
-`JID_NameOfClass;男装` in the **Conditions** for guys & girls with Crossdress **Flag** checked. [Click & CTRL+F `Crossdress`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)<br>
-`JID_NameOfClass;女装` in the **Conditions** for girls & guys with Crossdress **Flag** checked. [Click & CTRL+F `Crossdress`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)
+`JID_NameOfClass;男装` in the **Conditions** for guys & girls with Crossdress **Flag** checked. If you don't know what that **Flag** does, [click & CTRL+F `Crossdress`.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character)<br>
+`JID_NameOfClass;女装` in the **Conditions** for girls & guys with Crossdress **Flag** checked.
 <details><summary>Generally here's what fields each <strong>Mode</strong> edits regarding Classes.</summary>
 
 | **Mode** `1` | **Mode** `2` |
 |-|-|
 | Body Model `oBody...`<br>Body Anim `UAS_..` | Dress Model `uBody...`<br>Body Anim `___#__-#_###__` |
 </details>
-<details><summary><strong>Mode</strong> <code>1</code> also contains the edits for the Map Scale section.<br>The entries with the following <strong>Conditions</strong> edit <strong>Map Scale Wing</strong> mostly being flying classes. Likely only specific models are affected by <strong>Map Scale Wing</strong> field.</summary>
+<details><summary><strong>Mode</strong> <code>1</code> also contains the edits for the Map Scale section.<br>The entries with the following <strong>Conditions</strong> edit <strong>Map Scale Wing</strong> mostly being classes with flying mounts. Likely only specific models are affected by <strong>Map Scale Wing.</strong></summary>
 
 `JID_ソードペガサス`<br>
 `JID_ソードペガサス and AID_異形兵`<br>
@@ -205,6 +210,6 @@ For class outfits, you put...
 `AID_Person_チキ_竜化 | AID_チキ竜化`</details></details></details>
 
 ## Examples
-<details>If you've ever stuck, you can always look at these examples.
+If you've ever stuck, you can always look at these examples.
 
-[Fódlan Dancer Class](https://gamebanana.com/mods/592849) [ArsTheurgia's Class Pack Version 2](https://gamebanana.com/mods/476783) [Dark Falcon Class](https://gamebanana.com/mods/576001) [New Shrine Maiden Class for Etie](https://gamebanana.com/mods/497262)</details>
+[Fódlan Dancer Class](https://gamebanana.com/mods/592849) [ArsTheurgia's Class Pack Version 2](https://gamebanana.com/mods/476783) [Dark Falcon Class](https://gamebanana.com/mods/576001) [New Shrine Maiden Class for Etie](https://gamebanana.com/mods/497262)
