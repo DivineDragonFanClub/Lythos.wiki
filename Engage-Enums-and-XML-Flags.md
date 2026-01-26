@@ -232,7 +232,7 @@ public ItemData.Flags
 <details>
 <summary>Interaction Data Flags</summary>
 
-May not exist as a data type. This is set in Item xml, but in a different sheet than the above flags, in the `相性` sheet. For every weapon flag set will break that weapon, in phase unit can initiate in.
+May not exist as a data type. This is set in Item xml, but in a different sheet than the above flags, in the `相性` sheet. For every weapon flag set will break that weapon, in phase unit can initiate in. Reverse means that the weapon has the Invert Weapon Triangle Flag enabled. The [WeaponInteractCommand down to BadCommand](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skill-commands) checks for these flags.
 ```
 1 - None
 2 - Sword
