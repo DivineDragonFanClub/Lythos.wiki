@@ -1,4 +1,4 @@
-<details>Work in progress, anyone with a Github account can edit any Lythos Wiki page!
+Anyone with a Github account can edit any Lythos Wiki page!
 
 [Lip sync,](https://github.com/DivineDragonFanClub/Lythos/wiki/Fixing-Lip-Sync-Animations-for-uHeads) [sound banks,](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank) [Support conversations,](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes)) weren't covered.<br>
 Likely will be at a later date.
@@ -7,10 +7,10 @@ The [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or
 
 You're likely going to be adding [custom sprites.](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
 
-Here's how you make a unit using Astra.</details>
+Here's how you make a unit using Astra.
 
 # Characters
-<details><details>
+<details>
 
 Click `Characters` in the nav bar, then click the grey square with 3 dots, then click add item.
 
@@ -18,12 +18,9 @@ Click `Characters` in the nav bar, then click the grey square with 3 dots, then 
 
 Naming it `PID_NameOfNewUnit` (replace `NameOfNewUnit` with actual name) is a good choice.
 
-Now to explain some of the fields.</details>
-
-##### Fields
-<details>
-
 The emblem section is explained in the [Making an emblem guide.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-emblem#characters)
+
+Now to explain some of the fields.</details>
 
 ###### Top Right Stats
 <details>
@@ -53,7 +50,7 @@ The above & the personal/class [growths](https://fengage-calc.vercel.app/) & [cl
 
 **Army** name always starts as `BID_`. [Achieve.xml](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#the-rest) searches for it to track how many units are defeated until you can officially receive the bond fragments.
 
-The **Class** set here is the class the unit will join in. [Advanced **Class**es](https://fe17.triangleattack.com/classes#advanced) **Internal Levels** are set to 0 but can be [changed.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character#optional) **Class**' **Internal Level** will be added to character's **Internal Level** if character's **Internal Level** is 0. More on **Internal Level** later.
+The **Class** set here is the class the unit will join in. [Advanced **Class**es](https://fe17.triangleattack.com/classes#advanced) **Internal Levels** are set to 0 but can be [changed.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character#optional) **Class**' **Internal Level** will be added to character's **Internal Level** if character's **Internal Level** is 0. More on **Internal Level** later.<br>[If you'd like to make a class for your character.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-class)
 
 **Gender**, **Nation**, & **Age** affect [cooking.](https://serenesforest.net/engage/somniel/cafe-terrace/dish-titles/)<br>Only [5 skills](https://serenesforest.net/engage/miscellaneous/skills/#personal) in vanilla [check](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skill-commands) for gender, those being Fairy-Tale Folk, Admiration, Knightly Escort, Stunning Smile & Disarming Sigh.<br>If you have [Skill Commands Plugin](https://gamebanana.com/mods/574346) installed, you can check for a unit's **Nation**.
 
@@ -173,14 +170,7 @@ Unknown what it actually does other than enable **Auto Grow Offsets** if set to 
 
 0 is set for units that can be recruited into Player Team.<br>1 is set for red Enemy Team units.<br>2 is set for Ally Team, yellow Enemy Team & Animals that can stay in the Somniel.</details></details></details></details>
 
-## Optional
-<details>
-
-[If you'd like to make a class for your character.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-class)
-
-### Personal weapons
-<details>
-
+## Optional - Personal weapons
 If you want, you can make a weapon only your custom unit can use. Here's how to do that.
 
 ###### Skills
@@ -226,7 +216,6 @@ If you'd like to have breath animations during battle with your personal weapon,
 </details>
 
 ## [Asset Table](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
-<details>
 
 Things will make more sense if you click the heading above. You may not need to read this section if you used [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) to make your character.
 
@@ -242,13 +231,13 @@ Many of the fields work in multiple or all Modes but in this guide we'll be desc
 <details>You'll need to add at least 3 items if you made a character.
 
 A **Mode** `0` item.<br>
-A **Mode** `1` item.<br>
-A **Mode** `2` item.
+A **Mode** `1` item, used for the `Map`.<br>
+A **Mode** `2` item, used when `Combat` animations are on.
 
 **Mode** `0` affects both **Mode** `1` & **Mode** `2`.
-<details><summary>The visual difference between <strong>Mode</strong> <code>1</code> & <strong>Mode</strong> <code>2</code></summary>
+<details><summary>The visual difference between <strong>Mode</strong> <code>1</code> Map & <strong>Mode</strong> <code>2</code> Combat</summary>
 
-| | **Mode** `1` | **Mode** `2` |
+| | **Mode** `1` Map | **Mode** `2` Combat |
 |-|--------|--------|
 | **女装** | ![oBody female](https://github.com/user-attachments/assets/9806cbc7-9841-414c-aa0f-3669db0f1dc5) | ![uBody female](https://github.com/user-attachments/assets/d65afe77-6c85-4530-ade4-73feea7c847b) |
 | **男装** | ![oBody male](https://github.com/user-attachments/assets/bcc144cd-db97-4d6e-aebd-cb1231b61cd8) | ![uBody male](https://github.com/user-attachments/assets/1182eafc-f2fb-4eec-977c-bb5efabe35eb) |
@@ -276,7 +265,6 @@ For all entries here, `IID_NameOfWeapon` is used in  **Conditions**.
 </details></details></details>
 
 ## Obtaining units
-<details>
 
 You obtain units through Lua scripts. You can use the methods listed [here](https://docs.google.com/document/d/1uhYJ8Z9vgO11kLbM8P6ly0RyOTnntT910cUAJGCJN8k/edit?tab=t.0#heading=h.nooy35nbnejn) along with other methods if desired, potentially [custom ones](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions) to obtain units.
 
@@ -299,10 +287,10 @@ E001-E006 are internal names for Fell Xenologues 1-6.<br>
 [Link](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage) to list of all chapters. 
 </details>
 
-You can also obtain units through [chapter scripts,](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting) in the `Script` section.</details>
+You can also obtain units through [chapter scripts,](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting) in the `Script` section.
 
 ## Examples
-<details>If you've ever stuck, you can always look at these examples.
+If you've ever stuck, you can always look at these examples.
 
 <details><summary>Characters</summary>
 
@@ -310,4 +298,4 @@ You can also obtain units through [chapter scripts,](https://github.com/DivineDr
 
 <details><summary>Personal weapons</summary>
 
-[Mysterious Merchant's Bow](https://gamebanana.com/mods/617833) [Unique Personal Retainer Weapons](gamebanana.com/mods/551545) [Rin - Playable Character (P5X)](https://gamebanana.com/mods/582119) [Playable Emblems](https://gamebanana.com/mods/547569)</details></details>
+[Mysterious Merchant's Bow](https://gamebanana.com/mods/617833) [Unique Personal Retainer Weapons](gamebanana.com/mods/551545) [Rin - Playable Character (P5X)](https://gamebanana.com/mods/582119) [Playable Emblems](https://gamebanana.com/mods/547569)</details>
