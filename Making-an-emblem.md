@@ -1,5 +1,4 @@
-<details>
-Work in progress.
+Anyone with a Github account can edit any page in both wikis.
 
 [Lip sync,](https://github.com/DivineDragonFanClub/Lythos/wiki/Fixing-Lip-Sync-Animations-for-uHeads) [sound banks,](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank) [Bond conversations,](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes)) incorporating a new Emblem Ring & Bond Level Up image, weren't covered.<br>
 Likely will be at a later date.
@@ -9,10 +8,8 @@ The [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or
 You're likely going to be adding [custom sprites.](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
 
 Here's how you make an emblem using Astra.
-</details>
 
 ## God
-<details>
 <details>
 Click God in the navbar, then click the 3 dotted button that's at the left edge.
 
@@ -32,10 +29,10 @@ If you named your emblem:
 The arena version should be named:
 <img src="https://github.com/user-attachments/assets/a742bbef-3d2b-4f6f-b40d-bb1959070ca7" />
 
-Now to explain some of the identifiers.
+Now to explain some of the fields.
 </details>
 
-###### Identifiers
+###### Fields
 <details>
 
 **MID** - Top bar is name address, bottom bar is name itself. All MID addresses are named as `MGID_NameOfEmblem` so do the same. If you named your emblem `Ephraim`, yours should be `MGID_Ephraim`.
@@ -57,28 +54,13 @@ You can search for a hex color picker online if you don't like this [one.](https
 
 Sprite of unit. Have it as a unique 3 digit number, just in case. This is used as part of the name in job custom sprites. For icons that show up during Engage, they are named as such, `CharacterIconIDE_GodUnitIcon_EquippedWeapon`.
 
-If El's character icon is `099El`<br>your engaged `E_`<br>the emblem icon equipped is `536Ephraim`<br>but you don't have a weapon equipped `_NoWeapon`, it should be named<br>`099ElE_531Ephraim_NoWeapon`.
+If El's character icon is `099El`<br>your engaged `E_`<br>the emblem icon equipped is `536Ephraim`<br>but you don't have a weapon equipped `_NoWeapon`, it should be named<br>`099ElE_536Ephraim_NoWeapon`.
 
 You only need to make a `_NoWeapon` icon if you want a unique icon to constantly show, you can make more if you want weapons to show for icons when they are equipped.
 
 ![EngageIcon](https://github.com/user-attachments/assets/694a5a4c-a9d4-4774-bd93-ebd65b486700)
 
-<details>
-<summary>List of icon suffix for weapons:</summary>
-
-`_NoWeapon`<br>
-`_Sword`<br>
-`_Lance`<br>
-`_Ax`<br>
-`_Bow`<br>
-`_Knife`<br>
-`_MagicBook`<br>
-`_Staff`<br>
-`_Scroll`<br>
-`_Special`
-</details>
-
-There's a list in [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites) that notes all the Characters Icon ID's of characters who are recruitable in vanilla.
+There's a table in [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites) that will help you find the proper name for your sprites.
 </details>
 
 <details>
@@ -198,7 +180,7 @@ It's named as `GBID_NameOfEmblem`. If your emblem is named Ephraim, you have it 
 Emblems that live in the same ring should share the same **GBID** though. Eirika & Ephraim share one, Chrom & Robin share one, & so do Edelgard, Dimitri & Claude.
 </details> 
 
-**Grow Table** is set as `GGID_NameOfEmblem`. It's basically an emblem's Level Data. More on Level Data later.
+**Grow Table** is set as `GGID_NameOfEmblem`. If you named your emblem `Ephraim, naming this field `GGID_Ephraim` is a good choice. It's basically an emblem's Level Data. More on Level Data later.
 
 **Level Cap** is the Bond Level cap for units. Base Emblems are set to 11. DLC Emblems are set to 99. The actual cap in game is **Level Cap** -1.
 
@@ -272,8 +254,6 @@ Allows AI units equipped with emblems online to use the correct engage attack. M
 | 7 | AttackWait | Hector |
 | 8 | Overlap | Camilla |
 | 9 | Summon | Veronica |
- 
-Whatever your Engage Attack is closest to, match it to that to be safe.
 </details>
 
 Now that you're finished, duplicate the item onto `相手NameOfEmblem`. Make sure they have these differences.
@@ -355,23 +335,25 @@ Once you're done making your items, you can put in the God Level Data section.
 
 ## Characters
 <details>
-<details>
 
 ![Characters](https://github.com/user-attachments/assets/b93f99c5-7c73-423b-89b2-13041abd6a65)
 
 You'll need at least 1 version of your emblem, for the Arena. You can make two more, if you want to be able to fight the emblem like in a paralogue, & if you want to be able to summon it.
 
-If you want, you can have an icon specifically for your emblem. Characters icon are named as:
+<details><summary>If you want, you can have an icon specifically for your emblem. Characters icon are named as:</summary>
 
 | Male | Female |
 |-|-|
-| `CharacterIconID_ClassUnitIcon(M)_ClassIconWeapon` | `CharacterIconID_ClassUnitIcon(F)_ClassIconWeapon` |
+| `CharacterIconID_ClassUnitIcon(M)_EquippedWeapon`<br> ![Male Alear](https://github.com/user-attachments/assets/5235c3b9-e997-40d2-992f-b95e882720d5) | `CharacterIconID_ClassUnitIcon(F)_EquippedWeapon`<br> ![feMale Alear](https://github.com/user-attachments/assets/2eb69eda-4a77-439c-822c-1d6748d4aa09) |
+</details>
 
-Rosado uses female icons/bodies/animations because he has the Crossdress Flag enabled in Characters.
+Rosado uses female icons/bodies/animations because he has the [Crossdress Flag enabled in Characters.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character#core)
 
 The ClassIconWeapon field is usually set as `NoWeapon`, but can set to a different default icon if desired.
 
 Your emblem will usually be in a unique class, so there icon will be named something like:<br>`536Ephraim_536Ephraim_NoWeapon`.
+
+[To make a new class for your emblem...](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-class)
 </details>
 
 ###### Arena
@@ -401,11 +383,13 @@ Emblems also have things written in the **Summon Emblem** field. You put the GID
 
 What each **Summon Color** represents: ![Summon Color](https://github.com/user-attachments/assets/ab1711d3-82a4-435b-a405-a62309e0e8fd)
 
-What each **Summon Rank** represents: ![Summon Rank](https://github.com/user-attachments/assets/4011fcb5-e37f-403e-a3cb-d5b23336a560)
+What each **Summon Rank** can summon in vanilla: ![Summon Rank](https://github.com/user-attachments/assets/4011fcb5-e37f-403e-a3cb-d5b23336a560)
 
 **Rank 1** - Base class units<br>
 **Rank 2** - Advanced class units<br>
 **Rank 3** - Emblem units
+
+You can summon your emblem at any rank.
 
 Make sure they have an `AID` set, `AID`'s for Emblems are set as `AID_Person_GID`.<br>Summonable Marth's `AID` is set as `AID_Person_マルス`.
 </details>
@@ -413,7 +397,16 @@ Make sure they have an `AID` set, `AID`'s for Emblems are set as `AID_Person_GID
 
 ## [Asset Table](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
 <details>
-<details>
+
+Things will make more sense if you click the heading above. You may not need to read this section if you used [Unit Asset/Outfit Customizer Plugin](https://gamebanana.com/mods/625108) or [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) to make your character.
+
+[If you want to make a custom model...](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
+
+Many of the fields work in multiple or all Modes but in this guide we'll be describing how the general unit has their Asset Table items.
+
+[List of all fields that require strings & what is used ingame.](https://github.com/thane98/Astra/issues/36)
+
+**Comment** doesn't do anything ingame, but setting one would be a good choice anyway to remember what that specific Asset Table item does.
 
 You also have to assign multiple AssetTable entries for the emblem. If you're incorporating multiple **Changed** fields, don't forget to make entries for the emblem swap partner.
 
@@ -436,9 +429,6 @@ Click an item that also has `エンゲージ技`.
 
 ![Asset Table 2](https://github.com/user-attachments/assets/3c11f554-2918-4e91-88b0-05411292f6cc)
 
-> **Important**<br>
-> After you click the item, remove `エイリーク and` or any other similar string in the top left search bar. As of writing there's an [issue.](https://github.com/thane98/Astra/issues/30)
-
 Then click the field with the Asset ID in it, then put ` | AssetID of your added emblem`
 For this example, I put `| Ephraim`
 
@@ -456,8 +446,8 @@ Do this for each entry that also has `エンゲージ技`.
 
 If adding new outfit, make sure they're similar to other Engage Outfit entries. If reusing outfit, do the same thing you did with Engage Attack, but instead of **Asset ID**, it's EID_GID. If the **GID** of your emblem was `Ephraim`, it should be `EID_Ephraim`.
 
-| | Mode 1 | Mode 2 |
-|-|--------|--------|
+| | Mode 1 - Map | Mode 2 - Combat |
+|-|--------------|-----------------|
 | **女装** | ![oBody female](https://github.com/user-attachments/assets/9806cbc7-9841-414c-aa0f-3669db0f1dc5) | ![uBody female](https://github.com/user-attachments/assets/d65afe77-6c85-4530-ade4-73feea7c847b) |
 | **男装** | ![oBody male](https://github.com/user-attachments/assets/bcc144cd-db97-4d6e-aebd-cb1231b61cd8) | ![uBody male](https://github.com/user-attachments/assets/1182eafc-f2fb-4eec-977c-bb5efabe35eb) |
 
@@ -469,13 +459,14 @@ Videos of all [male](https://youtu.be/pVD6B5-jxWk?list=PL0gkIc2YWlw2f2gqbjfyNY_m
 ###### Emblem + Arena
 <details>
 
-The emblem themselves need an entry. Both the equippable version and Arena version should be the `Conditions`, for the Mode 2 entry. Only equippable version needs Mode 1 model. If you want the Mode 1 model to have a weapon constantly equipped, give that entry a `BodyAnim`.
+The emblem themselves need an entry. Both the equippable version and Arena version should be the `Conditions`, for the Mode 2 - Combat entry. Only equippable version needs Mode 1 - Map model. If you want the Mode 1 - Map model to have a weapon constantly equipped, give that entry a `BodyAnim`.
+
 ![Emblem](https://github.com/user-attachments/assets/bad0392e-aab4-4756-9110-a41aaeaf3782)
 
 Made other model invisible through Asset Table edits for visibility in screenshots.
 
-| Mode 1 | Mode 2 |
-|--------|--------|
+| Mode 1 - Map | Mode 2 - Combat |
+|--------------|-----------------|
 | ![oBody Emblem](https://github.com/user-attachments/assets/ac732844-3a8f-49e6-8719-a6848d322af0) | ![uBody Emblem](https://github.com/user-attachments/assets/fd96a005-7325-44b4-8105-329a192ceff2) |
 </details>
 
@@ -494,7 +485,6 @@ You need two entries, for Mode 1 & Mode 2.
 </details>
 
 Once you're done with all of that, save!
-</details>
 
 ## Ring
 <details>
@@ -538,11 +528,10 @@ Astra is not used in this section. You can likely use Unity for this section, & 
 </details>
 
 ## Obtaining emblems
-<details>
 
 You obtain emblems through Lua scripts. You can use `UnitCreateGodUnit(pid, gid)` or [other methods,](https://docs.google.com/document/d/1uhYJ8Z9vgO11kLbM8P6ly0RyOTnntT910cUAJGCJN8k/edit?tab=t.0#heading=h.mr70n5yxy74c) along with other methods if desired, potentially [custom ones](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions) to obtain emblems.
 
-It can be through [custom Lua scripts that execute when you enter the somniel.](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel) Example below will grant you an emblem when you complete Chapter 3, only once.
+It can be through [custom Lua scripts that execute when you enter the somniel.](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel) [Somniel scripts can't be written in Astra as of writing.](https://github.com/thane98/Astra/issues/32) Example below will grant you an emblem when you complete Chapter 3, only once.
 
 ```
 function Obtain_Emblem_Once()
@@ -567,12 +556,9 @@ E001-E006 are internal names for Fell Xenologues 1-6.<br>
 </details>
 
 You can also obtain emblems through [chapter scripts.](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
-</details>
 
 ## Examples
-<details>
 
 If you've ever stuck, you can always look at these examples.
 
 [Emblem Mia](https://gamebanana.com/mods/570477) [Emblem Shez](https://gamebanana.com/mods/559134) [Emblem Reinhardt](https://gamebanana.com/mods/508234) [Emblem Ophelia](https://gamebanana.com/mods/609044) [Astral Paralogues](https://gamebanana.com/wips/92384)
-</details>
