@@ -1,4 +1,4 @@
-This page covers flags and enums used in Engage's XML data files. 
+This page covers flags and enums used in Engage's XML data files. Flags & Enums related to [characters,](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-character) [classes,](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-a-class) [emblems](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-emblem) & eventually [items](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-item) are described in more detail in their respective guides.
 
 `Enums` are a set of named values, that each of values represented by number (starting from 0). They represent a unique state and cannot be combined. 
 
