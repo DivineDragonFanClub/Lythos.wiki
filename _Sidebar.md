@@ -42,7 +42,7 @@
       * Props
     * [CameraSet](https://github.com/DivineDragonFanClub/Lythos/wiki/CameraSet)
     * [Exporting](https://github.com/DivineDragonFanClub/Lythos/wiki/Exporting-and-Testing)
-    * LightSet
+    * [LightSet](https://github.com/DivineDragonFanClub/Lythos/wiki/LightSet)
       * Lightmaps & Environmental Lighting
     * PostProcessSet
   * Post-Battle Exploration
