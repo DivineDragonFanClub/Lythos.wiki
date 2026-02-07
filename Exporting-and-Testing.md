@@ -25,5 +25,5 @@ After that, you are free to export it via Divine Builder, set it as the field in
 
 This map possesses all the barebones parts necessary to not crash the game on load, and you can now iterate on it much more safely.
 
-For more on map stuff and going further with the skeleton you've created, go to LightSet. Or, play around on your own! You've learned a lot!
+For more on map stuff and going further with the skeleton you've created, go to [LightSet](https://github.com/DivineDragonFanClub/Lythos/wiki/LightSet). Or, play around on your own! You've learned a lot!
 
