@@ -55,15 +55,17 @@
 
 * **Game data**
   * [General knowledge](https://github.com/DivineDragonFanClub/Lythos/wiki/General-XML-Information)
+  * [AI/Dispos](https://github.com/DivineDragonFanClub/Lythos/wiki/Dispos-Enemy-AI)
   * [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable)
   * [AnimSet](https://github.com/DivineDragonFanClub/Lythos/wiki/AnimSet)
   * [Enums and XML Flags](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags)
   * Items
     * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
-  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing) & [Skill Icons Repository](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository)
+  * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing) [Repository](https://github.com/heritorofrain/Engage-Skill-Repo) & [Skill Icons Repository](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository)
+    * [Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Commands)
     * [The Art of Battle ‐ Skills and Combat](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
+  * [Effect](https://github.com/DivineDragonFanClub/Lythos/wiki/Effect)
   * [Range](https://github.com/DivineDragonFanClub/Lythos/wiki/Range)
-  * [Dispos/AI](https://github.com/DivineDragonFanClub/Lythos/wiki/Dispos-Enemy-AI)
 * **Scripting**
   * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
