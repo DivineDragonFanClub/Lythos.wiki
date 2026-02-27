@@ -11,9 +11,7 @@ This page covers flags and enums used in Engage's XML data files. Flags & Enums 
 > If wanted to have someone with all weapon proficiencies, the resulting flag would be `1023` (multiplying 512 by 2 and subtracting 1).
 
 # Common Flags/Enums
-<details>
-
-<summary><code>WeaponMask</code> - used for weapon proficiencies (<code>Aptitude</code> and <code>SubAptitude</code>) in <code>PersonData</code> and weapon restrictions (<code>WeaponProhibit</code>) in <code>SkillData</code>.</summary>
+<details><summary><code>WeaponMask</code> - used for weapon proficiencies (<code>Aptitude</code> and <code>SubAptitude</code>) in <code>PersonData</code> and weapon restrictions (<code>WeaponProhibit</code>) in <code>SkillData</code>.</summary>
 
 ```csharp
 public WeaponMask.Flag 
@@ -30,10 +28,7 @@ public WeaponMask.Flag
     Special = 512,
 }
 ```
-</details>
-
-<details>
-<summary><code>PersonData.Attrs/JobData.Attrs/SkillData.Efficacy</code> - The effectiveness flags. <code>SkillData.EfficacyValue</code> is the effectiveness weapon might multiplier.</summary>
+</details><details><summary><code>PersonData.Attrs/JobData.Attrs/SkillData.Efficacy</code> - The effectiveness flags. <code>SkillData.EfficacyValue</code> is the effectiveness weapon might multiplier.</summary>
 
 ```csharp
 public PersonData.Attrs
@@ -63,9 +58,7 @@ public PersonData.Attrs
 </details>
 
 # ItemData
-
-<details>
-<summary>Kinds</summary>
+<details><summary>Kinds</summary>
 
 ```csharp
 public ItemData.Kinds
@@ -93,10 +86,7 @@ public ItemData.Kinds
         WeaponNum = 10
     }
 ```
-</details>
-
-<details>
-<summary>Use Types/Add Types</summary>
+</details><details><summary>Use Types/Add Types</summary>
 
 ```csharp
 public ItemData.UseTypes
@@ -146,10 +136,7 @@ public ItemData.UseTypes
 	GainSkillPoint = 42,		// SP Gain. Amount of SP gain is 10 x ItemData.Power
 }
 ```
-</details>
-
-<details>
-<summary>WeaponAttrs</summary>
+</details><details><summary>WeaponAttrs</summary>
 
 ```csharp
 public WeaponAttrs
@@ -163,10 +150,7 @@ public WeaponAttrs
         Dark = 6
     }
 ```
-</details>
-
-<details>
-<summary>Rod Types</summary>
+</details><details><summary>Rod Types</summary>
 
 ```csharp
 public ItemData.RodTypes
@@ -177,10 +161,7 @@ public ItemData.RodTypes
 	Interference = 3;
 }
 ```
-</details>
-
-<details>
-<summary>Add Targets</summary>
+</details><details><summary>Add Targets</summary>
 
 ```csharp
 public ItemData.AddTargets
@@ -191,10 +172,7 @@ public ItemData.AddTargets
 	Whole = 3;
 }
 ```
-</details>
-
-<details>
-<summary>Flags</summary>
+</details><details><summary>Flags</summary>
 
 ```csharp
 public ItemData.Flags
@@ -227,10 +205,7 @@ public ItemData.Flags
 	Bullet = 134217728,
 }
 ```
-</details>
-
-<details>
-<summary>Interaction Data Flags</summary>
+</details><details><summary>Interaction Data Flags</summary>
 
 May not exist as a data type. This is set in Item xml, but in a different sheet than the above flags, in the `相性` sheet. For every weapon flag set will break that weapon, in phase unit can initiate in. Reverse means that the weapon has the Invert Weapon Triangle Flag enabled. The [WeaponInteractCommand down to BadCommand](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skill-commands) checks for these flags.
 ```
@@ -258,9 +233,7 @@ May not exist as a data type. This is set in Item xml, but in a different sheet 
 </details>
 
 # JobData
-
-<details>
-<summary>Flags</summary>
+<details><summary>Flags</summary>
 
 ```csharp
 public JobData.Flags
@@ -268,13 +241,10 @@ public JobData.Flags
 	CanCC = 1,		// Allows unit to class change to this class. Must be the unit's default class in PersonData
 	AnyoneCC = 2,		// Any unit can class change into this class.
 	FemaleOnly = 4,		// Female gender-locked class
-	EncountMap = 8,		// Class can be used in skrimishes
+	EncountMap = 8,		// Class can be used in skirmishes
 }
 ```
-</details>
-
-<details>
-<summary>Ranks</summary>
+</details><details><summary>Ranks</summary>
 
 ```csharp
 public JobData.Rank
@@ -283,10 +253,7 @@ public JobData.Rank
 	High = 1,		// Promoted or Advanced Class
 }
 ```
-</details>
-
-<details>
-<summary><code>JobData.MoveType</code> determines the general terrain cost of the class.</summary>
+</details><details><summary><code>JobData.MoveType</code> determines the general terrain cost of the class.</summary>
 
 ```csharp
 public JobData.MoveTypes
@@ -302,9 +269,7 @@ public JobData.MoveTypes
 </details>
 
 # PersonData
-
-<details>
-<summary>Flags</summary>
+<details><summary>Flags</summary>
 
 ```csharp
 public PersonData.Flags
@@ -320,10 +285,7 @@ public PersonData.Flags
 	SummonWarp = 256, 		
 }
 ```
-</details>
-
-<details>
-<summary><code>PersonData.ExistDieTiming</code> controls when the character can die (defeated with a death quote). Paired with <code>PersonData.ExistDieCid</code> to specify the earliest chapter the character can die.</summary>
+</details><details><summary><code>PersonData.ExistDieTiming</code> controls when the character can die (defeated with a death quote). Paired with <code>PersonData.ExistDieCid</code> to specify the earliest chapter the character can die.</summary>
 
 ```csharp
 public PersonData.ExistDieTiming
@@ -335,10 +297,7 @@ public PersonData.ExistDieTiming
 	Eternal = 4,			
 }
 ```
-</details>
-
-<details>
-<summary>Countrys</summary>
+</details><details><summary>Countrys</summary>
 
 ```csharp
 public PersonData.Country
@@ -352,10 +311,7 @@ public PersonData.Country
 	Gradlon = 6,
 }
 ```
-</details>
-
-<details>
-<summary>Summon Colors</summary>
+</details><details><summary>Summon Colors</summary>
 
 ```csharp
 public PersonData.Colors
@@ -366,10 +322,7 @@ public PersonData.Colors
 	Blue = 3,
 }
 ```
-</details>
-
-<details>
-<summary>Summon Ranks</summary>
+</details><details><summary>Summon Ranks</summary>
 
 ```csharp
 public PersonData.Ranks
@@ -386,9 +339,7 @@ public PersonData.Ranks
 <details>
 
 # AchieveData
-
-<details>
-<summary>Kinds, in code they are Japanese.</summary>
+<details><summary>Kinds, in code they are Japanese.</summary>
 
 ```csharp
 public AchieveData.Kinds
@@ -533,10 +484,7 @@ public AchieveData.Kinds
 	Num = 137;
 }
 ```
-</details>
-
-<details>
-<summary>Kinds, translated via <a href="https://www.deepl.com/en/translator">DeepL.</a></summary>
+</details><details><summary>Kinds, translated via <a href="https://www.deepl.com/en/translator">DeepL.</a> <code>P</code> stands for protagonist, which is whoever has <a href="https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#not-dummy-skills"><code>SID_主人公</code>.</a></summary>
 
 ```csharp
 public AchieveData.Kinds
@@ -683,9 +631,7 @@ public AchieveData.Kinds
 </details>
 
 # Asset Table
-
-<details>
-<summary>Modes</summary>
+<details><summary>Modes</summary>
 
 ```csharp
 public AssetTable.Modes
@@ -698,281 +644,74 @@ public AssetTable.Modes
 }
 ```
 </details>
-<details>
-<summary>Comment, translated via <a href="https://www.deepl.com/en/translator">DeepL.</a></summary>
 
-```
-*テストコメント* // *Test Comment*
-E001、E006の闇シンクロチキの竜用 // For E001 and E006 Dark Synchro Tiki Dragon
-E006の闇シンクロチキのエンゲージ技用 // For E006 Dark Synchro Tiki's Engage Skill
-PID_ヴェイル_白_悪　と同じ // Same as PID_Veil_White_Evil
-PID_ヴェイル_黒_悪　と同じ // Same as PID_Veil_Black_Evil
-UI上で揺れ物が破綻するのでuRigを通常に戻す // Restore uRig to normal as shaking objects cause UI breakdown
-c551（善）、c556（悪）、c557（フード影・善）、c559（フード影・悪） // c551 (Good), c556 (Evil), c557 (Hood Shadow・Good), c559 (Hood Shadow・Evil)
-【アレンジ】アルマーズ // 【Arrangement】Almaz
-【アレンジ】エリヴァーガル // 【Arrangement】Elivargal
-【アレンジ】カミラの艶斧 // 【Arrangement】Camilla's Lustrous Axe
-【アレンジ】サンダーストーム // 【Arrangement】Thunderstorm
-【アレンジ】サンダーソード // [Arrangement] Thunder Sword
-【アレンジ】トロン // [Arrangement] Tron
-【アレンジ】フリズスキャルヴ/攻撃杖のため右手に // [Arrangement] Friz Scalve/For attack staff, hold in right hand
-【アレンジ】ボルトアクス // [Arrangement] Bolt Axe
-【アレンジ】マジックシールド // [Arrangement] Magic Shield
-【アレンジ】ライトニング // [Arrangement] Lightning
-【アレンジ】リザーブ // [Arrangement] Reserve
-【アレンジ】ルーンソード // [Arrangement] Rune Sword
-【アレンジ】レクスカリバー // [Arrangement] Lexcalibur
-【アレンジ】ヴォルフバイル // [Arrangement] Wolf Bile
-【アレンジ】神剣ファルシオン // [Arrangement] Divine Sword Falchion
-【原作】アイムール // 【Original】Aimour
-【原作】アラドヴァル // 【Original】Aradoval
-【原作】アルマーズ // 【Original】Almaz
-【原作】エリヴァーガル // 【Original】Elivargal
-【原作】カミラの艶斧 // 【Original】Camilla's Lust Axe
-【原作】キラーアクス // 【Original】Killer Axe
-【原作】トロン // 【Original】Tron
-【原作】フェイルノート // 【Original】Fail Note
-【原作】レクスカリバー // 【Original】Lexcalibur
-【原作】鉄の弓(を金色にしたもの) // 【Original】Iron Bow (golden version)
-【原作】銀の槍 // 【Original】Silver Spear
-【追記】原作と同じ見た目に変更 // 【Note】Changed to match original appearance
-いらないかも // Might not be needed
-アイビー // Ivy
-アイビー / シーフ専用Infoアニメ設定用 // Ivy / Thief-exclusive Info for anime settings
-アイビー / デモ以外で足音設定 // Ivy / Footstep settings for non-demo use
-アイビー / デモ用の足音設定 // Ivy / Footstep settings for demo use
-アクスアーマー // Axe Armor
-アクセサリ屋 // Accessory Shop
-アルフレッド // Alfred
-アルフレッド / デモ用の足音設定 // Alfred / Footstep settings for demo use
-アンナ // Anna
-アンナ用 // For Anna
-アンバー // Amber
-アンバー / デモ用の足音設定 // Amber / Footstep settings for demo
-イルの初期装備 // Il's initial equipment
-イルシオン将校 // Ilusion Officer
-イヴ // Eve
-エルが竜石で変化した姿 // El's form transformed by dragon stone
-エルが竜石で変化した姿/パペットデモ用にIKをOFF // El's form transformed by dragon stone / IK OFF for puppet demo
-エルの初期装備 // El's initial equipment
-エンゲージ中は胸の竜石を外す // Removes chest dragon stone during engagement
-エーティエ // Aetie
-オルテンシア // Ortensia
-オルテンシア / デモ用の足音設定 // Ortensia / Footstep settings for demo
-オルテンシア(洗脳) // Ortensia (Brainwashed)
-オルテンシアE005 // Ortensia E005
-オーラをまとったリベラシオン // Liberacion with aura
-カゲツ // Kagetsu
-カメラ/勝利画面用 // Camera/Victory Screen Use
-クラン // Clan
-クロエ // Chloe
-クロエ / デモ用の足音設定 // Chloe / Footstep Settings for Demo
-グリ // Guri
-コンバット、ステータス以外では兜外す // Remove helmet outside combat and status screens
-コンバット以外は盾と矢筒消す // Remove shield and quiver outside combat
-ゴルドマリー // Goldmarie
-ザフィーア // Zaphia
-シトリニカ // Citrinica
-ジェーデ // Jade
-ジャン // Jean
-ジャン用 // Jean Use
-スタルーク // Staluk
-ステータスポーズのめり込み対応 // Status Pose Sinking Adjustment
-ステータスポーズめり込み対応 // Status Pose Sinking Adjustment
-ステータス画面では消し去る // Remove from Status Screen
-スナイパー異形兵 // Sniper Abnormal Soldier
-スフォリア // Sforia
-セアダス // Seadas
-セピア // Sepia
-セピア / デモ用の足音設定 // Sepia / Demo Footstep Settings
-セリカ本人が使うのでモデル不要 // No model needed as Selica uses it herself
-セリーヌ // Celine
-セレスティア // Celestia
-セレスティア / デモ用の足音設定 // Celestia / Demo Footstep Settings
-ゼルコバ // Zelkova
-ソラ // Sora
-ソンブル // Sombru
-ソンブル_竜型用 // Sombru_Dragon Form
-ソンブル　大邪竜 // Sombru: Great Evil Dragon
-チキ竜 // Chiki Dragon
-ディアマンド // Diamand
-デモ以外で足音設定 // Footstep settings for non-demo use
-ドラゴンライド用 // For Dragon Ride
-ハイアシンス // Hyacinth
-ハイアシンス　異形兵だが目が赤いだけ // Hyacinth: An aberrant soldier, but only has red eyes
-パネトネ // Panettone
-パンドロ // Pandoro
-フォガート // Fogart
-フォガート / デモ用の足音設定 // Fogart / Footstep settings for demo use
-フォガート(フード) // Fogart (Hood)
-フラン // Fran
-ブシュロン // Bouchon
-ベルセルク // Berserker
-ベース＋ブレス攻撃 // Base + Breath Attack
-ベース＋ブレス攻撃　敵チキ // Base + Breath Attack: Enemy Chiki
-ボネ // Bone
-マロン // Marron
-マージカノンのステータスポーズめり込み対応 // Magica Cannon Status Pose Collision Fix
-ミスティラ // Mistira
-メリン // Merin
-メリン / デモ用の足音設定 // Merin / Demo Footstep Settings
-モデル色違い // Model Color Variant
-モリオン // Morion
-モリオン　異形兵用の肌と目の色、鎧も白黒にする // Morion: Abnormal Soldier Skin/Eye Color, Armor Black/White
-モーヴ // Mauve
-モーヴ / デモ用の足音設定 // Mauve / Demo Footstep Settings
-ユナカ // Yunaka
-ユニット詳細ではTrailエフェクト消す // Remove Trail Effect in Unit Details
-ユニークカラーセットを専用に変える // Change Unique Color Set to Dedicated
-ラピス // Lapis
-ラピス / シーフ専用Infoアニメ設定用 // Lapis / Thief-exclusive Info animation settings
-ラファール/イルが竜石で変化した姿 // Rafale/Il's form changed by Dragonstone
-ラファールが竜石で変化した姿 // Rafale's form changed by Dragonstone
-ランスアーマー // Lance Armor
-リュール女 // Ryuul Female
-リュール女(紋章士) // Ryuul Female (Herald)
-リュール女(紋章士)　DLCイベント用 // Ryuul Female (Herald) - DLC event use
-リュール女(邪竜) // Ryuul Female (Evil Dragon)
-リュール女　回想シーン用　姿は同じ // Ryuul Female - Flashback scene use - Appearance unchanged
-リュール女　異形兵 // Ryuul Female - Abnormal Soldier
-リュール男 // Ryuell Man
-リュール男(紋章士) // Ryuell Man (Herald)
-リュール男(紋章士)　DLCイベント用 // Ryuell Man (Herald)　DLC Event Use
-リュール男(邪竜) // Ryuell Man (Evil Dragon)
-リュール男　キャラ選択画面用 // Ryuell Man　Character Selection Screen Use
-リュール男　回想シーン用　姿は同じ // Ryuell Man　Flashback Scene Use　Appearance Same
-リュール男　異形兵 // Ryuell Man　Abnormal Soldier
-リンデン // Linden
-ルイ // Louis
-ルイ　専用体型(顔が隠れるので) // Louis　Exclusive Body Type (Face Hidden)
-ルミエル // Lumiel
-ルミエル　異形兵 // Lumiel　Abnormal Soldier
-ロサード // Rosard
-ロサード / デモ用の足音設定 // Rosard / Footstep Settings for Demo
-ヴァンドレ // Vandre
-ヴァンドレ / デモ以外で足音設定 // Vandre / Footstep Settings for Non-Demo
-ヴェイル // Veil
-ヴェロニカ召喚味方チキ // Veronica Summoned Ally Chiki
-一部のボイスは正式加入後に再生されるようにするため // Some voices are set to play after official recruitment
-保険 // Insurance
-兜被せる // Helmet Overlay
-勝利モーションが違う // Different Victory Animation
-女 // Female
-尻尾攻撃 // Tail Attack
-幻影飛竜は1マスサイズ // Phantom Flying Dragon is 1-tile size
-敵チキ // Enemy Chiki
-本モデル無し // No Base Model
-武器屋 // Weapons Shop
-氷のブレス // Ice Breath
-炎のブレス // Flame Breath
-爪攻撃 // Claw Attack
-男 // Male
-男　おじいさんに変更(2021/6/10) // Male Changed to Old Man (2021/6/10)
-異形竜 // Abnormal Dragon
-異形飛竜は2マスサイズ // Abnormal Flying Dragon is 2-tile size
-白アイク // White Ike
-白エイリーク // White Eirika
-白エフラム // White Ephraim
-白エーデルガルト // White Edelgard
-白カミラ // White Camilla
-白カムイ // White Kamui
-白クロム // White Chrom
-白クロード // White Claude
-白シグルド // White Sigurd
-白シグルド(馬のIK無し) // White Sigurd (no horse IK)
-白セネリオ // White Senerio
-白セリカ // White Selina
-白チキ // White Tiki
-白チキ(G001の竜化した敵チキ用) // White Tiki (for G001 dragon-form enemy Tiki)
-白ディミトリ // White Dimitri
-白ヘクトル // White Hector
-白ベレト // White Beret
-白マルス // White Marth
-白ミカヤ // White Mikaya
-白リン // White Lyn
-白リーフ // White Leaf
-白ルキナ // White Lucina
-白ルフレ // White Rufus
-白ロイ // White Roy
-白ヴェロニカ // White Veronica
-筋肉体操用 // For Muscle Training
-蛮族 // Barbarians
-蛮族異形兵 // Barbarian Abnormal Soldiers
-表情が違うだけ // Only expressions differ
-視線設定用の透明キャラ // Transparent characters for gaze settings
-道具屋 // Item Shop
-邪竜の章ラスボス // Final Boss of the Evil Dragon Chapter
-錬成屋 // Refinery
-闇のブレス // Dark Breath
-闇エンゲージでアクセが外れないようにする // Prevents accessories from dropping during Dark Engage
-闇エンゲージで頭アクセが外れないようにする // Prevents head accessories from dropping during Dark Engage
-闇エンゲージアイビー専用(リーガル対応) // Dark Engage Ivy exclusive (Legal compliant)
-闇シンクロで色々な武器を使う対策 // Countermeasure for using various weapons during Dark Synchro
-霧のブレス // Mist Breath
-顔アクセ装備時は蝶装備 // Equip butterfly accessory when face accessory is equipped
-顔アクセ装備時は通常髪型に戻す // Reset to normal hairstyle when face accessory is equipped
-黒アイク // Black Ike
-黒エイリーク // Black Eirika
-黒エフラム // Black Ephraim
-黒エーデルガルト // Black Edelgard
-黒カミラ // Black Camilla
-黒カムイ // Black Kamui
-黒クロム // Black Chrom
-黒クロード // Black Claude
-黒シグルド // Black Sigurd
-黒シグルド(馬のIK無し) // Black Sigurd (No horse IK)
-黒セネリオ // Black Senerio
-黒セリカ // Black Selina
-黒チキ // Black Tychi
-黒ディミトリ // Black Dimitri
-黒ヘクトル // Black Hector
-黒ベレト // Black Beret
-黒マルス // Black Marth
-黒ミカヤ // Black Mikaya
-黒リン // Black Lyn
-黒リーフ // Black Leaf
-黒ルキナ // Black Lucina
-黒ルフレ // Black Lufre
-黒ルフレ※ここは特殊対応の為、意図的にルフレにしています。 // Black Lufre ※Intentionally set to Lufre here for special handling.
-黒ロイ // Black Roy
-黒ヴェロニカ // Black Veronica
-```
-</details>
-
-# ChapterData
-
-<details>
-<summary>Flags</summary>
+## Chapters - Dispos
+<details><summary>AI Flags</summary>
 
 ```csharp
-public ChapterData.Flags
+public DisposData.AIFlags
 {
-	Sally = 1;
-	CanBack = 2;
-	Sight = 4;
-	Kizuna = 8;
-	Hub = 16;
-	Gmap = 32;
-	Continue = 64;
-	Serious = 128;
-	Casual = 256;
-	Challenge = 512;
-	Relay = 1024;
-	Versus = 2048;
-	TestMap = 4096;
-	Opposition = 8192;
-	HighRankItem = 16384;
-	CanSlope = 32768;
-	SideStory = 1073741824;
-	Scenario = -2147483648;
+	NotActivateByAttacked = 1,
+	Dummy = 2,
+	ZeroAttack = 4,
+	Heal = 8,
+	Break = 16,
+	Chain = 32,
+	EquipShortAfterLongRange = 64,
+	MoveBreak = 128,
+	EngageAttackOnce = 256
+}
+```
+</details><details><summary>Flags</summary>
+
+```csharp
+public DisposData.Flags
+{
+	Normal = 1;
+	Hard = 2;
+	Lunatic = 4;
+	Create = 8;
+	Leader = 16;
+	NotMove = 32;
+	Edge = 64;
+	Pos = 128;
+	Must = 256;
+	Fix = 512;
+	Guest = 1024;
+	MaskSortie = 896;
+	MaskDifficulty = 7;
+}
+```
+</details><details><summary>Directions</summary>
+
+```csharp
+public DisposData.Directions
+{
+	None = 0;
+	Up = 1;         // ⇑
+	UpperRight = 2; // ⇗
+	Right = 3;      // ⇒
+	LowerRight = 4; // ⇘
+	Down = 5;       // ⇓
+	LowerLeft = 6;  // ⇙
+	Left = 7;       // ⇐
+	UpperLeft = 8;  // ⇖
+}
+```
+</details><details><summary>States</summary>
+
+```csharp
+public DisposData.State
+{
+	Normal = 0;
+	Rampage = 1;
+	Keep = -1;
 }
 ```
 </details>
 
 # Chart
-
-<details>
-<summary>God Data - Flag</summary>
+<details><summary>God Data - Flag</summary>
 
 ```csharp
 public ChartGodData.Flags
@@ -983,9 +722,7 @@ public ChartGodData.Flags
 </details>
 
 # Cook
-
-<details>
-<summary>Taste - Flags</summary>
+<details><summary>Taste - Flags</summary>
 
 ```csharp
 public TasteData.Flags
@@ -995,10 +732,7 @@ public TasteData.Flags
 	IsMakeBento = 4;
 }
 ```
-</details>
-
-<details>
-<summary>Ingredients - Flags</summary>
+</details><details><summary>Ingredients - Flags</summary>
 
 ```csharp
 public FoodstuffData.Flags
@@ -1012,9 +746,7 @@ public FoodstuffData.Flags
 </details>
 
 # EffectData
-
-<details>
-<summary>Types</summary>
+<details><summary>Types</summary>
 
 ```csharp
 public EffectData.Types
@@ -1023,10 +755,7 @@ public EffectData.Types
 	Endless = 1;
 }
 ```
-</details>
-
-<details>
-<summary>Residents</summary>
+</details><details><summary>Residents</summary>
 
 ```csharp
 public EffectData.Residents
@@ -1040,9 +769,7 @@ public EffectData.Residents
 </details>
 
 # Encount
-
-<details>
-<summary>EnemyType - Flags</summary>
+<details><summary>EnemyType - Flags</summary>
 
 ```csharp
 public EncountJobData.Flags
@@ -1055,9 +782,7 @@ public EncountJobData.Flags
 </details>
 
 # Exercise
-
-<details>
-<summary>Exercise Types</summary>
+<details><summary>Exercise Types</summary>
 
 ```csharp
 public Type
@@ -1068,10 +793,7 @@ public Type
 	Squat = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Levels</summary>
+</details><details><summary>Levels</summary>
 
 ```csharp
 public Level
@@ -1086,9 +808,7 @@ public Level
 </details>
 
 # Fishing
-
-<details>
-<summary>Large Types</summary>
+<details><summary>Large Types</summary>
 
 ```csharp
 public SizeRank
@@ -1102,10 +822,7 @@ public SizeRank
 	RankCount = 6;
 }
 ```
-</details>
-
-<details>
-<summary>Shadow Sizes</summary>
+</details><details><summary>Shadow Sizes</summary>
 
 ```csharp
 public ShadowSize
@@ -1119,9 +836,7 @@ public ShadowSize
 </details>
 
 # FriendListData
-
-<details>
-<summary>Levels</summary>
+<details><summary>Levels</summary>
 
 ```csharp
 public FriendListData.States
@@ -1137,9 +852,7 @@ public FriendListData.States
 </details>
 
 # God
-
-<details>
-<summary>Main - Flags</summary>
+<details><summary>Main - Flags</summary>
 
 ```csharp
 public GodData.Flags
@@ -1153,10 +866,7 @@ public GodData.Flags
 	Hero = -2147483648;
 }
 ```
-</details>
-
-<details>
-<summary>Main - AI Engage Attack Types</summary>
+</details><details><summary>Main - AI Engage Attack Types</summary>
 
 ```csharp
 public GodData.AIEngageAttackTypes
@@ -1173,10 +883,7 @@ public GodData.AIEngageAttackTypes
 	Summon = 9;
 }
 ```
-</details>
-
-<details>
-<summary>Level Data - Flags</summary>
+</details><details><summary>Level Data - Flags</summary>
 
 ```csharp
 public GodGrowthData.Flags
@@ -1189,9 +896,7 @@ public GodGrowthData.Flags
 </details>
 
 # Hub Spawn
-
-<details>
-<summary>Phases</summary>
+<details><summary>Phases</summary>
 
 ```csharp
 public HubDisposData.PhaseType
@@ -1201,10 +906,7 @@ public HubDisposData.PhaseType
 	OnAndAfter = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Timezone Flags</summary>
+</details><details><summary>Timezone Flags</summary>
 
 ```csharp
 public HubDisposData.TimezoneFlags
@@ -1215,10 +917,7 @@ public HubDisposData.TimezoneFlags
 	Night = 8;
 }
 ```
-</details>
-
-<details>
-<summary>Content Types</summary>
+</details><details><summary>Content Types</summary>
 
 ```csharp
 public HubDisposData.Type
@@ -1236,10 +935,7 @@ public HubDisposData.Type
 	Num = 10;
 }
 ```
-</details>
-
-<details>
-<summary>Access Types</summary>
+</details><details><summary>Access Types</summary>
 
 ```csharp
 public HubDisposData.AccessTypes
@@ -1249,10 +945,7 @@ public HubDisposData.AccessTypes
 	Door = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Idle Types</summary>
+</details><details><summary>Idle Types</summary>
 
 ```csharp
 public HubDisposData.IdleTypes
@@ -1262,10 +955,7 @@ public HubDisposData.IdleTypes
 	NoTurn = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Dispos Types</summary>
+</details><details><summary>Dispos Types</summary>
 
 ```csharp
 public HubDisposData.DisposTypes
@@ -1278,9 +968,7 @@ public HubDisposData.DisposTypes
 </details>
 
 # MascotAccData
-
-<details>
-<summary>Types</summary>
+<details><summary>Types</summary>
 
 ```csharp
 public MascotAccData.PartsType
@@ -1293,9 +981,7 @@ public MascotAccData.PartsType
 </details>
 
 # Profile
-
-<details>
-<summary>Conditions</summary>
+<details><summary>Conditions</summary>
 
 ```csharp
 public ProfileCardCondition
@@ -1320,10 +1006,7 @@ public ProfileCardCondition
 	E004_WinningCountSatisfied = 17;
 }
 ```
-</details>
-
-<details>
-<summary>Categorys</summary>
+</details><details><summary>Categorys</summary>
 
 ```csharp
 public ProfileCardVisualMenu.Category
@@ -1339,9 +1022,7 @@ public ProfileCardVisualMenu.Category
 </details>
 
 # RelianceData
-
-<details>
-<summary>Levels</summary>
+<details><summary>Levels</summary>
 
 ```csharp
 public RelianceData.Level
@@ -1357,9 +1038,7 @@ public RelianceData.Level
 </details>
 
 # Ring
-
-<details>
-<summary>Bond Rings - Ranks</summary>
+<details><summary>Bond Rings - Ranks</summary>
 
 ```csharp
 public RingData.Ranks
@@ -1371,10 +1050,7 @@ public RingData.Ranks
 	Max = 4;
 }
 ```
-</details>
-
-<details>
-<summary>Polish Voice - Labels</summary>
+</details><details><summary>Polish Voice - Labels</summary>
 
 ```csharp
 public RingCleaningVoiceData.VoiceLabel
@@ -1397,10 +1073,7 @@ public RingCleaningVoiceData.VoiceLabel
 	Thank03 = 15;
 }
 ```
-</details>
-
-<details>
-<summary>Polish Voice - Play Situations</summary>
+</details><details><summary>Polish Voice - Play Situations</summary>
 
 ```csharp
 public RingCleaningVoiceData.Situation
@@ -1415,9 +1088,7 @@ public RingCleaningVoiceData.Situation
 </details>
 
 # Shop
-
-<details>
-<summary>Attributes</summary>
+<details><summary>Attributes</summary>
 
 ```csharp
 public ShopDataBase.AttributeType<T>
@@ -1429,9 +1100,7 @@ public ShopDataBase.AttributeType<T>
 </details>
 
 # TerrainData
-
-<details>
-<summary>Layers</summary>
+<details><summary>Layers</summary>
 
 ```csharp
 public TerrainData.Layers
@@ -1440,10 +1109,7 @@ public TerrainData.Layers
 	Upper = 1;
 }
 ```
-</details>
-
-<details>
-<summary>Prohibitions</summary>
+</details><details><summary>Prohibitions</summary>
 
 ```csharp
 public TerrainData.Prohibitions
@@ -1454,10 +1120,7 @@ public TerrainData.Prohibitions
 	Near = 3;
 }
 ```
-</details>
-
-<details>
-<summary>Destroyers</summary>
+</details><details><summary>Destroyers</summary>
 
 ```csharp
 public TerrainData.Destroyers
@@ -1467,10 +1130,7 @@ public TerrainData.Destroyers
 	Enemy = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Commands</summary>
+</details><details><summary>Commands</summary>
 
 ```csharp
 public TerrainData.Commands
@@ -1480,10 +1140,7 @@ public TerrainData.Commands
 	TorchOff = 2;
 }
 ```
-</details>
-
-<details>
-<summary>Flags</summary>
+</details><details><summary>Flags</summary>
 
 ```csharp
 public TerrainData.Flags
@@ -1516,9 +1173,7 @@ public TerrainData.Flags
 </details>
 
 # TutorialData
-
-<details>
-<summary>Types</summary>
+<details><summary>Types</summary>
 
 ```csharp
 public TutorialData.Types
@@ -1533,10 +1188,7 @@ public TutorialData.Types
 	Num = 7;
 }
 ```
-</details>
-
-<details>
-<summary>Notices</summary>
+</details><details><summary>Notices</summary>
 
 ```csharp
 public TutorialData.Notices
@@ -1546,10 +1198,7 @@ public TutorialData.Notices
 	Forced = 2;
 }
 ```
-</details>
-
-<details>
-<summary>SS Types</summary>
+</details><details><summary>SS Types</summary>
 
 ```csharp
 public TutorialData.SSTypes
@@ -1561,9 +1210,7 @@ public TutorialData.SSTypes
 </details>
 
 # WyvernRide
-
-<details>
-<summary>Target 1-8</summary>
+<details><summary>Target 1-8</summary>
 
 ```csharp
 public FadeType
@@ -1579,13 +1226,10 @@ public FadeType
 </details>
 
 # Misc.
-
 <details>
 
 # Credits
-
-<details>
-<summary>Types</summary>
+<details><summary>Types</summary>
 
 ```csharp
 public EndRollData.Kind
@@ -1608,9 +1252,7 @@ public EndRollData.Kind
 </details>
 
 # KeyHelp
-
-<details>
-<summary>Button Index</summary>
+<details><summary>Button Index</summary>
 
 ```csharp
 public KeyHelpController.Type/KeyHelpTitleBarController.Type
@@ -1641,9 +1283,7 @@ public KeyHelpController.Type/KeyHelpTitleBarController.Type
 </details>
 
 # RangeData
-
-<details>
-<summary>Value 1-8</summary>
+<details><summary>Value 1-8</summary>
 
 ```csharp
 public RangeData.Targets
@@ -1655,8 +1295,4 @@ public RangeData.Targets
 	Both = 4;
 }
 ```
-</details>
-
-</details>
-
-</details>
+</details></details></details>
