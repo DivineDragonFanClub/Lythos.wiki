@@ -1,6 +1,8 @@
 WIP
 
 ## AssetTable.xml
+[Linked](https://github.com/thane98/Astra/issues/36) are lists of strings the game uses in vanilla.
+
 `Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`).
 
 `Conditions` - Conditions that need to be met for the entry to be used. Conditions are separated by `;` for `AND` and `|` for `OR`.
@@ -58,6 +60,247 @@ WIP
 `FootStep` - The sound of a unit's footsteps.
 
 `Material` - ? possibly also affects the sound made when the unit moves.
+
+`Comment` - is just that, a `Comment` on the entry.
+<details><summary>Click to see all <code>Comments</code> used in vanilla as well as their <a href="https://www.deepl.com/en/translator">Deep L</a> translations to English.</summary>
+
+```
+*テストコメント* // *Test Comment*
+E001、E006の闇シンクロチキの竜用 // For E001 and E006 Dark Synchro Tiki Dragon
+E006の闇シンクロチキのエンゲージ技用 // For E006 Dark Synchro Tiki's Engage Skill
+PID_ヴェイル_白_悪　と同じ // Same as PID_Veil_White_Evil
+PID_ヴェイル_黒_悪　と同じ // Same as PID_Veil_Black_Evil
+UI上で揺れ物が破綻するのでuRigを通常に戻す // Restore uRig to normal as shaking objects cause UI breakdown
+c551（善）、c556（悪）、c557（フード影・善）、c559（フード影・悪） // c551 (Good), c556 (Evil), c557 (Hood Shadow・Good), c559 (Hood Shadow・Evil)
+【アレンジ】アルマーズ // 【Arrangement】Almaz
+【アレンジ】エリヴァーガル // 【Arrangement】Elivargal
+【アレンジ】カミラの艶斧 // 【Arrangement】Camilla's Lustrous Axe
+【アレンジ】サンダーストーム // 【Arrangement】Thunderstorm
+【アレンジ】サンダーソード // [Arrangement] Thunder Sword
+【アレンジ】トロン // [Arrangement] Tron
+【アレンジ】フリズスキャルヴ/攻撃杖のため右手に // [Arrangement] Friz Scalve/For attack staff, hold in right hand
+【アレンジ】ボルトアクス // [Arrangement] Bolt Axe
+【アレンジ】マジックシールド // [Arrangement] Magic Shield
+【アレンジ】ライトニング // [Arrangement] Lightning
+【アレンジ】リザーブ // [Arrangement] Reserve
+【アレンジ】ルーンソード // [Arrangement] Rune Sword
+【アレンジ】レクスカリバー // [Arrangement] Lexcalibur
+【アレンジ】ヴォルフバイル // [Arrangement] Wolf Bile
+【アレンジ】神剣ファルシオン // [Arrangement] Divine Sword Falchion
+【原作】アイムール // 【Original】Aimour
+【原作】アラドヴァル // 【Original】Aradoval
+【原作】アルマーズ // 【Original】Almaz
+【原作】エリヴァーガル // 【Original】Elivargal
+【原作】カミラの艶斧 // 【Original】Camilla's Lust Axe
+【原作】キラーアクス // 【Original】Killer Axe
+【原作】トロン // 【Original】Tron
+【原作】フェイルノート // 【Original】Fail Note
+【原作】レクスカリバー // 【Original】Lexcalibur
+【原作】鉄の弓(を金色にしたもの) // 【Original】Iron Bow (golden version)
+【原作】銀の槍 // 【Original】Silver Spear
+【追記】原作と同じ見た目に変更 // 【Note】Changed to match original appearance
+いらないかも // Might not be needed
+アイビー // Ivy
+アイビー / シーフ専用Infoアニメ設定用 // Ivy / Thief-exclusive Info for anime settings
+アイビー / デモ以外で足音設定 // Ivy / Footstep settings for non-demo use
+アイビー / デモ用の足音設定 // Ivy / Footstep settings for demo use
+アクスアーマー // Axe Armor
+アクセサリ屋 // Accessory Shop
+アルフレッド // Alfred
+アルフレッド / デモ用の足音設定 // Alfred / Footstep settings for demo use
+アンナ // Anna
+アンナ用 // For Anna
+アンバー // Amber
+アンバー / デモ用の足音設定 // Amber / Footstep settings for demo
+イルの初期装備 // Il's initial equipment
+イルシオン将校 // Ilusion Officer
+イヴ // Eve
+エルが竜石で変化した姿 // El's form transformed by dragon stone
+エルが竜石で変化した姿/パペットデモ用にIKをOFF // El's form transformed by dragon stone / IK OFF for puppet demo
+エルの初期装備 // El's initial equipment
+エンゲージ中は胸の竜石を外す // Removes chest dragon stone during engagement
+エーティエ // Aetie
+オルテンシア // Ortensia
+オルテンシア / デモ用の足音設定 // Ortensia / Footstep settings for demo
+オルテンシア(洗脳) // Ortensia (Brainwashed)
+オルテンシアE005 // Ortensia E005
+オーラをまとったリベラシオン // Liberacion with aura
+カゲツ // Kagetsu
+カメラ/勝利画面用 // Camera/Victory Screen Use
+クラン // Clan
+クロエ // Chloe
+クロエ / デモ用の足音設定 // Chloe / Footstep Settings for Demo
+グリ // Guri
+コンバット、ステータス以外では兜外す // Remove helmet outside combat and status screens
+コンバット以外は盾と矢筒消す // Remove shield and quiver outside combat
+ゴルドマリー // Goldmarie
+ザフィーア // Zaphia
+シトリニカ // Citrinica
+ジェーデ // Jade
+ジャン // Jean
+ジャン用 // Jean Use
+スタルーク // Staluk
+ステータスポーズのめり込み対応 // Status Pose Sinking Adjustment
+ステータスポーズめり込み対応 // Status Pose Sinking Adjustment
+ステータス画面では消し去る // Remove from Status Screen
+スナイパー異形兵 // Sniper Abnormal Soldier
+スフォリア // Sforia
+セアダス // Seadas
+セピア // Sepia
+セピア / デモ用の足音設定 // Sepia / Demo Footstep Settings
+セリカ本人が使うのでモデル不要 // No model needed as Selica uses it herself
+セリーヌ // Celine
+セレスティア // Celestia
+セレスティア / デモ用の足音設定 // Celestia / Demo Footstep Settings
+ゼルコバ // Zelkova
+ソラ // Sora
+ソンブル // Sombru
+ソンブル_竜型用 // Sombru_Dragon Form
+ソンブル　大邪竜 // Sombru: Great Evil Dragon
+チキ竜 // Chiki Dragon
+ディアマンド // Diamand
+デモ以外で足音設定 // Footstep settings for non-demo use
+ドラゴンライド用 // For Dragon Ride
+ハイアシンス // Hyacinth
+ハイアシンス　異形兵だが目が赤いだけ // Hyacinth: An aberrant soldier, but only has red eyes
+パネトネ // Panettone
+パンドロ // Pandoro
+フォガート // Fogart
+フォガート / デモ用の足音設定 // Fogart / Footstep settings for demo use
+フォガート(フード) // Fogart (Hood)
+フラン // Fran
+ブシュロン // Bouchon
+ベルセルク // Berserker
+ベース＋ブレス攻撃 // Base + Breath Attack
+ベース＋ブレス攻撃　敵チキ // Base + Breath Attack: Enemy Chiki
+ボネ // Bone
+マロン // Marron
+マージカノンのステータスポーズめり込み対応 // Magica Cannon Status Pose Collision Fix
+ミスティラ // Mistira
+メリン // Merin
+メリン / デモ用の足音設定 // Merin / Demo Footstep Settings
+モデル色違い // Model Color Variant
+モリオン // Morion
+モリオン　異形兵用の肌と目の色、鎧も白黒にする // Morion: Abnormal Soldier Skin/Eye Color, Armor Black/White
+モーヴ // Mauve
+モーヴ / デモ用の足音設定 // Mauve / Demo Footstep Settings
+ユナカ // Yunaka
+ユニット詳細ではTrailエフェクト消す // Remove Trail Effect in Unit Details
+ユニークカラーセットを専用に変える // Change Unique Color Set to Dedicated
+ラピス // Lapis
+ラピス / シーフ専用Infoアニメ設定用 // Lapis / Thief-exclusive Info animation settings
+ラファール/イルが竜石で変化した姿 // Rafale/Il's form changed by Dragonstone
+ラファールが竜石で変化した姿 // Rafale's form changed by Dragonstone
+ランスアーマー // Lance Armor
+リュール女 // Ryuul Female
+リュール女(紋章士) // Ryuul Female (Herald)
+リュール女(紋章士)　DLCイベント用 // Ryuul Female (Herald) - DLC event use
+リュール女(邪竜) // Ryuul Female (Evil Dragon)
+リュール女　回想シーン用　姿は同じ // Ryuul Female - Flashback scene use - Appearance unchanged
+リュール女　異形兵 // Ryuul Female - Abnormal Soldier
+リュール男 // Ryuell Man
+リュール男(紋章士) // Ryuell Man (Herald)
+リュール男(紋章士)　DLCイベント用 // Ryuell Man (Herald)　DLC Event Use
+リュール男(邪竜) // Ryuell Man (Evil Dragon)
+リュール男　キャラ選択画面用 // Ryuell Man　Character Selection Screen Use
+リュール男　回想シーン用　姿は同じ // Ryuell Man　Flashback Scene Use　Appearance Same
+リュール男　異形兵 // Ryuell Man　Abnormal Soldier
+リンデン // Linden
+ルイ // Louis
+ルイ　専用体型(顔が隠れるので) // Louis　Exclusive Body Type (Face Hidden)
+ルミエル // Lumiel
+ルミエル　異形兵 // Lumiel　Abnormal Soldier
+ロサード // Rosard
+ロサード / デモ用の足音設定 // Rosard / Footstep Settings for Demo
+ヴァンドレ // Vandre
+ヴァンドレ / デモ以外で足音設定 // Vandre / Footstep Settings for Non-Demo
+ヴェイル // Veil
+ヴェロニカ召喚味方チキ // Veronica Summoned Ally Chiki
+一部のボイスは正式加入後に再生されるようにするため // Some voices are set to play after official recruitment
+保険 // Insurance
+兜被せる // Helmet Overlay
+勝利モーションが違う // Different Victory Animation
+女 // Female
+尻尾攻撃 // Tail Attack
+幻影飛竜は1マスサイズ // Phantom Flying Dragon is 1-tile size
+敵チキ // Enemy Chiki
+本モデル無し // No Base Model
+武器屋 // Weapons Shop
+氷のブレス // Ice Breath
+炎のブレス // Flame Breath
+爪攻撃 // Claw Attack
+男 // Male
+男　おじいさんに変更(2021/6/10) // Male Changed to Old Man (2021/6/10)
+異形竜 // Abnormal Dragon
+異形飛竜は2マスサイズ // Abnormal Flying Dragon is 2-tile size
+白アイク // White Ike
+白エイリーク // White Eirika
+白エフラム // White Ephraim
+白エーデルガルト // White Edelgard
+白カミラ // White Camilla
+白カムイ // White Kamui
+白クロム // White Chrom
+白クロード // White Claude
+白シグルド // White Sigurd
+白シグルド(馬のIK無し) // White Sigurd (no horse IK)
+白セネリオ // White Senerio
+白セリカ // White Selina
+白チキ // White Tiki
+白チキ(G001の竜化した敵チキ用) // White Tiki (for G001 dragon-form enemy Tiki)
+白ディミトリ // White Dimitri
+白ヘクトル // White Hector
+白ベレト // White Beret
+白マルス // White Marth
+白ミカヤ // White Mikaya
+白リン // White Lyn
+白リーフ // White Leaf
+白ルキナ // White Lucina
+白ルフレ // White Rufus
+白ロイ // White Roy
+白ヴェロニカ // White Veronica
+筋肉体操用 // For Muscle Training
+蛮族 // Barbarians
+蛮族異形兵 // Barbarian Abnormal Soldiers
+表情が違うだけ // Only expressions differ
+視線設定用の透明キャラ // Transparent characters for gaze settings
+道具屋 // Item Shop
+邪竜の章ラスボス // Final Boss of the Evil Dragon Chapter
+錬成屋 // Refinery
+闇のブレス // Dark Breath
+闇エンゲージでアクセが外れないようにする // Prevents accessories from dropping during Dark Engage
+闇エンゲージで頭アクセが外れないようにする // Prevents head accessories from dropping during Dark Engage
+闇エンゲージアイビー専用(リーガル対応) // Dark Engage Ivy exclusive (Legal compliant)
+闇シンクロで色々な武器を使う対策 // Countermeasure for using various weapons during Dark Synchro
+霧のブレス // Mist Breath
+顔アクセ装備時は蝶装備 // Equip butterfly accessory when face accessory is equipped
+顔アクセ装備時は通常髪型に戻す // Reset to normal hairstyle when face accessory is equipped
+黒アイク // Black Ike
+黒エイリーク // Black Eirika
+黒エフラム // Black Ephraim
+黒エーデルガルト // Black Edelgard
+黒カミラ // Black Camilla
+黒カムイ // Black Kamui
+黒クロム // Black Chrom
+黒クロード // Black Claude
+黒シグルド // Black Sigurd
+黒シグルド(馬のIK無し) // Black Sigurd (No horse IK)
+黒セネリオ // Black Senerio
+黒セリカ // Black Selina
+黒チキ // Black Tychi
+黒ディミトリ // Black Dimitri
+黒ヘクトル // Black Hector
+黒ベレト // Black Beret
+黒マルス // Black Marth
+黒ミカヤ // Black Mikaya
+黒リン // Black Lyn
+黒リーフ // Black Leaf
+黒ルキナ // Black Lucina
+黒ルフレ // Black Lufre
+黒ルフレ※ここは特殊対応の為、意図的にルフレにしています。 // Black Lufre ※Intentionally set to Lufre here for special handling.
+黒ロイ // Black Roy
+黒ヴェロニカ // Black Veronica
+```
+</details>
 
 ## General tips
 * The game will read lines from top to bottom and prioritize the lines at the bottom. For example, if an equippable outfit from a mod is put at the bottom of AssetTable, then equipping this outfit will override the outfit change when engaging. 
