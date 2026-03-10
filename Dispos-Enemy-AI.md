@@ -1,7 +1,5 @@
 ## Dispos Flags & Enums
-<details>
-<details>
-<summary>AI Flags</summary>
+<details><summary>AI Flags</summary>
 
 ```csharp
 public DisposData.AIFlags
@@ -17,9 +15,7 @@ public DisposData.AIFlags
 	EngageAttackOnce = 256
 }
 ```
-</details>
-<details>
-<summary>Flags</summary>
+</details><details><summary>Flags</summary>
 
 ```csharp
 public DisposData.Flags
@@ -39,10 +35,7 @@ public DisposData.Flags
 	MaskDifficulty = 7;
 }
 ```
-</details>
-
-<details>
-<summary>Directions</summary>
+</details><details><summary>Directions</summary>
 
 ```csharp
 public DisposData.Directions
@@ -58,10 +51,7 @@ public DisposData.Directions
 	UpperLeft = 8;  // ⇖
 }
 ```
-</details>
-
-<details>
-<summary>States</summary>
+</details><details><summary>States - <a href="https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-emblem#fields">See <strong>Engage Attack Rampage</strong></a></summary>
 
 ```csharp
 public DisposData.State
@@ -72,20 +62,15 @@ public DisposData.State
 }
 ```
 </details>
-</details>
 
 # Enemy AI
-<details>
-
 AI for each enemy unit is determined both in dispos and by scripts. Fire Emblem Engage has a modular approach to AI, meaning the enemy AI consists of up to 4 components, as seen in dispos: Action, Mind, Attack, and Move.
 
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/b15aed88-b950-45ce-b4c9-2493f78fef84)
 
 Any AI sequence can be put into any of these fields, but usually Action determines when the unit "activates," and Mind, Attack, Move determines what the unit does. Usually, attack is battling or using staves, move is moving + waiting, and mind is other actions. What each of the AI sequences do is defined in AI.xml.
-</details>
 
 ## AI.xml
-<details>
 
 ![image](https://github.com/DivineDragonFanClub/Lythos/assets/34029571/048d428a-bb4b-41df-ac16-aa35d01c1eac)
 
@@ -108,11 +93,8 @@ For instance, take "AI_AT_Attack" shown above, a very common AI sequence for reg
 First it's HE_MiddleLow. This means checking if it's appropriate to heal. If so, heal, otherwise move on to the next command which is MI_GuardBattleScore. This means checking if it's possible to chain guard and if it's smarter than attacking. If so, chain guard, otherwise move on to the next command, AT_Default. This one just checks if it's possible to attack an enemy. If not, move on to MI_Guard. Check if it's possible to chain guard an ally at all. If not, do nothing.
 
 Note that the MI_GuardNoMove command in this example is only to be attempted if the unit is inactive due to Active="-2", and the final command with Code="0" just signifies the end of the sequence. Also, this sequence, "AI_AT_Attack", is used by a wide variety of units, most of which cannot chain guard.
-</details>
 
 ### Action commands
-<details>
-
 Here's what each Mind value means for Code="3". Keep in mind the descriptions may be inaccurate, as this is just my conclusions from staring at disassembly code for a couple of hours.
 | Name | ID | Description |
 |-|-|-|
@@ -216,7 +198,6 @@ Here's what each Mind value means for Code="3". Keep in mind the descriptions ma
 | VS_CS_Enchant | -10 | Enchant allies with any item |
 | VS_CS_EnchantHeal | -11 | Enchant allies with a healing item |
 | VS_CS_FullBullet | -12 | Use let fly on an enemy |
-</details>
 
 ### Custom AI Example
 <details>
@@ -253,7 +234,9 @@ Here's what each Mind value means for Code="3". Keep in mind the descriptions ma
 			<Param Group="" Active="-2" Code="3" Mind="74" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
 			<Param Group="" Active="0" Code="0" Mind="0" StrValue0="V_Default" StrValue1="V_Default" Trans="-128" />
 ```
-Lines above are from [here](https://github.com/Nifyr/A-Little-Secret-Ingredient/releases/tag/v1.5.0) but slightly edited. They're created when program randomizes & exports files. Don't use as it as a randomizer, it's old. Use [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) instead.
+</details>
+
+Lines within Details are from [here](https://github.com/Nifyr/A-Little-Secret-Ingredient/releases/tag/v1.5.0) but slightly edited. They're created when program randomizes & exports files. Don't use as it as a randomizer, it's old. Use [Draconic Vibe Crystal: Runtime Randomizer + More](https://gamebanana.com/mods/502630) instead.
 
 Copy paste the lines into the AI section in Astra. Then, in a `Chapter` `Dispos`, have at least one `AI Attack Name` be `AI_AT_ALittle_Secret_AI` to try it out.
 
