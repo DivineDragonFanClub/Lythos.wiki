@@ -1,5 +1,3 @@
-Thanks to [Nifyr](https://github.com/Nifyr) for writing most of this page!
-
 ## Dispos Flags & Enums
 <details><summary>AI Flags</summary>
 
@@ -244,3 +242,6 @@ Copy paste the lines into the AI section in Astra. Then, in a `Chapter` `Dispos`
 
 With this knowledge we can now design our own AI sequences, and possibly even cram as much functionality as possible into one. The sequence shown above will make units attempt to use engage attacks, command skills, regular attacks, artillery, dancing, enchanting, offensive staves, healing staves, warp, rescue, chain guarding, healing items, rewarp, and also takes care of how they will move if they don't do any of those things. Great as a general-purpose enemy AI, if you need that for some reason...
 </details>
+
+###### Credits
+Thanks to [Nifyr](https://github.com/Nifyr) for writing most of this page!
