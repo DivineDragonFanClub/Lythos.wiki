@@ -1,3 +1,5 @@
+Thanks to [Nifyr](https://github.com/Nifyr) for writing most of this page!
+
 ## Dispos Flags & Enums
 <details><summary>AI Flags</summary>
 
