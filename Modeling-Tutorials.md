@@ -1,6 +1,15 @@
 ## General Blender Stuff (nav, sidebar, import export)
+Not sure how much we can cover here.
 
-## the multi
+## the multi (but really, all about materials)
+I think a lot of this can be seem better through demonstration. Show how the different channels work and they they're needed.
+
+Perhaps a Unity game can be built with a sample model, which uses the sample shader, and then buttons to click to show what happens when multi/normal/albedo/gradients is added or removed. 
+
+More ambitiously, this could be a mod. character studio mode, which just right to a costume loading?
+
+## how to make a multi
+gimp i guess?
 
 ## fitting a costume
 ### Sample file to follow along:
@@ -12,7 +21,7 @@
 2. Show how the current costume doesn't really fit yet.
 3. Needed techniques might include: separating pieces out, moving them, rescaling them. 
 4. Helpful tools - proportional scale, L to select linked. P to separate. 
-5. Get the fit looking good overall. N
+5. Get the fit looking good overall.
 
 Next video: Bones.
 
@@ -32,12 +41,20 @@ Sample file to follow along:
 1. Note the need to assign an armature
 1. Now the preview works
 
-## General Unity Stuff (template setup, inspector)
-
 ## check a model from another game to see how well it'd port
+i think a lot of what we talk about in this makes more sense if they already followed the above guides for doing a happy-path costume.
+
+we'd talk about poly count and texture quality and what types of textures are available. 
+
+## General Unity Stuff (template setup, inspector)
 
 ## building a bundle for engage
 
 ## adding your costume to the game (xmls, folder structure)
+I don't know how much a video is needed here, this is probably better expressed through documentation. 
 
 ## animations and how to use them (blender, and unity)
+
+The current way is to actually go through assetstudio.
+
+for the FBX exporter to work, first the bone names need to be fixed from the dumper/ripper, and then the FBX exporter also needs to export the animations in a compatible way (not tested since we don't even have the bone names)
