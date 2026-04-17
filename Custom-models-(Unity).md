@@ -44,6 +44,8 @@ Import your rigged FBX in your Unity project by dragging it in the Assets direct
 > [!NOTE]
 > If you plan to make a custom oBody (map model), set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.  
 > When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
+> For the shader you will want to use CharaBmap as this will allow units to turn gray when their turn is finished.
+> On the finished Prefab you will need to add an "Animator" Component with the Avatar set to your oBody and Culling mode is set to "Cull Update Transforms"
 
 ## Testing your model
 
