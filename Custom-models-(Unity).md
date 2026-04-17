@@ -33,6 +33,8 @@ If you are bringing a costume in from another game, you will need to re-rig it o
 
 You can find a reference rigged Blender project here: [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume).
 
+Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they come from, but this is one method to go about the process.
+
 You can find reference body models here:
 [male](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseMale) 
 [female](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseFemale)
