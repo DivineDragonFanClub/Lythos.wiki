@@ -56,7 +56,7 @@ Follow the [instructions](https://github.com/DivineDragonFanClub/Lythos/wiki/Cre
 
 The name of your event is important for Cobalt to know how to replace a character's voice lines or implement new ones. This [list of Event names](https://github.com/DivineDragonFanClub/Lythos/wiki/List-of-Events-for-WWise#voice-lines) is available to help you with the process, but they need to be modified for Cobalt.
 
-You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka.
+You must add the name of the target character to the end of event name, eg. ``V_Win_Yunaka`` for the ``V_Win`` event that'll only affect Yunaka. <br/> 
 This is tied to the "Voice" Parameter in the Assettable. So if you are making a new unit/emblem with a new voice, this is where you need to plugin in that same name.
 
 ## 6. Assign the Event to your SoundBank
