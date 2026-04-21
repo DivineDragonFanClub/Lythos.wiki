@@ -151,13 +151,13 @@ Go into Pose Mode once more and move the "c_trans" bone around. Both models shou
 
 17A) Using the Bone Parenting method, this is the part where we compare bone similarities. I'm going to showcase a different custom model in this step since that model's bones are in English.
 
-I'm going to start with this left leg as an example. Here, I'm rotating "l_leg1_jnt" in pose mode (which belongs to the base game's model). We're going to need to find the equivalent of it in the custom game's model.
+I'm going to start with this left leg as an example. Here in Pose Mode, I'm rotating "l_leg1_jnt" (which belongs to the base game's model). We're going to need to find the equivalent of it in the custom game's model.
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/e5f7560f-ee4c-4359-94d1-b6fb18003c42" />
 <br/><br/>
 That happens to be "Bip001 L Thigh"
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/de025116-e59f-41a5-9401-d67772a6a250" />
 <br/><br/>
-Once we find a matching pair, we parent the custom bone to the original bone. In this case, B"ip001 L Thigh" parented to "l_leg1_jnt"
+Once we find a matching pair, we go to Edit Mode and parent the custom bone to the original bone. In this case, B"ip001 L Thigh" parented to "l_leg1_jnt"
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/972bae1d-7f1f-43ab-82c6-3480c98cf66a" />
 <br/><br/>
 > [!NOTE]
