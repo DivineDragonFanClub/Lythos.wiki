@@ -22,14 +22,15 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 <img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/84b178c8-7071-4d33-9b7b-4033a519ed1a" />
 <br/><br/>
 
-5) Upon going into edit mode, the whole model should become orange like this (since every vertex is highlighted). If it's not, then press `A` in a blank space to highlight the whole mode. What you want to do here is press `P` in a blank space and choose either "By Material" or "By Loose Parts" depending on the model you're working with. This will split the model down further into a lot of different pieces. Go into Object mode after that, and you can delete the body parts (head, hands, hair).
+5) Upon going into edit mode, the whole model should become orange like this (since every vertex is highlighted). If it's not, then press `A` in a blank space to highlight the whole mode. Then press `P` in a blank space and choose either "By Material" or "By Loose Parts" depending on the model you're working with. This will split the model down further into a lot of different pieces. Go into Object mode after that, and you can delete the body parts (head, hands, hair).
 
 > [!IMPORTANT]
 > If you want to import custom hair or accessories into Engage later, it's recommended to keep a backup of your Blender project before you delete these parts. That way, you can access them quickly when you get to that point.
-<img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/05ac28cf-40c8-419d-a0a0-291f4354dc6c" />
+<img width="2560" height="1600" alt="Screenshot 2026-04-21 142741" src="https://github.com/user-attachments/assets/7b913eb7-fcb3-49af-9363-33ec5458d35b" />
 <br/><br/>
-Now the hand and neck vertices are gone
-<img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/2ecee497-d188-4560-b6cd-c8912a51f325" />
+Now the hand and neck vertices are gone.
+<img width="2560" height="1600" alt="Screenshot 2026-04-21 142823" src="https://github.com/user-attachments/assets/e2e11236-e9ca-4bf3-ae48-215fd5df5092" />
+
 
 > [!NOTE]
 > If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer.
