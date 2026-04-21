@@ -61,13 +61,13 @@ You can see that when I rotate the head bone (named 頭) with the `R` key in Pos
 In Edit mode, select all the bones contained within the unnecessary bone (頭 in my case) and delete them.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 114347" src="https://github.com/user-attachments/assets/00c6ecc8-567b-4aa5-a578-9b127ef1a01f" />
 <br/><br/>
-If you go into Pose mode and move the main bone of the model around (全ての親 in my case), the whole model should move and no part should be left behind.
+If you go into Pose mode and move the main bone of the model around (全ての親, in my case), the whole model should move and no part should be left behind.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 114358" src="https://github.com/user-attachments/assets/103c717b-b6ac-4ccb-8c97-3d14cfaacd3d" />
 <br/><br/>
 Delete as many unnecessary bones as you can. This can help prevent distortions when you work with character hair later.
 <br/><br/>
 
-8) Next, is the part where we line up the limbs. In Pose Mode, we need to rotate and move around the custom model's bones so it aligns with the base model. A tip: You can press the X, Y, Z in the top corner to change viewing easily. It also helps rotations stick only to one axis. I'm rotating "腕.L" in this scene using the `R` key. 
+8) Next, is the part where we line up the limbs. In Pose Mode, we need to rotate and move around the custom model's bones so it aligns with the base model. A tip: You can click the red X, green Y, and blue Z circles in the top right corner to change viewing easily. It also helps rotations stick only to one axis. I'm rotating "腕.L" in this scene using the `R` key. 
 <img width="1060" height="560" alt="Screenshot 2026-04-21 115029" src="https://github.com/user-attachments/assets/f289f529-75c0-4878-b8c7-dcc1abbe7857" />
 <br/><br/>
 You can use the `S` key to scale individual bones. All the bones that are parented to them will change size as well. This is useful if the arms of the custom mode are too long or short. Scaling the shoulder or first arm bone will proportionally change the size of the whole arm. Make sure everything is lined up from the top as well. (The character's left arm is aligned, while the character's right arm is not yet)
