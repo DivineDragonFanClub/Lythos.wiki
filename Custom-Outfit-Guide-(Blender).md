@@ -26,10 +26,10 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 
 > [!IMPORTANT]
 > If you want to import custom hair or accessories into Engage later, it's recommended to keep a backup of your Blender project before you delete these parts. That way, you can access them quickly when you get to that point.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 142741" src="https://github.com/user-attachments/assets/7b913eb7-fcb3-49af-9363-33ec5458d35b" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 142741" src="https://github.com/user-attachments/assets/7b913eb7-fcb3-49af-9363-33ec5458d35b" />
 <br/><br/>
 Now the hand and neck vertices are gone.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 142823" src="https://github.com/user-attachments/assets/e2e11236-e9ca-4bf3-ae48-215fd5df5092" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 142823" src="https://github.com/user-attachments/assets/e2e11236-e9ca-4bf3-ae48-215fd5df5092" />
 
 
 > [!NOTE]
