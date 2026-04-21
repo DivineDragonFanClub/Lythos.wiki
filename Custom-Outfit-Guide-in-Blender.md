@@ -98,7 +98,7 @@ Then set the custom model's Armature name ("Saber_arm", in my case)
 The custom outfit should become distorted after this. In this outfit's case, it's in a a Y-pose. This is intended.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 120559" src="https://github.com/user-attachments/assets/edb119c0-d298-4afc-b18d-0123d1498795" />
 <br/><br/>
-Then select the Armature, go into Pose Mode. Then, select "Pose" (as highlighted in blue) -> "Apply" -> "Apply Pose as Rest Pose". This should revert the model back to the pose you set it to be.
+Select the Armature and go into Pose Mode. Then, select "Pose" (as highlighted in blue) -> "Apply" -> "Apply Pose as Rest Pose". This should revert the model back to the pose you set it to be.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 120911" src="https://github.com/user-attachments/assets/7ab73501-6179-4b3a-aff0-743678649ecd" />
 <br/><br/>
 
