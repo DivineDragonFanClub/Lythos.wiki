@@ -258,7 +258,7 @@ Now the whole mesh is painted! I'll have to go back to Object Mode and repeat st
 > - Follow this guide here for how to get the model into the game: [Custom models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)). <br/><br/>
 > - Follow this guide for setting up Spring Bones so you model can have physics in game [Spring bones](https://github.com/Raytwo/Cobalt/wiki/Spring-bones) (optional). <br/><br/>
 > - Follow this guide for setting up collision with Spring Bones: [Spring Bone Colliders](https://github.com/DivineDragonFanClub/Lythos/wiki/Spring-Bone-Colliders) (optional). <br/><br/>
-> - You can also go to 15:48 of my [Outfit Guide for FE Engage (Advanced) guide](https://www.youtube.com/watch?v=ieQQiGvTsl0) for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus) (optional). <br/><br/>
+> - You can also go to 15:48 of my [Outfit Guide for FE Engage (Advanced) guide](https://www.youtube.com/watch?v=ieQQiGvTsl0) for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus). <br/><br/>
 
 Finished outfit in game:
 <img width="1060" height="560" alt="Screenshot 2026-04-21 151754" src="https://github.com/user-attachments/assets/4fe0dab4-546c-4426-b21c-2abf7dd72daa" />
