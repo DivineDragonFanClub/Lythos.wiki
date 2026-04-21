@@ -218,7 +218,7 @@ Keep going until you're satisfied with the appearance. This is almost always wha
 > [!NOTE]
 > Be sure to do steps 20 and 21 for every custom mesh you have. This does not need to be done for base game meshes.
 
-20) This part is necessary for outlines to appear on the custom model in game. In Object Mode, select your custom model. In a blank space, press Cntrl+A and select "All Transformations".
+20) This part is necessary for outlines to appear on the custom model in game. In Object Mode, select your custom model. In a blank space, press `Cntrl+A` and select "All Transformations".
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132442" src="https://github.com/user-attachments/assets/1f001a22-a224-48a5-b7f5-67e46393015d" />
 <br/><br/>
 You can see here that the location and rotation values were set to 0 and the scale values were set to 1.
@@ -227,7 +227,7 @@ You can see here that the location and rotation values were set to 0 and the sca
 Set each of the scale values to 100. This will greatly enlarge the model, but it's part of the process.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132832" src="https://github.com/user-attachments/assets/54fe1058-5515-45e3-9de8-a6c126f5cfbc" />
 <br/><br/>
-Once again, in a blank space, press Cntrl+A and select "All Transformations".
+Once again, in a blank space, press `Cntrl+A` and select "All Transformations" again.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132925" src="https://github.com/user-attachments/assets/98e30809-b582-432d-9b47-2eb65306a2d7" />
 <br/><br/>
 Then, set each of the scale values to 0.01. This is the scale value needed by models for outlines to appear (I have no idea why this value, but it is what it is).
@@ -238,7 +238,7 @@ Now it's back in place.
 <br/><br/>
 
 21) Next, select the white circle icon on the top right, then go into Vertex Paint Mode. The textures will disappear, but this is part of the process.
-<img width="1280" height="800" alt="Screenshot 2026-04-21 133644" src="https://github.com/user-attachments/assets/0ec16eb3-8681-4eab-a720-f927203b0c5e" />
+<img width="1280" height="700" alt="Screenshot 2026-04-21 133644" src="https://github.com/user-attachments/assets/0ec16eb3-8681-4eab-a720-f927203b0c5e" />
 <br/><br/>
 Select the white rectangle next to the black rectangle, and set the RGB values to this.
 <img width="669" height="615" alt="Screenshot 2026-04-21 133826" src="https://github.com/user-attachments/assets/544ca839-83cd-4540-bc3e-7e1a013f0392" />
