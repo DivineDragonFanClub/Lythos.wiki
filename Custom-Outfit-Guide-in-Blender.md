@@ -167,7 +167,7 @@ Once we find a matching pair, we go to Edit Mode and parent the custom bone to t
 > - Third, in Edit Mode, I set the parent of "Bip001 L Thigh" to be "l_leg1_jnt". Then if you go back to pose mode afterwards and rotate "l_leg1_jnt", they should both move together. <br/>
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/286e0ee3-4b70-4e5d-8529-12c873572488" />
 <br/><br/>
-Now we need to do that for l_leg2_jnt, l_leg3_jnt, and l_leg4_jnt respectively. You can see where we're going with this. "Bip001 L Calf" moves similarly to "l_leg2_jnt" in Pose Mode, for example, so we parent "Bip001 L Calf" to "l_leg2_jnt" in Edit Mode. Some of the bones you can see with just the names themselves (ex: "Bip001Spine1" is parented to "c_spine1_jnt").
+Now we need to do that for "l_leg2_jnt", "l_leg3_jnt", and "l_leg4_jnt" respectively. You can see where we're going with this. "Bip001 L Calf" moves similarly to "l_leg2_jnt" in Pose Mode, for example, so we parent "Bip001 L Calf" to "l_leg2_jnt" in Edit Mode. Some of the bones you can see with just the names themselves if they are in English (ex: "Bip001Spine1" is parented to "c_spine1_jnt").
 
 Here's what I parented for the left leg in this side example. <br/><br/>
 Bip001 L Thigh -> l_leg1_jnt <br/> 
