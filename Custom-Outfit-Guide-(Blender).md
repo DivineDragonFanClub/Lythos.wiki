@@ -33,7 +33,7 @@ Now the hand and neck vertices are gone
 
 > [!NOTE]
 > If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer.
-> <img width="1280" height="800" alt="Screenshot 2026-04-21 113423" src="https://github.com/user-attachments/assets/bb7c82e7-5432-4b0c-94ee-ac307865a1d0" />
+> <img width="1280" height="600" alt="Screenshot 2026-04-21 113423" src="https://github.com/user-attachments/assets/bb7c82e7-5432-4b0c-94ee-ac307865a1d0" />
 
 
 6) Next go back to Object Mode. Select the top most object in the Armature. Then. `Shift+Click` the bottom most object in the Armature. This will select all of the objects in between. Then in a blank space, `Cntrl+J` to join all the objects back together.
@@ -90,7 +90,7 @@ Then select the Armature, go into Pose Mode. Then, select "Pose" (as highlighted
 
 
 11) Now, for the next step. In Object Mode, within "uBody_Msn0DF_c553 (merge)", delete all Empties that end with "_piv". We don't need those. Be certain you don't delete anything else since the other Empties because those are important. 
-<img width="619" height="910" alt="Screenshot 2026-04-21 121418" src="https://github.com/user-attachments/assets/ec5fcc92-3818-4659-bc54-22223ce10510" />
+<img width="309" height="455" alt="Screenshot 2026-04-21 121418" src="https://github.com/user-attachments/assets/ec5fcc92-3818-4659-bc54-22223ce10510" />
 
 
 12) After that, we parent the custom model to the "meshGP" Empty. Make sure "meshGP" is visible. Click the custom model, then `Cntrl+click` "meshGP", then in a blank space, press the `P` key then choose "Object (Keep Transform)"
@@ -127,37 +127,37 @@ Go into Pose Mode once more and move the "c_trans" bone around. Both models shou
 
 ## Rigging properties
 > [!IMPORTANT]
-> There are two methods (that I know of) to transfer an Engage model's rigging properties to a custom model. This guide will cover both methods: Weight Paint Transferring and Bone Parenting.
-> Bone Parenting provides greater precision and accuracy as it preserves the custom model's bones, but it takes a longer time to complete and requires a bit of patience. I personally prefer this method when working with dresses and kimonos, but what you do is your choice.
-> Weight Pain Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs.
+> There are two methods (that I know of) to transfer an Engage model's rigging properties to a custom model. This guide will cover both methods: Weight Paint Transferring and Bone Parenting. <br/> 
+> Bone Parenting provides greater precision and accuracy as it preserves the custom model's bones, but it takes a longer time to complete and requires a bit of patience. I personally prefer this method when working with dresses and kimonos, but what you do is your choice. <br/> 
+> Weight Pain Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs. <br/> 
 > You can follow a mix of both 17A and 17B. In my Saber outfit here, I separate the mesh into different pieces with "Separate By Material" like we did earlier, and merge the different pieces together into two objects based on the steps I wanted to apply to them. As you can see here, I decided to Weight Paint Transferring method for the pants and shoes while also following the Bone Parenting for the dress and arms.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 124943" src="https://github.com/user-attachments/assets/e8e13fc4-ca9c-4c92-99e8-948af5ffd027" />
 
 17A) Using the Bone Parenting method, this is the part where we compare bone similarities. I'm going to showcase a different custom model in this step since that model's bones are in English.
 
 I'm going to start with this left leg as an example. Here, I'm rotating "l_leg1_jnt" in pose mode (which belongs to the base game's model). We're going to need to find the equivalent of it in the custom game's model.
-<img width="1934" height="1083" alt="image" src="https://github.com/user-attachments/assets/e5f7560f-ee4c-4359-94d1-b6fb18003c42" />
+<img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/e5f7560f-ee4c-4359-94d1-b6fb18003c42" />
 
 That happens to be "Bip001 L Thigh"
-<img width="1898" height="1083" alt="image" src="https://github.com/user-attachments/assets/de025116-e59f-41a5-9401-d67772a6a250" />
+<img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/de025116-e59f-41a5-9401-d67772a6a250" />
 
 Once we find a matching pair, we parent the custom bone to the original bone. In this case, B"ip001 L Thigh" parented to "l_leg1_jnt"
-<img width="1914" height="1083" alt="image" src="https://github.com/user-attachments/assets/972bae1d-7f1f-43ab-82c6-3480c98cf66a" />
+<img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/972bae1d-7f1f-43ab-82c6-3480c98cf66a" />
 
 > [!NOTE]
-> Let me explain each of the three pictures a bit more.
-> First in Pose Mode, I moved around a base game leg bone, "l_leg1_jnt". The custom model didn't move with it because they weren't related. To solve this, we trial and error around with the custom mode's bones to find a bone which moves similar to it.
-> Second, I found that rotating "Bip001 L Thigh" produced similar movements. Because they were both similar, they can be paired via parenting
-> Third, in Edit Mode, I set the parent of "Bip001 L Thigh" to be "l_leg1_jnt". Then if you go back to pose mode afterwards and rotate "l_leg1_jnt", they should both move together.
+> Let me explain each of the three pictures a bit more. <br/> 
+> First in Pose Mode, I moved around a base game leg bone, "l_leg1_jnt". The custom model didn't move with it because they weren't related. To solve this, we trial and error around with the custom mode's bones to find a bone which moves similar to it. <br/> 
+> Second, I found that rotating "Bip001 L Thigh" produced similar movements. Because they were both similar, they can be paired via parenting. <br/> 
+> Third, in Edit Mode, I set the parent of "Bip001 L Thigh" to be "l_leg1_jnt". Then if you go back to pose mode afterwards and rotate "l_leg1_jnt", they should both move together. <br/> 
 <img width="1911" height="1083" alt="image" src="https://github.com/user-attachments/assets/286e0ee3-4b70-4e5d-8529-12c873572488" />
 
 Now we need to do that for l_leg2_jnt, l_leg3_jnt, and l_leg4_jnt respectively. You can see where we're going with this. "Bip001 L Calf" moves similarly to "l_leg2_jnt" in Pose Mode, for example, so we parent "Bip001 L Calf" to "l_leg2_jnt" in Edit Mode. Some of the bones you can see with just the names themselves (ex: "Bip001Spine1" is parented to "c_spine1_jnt").
 
-Here's what I parented for the left leg in this side example.
-Bip001 L Thigh -> l_leg1_jnt
-Bip001 L Calf -> l_leg2_jnt
-Bip001 L Foot -> l_leg3_jnt
-Bip001 L Toe0 ->  l_leg4_jnt
+Here's what I parented for the left leg in this side example. <br/> 
+Bip001 L Thigh -> l_leg1_jnt <br/> 
+Bip001 L Calf -> l_leg2_jnt <br/> 
+Bip001 L Foot -> l_leg3_jnt <br/> 
+Bip001 L Toe0 ->  l_leg4_jnt <br/> 
 
 > [!NOTE]
 > Go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide if you want to see what I do for Saber's dress.
@@ -200,7 +200,7 @@ Keep going until you're satisfied with the appearance. This will be a rough idea
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132442" src="https://github.com/user-attachments/assets/1f001a22-a224-48a5-b7f5-67e46393015d" />
 
 You can see here that the location and rotation values were set to 0 and the scale values were set to 1.
-<img width="614" height="945" alt="Screenshot 2026-04-21 132641" src="https://github.com/user-attachments/assets/f95d2170-5941-4cde-9389-2349f7ea8d45" />
+<img width="307" height="473" alt="Screenshot 2026-04-21 132641" src="https://github.com/user-attachments/assets/f95d2170-5941-4cde-9389-2349f7ea8d45" />
 
 Set each of the scale values to 100. This will greatly enlarge the model, but it's part of the process.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132832" src="https://github.com/user-attachments/assets/54fe1058-5515-45e3-9de8-a6c126f5cfbc" />
@@ -217,7 +217,7 @@ Now it's back in place.
 21) Next, select the white circle icon on the top right, then go into Vertex Paint Mode. The textures will disappear, but this is part of the process.
 <img width="1280" height="800" alt="Screenshot 2026-04-21 133644" src="https://github.com/user-attachments/assets/0ec16eb3-8681-4eab-a720-f927203b0c5e" />
 
-Select the white rectangle next to the black rectangle, and set the RGB values to this. (In the picture, the rectangle is now red because of these values).
+Select the white rectangle next to the black rectangle, and set the RGB values to this. In the picture, the rectangle is now red because of these values.
 <img width="669" height="615" alt="Screenshot 2026-04-21 133826" src="https://github.com/user-attachments/assets/544ca839-83cd-4540-bc3e-7e1a013f0392" />
 
 Now you can begin painting the mesh to be red. I like to set the paint brush radius to be massive like this so it's easy to paint the whole mesh.
@@ -233,10 +233,10 @@ Alright, we're done with the Blender side of things! Congratulations! We can exp
 
 ## Unity Side of the Project
 > [!Note]
-> Follow this guide here for how to get the model into the game: [Custom models (Unity)] (https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding) and make a new project with a name of your choosing.
-> Follow this guide for setting up Spring Bones so you model can have physics in game [Spring bones] (https://github.com/Raytwo/Cobalt/wiki/Spring-bones)
-> Follow this guide for setting up collision with Spring Bones (this guide is a bit more advanced, so I recommend not doing this if it's your first time working with an outfit): [Spring Bone Colliders] (https://github.com/DivineDragonFanClub/Lythos/wiki/Spring-Bone-Colliders)
-> You can also go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus).
+> Follow this guide here for how to get the model into the game: [Custom models (Unity)] (https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding) and make a new project with a name of your choosing. <br/> 
+> Follow this guide for setting up Spring Bones so you model can have physics in game [Spring bones] (https://github.com/Raytwo/Cobalt/wiki/Spring-bones) <br/> 
+> Follow this guide for setting up collision with Spring Bones (this guide is a bit more advanced, so I recommend not doing this if it's your first time working with an outfit): [Spring Bone Colliders] (https://github.com/DivineDragonFanClub/Lythos/wiki/Spring-Bone-Colliders) <br/> 
+> You can also go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus). <br/> 
 
 Here's one tip that the "Custom models (Unity)" guide doesn't cover:
 
