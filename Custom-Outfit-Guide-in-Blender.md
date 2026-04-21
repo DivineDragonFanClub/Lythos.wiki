@@ -180,7 +180,7 @@ Bip001 L Toe0 ->  l_leg4_jnt <br/>
 > - Go to 15:48 of my [Outfit Guide for FE Engage (Advanced)](https://www.youtube.com/watch?v=ieQQiGvTsl0) guide if you want to see what I do for Saber's dress.
 <br/><br/>
 
-17B) Using Weight Paint Transferring is where we simply transfer the weights from the base model to the custom model. In Object mode, select the mesh you want to transfer weights with ("TransferPaint", in my case). Go to the upside down green triangle icon in the bottom left menu and under the Vertex Groups tab, select "Delete All Groups".
+17B) Using Weight Paint Transferring is where we simply transfer the weights from the base model to the custom model. In Object mode, select the mesh you want to transfer weights to. Go to the upside down green triangle icon in the bottom right menu and under the Vertex Groups tab, select "Delete All Groups".
 <img width="1060" height="560" alt="Screenshot 2026-04-21 125125" src="https://github.com/user-attachments/assets/9947f651-0227-4a65-becd-1942b628fa16" />
 <br/><br/>
 Deselect the custom mesh. First, select the base game's model (make sure it's visible first). Then, `Cntrl+click` the custom mesh that no longer has any vertex groups. While they are both selected, go into Weight Paint Mode.
