@@ -55,7 +55,7 @@ This is after I've deleted the hand and neck vertices. We only want the outfit t
 7) Next, we are going to delete unnecessary bones that the custom model no longer needs. Make the custom model's Armature visible again (In my example, "Saber_arm") and make the object "Msn0DF_c553_Skin" of the original model visible. Just these two. After that, select the bones of the custom model, then go into Pose mode.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 113948" src="https://github.com/user-attachments/assets/53bba2db-da85-4203-b6ed-2a81e1ce5f84" />
 <br/><br/>
-You can see that when I rotate the head bone with the `R` key in Pose Mode (named 頭), the outfit is not affected in any way. This means we can delete all these associated bones.
+You can see that when I rotate the head bone (named 頭) with the `R` key in Pose Mode, the outfit is not affected in any way. This means we can delete all these associated bones.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 114332" src="https://github.com/user-attachments/assets/2288c2bf-80e5-41e4-af38-e82a7ec95673" />
 <br/><br/>
 In Edit mode, select all the bones contained within the unnecessary bone (頭 in my case) and delete them.
