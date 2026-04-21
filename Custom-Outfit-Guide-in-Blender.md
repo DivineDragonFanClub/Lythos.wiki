@@ -157,7 +157,7 @@ I'm going to start with this left leg as an example. Here in Pose Mode, I'm rota
 That happens to be "Bip001 L Thigh"
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/de025116-e59f-41a5-9401-d67772a6a250" />
 <br/><br/>
-Once we find a matching pair, we go to Edit Mode and parent the custom bone to the original bone. In this case, B"ip001 L Thigh" parented to "l_leg1_jnt"
+Once we find a matching pair, we go to Edit Mode and parent the custom bone to the original bone. In this case, "Bip001 L Thigh" is parented to "l_leg1_jnt"
 <img width="1060" height="560" alt="image" src="https://github.com/user-attachments/assets/972bae1d-7f1f-43ab-82c6-3480c98cf66a" />
 <br/><br/>
 > [!NOTE]
