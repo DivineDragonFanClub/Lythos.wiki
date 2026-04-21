@@ -146,7 +146,7 @@ Go into Pose Mode once more and move the "c_trans" bone around. Both models shou
 > [!IMPORTANT]
 > - There are two methods (that I know of) to transfer an Engage model's rigging properties to a custom model. This guide will cover both methods: Weight Paint Transferring and Bone Parenting. <br/><br/> 
 > - Bone Parenting provides greater precision and accuracy as it preserves the custom model's bones, but it takes a longer time to complete and requires a bit of patience. I personally prefer this method when working with dresses and kimonos, but what you do is your choice. This will be covered in step 17A.<br/><br/> 
-> - Weight Pain Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs. This will be covered in step 17B.<br/><br/> 
+> - Weight Paint Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs. This will be covered in step 17B.<br/><br/> 
 > - You can follow a mix of both step 17A and step 17B. In my Saber outfit here, I separate the mesh into different pieces with "Separate By Material" like we did earlier, and merge the different pieces together into two objects based on the steps I wanted to apply to them. As you can see here, I decided to do the Weight Paint Transferring method for the pants and shoes while also following the Bone Parenting for the dress and arms.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 124943" src="https://github.com/user-attachments/assets/e8e13fc4-ca9c-4c92-99e8-948af5ffd027" />
 <br/><br/>
