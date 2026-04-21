@@ -20,7 +20,9 @@ Select the check mark for uBody_Msn0DF_c553, then select "Model" -> Export selec
 <img width="1060" height="560" alt="Screenshot 2026-04-21 110912" src="https://github.com/user-attachments/assets/f080bf56-76a3-41ed-88ce-b18323ec982a" />
 <br/><br/>
 
-2) Scale the custom model's size to it's about the same size as the base model. You can click the model's container in Object Mode, then press the `S` key in a blank area and move the mouse to scale it. You can alternatively press `S` followed by `X`, `Y`, or `Z` to scale it on a certain axis. Make sure the bones are scaling as well.
+2) Scale the custom model's size to it's about the same size as the base model. You can click the model's container in Object Mode, then press the `S` key in a blank area and move the mouse to scale it. You can alternatively press `S` followed by `X`, `Y`, or `Z` to scale it on a certain axis. 
+> [!IMPORTANT]
+> Make sure the bones are scaling as well.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 111912" src="https://github.com/user-attachments/assets/fcbf5204-be2f-41f4-b967-9dac5f005b14" />
 <br/><br/>
 
