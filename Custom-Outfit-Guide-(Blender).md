@@ -8,14 +8,14 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 ## Setting up the Custom Model
 1) Import the custom model and a base game model: Zephia's body is easiest to work with when it comes to female outfits.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 110912" src="https://github.com/user-attachments/assets/f080bf56-76a3-41ed-88ce-b18323ec982a" />
-
+<br/>
 
 2) Scale the custom model's size to it's about the same size as the base model. You click the model. then press the `S` key in a blank area and move the mouse to scale it. You can alternatively press `S` followed by `X`, `Y`, or `Z` to scale it on a certain axis.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 111912" src="https://github.com/user-attachments/assets/fcbf5204-be2f-41f4-b967-9dac5f005b14" />
 
 
 3) Next, Shift+Click this eyeball icon on the Empty named "uBody_Msn0DF_c553 (merge)" circled in red. It'll hide Zephia's model and Armature for a short bit so it makes the hands and neck deleting part of the custom model easier to see. Also hide the custom model's Armature circled in yellow, but don't shift click it as we still want to see the custom model.
-<img width="1280" height="800" alt="Screenshot 2026-04-21 112048" src="https://github.com/user-attachments/assets/9330d64d-d378-46eb-8db3-f8973cdeed77" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 112048" src="https://github.com/user-attachments/assets/9330d64d-d378-46eb-8db3-f8973cdeed77" />
 
 
 4) Next, select the custom model, then press Edit Mode. Whenever you want to make edits directly to a model, Edit Mode is the way to go. The model, however, must always be selected in Object Mode before you go into Edit Mode.
