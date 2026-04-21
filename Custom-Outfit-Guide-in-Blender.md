@@ -259,6 +259,10 @@ Now the whole mesh is painted! I'll have to go back to Object Mode and repeat st
 > - Follow this guide for setting up collision with Spring Bones (this guide is a bit more advanced, so I recommend not doing this if it's your first time working with an outfit): [Spring Bone Colliders] (https://github.com/DivineDragonFanClub/Lythos/wiki/Spring-Bone-Colliders) <br/><br/>
 > - You can also go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus). <br/><br/>
 
+Finished outfit in game:
+<img width="2560" height="1600" alt="Screenshot 2026-04-21 151754" src="https://github.com/user-attachments/assets/4fe0dab4-546c-4426-b21c-2abf7dd72daa" />
+<br/><br/>
+
 Here's one tip that the "Custom models (Unity)" guide doesn't cover:
 
 Enable "Update When Offscreen" so your model doesn't disappear during certain situations (such as Engage Attacks, Somniel dining, and photo mode).
