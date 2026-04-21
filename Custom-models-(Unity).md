@@ -23,7 +23,7 @@ While selected, the Inspector (docked on the right) will display a greyed out ``
 
 In Engage, a costume is 3D model rigged to an Engage skeleton.
 
-You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging). Doing this lets the game move the costume when characters are moving. See this [Blender guide for a tutorial] (https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-(Blender)
+You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging). Doing this lets the game move the costume when characters are moving. See this [Blender guide for a tutorial] (https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-(Blender))
 
 The game takes the costume model, and puts each character's head onto it and adjusts the body proportions. 
 
