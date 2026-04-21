@@ -49,7 +49,7 @@ This is after I've deleted the hand and neck vertices. We only want the outfit t
 > <img width="1280" height="600" alt="Screenshot 2026-04-21 113423" src="https://github.com/user-attachments/assets/bb7c82e7-5432-4b0c-94ee-ac307865a1d0" />
 <br/><br/>
 
-6) Next go back to Object Mode. Select the top most object in the Armature. Then. `Shift+Click` the bottom most object in the Armature. This will select all of the objects in between. Then in a blank space, `Cntrl+J` to join all the objects back together.
+6) Next go back to Object Mode. Select the top most object in the Armature. Then, `Shift+Click` the bottom most object in the Armature. This will select all of the objects in between. Then in a blank space, `Cntrl+J` to join all the objects back together.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 113729" src="https://github.com/user-attachments/assets/79cf47a6-0401-4fb1-a117-c8badab0ddea" />
 <br/><br/>
 
