@@ -24,7 +24,7 @@ Select the check mark for uBody_Msn0DF_c553, then select "Model" -> Export selec
 <img width="1060" height="560" alt="Screenshot 2026-04-21 111912" src="https://github.com/user-attachments/assets/fcbf5204-be2f-41f4-b967-9dac5f005b14" />
 <br/><br/>
 
-3) Next, Shift+Click this eyeball icon on the Empty named "uBody_Msn0DF_c553 (merge)" circled in red. It'll hide Zephia's model and Armature for a short bit so it makes the hands and neck deleting part of the custom model easier to see. Also hide the custom model's Armature circled in yellow, but don't shift click it as we still want to see the custom model.
+3) Next, `Shift+Click` this eyeball icon on the Empty named "uBody_Msn0DF_c553 (merge)" circled in red. It'll hide Zephia's model and Armature for a short bit so it makes the hands and neck deleting part of the custom model easier to see. Also hide the custom model's Armature circled in yellow, but don't shift click it as we still want to see the custom model.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 112048" src="https://github.com/user-attachments/assets/9330d64d-d378-46eb-8db3-f8973cdeed77" />
 <br/><br/>
 
