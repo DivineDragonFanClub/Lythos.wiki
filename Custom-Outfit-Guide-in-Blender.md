@@ -247,7 +247,7 @@ Now the whole mesh is painted! I'll have to go back to Object Mode and repeat st
 <img width="1060" height="560" alt="Screenshot 2026-04-21 134159" src="https://github.com/user-attachments/assets/e60c4747-f892-418d-a9a0-64a18b702be9" />
 <br/><br/>
 
-21) Alright, we're done with the Blender side of things! Congratulations! We can export the project as an FBX. These are the export settings I'm using.
+22) Alright, we're done with the Blender side of things! Congratulations! We can export the project as an FBX. These are the export settings I'm using.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 134328" src="https://github.com/user-attachments/assets/e265fe53-863d-4cab-a4a0-93361c1001f5" />
 <img width="850" height="467" alt="Screenshot 2026-04-21 134416" src="https://github.com/user-attachments/assets/e959bfc4-3f4c-4123-b61b-d86afc8335f1" />
 <img width="213" height="490" alt="Screenshot 2026-04-21 134531" src="https://github.com/user-attachments/assets/503f6c79-28f8-4bc0-bf99-657e2716e5d7" />
