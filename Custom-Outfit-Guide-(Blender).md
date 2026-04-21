@@ -7,7 +7,7 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 
 ## Setting up the Custom Model
 1) Import the custom model and a base game model: Zephia's body is easiest to work with when it comes to female outfits.
-<img width="1560" height="1600" alt="Screenshot 2026-04-21 110912" src="https://github.com/user-attachments/assets/f080bf56-76a3-41ed-88ce-b18323ec982a" />
+<img width="560" height="1600" alt="Screenshot 2026-04-21 110912" src="https://github.com/user-attachments/assets/f080bf56-76a3-41ed-88ce-b18323ec982a" />
 
 
 2) Scale the custom model's size to it's about the same size as the base model. You click the model. then press the `S` key in a blank area and move the mouse to scale it. You can alternatively press `S` followed by `X`, `Y`, or `Z` to scale it on a certain axis.
