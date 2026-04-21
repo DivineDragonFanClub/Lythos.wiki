@@ -11,7 +11,7 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 
 
 2) Scale the custom model's size to it's about the same size as the base model. You click the model. then press the `S` key in a blank area and move the mouse to scale it. You can alternatively press `S` followed by `X`, `Y`, or `Z` to scale it on a certain axis.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 111912" src="https://github.com/user-attachments/assets/fcbf5204-be2f-41f4-b967-9dac5f005b14" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 111912" src="https://github.com/user-attachments/assets/fcbf5204-be2f-41f4-b967-9dac5f005b14" />
 
 
 3) Next, Shift+Click this eyeball icon on the Empty named "uBody_Msn0DF_c553 (merge)" circled in red. It'll hide Zephia's model and Armature for a short bit so it makes the hands and neck deleting part of the custom model easier to see. Also hide the custom model's Armature circled in yellow, but don't shift click it as we still want to see the custom model.
@@ -19,17 +19,17 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 
 
 4) Next, select the custom model, then press Edit Mode. Whenever you want to make edits directly to a model, Edit Mode is the way to go. The model, however, must always be selected in Object Mode before you go into Edit Mode.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/84b178c8-7071-4d33-9b7b-4033a519ed1a" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/84b178c8-7071-4d33-9b7b-4033a519ed1a" />
 
 
 5) Upon going into edit mode, the whole model should become orange like this (since every vertex is highlighted). If it's not, then press `A` in a blank space to highlight the whole mode. What you want to do here is press `P` in a blank space and choose either "By Material" or "By Loose Parts" depending on the model you're working with. This will split the model down further into a lot of different pieces. Go into Object mode after that, and you can delete the body parts (head, hands, hair).
 
 > [!IMPORTANT]
 > If you want to import custom hair or accessories into Engage later, it's recommended to keep a backup of your Blender project before you delete these parts. That way, you can access them quickly when you get to that point.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/05ac28cf-40c8-419d-a0a0-291f4354dc6c" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/05ac28cf-40c8-419d-a0a0-291f4354dc6c" />
 
 Now the hand and neck vertices are gone
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/2ecee497-d188-4560-b6cd-c8912a51f325" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 112455" src="https://github.com/user-attachments/assets/2ecee497-d188-4560-b6cd-c8912a51f325" />
 
 > [!NOTE]
 > If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer.
@@ -37,33 +37,33 @@ Now the hand and neck vertices are gone
 
 
 6) Next go back to Object Mode. Select the top most object in the Armature. Then. `Shift+Click` the bottom most object in the Armature. This will select all of the objects in between. Then in a blank space, `Cntrl+J` to join all the objects back together.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 113729" src="https://github.com/user-attachments/assets/79cf47a6-0401-4fb1-a117-c8badab0ddea" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 113729" src="https://github.com/user-attachments/assets/79cf47a6-0401-4fb1-a117-c8badab0ddea" />
 
 
 ## Working with Bones
 7) Next, we are going to delete unnecessary bones that the custom model no longer needs. Make the custom model's Armature visible again (In my example, "Saber_arm") and make the object "Msn0DF_c553_Skin" of the original model visible. Just these two. After that, select the bones of the custom model, then go into Pose mode.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 113948" src="https://github.com/user-attachments/assets/53bba2db-da85-4203-b6ed-2a81e1ce5f84" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 113948" src="https://github.com/user-attachments/assets/53bba2db-da85-4203-b6ed-2a81e1ce5f84" />
 
 You can see that when I rotate the head bone with the `R` key in Pose Mode (named 頭), the outfit is not affected in any way. This means we can delete all these associated bones.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 114332" src="https://github.com/user-attachments/assets/2288c2bf-80e5-41e4-af38-e82a7ec95673" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 114332" src="https://github.com/user-attachments/assets/2288c2bf-80e5-41e4-af38-e82a7ec95673" />
 
 In Edit mode, select all the bones contained within the unnecessary bone (頭 in my case) and delete them.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 114347" src="https://github.com/user-attachments/assets/00c6ecc8-567b-4aa5-a578-9b127ef1a01f" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 114347" src="https://github.com/user-attachments/assets/00c6ecc8-567b-4aa5-a578-9b127ef1a01f" />
 
 If you go into Pose mode and move the main bone of the model around (全ての親 in my case), the whole model should move and no part should be left behind.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 114358" src="https://github.com/user-attachments/assets/103c717b-b6ac-4ccb-8c97-3d14cfaacd3d" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 114358" src="https://github.com/user-attachments/assets/103c717b-b6ac-4ccb-8c97-3d14cfaacd3d" />
 Delete as many unnecessary bones as you can. This can help prevent distortions when you work with character hair later.
 
 
 8) Next, is the part where we line up the limbs. In Pose Mode, we need to rotate and move around the custom model's bones so it aligns with the base model. A tip: You can press the X, Y, Z in the top corner to change viewing easily. It also helps rotations stick only to one axis. I'm rotating "腕.L" in this scene using the `R` key. 
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 115029" src="https://github.com/user-attachments/assets/f289f529-75c0-4878-b8c7-dcc1abbe7857" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 115029" src="https://github.com/user-attachments/assets/f289f529-75c0-4878-b8c7-dcc1abbe7857" />
 
 You can use the `S` key to scale individual bones. All the bones that are parented to them will change size as well. This is useful if the arms of the custom mode are too long or short. Scaling the shoulder or first arm bone will proportionally change the size of the whole arm. Make sure everything is lined up from the top as well. (The character's left arm is aligned, while the character's right arm is not yet)
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 115545" src="https://github.com/user-attachments/assets/86bd1b35-d621-4147-aa9a-6adf5673cd4c" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 115545" src="https://github.com/user-attachments/assets/86bd1b35-d621-4147-aa9a-6adf5673cd4c" />
 
 > [!NOTE]
 > Don't worry about covering all the skin. As long as the custom model is close enough to the base body, then it's good for now.
-> <img width="2560" height="1600" alt="Screenshot 2026-04-21 115905" src="https://github.com/user-attachments/assets/85761324-5408-41a0-8c3d-a0ce03981144" />
+> <img width="1060" height="560" alt="Screenshot 2026-04-21 115905" src="https://github.com/user-attachments/assets/85761324-5408-41a0-8c3d-a0ce03981144" />
 
 
 9) Now for the neck. In Pose mode, find the bone of the custom model's neck and adjust the size so the shirt wraps around the neck like this. Select the bone and scale it using the `S` key followed by the `X` or `Y` key.
@@ -71,19 +71,19 @@ You can use the `S` key to scale individual bones. All the bones that are parent
 
 ## Working with the Armatures, then Merging Them
 10) Now we can move onto the next part where we save the pose changes we made to the model. Go into Object mode and select the outfit. Then in blue wrench tab, click "⌄" icon and select Apply.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 120531" src="https://github.com/user-attachments/assets/baad1edd-1861-4c2a-a4f5-c260bd10dc72" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 120531" src="https://github.com/user-attachments/assets/baad1edd-1861-4c2a-a4f5-c260bd10dc72" />
 
 Then, select Add modifier and add an Armature.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 120543" src="https://github.com/user-attachments/assets/9b97f7d9-0b67-4bd0-88b2-3209049bef25" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 120543" src="https://github.com/user-attachments/assets/9b97f7d9-0b67-4bd0-88b2-3209049bef25" />
 
 Then set the custom model's Armature name ("Saber_arm", in my case)
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 120552" src="https://github.com/user-attachments/assets/2133849b-1b8c-4877-92f1-a5674ec0595f" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 120552" src="https://github.com/user-attachments/assets/2133849b-1b8c-4877-92f1-a5674ec0595f" />
 
 The character's model should have become distorted after this. In a typical outfit's case, like this one, it'll now be in a Y-pose. This is intended.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 120559" src="https://github.com/user-attachments/assets/edb119c0-d298-4afc-b18d-0123d1498795" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 120559" src="https://github.com/user-attachments/assets/edb119c0-d298-4afc-b18d-0123d1498795" />
 
 Then select the Armature, go into Pose Mode. Then, select "Pose" (as highlighted in blue) -> "Apply" -> "Apply Pose as Rest Pose". This should revert the model back to the pose you set it to be.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 120911" src="https://github.com/user-attachments/assets/7ab73501-6179-4b3a-aff0-743678649ecd" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 120911" src="https://github.com/user-attachments/assets/7ab73501-6179-4b3a-aff0-743678649ecd" />
 
 > [!NOTE]
 > The whole reason we did step 10, as I said earlier, is to "save the pose changes". It basically saves the rigging state we made to the Armature and allows us to transfer this pose to other Armatures.
@@ -94,35 +94,35 @@ Then select the Armature, go into Pose Mode. Then, select "Pose" (as highlighted
 
 
 12) After that, we parent the custom model to the "meshGP" Empty. Make sure "meshGP" is visible. Click the custom model, then `Cntrl+click` "meshGP", then in a blank space, press the `P` key then choose "Object (Keep Transform)"
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 121721" src="https://github.com/user-attachments/assets/bdac3012-6f02-4fe5-835c-3bc7a9beae90" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 121721" src="https://github.com/user-attachments/assets/bdac3012-6f02-4fe5-835c-3bc7a9beae90" />
 
 
 13) Do the parenting thing again but this time for "Msn0DF_C553_Skin". You can delete the "Msn0DF_C553_Dress" and "ShadowMesh_Dress" objects now.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 121824" src="https://github.com/user-attachments/assets/ce0788e0-4819-47ce-8c95-1f7c8ee2e50a" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 121824" src="https://github.com/user-attachments/assets/ce0788e0-4819-47ce-8c95-1f7c8ee2e50a" />
 
 
 14) Next we merge the armatures. Select custom Armature, then `Cntrl+click` the Engage model's Armature (uBody_Msn0DF_c553), then in a blank space, `Cntrl+J` to join them.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 122125" src="https://github.com/user-attachments/assets/112cae7d-677c-4535-b314-efc6392e7e5f" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 122125" src="https://github.com/user-attachments/assets/112cae7d-677c-4535-b314-efc6392e7e5f" />
 
 It should look similar to this now. You can delete any Empties outside of "uBody_Msn0DF_c553 (merge)". In my case, I'll delete the Empty named "Saber" right above it.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 122221" src="https://github.com/user-attachments/assets/eec7e499-9822-4e16-9acd-68e7632bb3dd" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 122221" src="https://github.com/user-attachments/assets/eec7e499-9822-4e16-9acd-68e7632bb3dd" />
 
 
 15) Since we merged armatures, this field for the custom model has become blank. We need to reassign it to the new armature: "uBody_Msn0DF_c553". 
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 122421" src="https://github.com/user-attachments/assets/280ab3d3-d87a-4a01-ae22-aa019c59009f" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 122421" src="https://github.com/user-attachments/assets/280ab3d3-d87a-4a01-ae22-aa019c59009f" />
 
 When you drop down the green stick figure also named "uBody_Msn0DF_c553", you should see the main bones of both of the armatures here. Of course, "全ての親" will have a different name depending on the custom model you're working with.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 122538" src="https://github.com/user-attachments/assets/8bf869ea-43c8-45db-a965-2997d229492f" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 122538" src="https://github.com/user-attachments/assets/8bf869ea-43c8-45db-a965-2997d229492f" />
 
 
 16) In Pose Mode, move around different bones of the custom model to find the primary bone of the armature (the one that moves the entire model around). In my example, I found that "グルーブ" to be that bone. Go into edit mode and parent that primary bone to "c_trans" as seen here in the green bone menu. We're going to do this for more bones later, but only do this one right now. 
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 122923" src="https://github.com/user-attachments/assets/0cfa75bf-56e0-47ed-89ee-dcbc2412df77" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 122923" src="https://github.com/user-attachments/assets/0cfa75bf-56e0-47ed-89ee-dcbc2412df77" />
 
 Delete any unnecessary bones once again in Edit Mode (if there are any).
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 123101" src="https://github.com/user-attachments/assets/666e218d-061d-4d96-aabd-077914b853c7" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 123101" src="https://github.com/user-attachments/assets/666e218d-061d-4d96-aabd-077914b853c7" />
 
 Go into Pose Mode once more and move the "c_trans" bone around. Both models should be moving together now.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 123214" src="https://github.com/user-attachments/assets/898ad336-fffb-467c-a300-6800bbca0eb3" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 123214" src="https://github.com/user-attachments/assets/898ad336-fffb-467c-a300-6800bbca0eb3" />
 
 
 ## Rigging properties
@@ -131,7 +131,7 @@ Go into Pose Mode once more and move the "c_trans" bone around. Both models shou
 > Bone Parenting provides greater precision and accuracy as it preserves the custom model's bones, but it takes a longer time to complete and requires a bit of patience. I personally prefer this method when working with dresses and kimonos, but what you do is your choice.
 > Weight Pain Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs.
 > You can follow a mix of both 17A and 17B. In my Saber outfit here, I separate the mesh into different pieces with "Separate By Material" like we did earlier, and merge the different pieces together into two objects based on the steps I wanted to apply to them. As you can see here, I decided to Weight Paint Transferring method for the pants and shoes while also following the Bone Parenting for the dress and arms.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 124943" src="https://github.com/user-attachments/assets/e8e13fc4-ca9c-4c92-99e8-948af5ffd027" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 124943" src="https://github.com/user-attachments/assets/e8e13fc4-ca9c-4c92-99e8-948af5ffd027" />
 
 17A) Using the Bone Parenting method, this is the part where we compare bone similarities. I'm going to showcase a different custom model in this step since that model's bones are in English.
 
@@ -164,32 +164,32 @@ Bip001 L Toe0 ->  l_leg4_jnt
 
 
 17B) Using Weight Paint Transferring is where we simply transfer the weights from the base model to the custom model. In Object mode, select the mesh you want to transfer weights with ("TransferPaint", in my case). Go to the upside down green triangle icon in the bottom left menu and under the Vertex Groups tab, select "Delete All Groups".
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 125125" src="https://github.com/user-attachments/assets/9947f651-0227-4a65-becd-1942b628fa16" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 125125" src="https://github.com/user-attachments/assets/9947f651-0227-4a65-becd-1942b628fa16" />
 
 Deselect the custom mesh. First, select the base game's model (make sure it's visible first). Then, `Cntrl+click` the custom mesh that no longer has any vertex groups. While they are both selected, go into Weight Paint Mode.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 125812" src="https://github.com/user-attachments/assets/dd3f95a5-037d-4cd1-91b2-f979f3c21465" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 125812" src="https://github.com/user-attachments/assets/dd3f95a5-037d-4cd1-91b2-f979f3c21465" />
 
 Select "Weights" -> "Transfer Weights"
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 130304" src="https://github.com/user-attachments/assets/5025829f-c06a-4c60-a1c1-a94ae7b4ffb4" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 130304" src="https://github.com/user-attachments/assets/5025829f-c06a-4c60-a1c1-a94ae7b4ffb4" />
 
 In the tab in the bottom left, set the parameter of "Source Layers S..." to "By Name".
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 130422" src="https://github.com/user-attachments/assets/4cd8a865-1149-4dd5-bc95-2d323e55cf0e" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 130422" src="https://github.com/user-attachments/assets/4cd8a865-1149-4dd5-bc95-2d323e55cf0e" />
 
 If you move "l_leg1_jnt" in Pose Mode now, both the custom and base legs should move together.
 
 ## Deleting Excess Body Vertices
 18) Now that all bones are parented and weights are transferred, we need to delete certain vertices of the base body so it no longer clips through the outfit. First, select the base body and go into Edit Mode.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 130858" src="https://github.com/user-attachments/assets/1025c108-e6bd-41f6-950a-a9fc42e04e1b" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 130858" src="https://github.com/user-attachments/assets/1025c108-e6bd-41f6-950a-a9fc42e04e1b" />
 
 19) Select the vertices you think might clip or will be unnecessary to see by dragging the mouse over them and delete them. Going into wireframe view makes selecting a bit easier, but you don't need to.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 131513" src="https://github.com/user-attachments/assets/dda37778-ab44-4fac-bc19-1157a6ef6180" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 131513" src="https://github.com/user-attachments/assets/dda37778-ab44-4fac-bc19-1157a6ef6180" />
 
 You can also move individual vertices as well. Select them, then press the `G` key to move them.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 131759" src="https://github.com/user-attachments/assets/8fe09620-ead4-4abc-ba29-34989c466525" />
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 131809" src="https://github.com/user-attachments/assets/25850663-0712-498b-bfbe-c827e7a6a318" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 131759" src="https://github.com/user-attachments/assets/8fe09620-ead4-4abc-ba29-34989c466525" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 131809" src="https://github.com/user-attachments/assets/25850663-0712-498b-bfbe-c827e7a6a318" />
 
 Keep going until you're satisfied with the appearance. This will be a rough idea as to what the model will look like in game.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 131949" src="https://github.com/user-attachments/assets/d1712a80-cc99-473f-a9c9-32348f6f46b3" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 131949" src="https://github.com/user-attachments/assets/d1712a80-cc99-473f-a9c9-32348f6f46b3" />
 
 ## Resizing and Vertex Painting
 
@@ -197,22 +197,22 @@ Keep going until you're satisfied with the appearance. This will be a rough idea
 > Be sure to do steps 20 and 21 for every custom mesh you have. This does not need to be done for base game meshes.
 
 20) This part is necessary for outlines to appear on the custom model in game. In Object Mode, select your custom model. In a blank space, press Cntrl+A and select "All Transformations".
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 132442" src="https://github.com/user-attachments/assets/1f001a22-a224-48a5-b7f5-67e46393015d" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 132442" src="https://github.com/user-attachments/assets/1f001a22-a224-48a5-b7f5-67e46393015d" />
 
 You can see here that the location and rotation values were set to 0 and the scale values were set to 1.
 <img width="614" height="945" alt="Screenshot 2026-04-21 132641" src="https://github.com/user-attachments/assets/f95d2170-5941-4cde-9389-2349f7ea8d45" />
 
 Set each of the scale values to 100. This will greatly enlarge the model, but it's part of the process.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 132832" src="https://github.com/user-attachments/assets/54fe1058-5515-45e3-9de8-a6c126f5cfbc" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 132832" src="https://github.com/user-attachments/assets/54fe1058-5515-45e3-9de8-a6c126f5cfbc" />
 
 Once again, in a blank space, press Cntrl+A and select "All Transformations".
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 132925" src="https://github.com/user-attachments/assets/98e30809-b582-432d-9b47-2eb65306a2d7" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 132925" src="https://github.com/user-attachments/assets/98e30809-b582-432d-9b47-2eb65306a2d7" />
 
 Then, set each of the scale values to 0.01. This is the scale value needed by models for outlines to appear (I have no idea why this value, but it is what it is).
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 133046" src="https://github.com/user-attachments/assets/29779efe-2e42-4cb7-982e-ab3b22318eef" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 133046" src="https://github.com/user-attachments/assets/29779efe-2e42-4cb7-982e-ab3b22318eef" />
 
 Now it's back in place.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 133222" src="https://github.com/user-attachments/assets/8fd55880-c62a-490d-ad6e-817438d00418" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 133222" src="https://github.com/user-attachments/assets/8fd55880-c62a-490d-ad6e-817438d00418" />
 
 21) Next, select the white circle icon on the top right, then go into Vertex Paint Mode. The textures will disappear, but this is part of the process.
 <img width="1280" height="800" alt="Screenshot 2026-04-21 133644" src="https://github.com/user-attachments/assets/0ec16eb3-8681-4eab-a720-f927203b0c5e" />
@@ -221,13 +221,13 @@ Select the white rectangle next to the black rectangle, and set the RGB values t
 <img width="669" height="615" alt="Screenshot 2026-04-21 133826" src="https://github.com/user-attachments/assets/544ca839-83cd-4540-bc3e-7e1a013f0392" />
 
 Now you can begin painting the mesh to be red. I like to set the paint brush radius to be massive like this so it's easy to paint the whole mesh.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 134012" src="https://github.com/user-attachments/assets/aa136603-0a30-43f9-812a-c19d107de5a7" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 134012" src="https://github.com/user-attachments/assets/aa136603-0a30-43f9-812a-c19d107de5a7" />
 
 Now the whole mesh is painted! I'll have to go back to Object Mode and repeat steps 20 and 21 for my other mesh as well so the legs can have an outline.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 134159" src="https://github.com/user-attachments/assets/e60c4747-f892-418d-a9a0-64a18b702be9" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 134159" src="https://github.com/user-attachments/assets/e60c4747-f892-418d-a9a0-64a18b702be9" />
 
 Alright, we're done with the Blender side of things! Congratulations! We can export the project as an FBX. These are the export settings I'm using.
-<img width="2560" height="1600" alt="Screenshot 2026-04-21 134328" src="https://github.com/user-attachments/assets/e265fe53-863d-4cab-a4a0-93361c1001f5" />
+<img width="1060" height="560" alt="Screenshot 2026-04-21 134328" src="https://github.com/user-attachments/assets/e265fe53-863d-4cab-a4a0-93361c1001f5" />
 <img width="850" height="467" alt="Screenshot 2026-04-21 134416" src="https://github.com/user-attachments/assets/e959bfc4-3f4c-4123-b61b-d86afc8335f1" />
 <img width="213" height="490" alt="Screenshot 2026-04-21 134531" src="https://github.com/user-attachments/assets/503f6c79-28f8-4bc0-bf99-657e2716e5d7" />
 
