@@ -1,6 +1,6 @@
 This guide covers how to set up a custom model in Blender to later be imported into Unity, then Fire Emblem Engage. This example is using Blender version 3.5, but any version afterwards should be able to follow these same steps. In this example, I will be importing Saber's outfit from Honkai: Star Rail (which is based on her outfit in Fate/Stay Night).
 
-Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they come from, but this is one method to go about the process and what the guide below will cover.
+Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they came from, but this is one method to go about the process and what the guide below will cover.
 
 > [!IMPORTANT]
 > Having basic knowledge on how Blender works is recommended. I'll list instructions along with key press combinations, but this guide is written assuming you know how these work.
@@ -104,7 +104,7 @@ Then select the Armature, go into Pose Mode. Then, select "Pose" (as highlighted
 > The whole reason we did step 10, as I said earlier, is to "save the pose changes". It basically saves the rigging state we made to the Armature and allows us to transfer this pose to other Armatures.
 <br/><br/>
 
-11) Now, for the next step. In Object Mode, within "uBody_Msn0DF_c553 (merge)", delete all Empties that end with "_piv". We don't need those. Be certain you don't delete anything else since the other Empties because those are important. 
+11) Now, for the next step. In Object Mode, within "uBody_Msn0DF_c553 (merge)", delete all Empties that end with "_piv". We don't need those. Be certain you don't delete anything else since the other Empties are important. 
 <img width="309" height="455" alt="Screenshot 2026-04-21 121418" src="https://github.com/user-attachments/assets/ec5fcc92-3818-4659-bc54-22223ce10510" />
 <br/><br/>
 
