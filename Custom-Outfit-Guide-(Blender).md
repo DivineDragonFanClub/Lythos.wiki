@@ -222,7 +222,7 @@ Now it's back in place.
 21) Next, select the white circle icon on the top right, then go into Vertex Paint Mode. The textures will disappear, but this is part of the process.
 <img width="1280" height="800" alt="Screenshot 2026-04-21 133644" src="https://github.com/user-attachments/assets/0ec16eb3-8681-4eab-a720-f927203b0c5e" />
 <br/><br/>
-Select the white rectangle next to the black rectangle, and set the RGB values to this. In the picture, the rectangle is now red because of these values.
+Select the white rectangle next to the black rectangle, and set the RGB values to this.
 <img width="669" height="615" alt="Screenshot 2026-04-21 133826" src="https://github.com/user-attachments/assets/544ca839-83cd-4540-bc3e-7e1a013f0392" />
 <br/><br/>
 Now you can begin painting the mesh to be red. I like to set the paint brush radius to be massive like this so it's easy to paint the whole mesh.
