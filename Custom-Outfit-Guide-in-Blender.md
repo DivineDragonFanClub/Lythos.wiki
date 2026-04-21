@@ -176,7 +176,7 @@ Bip001 L Foot -> l_leg3_jnt <br/>
 Bip001 L Toe0 ->  l_leg4_jnt <br/> 
 
 > [!NOTE]
-> - You're going to have to do this for almost every important bone that the base model has (legs, arms, neck, spines, and so on).<br/>
+> - If you rely only on method 17A, you'll have to do this for almost every important bone that the base model has (legs, arms, neck, spines, and so on).<br/>
 > - Go to 15:48 of my [Outfit Guide for FE Engage (Advanced)](https://www.youtube.com/watch?v=ieQQiGvTsl0) guide if you want to see what I do for Saber's dress.
 <br/><br/>
 
