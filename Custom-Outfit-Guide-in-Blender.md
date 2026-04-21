@@ -207,7 +207,7 @@ You can also move individual vertices as well. Select them, then press the `G` k
 <img width="1060" height="560" alt="Screenshot 2026-04-21 131759" src="https://github.com/user-attachments/assets/8fe09620-ead4-4abc-ba29-34989c466525" />
 <img width="1060" height="560" alt="Screenshot 2026-04-21 131809" src="https://github.com/user-attachments/assets/25850663-0712-498b-bfbe-c827e7a6a318" />
 <br/><br/>
-Keep going until you're satisfied with the appearance. This will be a rough idea as to what the model will look like in game.
+Keep going until you're satisfied with the appearance. This is what the model will look like in game.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 131949" src="https://github.com/user-attachments/assets/d1712a80-cc99-473f-a9c9-32348f6f46b3" />
 <br/><br/>
 
