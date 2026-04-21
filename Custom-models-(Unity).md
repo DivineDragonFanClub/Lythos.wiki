@@ -23,7 +23,7 @@ While selected, the Inspector (docked on the right) will display a greyed out ``
 
 In Engage, a costume is 3D model rigged to an Engage skeleton.
 
-You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging). Doing this lets the game move the costume when characters are moving. See this Blender guide for a tutorial: https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-(Blender)
+You need to use a 3D modeling program such as [Blender](https://www.blender.org/) to do this [rigging](https://www.youtube.com/results?search_query=blender+rigging). Doing this lets the game move the costume when characters are moving. See this Blender guide for a tutorial: [Custom Outfit Guide in Blender] (https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-in-Blender)
 
 The game takes the costume model, and puts each character's head onto it and adjusts the body proportions. 
 
@@ -32,8 +32,6 @@ As such, your model should have not just the clothes, but also any body parts li
 If you are bringing a costume in from another game, you will need to re-rig it onto Engage's skeleton. If the skeleton structure is similar enough, you might be able to rename the bones to match Engage's. If they are too different, consider using a [weight paint transfer](https://youtu.be/bR_Vke__voU).
 
 You can find a reference rigged Blender project here: [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume).
-
-Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they come from, but this is one method to go about the process.
 
 You can find reference body models here:
 [male](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseMale) 
