@@ -176,8 +176,8 @@ Bip001 L Foot -> l_leg3_jnt <br/>
 Bip001 L Toe0 ->  l_leg4_jnt <br/> 
 
 > [!NOTE]
-> You're going to have to do this for almost every important bone that the base model has (legs, arms, neck, spines, and so on).<br/>
-> Go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide if you want to see what I do for Saber's dress.
+> - You're going to have to do this for almost every important bone that the base model has (legs, arms, neck, spines, and so on).<br/>
+> - Go to 15:48 of my [Outfit Guide for FE Engage (Advanced)](https://www.youtube.com/watch?v=ieQQiGvTsl0) guide if you want to see what I do for Saber's dress.
 <br/><br/>
 
 17B) Using Weight Paint Transferring is where we simply transfer the weights from the base model to the custom model. In Object mode, select the mesh you want to transfer weights with ("TransferPaint", in my case). Go to the upside down green triangle icon in the bottom left menu and under the Vertex Groups tab, select "Delete All Groups".
@@ -258,7 +258,7 @@ Now the whole mesh is painted! I'll have to go back to Object Mode and repeat st
 > - Follow this guide here for how to get the model into the game: [Custom models (Unity)] (https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding) and make a new project with a name of your choosing. <br/><br/>
 > - Follow this guide for setting up Spring Bones so you model can have physics in game [Spring bones] (https://github.com/Raytwo/Cobalt/wiki/Spring-bones) <br/><br/>
 > - Follow this guide for setting up collision with Spring Bones (this guide is a bit more advanced, so I recommend not doing this if it's your first time working with an outfit): [Spring Bone Colliders] (https://github.com/DivineDragonFanClub/Lythos/wiki/Spring-Bone-Colliders) <br/><br/>
-> - You can also go to 15:48 of my "Outfit Guide for FE Engage (Advanced)" guide for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus). <br/><br/>
+> - You can also go to 15:48 of my [Outfit Guide for FE Engage (Advanced) guide](https://www.youtube.com/watch?v=ieQQiGvTsl0) for a complementary resource (do not rely solely on it as, for some reason, my screen recording program doesn't display certain Unity menus). <br/><br/>
 
 Finished outfit in game:
 <img width="1060" height="560" alt="Screenshot 2026-04-21 151754" src="https://github.com/user-attachments/assets/4fe0dab4-546c-4426-b21c-2abf7dd72daa" />
