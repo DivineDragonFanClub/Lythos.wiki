@@ -5,8 +5,18 @@ Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https:
 > [!IMPORTANT]
 > Having basic knowledge on how Blender works is recommended. I'll list instructions along with key press combinations, but this guide is written assuming you know how these work.
 
+## Obtaining a Base Game Model
+First, download [AssetStudio](https://github.com/perfare/assetstudio). Then set the Unity version to 2020.3.18f1.
+<br/><br/>
+<img width="931" height="525" alt="Screenshot 2026-04-17 153603" src="https://github.com/user-attachments/assets/06f5a5e9-aae0-4308-a320-2549b9d3d7f8" />
+Drop in the reference model you want to use. Zephia's body is easiest to work with when it comes to female outfits (uBody_Msn0DF_c553).
+<br/><br/>
+Select the check mark for uBody_Msn0DF_c553, then select "Model" -> Export selected objects (merge)
+<img width="943" height="532" alt="Screenshot 2026-04-21 150546" src="https://github.com/user-attachments/assets/dd9fb038-9b0c-4938-a6ef-df1c1db41093" />
+<br/><br/>
+
 ## Setting up the Custom Model
-1) Import the custom model and a base game model: Zephia's body is easiest to work with when it comes to female outfits.
+1) Import the custom model and a base game model
 <img width="1060" height="560" alt="Screenshot 2026-04-21 110912" src="https://github.com/user-attachments/assets/f080bf56-76a3-41ed-88ce-b18323ec982a" />
 <br/><br/>
 
