@@ -1,4 +1,4 @@
-This guide covers how to set up a custom model in Blender and Unity to later be imported into Fire Emblem Engage. This example is using Blender version 3.5, but any version afterwards should be able to follow these same steps. In this example, I will be importing Saber's outfit from Honkai: Star Rail (which is based on her outfit in Fate/Stay Night).
+This guide covers how to set up a custom model in Blender to later be imported into Unity, then Fire Emblem Engage. This example is using Blender version 3.5, but any version afterwards should be able to follow these same steps. In this example, I will be importing Saber's outfit from Honkai: Star Rail (which is based on her outfit in Fate/Stay Night).
 
 Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they come from, but this is one method to go about the process and what the guide below will cover.
 
