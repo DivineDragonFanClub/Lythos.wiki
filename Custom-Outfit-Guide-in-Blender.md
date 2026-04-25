@@ -45,7 +45,8 @@ This is after I've deleted the hand and neck vertices. We only want the outfit t
 
 
 > [!NOTE]
-> If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer. You can also use the L key to select parts of the mesh that are linked. See details about the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) feature in the Blender docs.
+> If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer. You can also use the L key to select parts of the mesh that are linked.
+> See details about the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) feature in the Blender docs.
 > <img width="1280" height="600" alt="Screenshot 2026-04-21 113423" src="https://github.com/user-attachments/assets/bb7c82e7-5432-4b0c-94ee-ac307865a1d0" />
 <br/><br/>
 
