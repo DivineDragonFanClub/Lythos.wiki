@@ -45,7 +45,7 @@ This is after I've deleted the hand and neck vertices. We only want the outfit t
 
 
 > [!NOTE]
-> If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer.
+> If you select an object and you only want to delete certain parts of it, you can go into edit mode and select the wireframe circle icon on the top right. Go into edit mode and drag the mouse over the vertices you want to delete, then press the `Delete` key on your computer. You can also use the L key to select parts of the mesh that are linked. See details about the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) feature in the Blender docs.
 > <img width="1280" height="600" alt="Screenshot 2026-04-21 113423" src="https://github.com/user-attachments/assets/bb7c82e7-5432-4b0c-94ee-ac307865a1d0" />
 <br/><br/>
 
@@ -71,6 +71,12 @@ Delete as many unnecessary bones as you can. This can help prevent distortions w
 
 8) Next, is the part where we line up the limbs. In Pose Mode, we need to rotate and move around the custom model's bones so it aligns with the base model. A tip: You can click the red X, green Y, and blue Z circles in the top right corner to change viewing easily. It also helps rotations stick only to one axis. I'm rotating "腕.L" in this scene using the `R` key. 
 <img width="1060" height="560" alt="Screenshot 2026-04-21 115029" src="https://github.com/user-attachments/assets/f289f529-75c0-4878-b8c7-dcc1abbe7857" />
+
+> [!NOTE]
+> If you wish to constrain your rotations without changing your viewport alignment, first use the `R` key to start rotating, then use the `X`, `Y`, or `Z` key to start constraining on that axis. 
+> 
+> See the [Axis Locking](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/control/axis_locking.html) section in the Blender manual for details.
+
 <br/><br/>
 You can use the `S` key to scale individual bones. All the bones that are parented to them will change size as well. This is useful if the arms of the custom mode are too long or short. Scaling the shoulder or first arm bone will proportionally change the size of the whole arm. Make sure everything is lined up from the top as well. (The character's left arm is aligned, while the character's right arm is not yet)
 <img width="1060" height="560" alt="Screenshot 2026-04-21 115545" src="https://github.com/user-attachments/assets/86bd1b35-d621-4147-aa9a-6adf5673cd4c" />
@@ -230,7 +236,8 @@ Set each of the scale values to 100. This will greatly enlarge the model, but it
 Once again, in a blank space, press `Cntrl+A` and select "All Transformations" again.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 132925" src="https://github.com/user-attachments/assets/98e30809-b582-432d-9b47-2eb65306a2d7" />
 <br/><br/>
-Then, set each of the scale values to 0.01. This is the scale value needed by models for outlines to appear (I have no idea why this value, but it is what it is).
+Then, set each of the scale values to `0.01`. This is the scale value needed by models for outlines to appear (I have no idea why this value, but it is what it is). 
+<br/>If you prefer to keep your model at scale 1.00 in Blender, an alternate approach is to remember to set the export scale to `0.01` at the FBX exporting step - the downside to this approach is needing to remember to set it every time.
 <img width="1060" height="560" alt="Screenshot 2026-04-21 133046" src="https://github.com/user-attachments/assets/29779efe-2e42-4cb7-982e-ab3b22318eef" />
 <br/><br/>
 Now it's back in place.
