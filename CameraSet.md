@@ -28,4 +28,4 @@ Add your script components referencing the original map, and remember to set the
 
 If you want to test your map now, you have all the parts for it. Move to [Exporting and Testing](https://github.com/DivineDragonFanClub/Lythos/wiki/Exporting-and-Testing) if you wish.
 
-Otherwise, go to LightSet.
+Otherwise, go to [LightSet](https://github.com/DivineDragonFanClub/Lythos/wiki/LightSet).
