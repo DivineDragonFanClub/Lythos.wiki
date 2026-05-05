@@ -50,4 +50,4 @@ At the end of it, your hierarchy should vaguely resemble this:
 
 <img width="354" height="104" alt="lightset" src="https://github.com/user-attachments/assets/20115fff-e260-4892-97e0-0deb732a73e6" />
 
-If everything is sorted, you're done with LightSet. Go to the final basic part, PostProcess.
+If everything is sorted, you're done with LightSet. Go to the final basic part, [PostProcess](https://github.com/DivineDragonFanClub/Lythos/wiki/PostProcess).
