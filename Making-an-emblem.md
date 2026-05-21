@@ -544,8 +544,6 @@ function GetMyEmblem()
 end
 ```
 
-`VariableGet` checks for variable, `VariableEntry` is used for new variables. Both are used so the emblem is only obtained once.
-
 <details>
 <summary>Script names for chapters & link to list of all chapters.</summary>
 
