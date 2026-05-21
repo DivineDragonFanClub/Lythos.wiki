@@ -24,9 +24,9 @@ If you named your emblem:
 <img src="https://github.com/user-attachments/assets/dfeeac6e-def7-407e-b42e-ef241732a0e1" />
 
 > **Important**<br>
-> The name of the second item must start with `相手` & then immediately match the ID of the first item. Otherwise, the game softlocks if you choose to fight this Emblem in the arena.
+> The name of the second item must start with `相手` & then immediately match the ID of the first item. This version of the emblem needs to be assigned the `Enemy` force in its `ForceType`.
 
-The arena version should be named:
+The enemy version should be named:
 <img src="https://github.com/user-attachments/assets/a742bbef-3d2b-4f6f-b40d-bb1959070ca7" />
 
 Now to explain some of the fields.
@@ -531,15 +531,16 @@ Astra is not used in this section. You can likely use Unity for this section, & 
 
 You obtain emblems through Lua scripts. You can use `UnitCreateGodUnit(pid, gid)` or [other methods,](https://docs.google.com/document/d/1uhYJ8Z9vgO11kLbM8P6ly0RyOTnntT910cUAJGCJN8k/edit?tab=t.0#heading=h.mr70n5yxy74c) along with other methods if desired, potentially [custom ones](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions) to obtain emblems.
 
-It can be through [custom Lua scripts that execute when you enter the somniel.](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel) [Somniel scripts can't be written in Astra as of writing.](https://github.com/thane98/Astra/issues/32) Example below will grant you an emblem when you complete Chapter 3, only once.
+It can be through [custom Lua scripts that execute when you enter the somniel.](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel) [Somniel scripts can't be written in Astra as of writing.](https://github.com/thane98/Astra/issues/32) Example below will grant you an emblem if Chapter 3 is completed and if the emblem currently does not exist.
 
 ```
-function Obtain_Emblem_Once()
-	    if HubIsCompleteChapter("M003") and VariableGet("G_Obtain_Emblem_Once") == 0 then
-		VariableEntry("G_Obtain_Emblem_Once", 1)
-	    GodUnitCreate("GID_Ephraim")
-		CobaltNotice("Obtained Emblem Ephraim.")
-	end
+// Lua Script to add "GID_MyEmblem" to the party.
+function GetMyEmblem()
+// If Chapter 3 is complete (M003) and GodUnit "GID_MyEmblem" does not exist.
+   if HubIsCompleteChapter("M003") and GodUnitExists("GID_MyEmblem") == 0 then
+        // Create the GodUnit
+        GodUnitCreate("GID_MyEmblem")
+   end
 end
 ```
 
