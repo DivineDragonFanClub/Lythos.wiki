@@ -57,6 +57,50 @@ public PersonData.Attrs
 ```
 </details>
 
+# God
+<details><summary>Main - Flags</summary>
+
+```csharp
+public GodData.Flags
+{
+	NoAddExp = 1;
+	EnableRingList = 2;
+	UnitIconDarkness = 4;
+	GaugeDarkness = 8;
+	OnlyEngageWeapon = 16;
+	Armlet = 32;
+	Hero = -2147483648;
+}
+```
+</details><details><summary>Main - AI Engage Attack Types</summary>
+
+```csharp
+public GodData.AIEngageAttackTypes
+{
+	None = 0;
+	Attack = 1;
+	AttackPierce = 2;
+	AttackCharge = 3;
+	Heal = 4;
+	Dance = 5;
+	Bless = 6;
+	AttackWait = 7;
+	Overlap = 8;
+	Summon = 9;
+}
+```
+</details><details><summary>Level Data - Flags</summary>
+
+```csharp
+public GodGrowthData.Flags
+{
+	UnlockSkillInheritance = 1;
+	AddEngageTurnLimit = 2;
+	SubEngageCountLimit = 4;
+}
+```
+</details>
+
 # ItemData
 <details><summary>Kinds</summary>
 
@@ -645,6 +689,34 @@ public AssetTable.Modes
 ```
 </details>
 
+## Chapters - Core
+<details><summary>Flags</summary>
+
+```csharp
+public ChapterData.Flags
+{
+	Sally = 1;
+	CanBack = 2;
+	Sight = 4;
+	Kizuna = 8;
+	Hub = 16;
+	Gmap = 32;
+	Continue = 64;
+	Serious = 128;
+	Casual = 256;
+	Challenge = 512;
+	Relay = 1024;
+	Versus = 2048;
+	TestMap = 4096;
+	Opposition = 8192;
+	HighRankItem = 16384;
+	CanSlope = 32768;
+	SideStory = 1073741824;
+	Scenario = -2147483648;
+}
+```
+</details>
+
 ## Chapters - Dispos
 <details><summary>AI Flags</summary>
 
@@ -847,50 +919,6 @@ public FriendListData.States
 	LevelB = 3;
 	LevelA = 4;
 	LevelAPlus = 5;
-}
-```
-</details>
-
-# God
-<details><summary>Main - Flags</summary>
-
-```csharp
-public GodData.Flags
-{
-	NoAddExp = 1;
-	EnableRingList = 2;
-	UnitIconDarkness = 4;
-	GaugeDarkness = 8;
-	OnlyEngageWeapon = 16;
-	Armlet = 32;
-	Hero = -2147483648;
-}
-```
-</details><details><summary>Main - AI Engage Attack Types</summary>
-
-```csharp
-public GodData.AIEngageAttackTypes
-{
-	None = 0;
-	Attack = 1;
-	AttackPierce = 2;
-	AttackCharge = 3;
-	Heal = 4;
-	Dance = 5;
-	Bless = 6;
-	AttackWait = 7;
-	Overlap = 8;
-	Summon = 9;
-}
-```
-</details><details><summary>Level Data - Flags</summary>
-
-```csharp
-public GodGrowthData.Flags
-{
-	UnlockSkillInheritance = 1;
-	AddEngageTurnLimit = 2;
-	SubEngageCountLimit = 4;
 }
 ```
 </details>
