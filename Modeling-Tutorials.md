@@ -41,6 +41,23 @@ Sample file to follow along:
 1. Note the need to assign an armature
 1. Now the preview works
 
+## Weight transfer concept
+Weight transfer, in the Engage specific case. Reuses nothing from the costume trying to be fitted.
+
+Needed materials:
+
+A. An original Source. body from Engage with its bones and weight. In the case of female models, we take the zephia base model. 
+B. The Target model. This is probably from some other game. It doesn't have the right weights. 
+
+1. Adjust the two models so that the Source and the Target overlap. Leave the Source alone. This means making the Target match the Source.
+2. Delete all of the Target's bones. 
+3. Give the Target a copy of the Engage boneset, assign it to use as armature.
+
+The transfer
+4. With your preferred weight transfer method, transfer the weights from the Source to the Target.
+
+Your Target will now have similar weights to what the Source had. You can now adjust to your liking.
+
 ## check a model from another game to see how well it'd port
 i think a lot of what we talk about in this makes more sense if they already followed the above guides for doing a happy-path costume.
 
