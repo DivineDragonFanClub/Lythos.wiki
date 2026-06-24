@@ -9,11 +9,13 @@ You will need to have these programs installed.
 1. [Blender](https://www.blender.org/download/), for the 3D modeling portion.
 1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a Blender plugin, for the 3D modeling portion.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), for the building portion.
+1. [something] for the Material editing portion.
 
 ### Required Files
 
 1. An Engage female base body.
 2. The Unity Chan costume files.
+3. Mod bootstrap files
 
 ### Modeling
 
@@ -275,18 +277,26 @@ We will be preparing our costume to try in the game next.
 If you haven't already, set up Unity using the guide described here.
 
 #### Setting up the costume to build in Unity.
+Introduction to the Divine Dragon Build tool.
+Talk about the setup needed to build a model bundle, assigning materials, addressables
 
 #### Making the costume an item: Item.xml
+Show the needed item xml line.
 
 #### Making the costume available in the shop: Shop.xml
 
 #### Linking costume for use on female characters: AssetTable.xml
+
+#### MSBT
+Show the relation between the MSBT and the XML fields.
 
 #### Building and loading the mod
 
 #### Continued refinement of the model
 
 #### Multi creation
+Possibly out of scope, and should be already created for the user.
+A separate "how to guide" may be more appropriate for multi-creation.
 
 
 
