@@ -229,15 +229,63 @@ If you go to weight paint mode, you will see that the hoodie now has weight pain
 #### 
 
 
-#### Fitting the pants
+#### Fitting the shorts: Rip tool
 
-Now, 
+Now, let's work on fitting the shorts. 
 
-Introduce the command/control click, cut the pants from the model, try to get it to fit, then weight transfer again.
+Hide everything except the LowerBody for now. 
+
+Notice that the LowerBody itself has skin. We don't need that skin since we have the Engage base body, but we do want the shorts for our costume.
+
+Select the LowerBody and choose Edit mode. Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly.
+
+To separate this from the leg skin, we can use the Rip tool. With the ring still selected, press V, and then enter. Using G now, try moving the selected ring, and you'll notice that the shorts and the skin are no longer joined.
+
+We need to do this again to the other short leg. 
+
+#### Fitting the shorts: Separate
+
+With that done, we will now separate the shorts section into its own object.
+
+Press A twice quickly to deselect everything. Then, hover your mouse over the shorts and press L for the Select Linked tool.
+
+You should see the shorts highlighted and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
+
+Now, press P, and choose Selection. Notice that we now have a LowerBody and and LowerBody.001 object in the outliner.
+
+Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
+
+Hide the remaining LowerBody for now, and then using the techniques we discussed above, we will fit the pants so that they look right.
+
+#### Fitting the shorts: X-Ray
+
+Your window should look something like this now. Notice how no matter how we place the shorts, there will always be some parts that clip into the body, making it hard to select vertices to move them.
+
+We can use the X-Ray tool to help here. 
+
+Click the X-Ray tool in the upper (whenever). Notice that we can now see a slightly greyed out outline of the shorts. You will also be able to click through the body to edit the vertices. 
+
+After you get the shorts in a decent position, give it an armature modifier and weight transfer.
+
+Don't worry too much if the pants look a little weird in the animations - it will be mostly covered by the hoodie anyway.
+
+You should have something that looks like this with the shirt, hoodie, and pants. 
+
+We will be preparing our costume to try in the game next.
 
 #### Ready to build in the game
 
-Unity setup. 
+If you haven't already, set up Unity using the guide described here.
+
+#### Setting up the costume to build in Unity.
+
+#### Making the costume an item: Item.xml
+
+#### Making the costume available in the shop: Shop.xml
+
+#### Linking costume for use on female characters: AssetTable.xml
+
+#### Building and loading the mod
 
 #### Continued refinement of the model
 
