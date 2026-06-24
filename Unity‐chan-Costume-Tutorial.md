@@ -159,16 +159,17 @@ You can select multiple vertices by drawing a box around a few of vertices. If t
 
 With a few vertices selected, use the G key to move the vertices into place like this. 
 
-Try to get your hoodie looking something like this.
+If you wish to move the hoodie without switching back to edit mode, you can use the A key to select all vertices and move the entire hoodie that way. You can press A twice in quick succession to deselect.
+
+Try to get your hoodie looking something like this, and we will be ready for the next step.
 
 #### Fitting the hoodie and the shirt
 
 Now, turn on the shirt again. You may notice that it clips out of the hoodie in some places. To edit the mesh for an object, you must first chose Object mode, then click the piece you want, then click edit mode.
 
-Using the techniques we went over above, get the costume fitting something like this and to your liking.
+Using the techniques we went over above, get the shirt fitting something like this and to your liking. If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. 
 
-It should look something like this now.
-
+At the end, it should look something like this.
 
 #### Checking the fit with an animation
 
@@ -224,10 +225,6 @@ Now, select the bones again and choose pose mode.
 The costume now moves with the body.
 
 If you go to weight paint mode, you will see that the hoodie now has weight painting as well.
-
-
-#### 
-
 
 #### Fitting the shorts: Rip tool
 
