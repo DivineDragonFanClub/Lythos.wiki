@@ -74,23 +74,43 @@ Now try using the S key again, and scale the shirt to fit better. You can also m
 
 The shirt should look something like this now. Don't worry that the shirt isn't perfectly covering her torso, because the hoodie covers the rest of the upper body.
 
-#### Fitting the hoodie
+#### Fitting the hoodie: Selecting multiple objects
 
-Use the eye icon and hide the shirt and show the body.
+Use the eye icon and hide the shirt and show the hoodie and the zipper.
 
 The hoodie isn't a great fit right now. It's a floating over the base body, and is a bit big in certain parts.
 
-We see that parts of the body are clipping out of the hoodie, and there are parts that are pretty loose over the body.
+Select the hoodie the G key to move the costume into a better place. However, notice that the zipper didn't move along with the costume. This is because they are two separate objects. 
 
-Use the G key to move the costume into a better place.
+Undo the move. We can shift click the two objects to move them together at the same time. 
+
+Try this now by first clicking on the Zipper, and then shift clicking on the Hoodie. Now, use the G key to move. 
+
+The two objects now move together.
+
+#### Fitting the hoodie: Joining objects together
+
+However, since we will be continuing to work with these two objects, we will join them so that they are one object.
+
+To do that, we select the two items and then join them with control-J.
+
+The order we select objects can change the results of certain operations, including join.
+
+To see the difference, we will try joining two ways.
+
+First select Hoodie, then shift click and select Zipper. Notice the colors here: Hoodie is orange, and zipper is yellow and higlighted in blue. Now, press control-J. The objects are joined and only the Zipper object remains.
+
+Now undo the join with control-z. This time, select the Zipper first, and then select the Hoodie. Notice the colors here and how they are different from last time. Join the objects, and you will be left with Hoodie.
+
+We will proceed with this join as calling this object Hoodie makes more sense.
 
 You should end up with something like this.
 
+Adjust Hoodie to be in a better position with G. 
+
 #### Fitting the hoodie: Edit mode.
 
-Notice that the base body is clipping out a bit in the rear. However, if we try to move the hoodie to fix this, other parts will now clip.
-
-We will need to edit the shape of the hoodie to better match the base body.
+Notice that the base body is clipping out a bit in the rear. However, if we try to move the hoodie to fix this, other parts will now clip, so just moving it isn't enough to make it fit better - we will need to edit the shape of the hoodie to better match the base body.
 
 In the upper left corner, there is a button that looks like (this). Object mode is used to manipulate objects as a whole, and edit mode is used to edit the vertices that make up the object.
 
@@ -100,7 +120,7 @@ The view will look like this now. If it doesn't, double check that you weren't s
 
 The same G key we used to move the hoodie can be used to move the hoodie vertices as well. 
 
-Select a vertex like this and then use G to move it. Notice that now the shape of the hoodie has changed. Click to confirm the movement.
+Select a vertex like this (it doesn't need to be this precise one, any in the area will be OK) and then use G to move it. Notice that now the shape of the hoodie has changed. Click to confirm the movement.
 
 This is a step in the right direction, but there are many vertices and it would take a lot of time to move each one of the individually. 
 
@@ -108,13 +128,13 @@ Undo this change for now.
 
 #### Fitting the hoodie: Proportional Editing
 
-In the upper (bar), there is a tool called (proportional something). Click on it. Now, select the same vertex by clicking on it, and move it again with G. Scroll your mouse wheel, and you will see a circle changing sizes. This is the sphere of influence for the proportional something. You can try moving it around to get a feel for it. 
+In the upper (bar), there is a tool called (proportional something). Click on it. Now, select the same vertex as before by clicking on it, and move it again with G. Scroll your mouse wheel, and you will see a circle changing sizes. This is the sphere of influence for the proportional something. You can try moving it around to get a feel for it. 
 
 Once you find a good place, click to confirm it. 
 
 Your costume should look something like this now. Use the camera controls to take a look at our work.
 
-You will notice that while we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, there is a better way. 
+Notice that while we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, there is a better way. 
 
 Undo this change for now.
 
@@ -134,24 +154,28 @@ Place it in a position like this and confirm it.
 
 The sides here are a little loose.
 
-While we could move a few vertices to get this to fit better, 
+While we could move a few vertices at a time with the proportional editing tool to get this to fit better, this time we will select multiple vertices to move together.
 
-First, draw a box around a few of vertices on the side. If this doesn't work for you, check that you have the (tool) selected on the left hand side.
+You can select multiple vertices by drawing a box around a few of vertices. If this doesn't work for you, check that you have the (tool) selected on the left hand side.
 
 With a few vertices selected, use the G key to move the vertices into place like this. 
 
-It should look like this now.
+Try to get your hoodie looking something like this.
 
 #### Fitting the hoodie and the shirt
 
 Now, turn on the shirt again. You may notice that it clips out of the hoodie in some places. To edit the mesh for an object, you must first chose Object mode, then click the piece you want, then click edit mode.
 
-Using the techniques we went over above, get the costume fitting something like this and to your liking:
+Using the techniques we went over above, get the costume fitting something like this and to your liking.
+
+It should look something like this now.
 
 
 #### Checking the fit with an animation
 
-Now,
+By the end of this section, we will be able to play an animation with our costume on the character.
+
+First we need to go 
 
 --- do all the steps needed to enter animation posing mode ---
 
