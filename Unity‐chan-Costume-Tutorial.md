@@ -10,7 +10,6 @@ You will need to have these programs installed.
 1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a Blender plugin, for the 3D modeling portion.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), for the building portion.
 
-
 ### Required Files
 
 1. An Engage female base body.
@@ -173,28 +172,66 @@ It should look something like this now.
 
 #### Checking the fit with an animation
 
-By the end of this section, we will be able to play an animation with our costume on the character.
+By the end of this section, we will be able to play an animation with our costume on the character to check how well it is fitting.
 
-First we need to go 
+First, we need to select the bones for body. Then, click the Data button (it looks like a little green person). Then, choose Pose position.
 
---- do all the steps needed to enter animation posing mode ---
+After this, go and choose Action Editor, and in this dropdown, choose (animation name). 
 
-And, we will see that the costume is not moving with the body, but is just floating in place. A few things are needed before they will move with the body.
+Now, by scrubbing the Timeline in the action editor, we can see the character moving.
 
+And, we will see that the costume is not moving with the body, but is just floating in place. 
 
-#### Modifiers
-Armature explanation and the modifier
+So, although the body moves, the clothing pieces does not.
 
-Animation still doesn't do anything
+A few things are needed before clothing pieces will move with the body.
 
-#### Weight transfer concept
+#### How the body moves
 
-Animation now works.
+Here's some explanation about what will be happening next, but you can skip ahead if you just want to get things working.
+
+Click on the Skin object, and then the blue wrench. These are the modifiers. Notice that there is a modifier here Armature. It tells the skin object that it should react to the bones in Object if they move.
+
+Now click on the green triangle with squares. These are the vertex groups. Notice that the if you flip open the bones, you will see the same names as list of names in the vertex group. Click on the skin, then switch to Weight Paint mode. You will see the body turns blue. Now, click on [vertex group name]. Notice how those areas light up in a gradient of colors. These are the vertices that will move with that bone.
+
+If you check the weight painting for the Hoodie or Shirt, you will see that it has none.
+
+These two pieces - the modifier, and the weight paint are both required for our costume to move.
+
+#### Assigning the Armature
+
+Select the Hoodie and go to the modifier tab, and add the modifier.
+Do the same for the shirt.
+
+We now have the armatures set up.
+
+#### Weight transfer
+
+We will reuse the weights that the body has.
+
+First, we need to set the body back to Rest pose.
+
+Find the SENT tab and click it, then open Robust Weight Transfer.
+
+For the source, choose skin. 
+
+Then, select the Hoodie and click Transfer Weights.
+
+Do the same for the shirt.
+
+Now, select the bones again and choose pose mode.
+
+The costume now moves with the body.
+
+If you go to weight paint mode, you will see that the hoodie now has weight painting as well.
+
 
 #### 
 
 
 #### Fitting the pants
+
+Now, 
 
 Introduce the command/control click, cut the pants from the model, try to get it to fit, then weight transfer again.
 
