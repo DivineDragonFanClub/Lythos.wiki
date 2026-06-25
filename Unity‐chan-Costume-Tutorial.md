@@ -43,19 +43,17 @@ We will start by hiding all the clothing other than the shirt. To hide an object
 
 Your viewport should look like this now, with only the body and the shirt showing.
 
-#### Fitting the shirt
+#### Fitting the shirt: Movement
 
 The shirt isn't a great fit right now. It's a floating over the base body, and is a bit big.
 
-First, make sure the hoodie is selected by left clicking on it. Now, click the -Y in the upper right corner until you're looking at her straight on.
+First, make sure the shirt is selected by left clicking on it. Now, click the -Y in the upper right corner until you're looking at her straight on.
 
 In Blender, we can move objects by pressing the G key, and then moving the mouse. To remember this, we can think of G as standing for Grab. 
 
-Now, press the G key and move it down a bit so it's on the body. Click to confirm the movement. You will notice that it's tricky to move things in a straight line. 
+Now, press the G key and move it down a bit so it's on the body. It's tricky to move things in a straight line if the mouse drifts, so press Z key while the object is still being moved. You will see something like this. 
 
-Use the Esc key to cancel this movement. If you already clicked the left mouse button, use Control/Command Z to undo this placement. Let's try a better way to move the shirt.
-
-This time, press the G key, followed by the Z key. You will see something like this. If you move the mouse now, the movement will be constrained to the Z axis (up and down). The same feature is available with Y and Z for the corresponding axes. 
+If you move the mouse now, the movement will be constrained to the Z axis (up and down). This allows us to place the shirt precisely. The same feature is available with Y and Z for the corresponding axes. 
 
 The scene should look something like this now.
 
@@ -67,15 +65,16 @@ While it's in a better position, it seems a bit big right now still.
 
 In Blender, we can scale objects by pressing the S key, and then moving the mouse. To remember this, we can think of S as standing for Scale. 
 
-With the shirt still selected, press the S key and move your mouse. You will notice that it is getting smaller, but is also moving in a strange way. That is because the origin point for this object is somewhere down near the ground. Undo your scaling if you applied it. 
+#### Fitting the shirt: Scaling
+With the shirt still selected, press the S key and move your mouse, the click to confirm the scaling.. You will notice that it is getting smaller, but is also moving in a strange way. That is because the origin point for this object is somewhere down near the ground. 
 
 In the menu, choose (the option for this)(Origin to Geometry). This will move the origin to a more sensible place.
 
 Now try using the S key again, and scale the shirt to fit better. You can also move it with G if you need to.
 
-The shirt should look something like this now. Don't worry that the shirt isn't perfectly covering her torso, because the hoodie covers the rest of the upper body.
+The shirt should look something like this now. Don't worry that the shirt isn't perfectly covering her torso, because the hoodie covers the rest of the upper body. We will come back to finish adjustments to the shirt later.
 
-#### Fitting the hoodie: Selecting multiple objects
+#### Fitting the hoodie: Selecting and joining multiple objects
 
 Use the eye icon and hide the shirt and show the hoodie and the zipper.
 
@@ -88,8 +87,6 @@ Undo the move. We can shift click the two objects to move them together at the s
 Try this now by first clicking on the Zipper, and then shift clicking on the Hoodie. Now, use the G key to move. 
 
 The two objects now move together.
-
-#### Fitting the hoodie: Joining objects together
 
 However, since we will be continuing to work with these two objects, we will join them so that they are one object.
 
@@ -121,11 +118,11 @@ The view will look like this now. If it doesn't, double check that you weren't s
 
 The same G key we used to move the hoodie can be used to move the hoodie vertices as well. 
 
-Select a vertex like this (it doesn't need to be this precise one, any in the area will be OK) and then use G to move it. Notice that now the shape of the hoodie has changed. Click to confirm the movement.
+Select a vertex like this (it doesn't need to be this precise one, any in the area will be OK) and then use G to move it. Notice that now the shape of the hoodie has changes when you move your mouse.
 
 This is a step in the right direction, but there are many vertices and it would take a lot of time to move each one of the individually. 
 
-Undo this change for now.
+Esc to cancel this change for now.
 
 #### Fitting the hoodie: Proportional Editing
 
@@ -135,33 +132,33 @@ Once you find a good place, click to confirm it.
 
 Your costume should look something like this now. Use the camera controls to take a look at our work.
 
-Notice that while we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, there is a better way. 
+Notice that while we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
 
-Undo this change for now.
+Undo this change with control-Z.
 
 #### Fitting the hoodie: Mirroring
 
 The Unity-chan costume was created in a way that is mirrored, meaning the left and right sides are symmetrical with the same vertices, just flipped. 
 
-Use (this button) to turn on symmetry.
+Use (this button) to turn on symmetry for the X axis.
 
 Now, we can try to fix the clipping again. Click on one on the vertices with proportional editing on, and use the G key.
 
 You will notice that the opposite side moves together now.
 
-Place it in a position like this and confirm it.
+Place it in a position like this and confirm it. 
 
 #### Fitting the hoodie: Selecting multiple vertices.
 
 The sides here are a little loose.
 
-While we could move a few vertices at a time with the proportional editing tool to get this to fit better, this time we will select multiple vertices to move together.
+We will select multiple vertices to move together to keep their shape.
 
 You can select multiple vertices by drawing a box around a few of vertices. If this doesn't work for you, check that you have the (tool) selected on the left hand side.
 
-With a few vertices selected, use the G key to move the vertices into place like this. 
+With a few vertices selected, use the G key to move the vertices into place like this. If it looks like the hoodie is getting jagged, make sure proportional scaling is on.
 
-If you wish to move the hoodie without switching back to edit mode, you can use the A key to select all vertices and move the entire hoodie that way. You can press A twice in quick succession to deselect.
+You can use the A key to select all vertices and move the entire hoodie. Use this to reposition the hoodie a bit. You can press A twice in quick succession to deselect.
 
 Try to get your hoodie looking something like this, and we will be ready for the next step.
 
@@ -169,9 +166,9 @@ Try to get your hoodie looking something like this, and we will be ready for the
 
 Now, turn on the shirt again. You may notice that it clips out of the hoodie in some places. To edit the mesh for an object, you must first chose Object mode, then click the piece you want, then click edit mode.
 
-Using the techniques we went over above, get the shirt fitting something like this and to your liking. If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. 
+Using the techniques we went over above, get the shirt fitting something like this and to your liking. If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. If the hoodie is in your way, you can hide it with the eye button temporarily. 
 
-At the end, it should look something like this.
+At the end, the shirt and the hoodie should look something like this.
 
 #### Checking the fit with an animation
 
@@ -218,15 +215,15 @@ Find the SENT tab and click it, then open Robust Weight Transfer.
 
 For the source, choose skin. 
 
-Then, select the Hoodie and click Transfer Weights.
+Then, select the Hoodie and click Transfer Weights. If this button is grayed out, make sure you are in Object mode, and not edit mode.
 
 Do the same for the shirt.
 
 Now, select the bones again and choose pose mode.
 
-The costume now moves with the body.
+The costume now moves with the body as you scrub through the timeline.
 
-If you go to weight paint mode, you will see that the hoodie now has weight painting as well.
+Go to weight paint mode, and notice that the hoodie now has weight painting as well.
 
 #### Fitting the shorts: Rip tool
 
@@ -234,11 +231,11 @@ Now, let's work on fitting the shorts.
 
 Hide everything except the LowerBody for now. 
 
-Notice that the LowerBody itself has skin. We don't need that skin since we have the Engage base body, but we do want the shorts for our costume.
+Notice that the LowerBody itself has skin from the Unity-chan costume itself. Since we have an Engage base skin already, we will cut out the shorts for use in our costume.
 
-Select the LowerBody and choose Edit mode. Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly.
+Select the LowerBody and choose Edit mode. Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect it.
 
-To separate this from the leg skin, we can use the Rip tool. With the ring still selected, press V, and then enter. Using G now, try moving the selected ring, and you'll notice that the shorts and the skin are no longer joined.
+To separate the shorts from the leg skin, we can use the Rip tool. With the ring still selected, press V, and then enter to confirm. Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
 
 We need to do this again to the other short leg. 
 
@@ -264,7 +261,11 @@ We can use the X-Ray tool to help here.
 
 Click the X-Ray tool in the upper (whenever). Notice that we can now see a slightly greyed out outline of the shorts. You will also be able to click through the body to edit the vertices. 
 
-After you get the shorts in a decent position, give it an armature modifier and weight transfer.
+For an easier view of what is going on, switch to the Solid shading mode. You can adjust the amount of transparency to your liking here. 
+
+Change the color of the shorts here to make things easier to see.
+
+After you get the shorts in a decent position, give it an armature modifier and weight transfer as we did before.
 
 Don't worry too much if the pants look a little weird in the animations - it will be mostly covered by the hoodie anyway.
 
