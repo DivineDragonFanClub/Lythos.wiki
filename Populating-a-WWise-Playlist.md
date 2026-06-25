@@ -1,8 +1,7 @@
 Select your ``Music Playlist Container`` in the ``Project Explorer`` (top-left corner) and then shift your attention to the ``Music Playlist Editor`` at the bottom. 
-
-<details>
-<summary>If the `Music Playlist Editor` doesn't show up, click Layouts in the top menu bar, and make sure that you are in the `Interactive Music` mode.</summary>
-<img width="257" height="280" alt="image" src="https://github.com/user-attachments/assets/438c477f-8f3c-492e-a313-05172e11808e" /></details>
+> [!TIP]
+> If the ``Music Playlist Editor`` doesn't show up, click Layouts in the top menu bar, and make sure that you are in the `Interactive Music` mode.
+> <details> <summary>Interactive Music Mode</summary> <img width="257" height="280" alt="image" src="https://github.com/user-attachments/assets/438c477f-8f3c-492e-a313-05172e11808e" /></details>
 
 
 ![image](https://github.com/user-attachments/assets/29dbe746-863b-4582-8c20-fae3128867fb)
