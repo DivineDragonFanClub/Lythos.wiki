@@ -74,12 +74,12 @@ You should see something like this in the side panel.
 There are a lot of objects here, but we will be working with the Shirt first.
 
 Shift click on the eye for `Character1_Reference` to hide everything, then click the eye for just the Shirt to bring it back.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/9328476c-bf0a-4f56-a5a1-94c793a20d2a" />
+<img alt="image" src="https://github.com/user-attachments/assets/9328476c-bf0a-4f56-a5a1-94c793a20d2a" />
 
 Now scroll down in the side panel to the bottom, and click the eye next to `uBody_Base0AF_c000_Skin`.
 
 Your viewport should look like this now, with only the body and the shirt showing.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/d39951c6-78ab-4e4d-a937-b9d3d0b61721" />
+<img alt="image" src="https://github.com/user-attachments/assets/d39951c6-78ab-4e4d-a937-b9d3d0b61721" />
 
 
 #### Fitting the shirt: Movement
@@ -98,10 +98,10 @@ Now, select the Shirt by left clicking on it in the viewport. Notice that is it 
 In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of G as standing for Grab. 
 
 Now, press the G key. Notice that the orange highlight is now white. Try to move it down a bit, so the shirt on the body. 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6aa3f713-bed7-4037-97cd-be9e1433ee6a" />
+<img alt="image" src="https://github.com/user-attachments/assets/6aa3f713-bed7-4037-97cd-be9e1433ee6a" />
 
 It's tricky to move things in a straight line, so press Z key while the object is still being moved. You will see a blue line like this. 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/f7f954ca-6cd5-433d-a300-4517ca06894f" />
+<img alt="image" src="https://github.com/user-attachments/assets/f7f954ca-6cd5-433d-a300-4517ca06894f" />
 
 If you move the mouse now, the movement will be constrained to the Z axis (up and down). This allows us to move the shirt while keeping it centered. The same feature is available with Y and Z for the corresponding axes. 
 
@@ -110,7 +110,7 @@ When you get the shirt fitting over her shoulders, click the mouse button to con
 If you don't like where you put the shirt, you can use control Z to undo, or G to move it again.
 
 The scene should look something like this now.
-<img width="1988" height="1118" alt="image" src="https://github.com/user-attachments/assets/20e35992-f400-4a19-8f24-a25fcd6541e8" />
+<img alt="image" src="https://github.com/user-attachments/assets/20e35992-f400-4a19-8f24-a25fcd6541e8" />
 
 Let's check how well the costume is fitting now. Use the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) and the middle mouse button to check out our work.
 
