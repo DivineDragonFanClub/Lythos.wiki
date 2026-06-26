@@ -42,7 +42,6 @@ In the upper right corner, you should see a box. Click on the colored circles wi
 <img width="92" height="91" alt="image" src="https://github.com/user-attachments/assets/0dab617c-73af-4768-9b79-19e63dce5a77" />
 <img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
 
-
 #### Import the Unity-chan costume.
 
 Drag-and-drop the unity chan FBX you downloaded into Blender.
