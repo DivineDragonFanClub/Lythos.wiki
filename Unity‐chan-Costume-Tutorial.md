@@ -147,23 +147,39 @@ We will come back to finish adjustments to the shirt later.
 
 #### Fitting the hoodie: Selecting and joining multiple objects
 
-Use the eye icon and hide the shirt and now show the hoodie and the zipper.
+Use the eye icon and hide the shirt and now show the `Hoodie` and the `Zipper`.
 
-The hoodie isn't a great fit right now. It's a floating over the base body, and is a bit big in certain parts.
+<img alt="image" src="https://github.com/user-attachments/assets/779d2493-85a3-4872-b983-a31da45f6cfe" />
 
-Select the hoodie the G key to move the costume into a better place. However, notice that the zipper didn't move along with the costume. This is because they are two separate objects. 
 
-Undo the move. We can shift click the two objects to move them together at the same time. 
+> [!NOTE]
+> We won't be using `HoodieBack` in this tutorial, so make sure not to select it.
 
-Try this now by first clicking on the Zipper, and then shift clicking on the Hoodie. Now, use the G key to move. 
+The hoodie isn't a great fit right now. It's a floating over the base body.
 
-The two objects now move together.
+Select the Hoodie the G key to move the costume into a better place, clicking to confirm. 
+<img alt="image" src="https://github.com/user-attachments/assets/4ec1bdee-4665-480e-a0fb-c87cac9f3c46" />
 
-However, since we will be continuing to work with these two objects, we will join them so that they are one object.
+
+However, notice that the zipper didn't move along with the Hoodie, even though it ought to be attached to it. This is because they are two separate objects and not actually related.
+
+Undo the move with control Z. 
+
+We can shift click the two objects to move them together at the same time. 
+
+Try this now by first clicking on the Zipper in the viewport, and then shift clicking on the Hoodie. They should both be highlighted in orange now.
+<img alt="image" src="https://github.com/user-attachments/assets/ee512182-062f-4837-8327-78ab3fd8dfd4" />
+
+Now, use the G key to move. The two objects now move together. Remember to use the G key, then the Z key, to keep the hoodie moving only up and down.
+
+You should have something like this now:
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/f609cdf0-8f7a-427b-90ed-5e1e99f7a56a" />
+
+Since we will be continuing to work with these two objects, we will join them so that they are one object.
 
 To do that, we select the two items and then join them with control-J.
 
-The order we select objects can change the results of certain operations, including join.
+Note that the order in which we select objects can change the results of certain operations, including join.
 
 To see the difference, we will try joining two ways.
 
