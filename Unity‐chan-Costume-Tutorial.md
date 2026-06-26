@@ -115,21 +115,39 @@ The scene should look something like this now.
 Let's check how well the costume is fitting now. Use the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) and the middle mouse button to check out our work.
 
 While the shirt is in a better position, it seems a bit big right now still. 
-
-In Blender, we can scale objects by pressing the S key, and then moving the mouse. To remember this, we can think of S as standing for Scale. 
+<img alt="image" src="https://github.com/user-attachments/assets/a7631386-4e5f-432a-8d43-856bcb5d4431" />
 
 #### Fitting the shirt: Scaling
-With the shirt still selected, press the S key and move your mouse, the click to confirm the scaling.. You will notice that it is getting smaller, but is also moving in a strange way. That is because the origin point for this object is somewhere down near the ground. 
 
-In the menu, choose (the option for this)(Origin to Geometry). This will move the origin to a more sensible place.
+In Blender, we can scale objects by pressing the [S key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/scale.html), and then moving the mouse. To remember this, we can think of S as standing for Scale. 
 
-Now try using the S key again, and scale the shirt to fit better. You can also move it with G if you need to.
+With the shirt still selected, press the S key and move your mouse. 
+<img src="https://github.com/user-attachments/assets/ed946774-4898-4af1-8ea2-502e097557d1" />
 
-The shirt should look something like this now. Don't worry that the shirt isn't perfectly covering her torso, because the hoodie covers the rest of the upper body. We will come back to finish adjustments to the shirt later.
+You will notice that it is getting smaller, but is also moving in a strange way. That is because the origin point for this object is somewhere down near the ground. 
+
+If you zoom out a bit with the mouse wheel, and keep the shirt selected, you will see an orange dot near the feet. 
+<img width="698" height="749" alt="image" src="https://github.com/user-attachments/assets/b7ef0ead-87af-463c-ac72-9330302b8825" />
+
+We can move the origin point to a more sensible place.
+
+Making sure that the shirt is selected, go to the `Object` menu, choose `Set Origin`, and then `Origin to Geometry`.
+<img alt="image" src="https://github.com/user-attachments/assets/2cafb823-fdb8-40ae-8b3c-61c7484971f8" />
+
+Notice that the orange dot is now near the center of the shirt.
+<img width="198" height="231" alt="image" src="https://github.com/user-attachments/assets/ebabb52e-e7b4-4aea-9ddf-5b7a27b78433" />
+
+Now try using the S key again, and scale the shirt to fit better. You can also reposition it with G if you need to.
+
+The shirt should look something like this now. Don't worry if the shirt isn't perfectly covering her torso, because the hoodie covers the rest of the upper body. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/52da5a35-6cc8-4a5f-aeda-4638f5cd1060" />
+
+We will come back to finish adjustments to the shirt later.
 
 #### Fitting the hoodie: Selecting and joining multiple objects
 
-Use the eye icon and hide the shirt and show the hoodie and the zipper.
+Use the eye icon and hide the shirt and now show the hoodie and the zipper.
 
 The hoodie isn't a great fit right now. It's a floating over the base body, and is a bit big in certain parts.
 
