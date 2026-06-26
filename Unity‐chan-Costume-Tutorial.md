@@ -116,9 +116,9 @@ Make sure that the hoodie is selected, and click on Object Mode, then select Edi
 
 The view will look like this now. If it doesn't, double check that you weren't selecting the base body when switching to object mode. 
 
-The same G key we used to move the hoodie can be used to move the hoodie vertices as well. 
+The same G key we used to move the hoodie as an object, can be used to move the hoodie vertices as well. 
 
-Select a vertex like this (it doesn't need to be this precise one, any in the area will be OK) and then use G to move it. Notice that now the shape of the hoodie has changes when you move your mouse.
+Select a vertex like this (it doesn't need to be this precise one, any in the area will be OK) and then use G to move it. Notice that now the shape of the hoodie changes when you move your mouse.
 
 This is a step in the right direction, but there are many vertices and it would take a lot of time to move each one of the individually. 
 
