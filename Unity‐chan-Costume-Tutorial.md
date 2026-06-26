@@ -24,10 +24,24 @@ You will need to have these programs installed.
 Open the Engage female base body file by double-clicking on it.
 
 This is what it should look like right after it opens in Blender. 
+<img alt="image" src="https://github.com/user-attachments/assets/3c8909b1-12ff-4bb8-83e7-9a4736423fa9" />
 
-You can move the camera by doing (this). 
 
-In the upper right corner, you should see a (box). Click on it to quickly change directions. 
+#### Camera Control Basics
+
+You can orbit the camera by clicking the middle mouse button and moving the mouse.
+<img alt="image" src="https://github.com/user-attachments/assets/1e84168b-1807-498a-9204-42fed5a3f756" />
+
+You can pan the camera by pressing the shift key and then clicking the middle mouse button, and moving the mouse.
+<img alt="image" src="https://github.com/user-attachments/assets/3c416a91-bef4-465c-8ff8-9cd1efb05ab3" />
+
+You can zoom in and out by scrolling the mouse wheel.
+<img alt="image" src="https://github.com/user-attachments/assets/ff4785a8-5b83-4fcd-90fc-e83393b6edaf" />
+
+In the upper right corner, you should see a box. Click on the colored circles with letters on them, to quickly change viewing angles and snap to side and top views. 
+<img width="92" height="91" alt="image" src="https://github.com/user-attachments/assets/0dab617c-73af-4768-9b79-19e63dce5a77" />
+<img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
+
 
 #### Import the Unity-chan costume.
 
