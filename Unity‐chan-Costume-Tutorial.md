@@ -38,7 +38,7 @@ You can pan the camera by pressing the shift key and then clicking the middle mo
 You can zoom in and out by scrolling the mouse wheel.
 <img alt="image" src="https://github.com/user-attachments/assets/ff4785a8-5b83-4fcd-90fc-e83393b6edaf" />
 
-In the upper right corner, you should see a box. Click on the colored circles with letters on them, to quickly change viewing angles and snap to side and top views. 
+In the upper right corner, you should see a few colored circles. This is called the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo). Click on the colored circles with letters on them, to quickly change viewing angles and snap to side and top views. 
 <img width="92" height="91" alt="image" src="https://github.com/user-attachments/assets/0dab617c-73af-4768-9b79-19e63dce5a77" />
 <img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
 
@@ -46,35 +46,75 @@ In the upper right corner, you should see a box. Click on the colored circles wi
 
 Drag-and-drop the unity chan FBX you downloaded into Blender.
 
-You should see a dialog box that looks like this. Click Import FBX.
+You should see a dialog box that looks like this. Leave everything set at their defaults. Click Import FBX.
 
-You will notice that it drops right on top of the base body, but none of the clothing fits very well. We will fit the pieces one at a time.
+<img alt="image" src="https://github.com/user-attachments/assets/3176c26c-0e31-4a9f-ac89-55e719263b58" />
 
 #### Hiding objects
 
-We will start by hiding all the clothing other than the shirt. To hide an object, click the Eye icon next to the object in the viewer.
+You will notice that Unity chan drops right on top of the base body. Additionally, a few items are highlighted in the side panel in bright orange. Those are the objects that we just imported.
+<img alt="image" src="https://github.com/user-attachments/assets/85652d75-fe8f-454b-968d-a0a6cadc306d" />
+
+This are a bit messy, so we will start by hiding the Engage base body. Move your mouse over the Eye icon next to the base body in the side panel.
+
+<img alt="image" src="https://github.com/user-attachments/assets/10813d0b-5334-460b-aebe-a683677fe2ad" />
+
+Shift click it to hide it and everything underneath it.
+<img alt="image" src="https://github.com/user-attachments/assets/2eb99106-01d1-4cf6-a6d2-ed54afc2d9e2" />
+
+You will notice that only Unity chan is left in the viewport. If this is not the case, make sure you shift-clicked the eye next to `uBody_Base0AF_c000`, and not the camera.
+<img src="https://github.com/user-attachments/assets/63012016-37c0-40cc-8b10-b3035047be3c" />
+
+Click on the little arrow next to `Character1_Reference` 
+<img width="183" height="19" alt="image" src="https://github.com/user-attachments/assets/687d6634-49e8-438c-9477-d4dc2b1330be" />
+
+You should see something like this in the side panel. 
+<img width="615" height="608" alt="image" src="https://github.com/user-attachments/assets/6bfcd0dd-5d08-4e82-aacd-7bbe4d30d903" />
+
+There are a lot of objects here, but we will be working with the Shirt first.
+
+Shift click on the eye for `Character1_Reference` to hide everything, then click the eye for just the Shirt to bring it back.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/9328476c-bf0a-4f56-a5a1-94c793a20d2a" />
+
+Now scroll down in the side panel to the bottom, and click the eye next to `uBody_Base0AF_c000_Skin`.
 
 Your viewport should look like this now, with only the body and the shirt showing.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/d39951c6-78ab-4e4d-a937-b9d3d0b61721" />
+
 
 #### Fitting the shirt: Movement
 
 The shirt isn't a great fit right now. It's a floating over the base body, and is a bit big.
 
-First, make sure the shirt is selected by left clicking on it. Now, click the -Y in the upper right corner until you're looking at her straight on.
+Move your mouse over to the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) the click the green circle until you're looking at the model straight on. It should show -Y. 
+<img width="103" height="97" alt="image" src="https://github.com/user-attachments/assets/5d772eea-e64d-43f7-bd2e-3edf3187fc04" />
 
-In Blender, we can move objects by pressing the G key, and then moving the mouse. To remember this, we can think of G as standing for Grab. 
+<img alt="image" src="https://github.com/user-attachments/assets/900d2fa6-6bf6-4d71-9aac-93024b641f9c" />
 
-Now, press the G key and move it down a bit so it's on the body. It's tricky to move things in a straight line if the mouse drifts, so press Z key while the object is still being moved. You will see something like this. 
+Now, select the Shirt by left clicking on it in the viewport. Notice that is it highlighted in orange, and the line saying Shirt is also highlighted in the side panel.
 
-If you move the mouse now, the movement will be constrained to the Z axis (up and down). This allows us to place the shirt precisely. The same feature is available with Y and Z for the corresponding axes. 
+<img alt="image" src="https://github.com/user-attachments/assets/f4031e4f-e70d-44ef-abcf-3ee4113ce965" />
+
+In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of G as standing for Grab. 
+
+Now, press the G key. Notice that the orange highlight is now white. Try to move it down a bit, so the shirt on the body. 
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6aa3f713-bed7-4037-97cd-be9e1433ee6a" />
+
+It's tricky to move things in a straight line, so press Z key while the object is still being moved. You will see a blue line like this. 
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/f7f954ca-6cd5-433d-a300-4517ca06894f" />
+
+If you move the mouse now, the movement will be constrained to the Z axis (up and down). This allows us to move the shirt while keeping it centered. The same feature is available with Y and Z for the corresponding axes. 
+
+When you get the shirt fitting over her shoulders, click the mouse button to confirm the move. Notice that the highlight is orange again.
+
+If you don't like where you put the shirt, you can use control Z to undo, or G to move it again.
 
 The scene should look something like this now.
+<img width="1988" height="1118" alt="image" src="https://github.com/user-attachments/assets/20e35992-f400-4a19-8f24-a25fcd6541e8" />
 
-Move the costume down and left click to confirm the placement.
+Let's check how well the costume is fitting now. Use the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) and the middle mouse button to check out our work.
 
-Let's check how well the costume is fitting now. Use the (mouse option) and the (upper right box option) to observe the fit. 
-
-While it's in a better position, it seems a bit big right now still. 
+While the shirt is in a better position, it seems a bit big right now still. 
 
 In Blender, we can scale objects by pressing the S key, and then moving the mouse. To remember this, we can think of S as standing for Scale. 
 
