@@ -238,7 +238,7 @@ This allows us to select different [modes](https://docs.blender.org/manual/en/la
 **Edit mode** is used to edit the vertices that make up the object.
 
 Make sure that the **Hoodie** is selected, and click on the mode dropdown, then select Edit mode.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/be4187b6-3fec-4228-80fe-3f02c4984324" />
+<img alt="image" src="https://github.com/user-attachments/assets/be4187b6-3fec-4228-80fe-3f02c4984324" />
 
 The view will look like this now. 
 
