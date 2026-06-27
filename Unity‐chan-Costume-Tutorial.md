@@ -171,55 +171,112 @@ Try this now by first clicking on the Zipper in the viewport, and then shift cli
 Now, use the G key to move. The two objects now move together. Remember to use the G key, then the Z key, to keep the hoodie moving only up and down.
 
 You should have something like this now:
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/f609cdf0-8f7a-427b-90ed-5e1e99f7a56a" />
+<img alt="image" src="https://github.com/user-attachments/assets/f609cdf0-8f7a-427b-90ed-5e1e99f7a56a" />
 
 Since we will be continuing to work with these two objects, we will join them so that they are one object.
 
 To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them with control-J.
 
-Note that the order in which we select objects can change the results of certain operations, including join.
+The order in which we select objects can change the results of certain operations, including join.
 
 To see the difference, we will try joining two ways.
 
-First select Hoodie, then shift click and select Zipper. Notice the colors here: Hoodie is orange, and zipper is yellow and higlighted in blue. Now, press control-J. The objects are joined and only the Zipper object remains.
+First select the **Hoodie** in the viewport, then shift click and select the **Zipper** in the viewport.
+
+<details><summary>Having trouble selecting the zipper with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
+
+Notice the colors here: 
+
+In the viewport, the Hoodie has a darker orange outline, and the zipper has a bright orange outline.
+
+In the sidepanel, the Hoodie is orange, has has a dark blue rectangle, and the Zipper is yellow and highlighted in a light blue color. 
+
+If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
+<img alt="image" src="https://github.com/user-attachments/assets/87903306-1f85-4e63-b22d-b092f53f975f" />
+
+Now, go to the `Object` menu and choose `Join`.
+<img width="627" height="278" alt="image" src="https://github.com/user-attachments/assets/ca795c14-0fed-40f0-a474-749976b3830f" />
+
+The objects are joined and only the Zipper object remains.
+<img alt="image" src="https://github.com/user-attachments/assets/e40e37d1-57b2-4e97-93a1-a3b2895cf0da" />
 
 Now undo the join with control-z. 
 
-This time, select the Zipper first, and then select the Hoodie. Notice the colors here and how they are different from last time. Join the objects, and you will be left with the Hoodie.
+This time, select the Zipper first, and then select the Hoodie. Notice the colors here, and how they are different from last time. In the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
+
+Join the objects again, and this time you will be left with the Hoodie.
 
 This experiment shows that the last selected object is the one that's joined to.
 
-We will proceed with this join as calling this object Hoodie makes more sense.
+We will proceed with this result, as the resulting object being Hoodie makes more sense.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
 
 You should end up with something like this.
 
-Adjust Hoodie to be in a better position with `G`. 
+#### Fitting the hoodie: Object and Edit mode
 
-#### Fitting the hoodie: Object and Edit mode.
+Switch to the front view by clicking on the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) as we did before.
 
-Notice that the base body is clipping out a bit in the rear. However, if we try to move the hoodie to fix this, other parts will now clip, so just moving it isn't enough to make it fit better - we will need to edit the shape of the hoodie to better match the base body.
+<img alt="image" src="https://github.com/user-attachments/assets/3bc3a718-1cef-4156-bda7-c540ac68014b" />
 
-In the upper left corner, there is a dropdown that looks like (this). This allows us to select different [modes](https://docs.blender.org/manual/en/latest/editors/3dview/modes.html#object-mode-list) for Blender. 
+Notice that while the Hoodie is overall in a good place, the sides are a bit wide compared to the base body.
 
-Object mode is used to manipulate objects as a whole. We've been using this mode so far. 
+We will need to edit the shape of the hoodie to better match the base body.
 
-Edit mode is used to edit the vertices that make up the object.
+In the upper left corner, there is a dropdown that looks like this and current says `Object Mode` in it.
+<img width="382" height="153" alt="image" src="https://github.com/user-attachments/assets/a17a8f29-31ea-4cdc-b52f-d28eadcba32e" />
 
-Make sure that the hoodie is selected, and click on the mode dropdown, then select Edit mode.
+This allows us to select different [modes](https://docs.blender.org/manual/en/latest/editors/3dview/modes.html#object-mode-list) for Blender. 
 
-The view will look like this now. Notice that a grid and a bunch of vertices are now overlaid the hoodie. If it doesn't look like this, swith back to Object mode, double check that you are selecting the Hoodie body before switching to Edit mode. 
+**Object mode** is used to manipulate objects as a whole. We've been using this mode so far. 
 
-The same G key we used to move the hoodie as an object, can be used to move the hoodie vertices as well. 
+**Edit mode** is used to edit the vertices that make up the object.
 
-Select a vertex like this. It doesn't need to be this precise one, any in the area will be OK and then use `G` to start moving it. Notice that now the shape of the hoodie changes when you move your mouse.
+Make sure that the **Hoodie** is selected, and click on the mode dropdown, then select Edit mode.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/be4187b6-3fec-4228-80fe-3f02c4984324" />
+
+The view will look like this now. 
+
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6d366269-8b8d-4ef3-8b19-86fbd2bf570f" />
+
+Notice that a grid and a bunch of vertices are now overlaid the hoodie. If it doesn't look like this, switch back to Object mode, double check that you are selecting the Hoodie body before switching to Edit mode. 
+
+
+Select a vertex like this by moving your mouse over it and clicking it. It doesn't need to be this precise one, any in the area will be OK for this part.
+<img width="380" height="305" alt="image" src="https://github.com/user-attachments/assets/d9de7eed-fd6a-457c-b9d4-9b6a6356f655" />
+
+
+The same `G` key we used to move the hoodie as an object, can be used to move the vertices as well. 
+Press `G` to start moving. Try moving your mouse in various directions.
+
+Notice that now the shape of the hoodie changes when you move your mouse.
+<img alt="image" src="https://github.com/user-attachments/assets/aadee0c7-823b-4eda-8c53-4b9f3a0afd88" />
+
+If you left click, you will place the vertex there. With `G`, we can adjust the shape of a mesh.
 
 However, there are many vertices and it would take a lot of time to move each one of the individually. 
 
-Esc to cancel this change for now.
+Undo to cancel this change for now.
 
 #### Fitting the hoodie: Proportional Editing
 
-In the upper (bar), there is a tool called (Proportional Editing)[https://docs.blender.org/manual/en/latest/editors/3dview/controls/proportional_editing.html]. Click on it. Now, select the same vertex as before by clicking on it, and move it again with `G`. Scroll your mouse wheel, and you will see a circle changing sizes. This is the sphere of influence for the proportional something. You can try moving it around to get a feel for it. 
+In the same bar where the mode dropdown was, there is a tool called (Proportional Editing)[https://docs.blender.org/manual/en/latest/editors/3dview/controls/proportional_editing.html].
+
+<img width="903" height="149" alt="image" src="https://github.com/user-attachments/assets/e08c1221-a030-4fa7-9727-e41c9c38b372" />
+
+Click on it. It should turn blue, indicating it is active.
+
+<img width="63" height="31" alt="image" src="https://github.com/user-attachments/assets/ae94efd9-5c6d-43f7-b126-14b3b459e855" />
+
+Now, select the a vertex by clicking on it, and move it again with `G`. Scroll your mouse wheel, and you will see a circle changing sizes. This is the sphere of influence for the proportional edit. Notice that now when you move the mouse, the selected point and its neighbors are moved. Try a few different circle sizes to get a feel for this tool.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a0a4bb3f-0a32-4db8-9afa-a1a0c56c0b7b" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/cdb13b1d-826b-490f-9aa6-d820881e0557" />
+
 
 Once you find a good placement, click to confirm it. 
 
