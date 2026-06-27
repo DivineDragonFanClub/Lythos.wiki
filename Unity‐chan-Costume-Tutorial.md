@@ -311,20 +311,15 @@ To help maintain the proportions of the Hoodie, you can select multiple vertices
 To see what vertex selection tools there are, left click and hold this button in the upper left corner.
 <img alt="image" src="https://github.com/user-attachments/assets/08e809ec-fdf6-4272-992b-f5122acf1235" />
 
+Let's choose the `Select Circle`, and click around the side of the Hoodie to select some vertices in this area.
 
-#### Fitting the hoodie: Selecting multiple vertices.
+<img alt="image" src="https://github.com/user-attachments/assets/298c2990-9143-4b22-8247-9953ae5060b3" />
 
-The sides here are a little loose.
+Now moving them with `G`, they will stay together and maintain their shape.
 
-We will select multiple vertices to move together to keep their shape.
+<img alt="image" src="https://github.com/user-attachments/assets/4f2ab9aa-eb22-48fd-8942-a9a0c2ab5a6e" />
 
-You can select multiple vertices by drawing a box around a few of vertices. If this doesn't work for you, check that you have the (tool) selected on the left hand side.
-
-With a few vertices selected, use the G key to move the vertices into place like this. If it looks like the hoodie is getting jagged, make sure proportional scaling is on.
-
-You can use the A key to select all vertices and move the entire hoodie. Use this to reposition the hoodie a bit. You can press A twice in quick succession to deselect.
-
-Try to get your hoodie looking something like this, and we will be ready for the next step.
+Try to get the sides of your hoodie looking something like this, and we will be ready for the next step.
 
 #### Fitting the hoodie and the shirt
 
