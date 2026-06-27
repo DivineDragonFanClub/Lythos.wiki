@@ -218,6 +218,8 @@ You should end up with something like this.
 
 #### Fitting the hoodie: Object and Edit mode
 
+The next few steps will involve familiarizing ourselves with tools used in mesh editing.
+
 Switch to the front view by clicking on the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) as we did before.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3bc3a718-1cef-4156-bda7-c540ac68014b" />
@@ -240,14 +242,12 @@ Make sure that the **Hoodie** is selected, and click on the mode dropdown, then 
 
 The view will look like this now. 
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6d366269-8b8d-4ef3-8b19-86fbd2bf570f" />
+<img alt="image" src="https://github.com/user-attachments/assets/6d366269-8b8d-4ef3-8b19-86fbd2bf570f" />
 
 Notice that a grid and a bunch of vertices are now overlaid the hoodie. If it doesn't look like this, switch back to Object mode, double check that you are selecting the Hoodie body before switching to Edit mode. 
 
-
 Select a vertex like this by moving your mouse over it and clicking it. It doesn't need to be this precise one, any in the area will be OK for this part.
 <img width="380" height="305" alt="image" src="https://github.com/user-attachments/assets/d9de7eed-fd6a-457c-b9d4-9b6a6356f655" />
-
 
 The same `G` key we used to move the hoodie as an object, can be used to move the vertices as well. 
 Press `G` to start moving. Try moving your mouse in various directions.
@@ -277,26 +277,40 @@ Now, select the a vertex by clicking on it, and move it again with `G`. Scroll y
 
 <img alt="image" src="https://github.com/user-attachments/assets/cdb13b1d-826b-490f-9aa6-d820881e0557" />
 
-
 Once you find a good placement, click to confirm it. 
 
-Your costume should look something like this now. Use the camera controls to take a look at our work.
+You may have something like this:
+<img alt="image" src="https://github.com/user-attachments/assets/8f1b6a1f-7cb3-45b7-a5af-ff42a3dbe28b" />
 
-Notice that while we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
+Although we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
 
 Undo any changes you've made so far with control-Z.
 
 #### Fitting the hoodie: Taking advantage of symmetry
 
-The Unity-chan costume was created in a way that is symmetrical, meaning the left and right sides have the same structure, just mirrored. 
+The Unity-chan costume was created in a way that is symmetrical.　We can take advantage of that symmetry while editing.
 
-We can use the (this button) to turn on symmetry for the X axis.
+In the upper right hand corner near the Navigation Gizmo, we can find the mesh symmetry editing options.
+<img width="313" height="155" alt="image" src="https://github.com/user-attachments/assets/b22e2825-8f7b-4ae7-b32f-45e445a14e89" />
 
-Now, we can try to fix the clipping again. Click on one on the vertices with proportional editing on, and use the `G` key.
+Turn on `Enable mesh symmetry in the X axis`.
+<img width="240" height="72" alt="image" src="https://github.com/user-attachments/assets/723c0a46-dbd7-475a-97dd-58cd2517db5c" />
+<img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/2504ffde-5167-49bf-9ad3-4c52bd0e324c" />
 
-You will notice that the opposite side moves together now.
+Now, we can try to adjust the hoodie again. Click on one on the vertices with proportional editing on, and use the `G` key.
 
-Place it in a position like this and confirm it. 
+You will notice that the opposite side moves together now when editing.
+<img alt="image" src="https://github.com/user-attachments/assets/b7b8ce23-f5ae-4e81-8407-55bcf074a36d" />
+
+#### Fitting the hoodie: Selecting multiple vertices.
+
+We can continue adjusting the hoodie to fit the base body better.
+
+To help maintain the proportions of the Hoodie, you can select multiple vertices at the same time to maintain their shape.
+
+To see what vertex selection tools there are, left click and hold this button in the upper left corner.
+<img alt="image" src="https://github.com/user-attachments/assets/08e809ec-fdf6-4272-992b-f5122acf1235" />
+
 
 #### Fitting the hoodie: Selecting multiple vertices.
 
