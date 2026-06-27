@@ -229,13 +229,13 @@ Notice that while we fixed one side of the hoodie, the other side is still stick
 
 Undo any changes you've made so far with control-Z.
 
-#### Fitting the hoodie: Mirroring
+#### Fitting the hoodie: Taking advantage of symmetry
 
-The Unity-chan costume was created in a way that is mirrored, meaning the left and right sides are symmetrical with the same vertices, just flipped. 
+The Unity-chan costume was created in a way that is symmetrical, meaning the left and right sides have the same structure, just mirrored. 
 
-Use (this button) to turn on symmetry for the X axis.
+We can use the (this button) to turn on symmetry for the X axis.
 
-Now, we can try to fix the clipping again. Click on one on the vertices with proportional editing on, and use the G key.
+Now, we can try to fix the clipping again. Click on one on the vertices with proportional editing on, and use the `G` key.
 
 You will notice that the opposite side moves together now.
 
@@ -266,6 +266,8 @@ At the end, the shirt and the hoodie should look something like this.
 #### Checking the fit with an animation
 
 By the end of this section, we will be able to play an animation with our costume on the character to check how well it is fitting.
+
+We included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here.
 
 First, we need to select the bones for body. Then, click the Data button (it looks like a little green person). Then, choose Pose position.
 
