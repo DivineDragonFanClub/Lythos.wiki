@@ -323,6 +323,13 @@ Try to get the sides of your hoodie looking something like this, and we will be 
 
 #### Fitting the hoodie: X-Ray
 
+Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo), rotate the viewport so that we are looking at the back of the model.
+
+Notice that the body is sticking out of the hoodie a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
+
+We can use the X-Ray mode to see all the vertices.
+
+Turn it on, and then select a vertex around here, and drag it out. Be careful not to select a vertex on the other side of the hoodie! You may need to move the camera a bit to get a clean view.
 
 #### Fitting the hoodie and the shirt
 
