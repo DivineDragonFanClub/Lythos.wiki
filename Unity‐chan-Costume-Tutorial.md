@@ -321,6 +321,9 @@ Now moving them with `G`, they will stay together and maintain their shape.
 
 Try to get the sides of your hoodie looking something like this, and we will be ready for the next step.
 
+#### Fitting the hoodie: X-Ray
+
+
 #### Fitting the hoodie and the shirt
 
 Now, turn on the shirt again. You may notice that it clips out of the hoodie in some places. To edit the mesh for an object, you must first chose Object mode, then click the piece you want, then click edit mode.
