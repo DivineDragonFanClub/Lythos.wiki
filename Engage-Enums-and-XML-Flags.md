@@ -1119,7 +1119,7 @@ public RingCleaningVoiceData.Situation
 <details><summary>Attributes</summary>
 
 ```csharp
-public ShopDataBase.AttributeType<T>
+public ShopDataBase.AttributeType
 {
 	None = 0;
 	RandomGift = 1;
