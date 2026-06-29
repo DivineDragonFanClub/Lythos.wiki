@@ -327,9 +327,13 @@ Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3
 
 Notice that the body is sticking out of the hoodie a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
 
-We can use the X-Ray mode to see all the vertices.
+We can use the [X-Ray](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/introduction.html#x-ray) mode to see all the vertices.
 
 Turn it on, and then select a vertex around here, and drag it out. Be careful not to select a vertex on the other side of the hoodie! You may need to move the camera a bit to get a clean view.
+
+Now select vertices in this area, and move them out of the body.
+
+Afterwards, you can turn off X-Ray. 
 
 #### Fitting the hoodie and the shirt
 
@@ -339,19 +343,29 @@ Using the techniques we went over above, get the shirt fitting something like th
 
 At the end, the shirt and the hoodie should look something like this.
 
-#### Checking the fit with an animation
+#### Checking how well the costume fits with an animation
 
 By the end of this section, we will be able to play an animation with our costume on the character to check how well it is fitting.
 
 We included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here.
 
-First, we need to select the bones for body. Then, click the Data button (it looks like a little green person). Then, choose Pose position.
+First, we need to select the bones for body. We previously hid them, so we'll need to unhide them.
 
-After this, go and choose Action Editor, and in this dropdown, choose (animation name). 
+First make sure you're in Object mode. Then click on `uBody_Base0AF_c000` in the side panel, and click the eye icon.
+
+You should see the bones now, which look like thin pyramids with a sphere on them.
+
+Then, click the Data button (it looks like a little green person). Then in the Pose section, choose Pose Position.
+
+You can expand the bottom section by putting your mouse between that section and the viewport and dragging up. 
+
+After this, click on this button in the corner, choose Dope Sheet, then in this section choose Action Editor. Finally in this dropdown, choose (animation name). 
+
+You should see the base body snap into a position.
 
 Now, by scrubbing the Timeline in the action editor, we can see the character moving.
 
-And, we will see that the costume is not moving with the body, but is just floating in place. 
+Notice that the costume is not moving with the body, but is just floating in place. 
 
 So, although the body moves, the clothing pieces does not.
 
@@ -369,16 +383,19 @@ If you check the weight painting for the Hoodie or Shirt, you will see that it h
 
 These two pieces - the modifier, and the weight paint are both required for our costume to move.
 
-#### Assigning the Armature
+#### Assigning the Armature and clearing the existing vertex groups
 
-Select the Hoodie and go to the modifier tab, and add the modifier.
+In Object mode, select the Hoodie and go to the modifier tab. There is an armature already. Right now, it's still assigned to the Unity-chan modifier. Click on Object and switch the Object to `uBody_Base0AF_c000`.
+
+Then, go to the Data tab, and under Vertex Groups, choose Delete All Groups. These are the vertex groups for Unity-chan's original rig which are no longer needed.
+
 Do the same for the shirt.
 
 We now have the armatures set up.
 
 #### Weight transfer
 
-We will reuse the weights that the body has.
+We will reuse the weights that the Engage base body body has.
 
 First, we need to set the body back to Rest pose.
 
@@ -394,7 +411,9 @@ Now, select the bones again and choose pose mode.
 
 The costume now moves with the body as you scrub through the timeline.
 
-Go to weight paint mode, and notice that the hoodie now has weight painting as well.
+Go to weight paint mode, and notice that the hoodie and shirt now has weight painting as well.
+
+Before we move on to testing in game, let's get the costume in a decent shape by finishing off with the shorts.
 
 #### Fitting the shorts: Rip tool
 
@@ -402,47 +421,43 @@ Now, let's work on fitting the shorts.
 
 Hide everything except the LowerBody for now. 
 
-Notice that the LowerBody itself has skin from the Unity-chan costume itself. Since we have an Engage base skin already, we will cut out the shorts for use in our costume.
+Notice that the LowerBody itself has skin from the Unity-chan costume itself. Since we have an Engage base skin already, we won't need the original Unity-chan leg skin parts. We will cut out the shorts for use in our costume.
 
-Select the LowerBody and choose Edit mode. Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect it.
+Select the LowerBody and choose Edit mode. We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) featrure
+
+Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect it.
 
 To separate the shorts from the leg skin, we can use the Rip tool. With the ring still selected, press V, and then enter to confirm. Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
 
-We need to do this again to the other short leg. 
+Even if we have mirror editing on, we still need to do this again to the other short leg. Repeat the above process with the other leg.
 
 #### Fitting the shorts: Separate
 
 With that done, we will now separate the shorts section into its own object.
 
-Press A twice quickly to deselect everything. Then, hover your mouse over the shorts and press L for the Select Linked tool.
+Press A twice quickly to deselect everything. Then, hover your mouse over the shorts and press L for the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
 
 You should see the shorts highlighted and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
 
-Now, press P, and choose Selection. Notice that we now have a LowerBody and and LowerBody.001 object in the outliner.
+Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) the two parts. To do so, with the Shorts still selected, press P, and choose Selection. Notice that we now have a LowerBody and and LowerBody.001 object in the outliner.
 
 Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
 Hide the remaining LowerBody for now, and then using the techniques we discussed above, we will fit the pants so that they look right.
 
-#### Fitting the shorts: X-Ray
+#### Fitting the shorts
 
-Your window should look something like this now. Notice how no matter how we place the shorts, there will always be some parts that clip into the body, making it hard to select vertices to move them.
+Your window should look something like this now.
 
-We can use the X-Ray tool to help here. 
-
-Click the X-Ray tool in the upper (whenever). Notice that we can now see a slightly greyed out outline of the shorts. You will also be able to click through the body to edit the vertices. 
-
-For an easier view of what is going on, switch to the Solid shading mode. You can adjust the amount of transparency to your liking here. 
-
-Change the color of the shorts here to make things easier to see.
-
-After you get the shorts in a decent position, give it an armature modifier and weight transfer as we did before.
+After you get the shorts in a decent position, update its armature modifier and do a weight transfer as we did before.
 
 Don't worry too much if the pants look a little weird in the animations - it will be mostly covered by the hoodie anyway.
 
 You should have something that looks like this with the shirt, hoodie, and pants. 
 
-We will be preparing our costume to try in the game next.
+While there are still parts of the costume we haven't fitted yet, this is enough for now. 
+
+We will be preparing our costume to try in the game in the next step.
 
 #### Ready to build in the game
 
