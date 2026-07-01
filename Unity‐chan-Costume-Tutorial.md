@@ -481,7 +481,7 @@ At the end, you should have a hierarchy that looks like this.
 
 Throughout the project, we've scaled, moved, and rotated objects to get them to fit. 
 
-Engage shading and physics work the best when things have default Transform values. 
+Engage shading and physics work the best when things have default Transform values. We will need to [Apply](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/apply.html) our tranformations.
 
 Click on the Hoodie, and then twirl open this menu on the side of the viewport. Notice that the values for location are not all 0, and the scale is 0.010 for all the axes. 
 
@@ -489,10 +489,29 @@ Now, go to Object -> Apply -> All Transformations.
 
 Observe now that the location and rotation values are zeroed out, and the scale is all 1.000 across the board. 
 
+Do the same for the other pieces of the costume we have been working on.
 
+#### Exporting the costume
 
+Recall how we brought in the Unity-chan costume from the FBX file. Now we will be exporting an FBX file for use in Unity.
 
-#### Ready to build in the game
+First, hide all the objects that aren't the uBody_Base0AF_c000 object. Double check that everything underneath it, including the bones, are visible.
+
+Then, go to File -> Export -> FBX
+
+Under Include, choose Visible Objects.
+
+For scale, type in 0.01.
+
+Uncheck animation.
+
+Your settings should look like this:
+
+Then export the FBX.
+
+We are now ready for the Unity steps.
+
+#### Ready to build in Unity.
 
 If you haven't already, set up Unity using the guide described here.
 
