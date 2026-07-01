@@ -395,13 +395,13 @@ We now have the armatures set up.
 
 #### Weight transfer
 
-We will reuse the weights that the Engage base body body has.
+We will reuse the weights that the Engage base body has.
 
-First, we need to set the body back to Rest pose.
+First, we need to set the Engage body back to Rest pose.
 
 Find the SENT tab and click it, then open Robust Weight Transfer.
 
-For the source, choose skin. 
+For the source, choose Skin. 
 
 Then, select the Hoodie and click Transfer Weights. If this button is grayed out, make sure you are in Object mode, and not edit mode.
 
@@ -421,7 +421,7 @@ Now, let's work on fitting the shorts.
 
 Hide everything except the LowerBody for now. 
 
-Notice that the LowerBody itself has skin from the Unity-chan costume itself. Since we have an Engage base skin already, we won't need the original Unity-chan leg skin parts. We will cut out the shorts for use in our costume.
+Notice that the LowerBody itself has skin from the Unity-chan costume itself. We will cut out the shorts for use in our costume, since we have an Engage base skin already. We won't need the original Unity-chan leg skin parts.
 
 Select the LowerBody and choose Edit mode. We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) featrure
 
@@ -458,6 +458,39 @@ You should have something that looks like this with the shirt, hoodie, and pants
 While there are still parts of the costume we haven't fitted yet, this is enough for now. 
 
 We will be preparing our costume to try in the game in the next step.
+
+#### Parenting the costume pieces to meshGP.
+
+Note: Consider doing this step first out of all of the steps since it can actually help with organization.
+
+In Engage, the mesh pieces we have been working on belong under the meshGP object. We'll make change with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
+
+First, make sure you're in Object mode.
+
+Click on the Hoodie in either the viewport or the side panel. Then, find the meshGP object in the side panel, and control click on it. 
+
+Then, go to Object -> Parent -> Object (you may need to scroll up in the menu to see this option). 
+
+Notice in the side panel that the Hoodie is now under meshGP.
+
+Repeat the same for the Shirt and the Shorts.
+
+At the end, you should have a hierarchy that looks like this. 
+
+#### Applying the transformations
+
+Throughout the project, we've scaled, moved, and rotated objects to get them to fit. 
+
+Engage shading and physics work the best when things have default Transform values. 
+
+Click on the Hoodie, and then twirl open this menu on the side of the viewport. Notice that the values for location are not all 0, and the scale is 0.010 for all the axes. 
+
+Now, go to Object -> Apply -> All Transformations.
+
+Observe now that the location and rotation values are zeroed out, and the scale is all 1.000 across the board. 
+
+
+
 
 #### Ready to build in the game
 
