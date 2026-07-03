@@ -543,6 +543,15 @@ Show the relation between the MSBT and the XML fields.
 
 #### Continued refinement of the model
 
+#### What to watch out for when reloading the model in Unity
+
+#### Merging all the objects into one
+
+### oBody Creation.
+
+#### Spring bones section
+Copy the spring bones from Merrin's tail.
+
 #### Multi creation
 Possibly out of scope, and should be already created for the user.
 A separate "how to guide" may be more appropriate for multi-creation.
