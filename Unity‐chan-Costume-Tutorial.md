@@ -421,29 +421,39 @@ Now, let's work on fitting the shorts.
 
 Hide everything except the LowerBody for now. 
 
-Notice that the LowerBody itself has skin from the Unity-chan costume itself. We will cut out the shorts for use in our costume, since we have an Engage base skin already. We won't need the original Unity-chan leg skin parts.
+Notice that the LowerBody itself has skin from the Unity-chan costume itself. Orbit the camera around and confirm that there is, conveniently for us, a ring of vertices that just so happens to define the boundary between the shorts and the thighs.
 
-Select the LowerBody and choose Edit mode. We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) featrure
+Seeing this, we will cut out the shorts for use in our costume. Since we have an Engage base skin already. We won't need the original Unity-chan leg skin parts.
 
-Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg hole of the shorts. Use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect it.
+Select the LowerBody and choose Edit mode. Turn on X-Ray mode so we can get a better view of what's going on.
 
-To separate the shorts from the leg skin, we can use the Rip tool. With the ring still selected, press V, and then enter to confirm. Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
+We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) feature. 
 
-Even if we have mirror editing on, we still need to do this again to the other short leg. Repeat the above process with the other leg.
+Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg shorts. Ensure Proportional Scaling is off, and then use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect the ring.
+
+Notice that 
+
+To separate the shorts from the leg skin, we can use [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html). 
+
+With the ring around the leg still selected, go to Vertex -> Rip Vertices. Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
+
+Even if we have mirror editing on, we still need to do this again to the other short leg. So, repeat the above process with the other leg.
 
 #### Fitting the shorts: Separate
 
-With that done, we will now separate the shorts section into its own object.
+With that done, we will now separate the shorts section into its own object, like how the Hoodie and Shirt were separate.
 
 Press A twice quickly to deselect everything. Then, hover your mouse over the shorts and press L for the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
 
 You should see the shorts highlighted and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
 
-Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) the two parts. To do so, with the Shorts still selected, press P, and choose Selection. Notice that we now have a LowerBody and and LowerBody.001 object in the outliner.
+Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) the selected parts out. To do so, with the Shorts still selected, go to Mesh -> Separate -> Selection. 
+
+While nothing looks too different in the viewport, notice that we now have LowerBody and LowerBody.001 objects in the outliner.
 
 Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
-Hide the remaining LowerBody for now, and then using the techniques we discussed above, we will fit the pants so that they look right.
+Hide the remaining LowerBody for now, and then using the techniques we discussed above, we will fit the shorts so that they fit right.
 
 #### Fitting the shorts
 
