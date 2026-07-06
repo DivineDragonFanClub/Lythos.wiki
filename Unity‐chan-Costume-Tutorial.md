@@ -12,6 +12,7 @@ You will need to have these programs installed.
 1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a Blender plugin, for the 3D modeling portion.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), for the building portion.
 1. [something] for the Material editing portion.
+1. A text editor of your choice.
 
 ### Required Files
 
@@ -530,14 +531,57 @@ Introduction to the Divine Dragon Build tool.
 Talk about the setup needed to build a model bundle, assigning materials, addressables
 
 #### Making the costume an item: Item.xml
-Show the needed item xml line.
+First, we need to define an accessory Item that is associated with this costume.
 
-#### Making the costume available in the shop: Shop.xml
+Open `Item.xml`, and use the Find feature to search for the text `Name="アクセサリ"` (アクセサリ is accessory in English.)
+
+This will take you the section where the accessories are defined. You should see a lot of AIDs being defined. Scroll to the bottom.
+
+Scroll down until you find its <Data> section. In a vanilla game Item.xml file, `AID_まもりのせいそう` should be the last item.
+
+Now, copy and paste this line and paste it as the last entry.
+
+```<Param Out="" Aid="AID_UnityChanSunnySideUp" Name="MAID_UnityChanSunnySideUp" Help="MAID_H_UnityChanSunnySideUp" NameM="" HelpM="" NameF="" HelpF="" First="true" Amiibo="false" Asset="" CondtionCid="" CondtionSkills="" CondtionGender="2" Gid="" Price="69" Iron="0" Steel="0" Silver="0" Mask="1" />```
+
+This defines an item with AID `AID_UnityChanSunnySideUp`, for females (CondtionGender="2"), with two associated strings (MAID_UnityChanSunnySideUp, MAID_H_UnityChanSunnySideUp) which will be defined later.
+
+Now, we need to make this costume associated with the bundle we built.
 
 #### Linking costume for use on female characters: AssetTable.xml
 
+Open AssetTable.xml. For the AssetTable, the order in which we add entries matters.
+Search for the string `<Param Out="" PresetName="" Mode="2" Conditions="PID_ウマ;"`.
+
+Then underneath it, add the following two lines:
+
+This defines the zoomed-in costume model.
+
+And this defines the battle map model.
+
+The Conditions here dictate when this costume will be used. Notice how we have set AID_UnityChanSunnySideUp and 女装;.
+
+#### Making the item available in the shop
+
+
+
 #### MSBT
-Show the relation between the MSBT and the XML fields.
+Now, go to your mod's patches folder, and create a new folder called msbt, then create a folder called message.
+
+Then, create a folder called us, and then a folder called usen inside of that.
+
+Finally, using your text editor, create a new file in that folder called `accessories.txt`.
+
+Inside of it, put the following:
+
+```
+[MAID_UnityChanSunnySideUp]
+Unity Chan Sunny Side Up
+
+[MAID_H_UnityChanSunnySideUp]
+A tutorial costume.
+```
+
+Notice how the names of these entries are the same as what we defined in the Item.xml.
 
 #### Building and loading the mod
 
