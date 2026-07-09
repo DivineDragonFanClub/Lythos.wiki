@@ -326,35 +326,84 @@ Try to get the sides of your hoodie looking something like this, and we will be 
 
 Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo), rotate the viewport so that we are looking at the back of the model.
 
+<img alt="image" src="https://github.com/user-attachments/assets/2e100530-8245-4d8b-8494-454887c75141" />
+
 Notice that the body is sticking out of the hoodie a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
 
 We can use the [X-Ray](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/introduction.html#x-ray) mode to see all the vertices.
 
-Turn it on, and then select a vertex around here, and drag it out. Be careful not to select a vertex on the other side of the hoodie! You may need to move the camera a bit to get a clean view.
+You can find it in your top bar here.
+<img width="1281" height="130" alt="image" src="https://github.com/user-attachments/assets/ce214fef-f57b-46a5-ab37-0862f769237a" />
 
-Now select vertices in this area, and move them out of the body.
+If you do not see it, hover your mouse and scroll the mouse wheel until the button comes into view.
+
+Click it, and it should become blue to indicate it is activated.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d9781b6d-2aec-47aa-b512-7aa50cb2b4ae" />
+
+Notice now that we can see all the vertices for the hoodie. 
+
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/72c723ad-dd41-439e-ac86-49d304805e49" />
+
+Try clicking on a vertex that is clipping into the body, such as this one.
+<img width="317" height="115" alt="image" src="https://github.com/user-attachments/assets/d1a2e6a1-8d2c-4f1a-8329-09265d657b62" />
+
+You may find it hard to tell which vertex is actually selected. Reposition the camera so that you can get a better view.
+
+With an angle such of this one, use the `Select Circle` and select a few of the vertices that are clipping out.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6890ed29-f37c-4474-93bf-4a1eeb5573f7" />
+
+Making sure you have Proportional Editing turned on, use `G` to move the vertices. Constrain the movement to be along the Y axis by pressing the Y key while this is hapepning.
+
+<img alt="image" src="https://github.com/user-attachments/assets/5e97fba2-0c5a-49f8-a754-034183d78b2d" />
+
+Now, move them out of the body.
 
 Afterwards, you can turn off X-Ray. 
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6c5139cc-c380-4d7d-9a25-617dd9c1921a" />
+
+The hoodie should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out our changes. 
+
+When you're ready to move on, continue to the next step.
 
 #### Fitting the hoodie and the shirt
 
-Now, turn on the shirt again. You may notice that it clips out of the hoodie in some places. To edit the mesh for an object, you must first chose Object mode, then click the piece you want, then click edit mode.
+Switch back to Object Mode. 
 
-Using the techniques we went over above, get the shirt fitting something like this and to your liking. If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. If the hoodie is in your way, you can hide it with the eye button temporarily. 
+Then, turn on the shirt again via the side panel.
+
+Depending on how you fit your shirt and hoodie, you may notice that the shirt clips out of the hoodie in some places, or the shirt and the hoodie don't properly cover the skin. 
+
+In my case, we can see that from angles, there is some exposed skin from the shirt being incompletely modeled.
+<img alt="image" src="https://github.com/user-attachments/assets/6c1e29e1-e18d-4679-af13-4a75d847afed" />
+
+Using the techniques we went over above, get the shirt fitting something like this and to your liking. 
+
+If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. 
+
+Remember to use Proportional Editing and the mirror editing option. When moving vertices with `G`, remember that you can use the X, Y, Z to constrain your movements so they are predictable.
+
+If the hoodie is in your way, you can hide it with the eye button temporarily. 
 
 At the end, the shirt and the hoodie should look something like this.
+
+In my case, I edited the hoodie to fit more tightly around her torso.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
 
 #### Checking how well the costume fits with an animation
 
 By the end of this section, we will be able to play an animation with our costume on the character to check how well it is fitting.
 
-We included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here.
+For this tutorial, we included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here (unfortunately this doesn't exist yet!).
 
 First, we need to select the bones for body. We previously hid them, so we'll need to unhide them.
 
 First make sure you're in Object mode. Then click on `uBody_Base0AF_c000` in the side panel, and click the eye icon.
+<img alt="image" src="https://github.com/user-attachments/assets/4b04476c-d2dd-44a4-938e-92fe89c18490" />
 
 You should see the bones now, which look like thin pyramids with a sphere on them.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/e35f69f0-7913-4c3c-a054-1d06b459feaa" />
 
 Then, click the Data button (it looks like a little green person). Then in the Pose section, choose Pose Position.
 
