@@ -397,15 +397,23 @@ By the end of this section, we will be able to play an animation with our costum
 
 For this tutorial, we included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here (unfortunately this doesn't exist yet!).
 
-First, we need to select the bones for body. We previously hid them, so we'll need to unhide them.
+To be able to play the animations, we first need to be able to select the bones for body. We previously hid them, so we'll need to unhide them.
 
 First make sure you're in Object mode. Then click on `uBody_Base0AF_c000` in the side panel, and click the eye icon.
 <img alt="image" src="https://github.com/user-attachments/assets/4b04476c-d2dd-44a4-938e-92fe89c18490" />
 
 You should see the bones now, which look like thin pyramids with a sphere on them.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/e35f69f0-7913-4c3c-a054-1d06b459feaa" />
+<img alt="image" src="https://github.com/user-attachments/assets/e35f69f0-7913-4c3c-a054-1d06b459feaa" />
 
 Then, click the Data button (it looks like a little green person). Then in the Pose section, choose Pose Position.
+<img width="805" height="562" alt="image" src="https://github.com/user-attachments/assets/64abeb70-3a03-403d-8317-1127ea2412e5" />
+
+Now, check the bottom of your screen for a collapsed section that looks like this:
+<img width="1113" height="107" alt="image" src="https://github.com/user-attachments/assets/7888f55a-8c99-489c-a009-c46f420eb856" />
+
+If you don't see a section down there, you can make one yourself by right clicking right above the help bar and choosing Horizontal Split. 
+
+Choose the Dope Sheet, then switch to Action Editor.
 
 You can expand the bottom section by putting your mouse between that section and the viewport and dragging up. 
 
