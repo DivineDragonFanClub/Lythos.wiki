@@ -343,9 +343,10 @@ Click it, and it should become blue to indicate it is activated.
 
 Notice now that we can see all the vertices for the hoodie. 
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/72c723ad-dd41-439e-ac86-49d304805e49" />
+<img alt="image" src="https://github.com/user-attachments/assets/72c723ad-dd41-439e-ac86-49d304805e49" />
 
 Try clicking on a vertex that is clipping into the body, such as this one.
+
 <img width="317" height="115" alt="image" src="https://github.com/user-attachments/assets/d1a2e6a1-8d2c-4f1a-8329-09265d657b62" />
 
 You may find it hard to tell which vertex is actually selected. Reposition the camera so that you can get a better view.
@@ -361,7 +362,7 @@ Making sure you have Proportional Editing turned on, use `G` to move the vertice
 Now, move them out of the body.
 
 Afterwards, you can turn off X-Ray. 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/6c5139cc-c380-4d7d-9a25-617dd9c1921a" />
+<img alt="image" src="https://github.com/user-attachments/assets/6c5139cc-c380-4d7d-9a25-617dd9c1921a" />
 
 The hoodie should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out our changes. 
 
@@ -389,7 +390,7 @@ If the hoodie is in your way, you can hide it with the eye button temporarily.
 At the end, the shirt and the hoodie should look something like this.
 
 In my case, I edited the hoodie to fit more tightly around her torso.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
+<img alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
 
 #### Checking how well the costume fits with an animation
 
@@ -405,29 +406,55 @@ First make sure you're in Object mode. Then click on `uBody_Base0AF_c000` in the
 You should see the bones now, which look like thin pyramids with a sphere on them.
 <img alt="image" src="https://github.com/user-attachments/assets/e35f69f0-7913-4c3c-a054-1d06b459feaa" />
 
-Then, click the Data button (it looks like a little green person). Then in the Pose section, choose Pose Position.
+Then, click the Data button (it looks like a little green person). Then in the Pose section, choose `Pose Position`.
 <img width="805" height="562" alt="image" src="https://github.com/user-attachments/assets/64abeb70-3a03-403d-8317-1127ea2412e5" />
 
-Now, check the bottom of your screen for a collapsed section that looks like this:
+Now we need to open the [Action Editor](https://docs.blender.org/manual/en/latest/editors/dope_sheet/modes/action.html) to play our animation.
+
+Depending on the state of your UI, you will need to take different steps to open the editor.
+
+First, check the bottom of your screen for a collapsed section that looks like this:
+
 <img width="1113" height="107" alt="image" src="https://github.com/user-attachments/assets/7888f55a-8c99-489c-a009-c46f420eb856" />
 
 If you don't see a section down there, you can make one yourself by right clicking right above the help bar and choosing Horizontal Split. 
 
-Choose the Dope Sheet, then switch to Action Editor.
+1. Right click here
+<img alt="image" src="https://github.com/user-attachments/assets/ef97d104-cccd-4617-88a9-35805631ebcf" />
+
+2. Choose "Horizontal Split"
+<img alt="image" src="https://github.com/user-attachments/assets/5def2002-6ae1-4be4-ac47-d7e26e7a0a7d" />
+
+3. Choose a line to split it at, and you'll see something like this.
+<img width="699" height="429" alt="image" src="https://github.com/user-attachments/assets/497d67fc-fd6f-4a4d-bf13-0d35595a547b" />
+
+4. You can put your mouse between the two windows to adjust its size, similar to where you put the mouse in step 1. 
+
+Click the button in the upper left corner of that window,  Sheet, then switch to Action Editor.
 
 You can expand the bottom section by putting your mouse between that section and the viewport and dragging up. 
 
-After this, click on this button in the corner, choose Dope Sheet, then in this section choose Action Editor. Finally in this dropdown, choose (animation name). 
+After this, click on this button in the corner, look under the Animation section, and choose `Dope Sheet`.
 
-You should see the base body snap into a position.
+<img width="422" height="342" alt="image" src="https://github.com/user-attachments/assets/b490e927-65a5-45bc-af0a-9e010386a893" />
 
-Now, by scrubbing the Timeline in the action editor, we can see the character moving.
+Then click `Dope Sheet`, and in this menu, choose `Action Editor`.
 
-Notice that the costume is not moving with the body, but is just floating in place. 
+<img width="389" height="292" alt="image" src="https://github.com/user-attachments/assets/6ae90a6a-42f4-4a07-94f8-97f5edacae1b" />
 
-So, although the body moves, the clothing pieces does not.
+Finally click the button next to the `+ New` button, and in this dropdown, choose the first item, labelled `uAnim_Drg0AF-Sw1_c000_Attack1`.
 
-A few things are needed before clothing pieces will move with the body.
+<img alt="image" src="https://github.com/user-attachments/assets/20f1405a-9665-45ed-b321-09b0012ea1f2" />
+
+You should see the base body snap into position.
+<img alt="image" src="https://github.com/user-attachments/assets/65b14098-9c01-47fc-884d-711b5d27df6d" />
+
+Now, by clicking and dragging the blue line in the Timeline in the action editor, we can see the base body moving.
+<img alt="image" src="https://github.com/user-attachments/assets/3ebd3f9b-549d-4b14-a516-3fe0d3196e82" />
+
+However, noticed that the costume is not moving with the body. It is just floating in place. 
+
+We need to do a few more things before the clothing pieces will move with the body.
 
 #### How the body moves
 
