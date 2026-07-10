@@ -590,48 +590,100 @@ This selects the ring that forms the leg shorts.
 
 <img alt="image" src="https://github.com/user-attachments/assets/28828668-c983-429e-af82-e5cc5d661f9e" />
 
-Ensure Proportional Scaling is off, and then use `G` to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect the ring. Use the Esc key to cancel this move.
+Ensure Proportional Scaling is off, and then use `G` to check that you've selected this correctly. Try moving it up a bit at an angle. If your selection doesn't move like this, make sure that you did not deselect the ring. Use the Esc key to cancel this move.
 
-<img alt="image" src="https://github.com/user-attachments/assets/79b4c818-9d26-4807-94fd-f674570c8566" />
+<img alt="image" src="https://github.com/user-attachments/assets/ea8641ab-e440-4e5b-a24f-c2c9218da2e0" />
 
-Notice that there's some "smearing" since the shorts are still connected to the thighs.
+Notice that there's some "smearing"; we can see a bit of a blend of the shorts color and the skin color when moving. This is because the shorts are still connected to the thighs. 
 
-To separate the shorts from the thighs, we can use [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html). 
+To separate the shorts from the thighs, we can use the [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html) command.
 
 With the ring around the leg still selected, go to Vertex -> Rip Vertices. Then, hit enter twice in a row.
 <img alt="image" src="https://github.com/user-attachments/assets/cde17b63-19cb-41b3-acdb-b98003f5bbe4" />
 
-Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
+Using G now, try moving the selected ring again. You'll notice that the shorts and the skin are no longer joined.
+<img alt="image" src="https://github.com/user-attachments/assets/14cd2c97-f7a0-40f7-b86c-7057e2a69c5f" />
 
 Even if we have mirror editing on, we still need to do this again to the other short leg. So, repeat the above process with the other leg.
+
+<img alt="image" src="https://github.com/user-attachments/assets/5f735229-71ca-4381-972d-be6346ffc820" />
 
 #### Fitting the shorts: Separate
 
 With that done, we will now separate the shorts section into its own object, like how the Hoodie and Shirt were separate.
 
-Press A twice quickly to deselect everything. Then, hover your mouse over the shorts and press L for the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
+Press A twice quickly in a row to deselect everything. 
 
-You should see the shorts highlighted and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
+Then, click on a vertex that's on the shorts, and go to Select -> Select Linked -> Linked. This triggers the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
 
-Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) the selected parts out. To do so, with the Shorts still selected, go to Mesh -> Separate -> Selection. 
+<img width="834" height="454" alt="image" src="https://github.com/user-attachments/assets/e81b312b-d68d-4705-ab61-b80cc530d555" />
 
-While nothing looks too different in the viewport, notice that we now have LowerBody and LowerBody.001 objects in the outliner.
+You should see the shorts vertices selected and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
+
+<img alt="image" src="https://github.com/user-attachments/assets/2f675c20-dcf5-4ccb-b270-728460eb5d22" />
+
+Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) the selected parts out. To do so, with the Shorts still selected, go to Mesh -> Separate -> Selection, and choose it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6b7b60ae-201d-4689-90f9-6c5c38417072" />
+
+Notice that we now have LowerBody and LowerBody.001 objects in the outliner.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9456df7c-bb01-4ede-9f4a-e4cb358b9723" />
 
 Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
-Hide the remaining LowerBody for now, and then using the techniques we discussed above, we will fit the shorts so that they fit right.
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/1ca964ac-35f9-4ea2-917e-40eaeb92dcd3" />
+
+<img width="804" height="108" alt="image" src="https://github.com/user-attachments/assets/f12eb03a-feba-4a87-bc15-4c8301a58d50" />
+
+Hide the old LowerBody for now. Using the techniques we discussed above, we will modifiy the shorts so that they fit right.
 
 #### Fitting the shorts
 
+Using the eye button, turn on the various parts of the costume that we previously hid, along with the Engage skin.
+
+Change the bones back to Rest position.
+
 Your window should look something like this now.
 
-After you get the shorts in a decent position, update its armature modifier and do a weight transfer as we did before.
+<img alt="image" src="https://github.com/user-attachments/assets/cf4a9be0-3f6c-4301-b905-7fbed00e45d3" />
 
-Don't worry too much if the pants look a little weird in the animations - it will be mostly covered by the hoodie anyway.
+Notice that there is some clipping out of the Hoodie. Hide the hoodie and orbit the camera behind the model.
+
+<img alt="image" src="https://github.com/user-attachments/assets/7be6a5af-15f0-4f62-99eb-f8ce64e5c92c" />
+
+You'll notice that it doesn't quite fit right yet. 
+
+Turn on the Mirror editing X symmetry, and try to edit the shorts.
+
+Notice that it isn't quite editing symmetrically. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/437b29e8-be23-4e06-ad1a-8af901cacf18" />
+
+This is because the shorts are just slightly off such that we can't use this tool. Luckily, the two sides are pretty close in shape, we can use the [Symmetrize](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/symmetrize.html) tool to help fix this.
+
+Use the `A` key to select all of the vertices in the shorts, then choose Mesh -> Symmetrize
+
+<img alt="image" src="https://github.com/user-attachments/assets/b0ece9fe-eee8-412a-950f-e0d347d07f6d" />
+
+Now, when we edit, the edits will be applied to both sides.
+
+Using the techniques we went over above, make the pants fit better.
+
+You may find proportional editing and X-Ray helpful for this task. Make sure to show the Hoodie every now and then to make sure the shorts aren't clipping out. If necessary, you may adjust the Hoodie a bit so that the shorts don't clip out.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9148442c-5182-4aed-afe2-93b6411be095" />
+
+After you get the shorts in a decent shape, update its armature modifier, delete its existing vertex groups, and do a weight transfer as we did before.
+
+Don't worry too much if the shorts look a little weird in the animations. It will be mostly covered by the hoodie anyway.
+<img src="https://github.com/user-attachments/assets/c1cb703e-175e-4968-b734-80dfd9984a52" />
 
 You should have something that looks like this with the shirt, hoodie, and pants. 
 
-While there are still parts of the costume we haven't fitted yet, this is enough for now. 
+<img alt="image" src="https://github.com/user-attachments/assets/b00fbd65-cc77-4971-9eaf-6a97984159fc" />
+
+While there are still parts of the costume we haven't fitted yet, this is enough for now and we should check how the costume looks in game.
 
 We will be preparing our costume to try in the game in the next step.
 
@@ -639,7 +691,7 @@ We will be preparing our costume to try in the game in the next step.
 
 Note: Consider doing this step first out of all of the steps since it can actually help with organization.
 
-In Engage, the mesh pieces we have been working on belong under the meshGP object. We'll make change with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
+In Engage, the mesh pieces we have been working on belong under the `meshGP` object. We'll make change with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
 
 First, make sure you're in Object mode.
 
@@ -647,11 +699,12 @@ Click on the Hoodie in either the viewport or the side panel. Then, find the mes
 
 Then, go to Object -> Parent -> Object (you may need to scroll up in the menu to see this option). 
 
-Notice in the side panel that the Hoodie is now under meshGP.
+Notice in the side panel that the Hoodie is now under meshGP. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
 
 Repeat the same for the Shirt and the Shorts.
 
 At the end, you should have a hierarchy that looks like this. 
+<img width="735" height="211" alt="image" src="https://github.com/user-attachments/assets/dae95b7a-5f49-482e-8a05-3727631c3707" />
 
 #### Applying the transformations
 
@@ -661,29 +714,41 @@ Engage shading and physics work the best when things have default Transform valu
 
 Click on the Hoodie, and then twirl open this menu on the side of the viewport. Notice that the values for location are not all 0, and the scale is 0.010 for all the axes. 
 
-Now, go to Object -> Apply -> All Transformations.
+<img alt="image" src="https://github.com/user-attachments/assets/0cdd3f2a-5570-437e-9143-322e616642dc" />
 
-Observe now that the location and rotation values are zeroed out, and the scale is all 1.000 across the board. 
+Now, go to Object -> Apply -> All Transforms.
 
-Do the same for the other pieces of the costume we have been working on.
+<img alt="image" src="https://github.com/user-attachments/assets/c3020ad0-b7e6-4045-80ab-e2549f272cee" />
+
+Observe now that the location and rotation values are zeroed out, and the scale is all 1.000 across the board. It's expected that the Dimensions are not zero here.
+
+<img alt="image" src="https://github.com/user-attachments/assets/bb1761fd-f2cf-421c-9a8d-6af69e78b7e2" />
+
+Do the same for the Shirt and Shorts we have been working on.
 
 #### Exporting the costume
 
 Recall how we brought in the Unity-chan costume from the FBX file. Now we will be exporting an FBX file for use in Unity.
 
-First, hide all the objects that aren't the uBody_Base0AF_c000 object. Double check that everything underneath it, including the bones, are visible.
+First, hide all the objects that aren't in the `Body_Base0AF_c000` object. Double check that everything underneath it, including the bones, are visible. Also, set the bones back to Rest position.
+
+You should see something like this now:
+<img alt="image" src="https://github.com/user-attachments/assets/849bd2d6-0430-4bd0-bda7-3a7171e7a7c6" />
 
 Then, go to File -> Export -> FBX
+
+<img width="492" height="489" alt="image" src="https://github.com/user-attachments/assets/cfbadb9f-c691-4405-8432-669754fe9b2d" />
 
 Under Include, choose Visible Objects.
 
 For scale, type in 0.01.
 
-Uncheck animation.
+Make sure animation is not checked.
 
 Your settings should look like this:
+<img width="282" height="656" alt="image" src="https://github.com/user-attachments/assets/162f22de-1a5d-4cae-9005-ee11ea5994d8" />
 
-Then export the FBX.
+Choose a place to save this file, then click export the FBX.
 
 We are now ready for the Unity steps.
 
