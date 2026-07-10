@@ -406,8 +406,8 @@ First make sure you're in Object mode. Then click on `uBody_Base0AF_c000` in the
 You should see the bones now, which look like thin pyramids with a sphere on them.
 <img alt="image" src="https://github.com/user-attachments/assets/e35f69f0-7913-4c3c-a054-1d06b459feaa" />
 
-Then, click the Data button (it looks like a little green person). Then in the Pose section, choose `Pose Position`.
-<img width="805" height="562" alt="image" src="https://github.com/user-attachments/assets/64abeb70-3a03-403d-8317-1127ea2412e5" />
+Then, click the Data button (it looks like a little green person running). Then in the Pose section, choose `Pose Position`.
+<img alt="image" src="https://github.com/user-attachments/assets/64abeb70-3a03-403d-8317-1127ea2412e5" />
 
 Now we need to open the [Action Editor](https://docs.blender.org/manual/en/latest/editors/dope_sheet/modes/action.html) to play our animation.
 
@@ -415,7 +415,7 @@ Depending on the state of your UI, you will need to take different steps to open
 
 First, check the bottom of your screen for a collapsed section that looks like this:
 
-<img width="1113" height="107" alt="image" src="https://github.com/user-attachments/assets/7888f55a-8c99-489c-a009-c46f420eb856" />
+<img alt="image" src="https://github.com/user-attachments/assets/7888f55a-8c99-489c-a009-c46f420eb856" />
 
 If you don't see a section down there, you can make one yourself by right clicking right above the help bar and choosing Horizontal Split. 
 
@@ -488,7 +488,7 @@ Making sure that base body `uBody_Base0AF_c000_Skin` is selected, switch to `Wei
 <img width="405" height="433" alt="image" src="https://github.com/user-attachments/assets/69134b68-bb6d-49f1-ba59-1ad19e259823" />
 
 Now, make sure `c_hip_jnt` is selected in the `Vertex Groups` panel. 
-<img width="1988" height="1118" alt="image" src="https://github.com/user-attachments/assets/0a5ffa24-179b-4911-a08b-3c2722e2916f" />
+<img alt="image" src="https://github.com/user-attachments/assets/0a5ffa24-179b-4911-a08b-3c2722e2916f" />
 
 Notice how some areas light up in a gradient of colors. These are the vertices that will move with that bone.
 
@@ -522,7 +522,7 @@ We will reuse the weights that the Engage base body has.
 
 First, we need to set the Engage body back to Rest pose. To do so, click on the bones in Object mode, and in the Running Person tab, choose Rest Position.
 
-<img width="807" height="543" alt="image" src="https://github.com/user-attachments/assets/c796f6af-4f4e-4068-8dfe-a601173d2509" />
+<img alt="image" src="https://github.com/user-attachments/assets/c796f6af-4f4e-4068-8dfe-a601173d2509" />
 
 Find the SENT tab and click it. If you can't see this side bar, first press the `N` key.
 <img width="367" height="614" alt="image" src="https://github.com/user-attachments/assets/efad01af-d859-49a1-8905-0689472bec05" />
