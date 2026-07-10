@@ -632,9 +632,9 @@ Notice that we now have LowerBody and LowerBody.001 objects in the outliner.
 
 Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/1ca964ac-35f9-4ea2-917e-40eaeb92dcd3" />
+<img alt="image" src="https://github.com/user-attachments/assets/1ca964ac-35f9-4ea2-917e-40eaeb92dcd3" />
 
-<img width="804" height="108" alt="image" src="https://github.com/user-attachments/assets/f12eb03a-feba-4a87-bc15-4c8301a58d50" />
+<img alt="image" src="https://github.com/user-attachments/assets/f12eb03a-feba-4a87-bc15-4c8301a58d50" />
 
 Hide the old LowerBody for now. Using the techniques we discussed above, we will modifiy the shorts so that they fit right.
 
