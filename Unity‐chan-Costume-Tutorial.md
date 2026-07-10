@@ -630,7 +630,7 @@ Notice that we now have LowerBody and LowerBody.001 objects in the outliner.
 
 <img alt="image" src="https://github.com/user-attachments/assets/9456df7c-bb01-4ede-9f4a-e4cb358b9723" />
 
-Switch to Object mode, and click .001. Double click on it and rename it to Shorts, then press Enter to confirm.
+Switch to Object mode, and click on LowerBody.001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
 <img alt="image" src="https://github.com/user-attachments/assets/1ca964ac-35f9-4ea2-917e-40eaeb92dcd3" />
 
