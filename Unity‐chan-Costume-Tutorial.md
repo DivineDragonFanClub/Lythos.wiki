@@ -31,7 +31,7 @@ This is what it should look like right after it opens in Blender.
 
 #### Camera Control Basics
 
-You can [orbit](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#orbit) the camera by clicking the middle mouse button and moving the mouse.
+You can [orbit](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#orbit) the camera by clicking and holding the middle mouse button, and then moving the mouse.
 <img alt="image" src="https://github.com/user-attachments/assets/1e84168b-1807-498a-9204-42fed5a3f756" />
 
 You can [pan](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#pan) the camera by pressing the shift key and then clicking the middle mouse button, and moving the mouse.
@@ -90,11 +90,9 @@ The **Shirt** isn't a great fit right now. It's a floating over the base body, a
 Move your mouse over to the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) the click the green circle until you're looking at the model straight on. It should show -Y. 
 <img width="103" height="97" alt="image" src="https://github.com/user-attachments/assets/5d772eea-e64d-43f7-bd2e-3edf3187fc04" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/900d2fa6-6bf6-4d71-9aac-93024b641f9c" />
-
 Now, select the **Shirt** by left clicking on it in the viewport. Notice that is it highlighted in orange, and the object saying **Shirt** is also highlighted in the side panel.
 
-<img alt="image" src="https://github.com/user-attachments/assets/f4031e4f-e70d-44ef-abcf-3ee4113ce965" />
+<img alt="image" src="https://github.com/user-attachments/assets/900d2fa6-6bf6-4d71-9aac-93024b641f9c" />
 
 In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of `G` as standing for _Grab_. 
 
