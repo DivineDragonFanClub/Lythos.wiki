@@ -452,51 +452,109 @@ You should see the base body snap into position.
 Now, by clicking and dragging the blue line in the Timeline in the action editor, we can see the base body moving.
 <img alt="image" src="https://github.com/user-attachments/assets/3ebd3f9b-549d-4b14-a516-3fe0d3196e82" />
 
-However, noticed that the costume is not moving with the body. It is just floating in place. 
+However, notice that the costume is not moving with the body. It is just floating in place. 
 
 We need to do a few more things before the clothing pieces will move with the body.
 
-#### How the body moves
+#### Why the base body moves
 
-Here's some explanation about what will be happening next, but you can skip ahead if you just want to get things working.
+Here's some explanation about how animations work. If you just want to get things working, you can skip ahead.
 
-Click on the Skin object, and then the blue wrench. These are the modifiers. Notice that there is a modifier here Armature. It tells the skin object that it should react to the bones in Object if they move.
+First, click on the `uBody_Base0AF_c000_Skin` object, and then the blue wrench. 
 
-Now click on the green triangle with squares. These are the vertex groups. Notice that the if you flip open the bones, you will see the same names as list of names in the vertex group. Click on the skin, then switch to Weight Paint mode. You will see the body turns blue. Now, click on [vertex group name]. Notice how those areas light up in a gradient of colors. These are the vertices that will move with that bone.
+<img width="805" height="650" alt="image" src="https://github.com/user-attachments/assets/35c52e5a-3a90-43f5-a9f3-77a4cd4784c0" />
 
-If you check the weight painting for the Hoodie or Shirt, you will see that it has none.
+This will show the [modifiers](https://docs.blender.org/manual/en/latest/modeling/modifiers/index.html) currently applied to this object.. 
 
-These two pieces - the modifier, and the weight paint are both required for our costume to move.
+Notice that there is a modifier here, named `Armature`. It has an icon tha tlooks like a little person.
+<img width="24" height="25" alt="image" src="https://github.com/user-attachments/assets/6661a345-5726-435e-8368-5de62cee29d8" />
+
+This modifier has an `Object` property, set to `uBody_Base0AF_c000`. This tells this skin object that it should react to the bones in that object when they move.
+
+Now click on the green triangle with squares. If you don't see this icon, make sure you still have `uBody_Base0AF_c000_Skin` selected.
+
+<img width="807" height="517" alt="image" src="https://github.com/user-attachments/assets/4f968f71-c351-428c-9521-a47720745a9e" />
+
+These are the vertex groups. 
+
+Notice that the if you flip open the bones, you will see the same names as list of names in the vertex group.
+
+<img width="804" height="898" alt="image" src="https://github.com/user-attachments/assets/72ce4a2c-1819-4dae-92d6-67704df3721d" />
+
+Let's visualize these vertex groups.
+
+Making sure that base body `uBody_Base0AF_c000_Skin` is selected, switch to `Weight Paint` mode. 
+
+<img width="405" height="433" alt="image" src="https://github.com/user-attachments/assets/69134b68-bb6d-49f1-ba59-1ad19e259823" />
+
+Now, make sure `c_hip_jnt` is selected in the `Vertex Groups` panel. 
+<img width="1988" height="1118" alt="image" src="https://github.com/user-attachments/assets/0a5ffa24-179b-4911-a08b-3c2722e2916f" />
+
+Notice how some areas light up in a gradient of colors. These are the vertices that will move with that bone.
+
+Switch back to Object Mode, click on the Hoodie. On the Vertex Groups page, notice how none of these groups are named anything similar to what the the base body's names were. This is because these were created in reference to Unity-chan's bones, not Engage's bones.
+
+In fact, if we go and check the modifiers for the Hoodie,
+
+<img width="805" height="676" alt="image" src="https://github.com/user-attachments/assets/7537e1c2-ffc9-4800-a503-31964118475b" />
+
+we'll find that it's not even using the right armature. `Character1_Reference` is Unity-chan's bones.
+
+These two different pieces - the modifier pointing to the right armature, and the right vertex groups, are both required for our costume to move.
 
 #### Assigning the Armature and clearing the existing vertex groups
 
-In Object mode, select the Hoodie and go to the modifier tab. There is an armature already. Right now, it's still assigned to the Unity-chan modifier. Click on Object and switch the Object to `uBody_Base0AF_c000`.
+In Object mode, make sure the Hoodie is selected, and the modifier tab is open. There is an armature already, but right now, it's still assigned to the Unity-chan modifier. Click on Object and switch the Object to `uBody_Base0AF_c000`.
 
-Then, go to the Data tab, and under Vertex Groups, choose Delete All Groups. These are the vertex groups for Unity-chan's original rig which are no longer needed.
+<img width="805" height="462" alt="image" src="https://github.com/user-attachments/assets/c071d955-442d-4aea-bae1-31af208ef1f3" />
+
+Then, go to the Data tab, and under `Vertex Groups`, choose `Delete All Groups`. These are the vertex groups for Unity-chan's original rig which are no longer needed.
+
+<img width="804" height="539" alt="image" src="https://github.com/user-attachments/assets/78998dec-0624-4049-a341-71211126ce93" />
 
 Do the same for the shirt.
 
-We now have the armatures set up.
-
-#### Weight transfer
+We now have the armatures set up, but we have no weight painting.
 
 We will reuse the weights that the Engage base body has.
 
-First, we need to set the Engage body back to Rest pose.
+#### Weight transfer
 
-Find the SENT tab and click it, then open Robust Weight Transfer.
+First, we need to set the Engage body back to Rest pose. To do so, click on the bones in Object mode, and in the Running Person tab, choose Rest Position.
 
-For the source, choose Skin. 
+<img width="807" height="543" alt="image" src="https://github.com/user-attachments/assets/c796f6af-4f4e-4068-8dfe-a601173d2509" />
+
+Find the SENT tab and click it. If you can't see this side bar, first press the `N` key.
+<img width="367" height="614" alt="image" src="https://github.com/user-attachments/assets/efad01af-d859-49a1-8905-0689472bec05" />
+
+then open Robust Weight Transfer.
+<img width="249" height="394" alt="image" src="https://github.com/user-attachments/assets/af61a130-b050-4754-b458-ccbb610b325d" />
+
+For the source, choose `uBody_Base0AF_c000`.
+<img width="310" height="295" alt="image" src="https://github.com/user-attachments/assets/04dda0d3-88ea-4a32-85f1-4fafdec96e39" />
 
 Then, select the Hoodie and click Transfer Weights. If this button is grayed out, make sure you are in Object mode, and not edit mode.
+
+Notice that in the Vertex Groups section, the Hoodie now has bone names from Engage's skeleton.
+<img alt="image" src="https://github.com/user-attachments/assets/3c62c7e4-d09a-464e-8e82-398a201e4dc2" />
 
 Do the same for the shirt.
 
 Now, select the bones again and choose pose mode.
 
-The costume now moves with the body as you scrub through the timeline.
+<img src="https://github.com/user-attachments/assets/86ea1bea-bc0e-4676-9066-4a9fc7ae52e8" />
 
-Go to weight paint mode, and notice that the hoodie and shirt now has weight painting as well.
+The costume now moves with the body as you scrub through the timeline.
+<img alt="image" src="https://github.com/user-attachments/assets/d13036d6-7f80-4ff3-b3bd-5aaa181f5b96" />
+
+You can click this button and try out how other animations look.
+
+<img alt="image" src="https://github.com/user-attachments/assets/3a5b7565-4575-41dd-bc56-40549b51a2fe" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/2bb74d8d-4c1b-46bb-a77b-46f259be9070" />
+
+With the Hoodie selected, go to weight paint mode, and notice that the hoodie now has weight painting with the Engage bones.
+<img alt="image" src="https://github.com/user-attachments/assets/5fbf8f39-5c73-4722-b2c5-4973940e0803" />
 
 Before we move on to testing in game, let's get the costume in a decent shape by finishing off with the shorts.
 
