@@ -547,7 +547,7 @@ Now, select the bones again and choose pose mode.
 The costume now moves with the body as you scrub through the timeline.
 <img alt="image" src="https://github.com/user-attachments/assets/d13036d6-7f80-4ff3-b3bd-5aaa181f5b96" />
 
-You can click this button and try out how other animations look.
+You can click this button and try out how other animations look. There may be some clipping but this is a good start.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3a5b7565-4575-41dd-bc56-40549b51a2fe" />
 
@@ -564,21 +564,44 @@ Now, let's work on fitting the shorts.
 
 Hide everything except the LowerBody for now. 
 
-Notice that the LowerBody itself has skin from the Unity-chan costume itself. Orbit the camera around and confirm that there is, conveniently for us, a ring of vertices that just so happens to define the boundary between the shorts and the thighs.
+To quickly hide everything, use the shortcut Shift-H.
 
-Seeing this, we will cut out the shorts for use in our costume. Since we have an Engage base skin already. We won't need the original Unity-chan leg skin parts.
+Then, find the LowerBody object in the side panel, and select it. Then click its eye.
 
-Select the LowerBody and choose Edit mode. Turn on X-Ray mode so we can get a better view of what's going on.
+You should see something like this.
+<img alt="image" src="https://github.com/user-attachments/assets/5076e245-1637-4769-aa09-e204c8cbd347" />
+
+Make sure the LowerBody is selected, then switch to Edit mode.
+
+Notice that the LowerBody itself has skin from the Unity-chan costume itself. 
+
+Orbit the camera around a bit. Conveniently for us, a ring of vertices that just so happens to define the boundary between the shorts and the thighs.
+
+<img width="473" height="122" alt="image" src="https://github.com/user-attachments/assets/b490e715-83cc-427d-b21e-979b871fe5bd" />
+
+We will cut out the shorts for use in our costume. Since we have an Engage base skin already, we don't need the original Unity-chan leg skin parts.
+
+Turn on X-Ray mode so we can get a better view of what's going on.
 
 We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) feature. 
 
-Alt/option click on this edge which is the visual boundary between the shorts and the leg. This selects the ring that forms the leg shorts. Ensure Proportional Scaling is off, and then use G to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect the ring.
+Alt/option click on an edge which is the visual boundary between the shorts and the leg. 
+This selects the ring that forms the leg shorts.
 
-Notice that 
+<img alt="image" src="https://github.com/user-attachments/assets/28828668-c983-429e-af82-e5cc5d661f9e" />
 
-To separate the shorts from the leg skin, we can use [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html). 
+Ensure Proportional Scaling is off, and then use `G` to check that you've selected this correctly. If your selection doesn't move like this, make sure that you did not deselect the ring. Use the Esc key to cancel this move.
 
-With the ring around the leg still selected, go to Vertex -> Rip Vertices. Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
+<img alt="image" src="https://github.com/user-attachments/assets/79b4c818-9d26-4807-94fd-f674570c8566" />
+
+Notice that there's some "smearing" since the shorts are still connected to the thighs.
+
+To separate the shorts from the thighs, we can use [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html). 
+
+With the ring around the leg still selected, go to Vertex -> Rip Vertices. Then, hit enter twice in a row.
+<img alt="image" src="https://github.com/user-attachments/assets/cde17b63-19cb-41b3-acdb-b98003f5bbe4" />
+
+Using G now, try moving the selected ring. You'll notice that the shorts and the skin are no longer joined.
 
 Even if we have mirror editing on, we still need to do this again to the other short leg. So, repeat the above process with the other leg.
 
