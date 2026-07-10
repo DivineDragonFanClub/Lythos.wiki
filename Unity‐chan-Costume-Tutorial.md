@@ -18,7 +18,7 @@ You will need to have these programs installed.
 
 1. An Engage female base body.
 2. The Unity Chan costume files.
-3. Mod bootstrap files
+3. Mod bootstrap files? (provide XML files?)
 
 ### Modeling
 
