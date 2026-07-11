@@ -732,9 +732,86 @@ Choose a place to save this file, then click export the FBX.
 
 We are now ready for the Unity steps.
 
-#### Ready to build in Unity.
+### Ready to build in Unity
 
-If you haven't already, set up Unity using the guide described here.
+If you haven't already, set up Unity by following this [guide](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding). Also install the Engage modding [template](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding#installing-the-template).
+
+#### Making a fresh project
+
+Open the `Unity Hub` program.
+
+Click the blue `+ New Project Button` in the upper right corner.
+<img width="449" height="98" alt="image" src="https://github.com/user-attachments/assets/215794e9-5565-4ead-9cd9-9ba0f807e451" />
+
+Then, choose the Engage Mod (Cobalt)
+<img width="440" height="459" alt="image" src="https://github.com/user-attachments/assets/c7212f30-acfb-4801-aa9c-a14623465756" />
+
+If you don't see this option, make sure you've installed the project template, and completely quit the `Unity Hub` once after doing do.
+
+In the right side panel, choose any `Unity organization` that you're part of, and give the project a suitable name. 
+
+<img width="352" height="560" alt="image" src="https://github.com/user-attachments/assets/45dbf426-95e2-4388-bba4-f2637caa7728" />
+
+Then click `+ Create Project`.
+
+This make take a few moments. You should see some loading dialogs show up as Unity opens up and prepares your project.
+
+Once Unity is done, you should see something like this:
+
+<img alt="image" src="https://github.com/user-attachments/assets/06e45ada-b083-4ae6-8b04-5f6489e0066a" />
+
+This is the sample scene. Notice that there is an Alear model loading up in this `SampleScene`.
+
+You can make the camera look around by holding the right mouse button and dragging. 
+
+While still holding the right mouse button, you can move the camera in space by using the WASD keys. 
+
+You can pan the camera by holding down the middle mouse button and moving the mouse.
+
+And finally, you can zoom in and out by scrolling your mouse wheel.
+
+Try moving the camera to better frame Alear.
+
+<img width="889" height="384" alt="image" src="https://github.com/user-attachments/assets/d8f31e19-fed8-4e05-95a2-a6d3bd1c7c7b" />
+
+You can also automatically frame Alear. Click on her in the scene view, then press the `F` key.
+
+Notice that clicking her also opens up something in the left Hierarchy view.
+
+<img width="893" height="387" alt="image" src="https://github.com/user-attachments/assets/6803c692-7bf0-4e0e-8c88-026105f93b25" />
+
+Similar to Blender, we can open up these objects to see what's under them.
+
+Click on the triangle next to `uBody_Drg0AF_c051` to twirl it open.
+
+<img width="305" height="67" alt="image" src="https://github.com/user-attachments/assets/b05fcbe8-4499-4284-b106-3a5685df7025" />
+
+Then, twirl open `meshGP`.
+
+<img width="306" height="118" alt="image" src="https://github.com/user-attachments/assets/e63bf386-33c3-4a00-863e-a9942b82c90e" />
+
+Click on `Drg0AF_c051_Dress`
+
+
+#### Bringing in the Unity-chan FBX file
+
+In your operating system, open up the folder where you exported the Unity-chan costume FBX file. 
+
+Drag and drop it into the Assets area. This will put it in the assets folder. 
+
+After doing so, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has here.
+
+<img width="894" height="279" alt="image" src="https://github.com/user-attachments/assets/2c1e8195-b560-4b2b-904d-355780c6cc3a" />
+
+Now, click and drag this FBX into the Hierarchy in a blank area.
+
+You should end up with something like this 
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/3b9a4788-97c4-4d56-af29-5f436d5145f3" />
+
+If your costume is not about the same size as Alear, make sure you exported it from Blender with a 0.01 scale.
+
+Hide Alear
 
 #### Setting up the costume to build in Unity.
 Introduction to the Divine Dragon Build tool.
