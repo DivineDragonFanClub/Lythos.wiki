@@ -176,40 +176,19 @@ Since we will be continuing to work with these two objects, we will join them so
 
 To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them with control-J.
 
-The order in which we select objects can change the results of certain operations, including join.
+<details><summary>Having trouble selecting the Hoodie with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
 
-To see the difference, we will try joining two ways.
-
-First select the **Hoodie** in the viewport, then shift click and select the **Zipper** in the viewport.
-
-<details><summary>Having trouble selecting the zipper with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
-
-Notice the colors here: 
-
-In the viewport, the Hoodie has a darker orange outline, and the zipper has a bright orange outline.
-
-In the sidepanel, the Hoodie is orange, has has a dark blue rectangle, and the Zipper is yellow and highlighted in a light blue color. 
+Select the Zipper first, and then select the Hoodie. 
 
 If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
-<img alt="image" src="https://github.com/user-attachments/assets/87903306-1f85-4e63-b22d-b092f53f975f" />
 
-Now, go to the `Object` menu and choose `Join`.
-<img width="627" height="278" alt="image" src="https://github.com/user-attachments/assets/ca795c14-0fed-40f0-a474-749976b3830f" />
-
-The objects are joined and only the Zipper object remains.
-<img alt="image" src="https://github.com/user-attachments/assets/e40e37d1-57b2-4e97-93a1-a3b2895cf0da" />
-
-Now undo the join with control-z. 
-
-This time, select the Zipper first, and then select the Hoodie. Notice the colors here, and how they are different from last time. In the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. 
+Notice the colors here: in the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
 
-Join the objects again, and this time you will be left with the Hoodie.
+Join the objects, and you will be left with the Hoodie.
 
-This experiment shows that the last selected object is the one that's joined to.
-
-We will proceed with this result, as the resulting object being Hoodie makes more sense.
+<details><summary>Left with the Zipper instead of the Hoodie object?</summary>The order in which we select objects can change the results of certain operations, including join.</details>
 
 <img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
 
