@@ -784,14 +784,19 @@ Similar to Blender, we can open up these objects to see what's under them.
 
 Click on the triangle next to `uBody_Drg0AF_c051` to twirl it open.
 
-<img width="305" height="67" alt="image" src="https://github.com/user-attachments/assets/b05fcbe8-4499-4284-b106-3a5685df7025" />
+<img alt="image" src="https://github.com/user-attachments/assets/b05fcbe8-4499-4284-b106-3a5685df7025" />
 
 Then, twirl open `meshGP`.
 
-<img width="306" height="118" alt="image" src="https://github.com/user-attachments/assets/e63bf386-33c3-4a00-863e-a9942b82c90e" />
+<img src="https://github.com/user-attachments/assets/e63bf386-33c3-4a00-863e-a9942b82c90e" />
 
-Click on `Drg0AF_c051_Dress`
+Click on `Drg0AF_c051_Dress` and notice that Alear's clothes are now highlighted orange in the scene, and the right Inspector panel also changes. Try clicking on a few other things in the Hierarchy window to see how they change. 
 
+<img alt="image" src="https://github.com/user-attachments/assets/2bb43ac3-25e6-422d-8ad8-cb6f081d4bb9" />
+
+You can make the inspector panel wider by putting your mouse at the edge of the panel and dragging outwards.
+
+The items that show up are components that the objects have. We will be using the Inspector to set various properties for our Unity-chan costume.
 
 #### Bringing in the Unity-chan FBX file
 
@@ -801,17 +806,65 @@ Drag and drop it into the Assets area. This will put it in the assets folder.
 
 After doing so, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has here.
 
-<img width="894" height="279" alt="image" src="https://github.com/user-attachments/assets/2c1e8195-b560-4b2b-904d-355780c6cc3a" />
+<img alt="image" src="https://github.com/user-attachments/assets/2c1e8195-b560-4b2b-904d-355780c6cc3a" />
 
 Now, click and drag this FBX into the Hierarchy in a blank area.
 
 You should end up with something like this 
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/3b9a4788-97c4-4d56-af29-5f436d5145f3" />
+<img alt="image" src="https://github.com/user-attachments/assets/3b9a4788-97c4-4d56-af29-5f436d5145f3" />
 
 If your costume is not about the same size as Alear, make sure you exported it from Blender with a 0.01 scale.
 
-Hide Alear
+Now, click on the red arrow and drag to the right a bit to move the Unity-chan model.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d0957b2d-ed4a-4404-b454-99cbf3d07168" />
+
+The costume looks grey right now because we haven't set up the shaders and textures for it yet.
+
+#### Material Setup
+
+Select the Unity-chan object in the Hierarchy and twirl things open until you see meshGP and the costume pieces we put together.
+
+Click on Hoodie first. Scroll down until you see Hoodie Zip (Material) and Hoodie (Material).
+
+<img alt="image" src="https://github.com/user-attachments/assets/66631dab-e330-4fd5-b7e9-2632fee45d08" />
+
+Notice that it's using the "Universal Render Pipeline/Lit" shader.
+
+When importing an FBX, Unity sets it to use Unity default shaders. We'll need to use the Engage shaders. Let's check what Alear is using.
+
+Click on Alear's `Drg0AF_c051_Dress` in the Hierarchy and scroll down to see its Material.
+<img alt="image" src="https://github.com/user-attachments/assets/775b08b7-a3ad-4196-8014-6381260f634d" />
+
+Notice that the Material is using the `CustomRP/Chara/CharaStandard` shader.
+
+Select Unity-chan's Hoodie again, and for Hoodie Zip, click the Shader dropdown.
+
+<img width="409" height="326" alt="image" src="https://github.com/user-attachments/assets/a1dfd3dc-cb14-41ef-b8dd-210ab76c28c8" />
+
+Type `CharaStandard` in the search box.
+
+Don't worry if it shows that there's a compile error - that is expected. Click to select it.
+
+<img width="413" height="321" alt="image" src="https://github.com/user-attachments/assets/6d4134fb-2127-4ad5-a6f9-bae2744cd64f" />
+
+Now do the same for the other Hoodie material.
+
+Check the scene view and notice that it already looks a bit different than before.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4843b957-e2fe-4a15-b1cf-62e6b68fe119" />
+
+Do the same Shader changes for the Shirt and Shorts.
+
+Now, do the same for `uBody_Base0AF_c000_Skin`. After you're done, click on a blank space in the Scene View, and then click on the Skin again to refresh its inspector. Twirl open the material settings if it isn't open, and choose the Skin preset.
+
+<img width="413" height="234" alt="image" src="https://github.com/user-attachments/assets/ec01e0a7-a60e-4ab4-8c50-4b1ba914aeb6" />
+
+#### Applying the textures
+
+
+
 
 #### Setting up the costume to build in Unity.
 Introduction to the Divine Dragon Build tool.
