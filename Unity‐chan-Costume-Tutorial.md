@@ -877,7 +877,30 @@ In the Project view, in the Assets folder, right click and choose Create -> Fold
 
 In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the Textures folder. 
 
-Now, select the Hoodie object.
+Now, select the Hoodie object, and scroll down to the Hoodie material.
+
+First, let's clear the default grey color that Unity gave this material.
+
+Under `Primary Maps`, click on the grey rectangle that has an eyedropper, next to Albedo.
+
+<img width="402" height="149" alt="image" src="https://github.com/user-attachments/assets/ca1bf3c1-7322-44ee-9d37-59e918b081f3" />
+
+Choose the maximally white color.
+
+<img width="232" height="504" alt="image" src="https://github.com/user-attachments/assets/adbb91dd-eec6-463c-a946-b9ae9ea0cc4f" />
+
+Now, drag and drop Hoodie_Albedo into the square next to Albedo.
+
+You should now see something like this in your Scene View now.
+
+<img alt="image" src="https://github.com/user-attachments/assets/848364fe-c915-42a2-b5fe-87b7a45cda14" />
+
+Do the same for the Multi Map and the Normal Map.
+
+<img width="404" height="148" alt="image" src="https://github.com/user-attachments/assets/c287b3a4-1c3e-4e65-8e1b-7360742a3690" />
+
+
+For the Alb
 
 #### Setting up the costume to build in Unity.
 Introduction to the Divine Dragon Build tool.
