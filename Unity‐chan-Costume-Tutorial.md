@@ -182,17 +182,17 @@ Select the Zipper first, and then select the Hoodie.
 
 If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
 
-Notice the colors here: in the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. 
+Notice the colors here: in the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. The order in which we select objects can change the results of certain operations, including join. In this case, since Hoodie was selected second, the Zipper will join into the Hoodie object.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
 
-Join the objects by choose Object -> Join.
+Now, join the objects by choose Object -> Join.
 
 <img width="191" height="217" alt="image" src="https://github.com/user-attachments/assets/2ffb530f-d45c-4ca2-b55c-615ff1bdf2e2" />
 
-and you will be left with the Hoodie object.
+and you will be left with just the Hoodie object.
 
-<details><summary>Left with the Zipper instead of the Hoodie object?</summary>The order in which we select objects can change the results of certain operations, including join.</details>
+If you're left with the Zipper instead of the Hoodie object, undo the join and make sure you first select the Zipper, then the Hoodie.
 
 You should end up with something like this.
 <img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
