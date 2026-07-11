@@ -174,11 +174,11 @@ You should have something like this now:
 
 Since we will be continuing to work with these two objects, we will join them so that they are one object.
 
-To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them with control-J.
-
-<details><summary>Having trouble selecting the Hoodie with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
+To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them.
 
 Select the Zipper first, and then select the Hoodie. 
+
+<details><summary>Having trouble selecting the Hoodie with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
 
 If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
 
@@ -186,13 +186,16 @@ Notice the colors here: in the viewport, the Zipper is darker orange, and the Ho
 
 <img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
 
-Join the objects, and you will be left with the Hoodie.
+Join the objects by choose Object -> Join.
+
+<img width="191" height="217" alt="image" src="https://github.com/user-attachments/assets/2ffb530f-d45c-4ca2-b55c-615ff1bdf2e2" />
+
+and you will be left with the Hoodie object.
 
 <details><summary>Left with the Zipper instead of the Hoodie object?</summary>The order in which we select objects can change the results of certain operations, including join.</details>
 
-<img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
-
 You should end up with something like this.
+<img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
 
 #### Fitting the hoodie: Object and Edit mode
 
