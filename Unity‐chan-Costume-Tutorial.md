@@ -861,10 +861,23 @@ Now, do the same for `uBody_Base0AF_c000_Skin`. After you're done, click on a bl
 
 <img width="413" height="234" alt="image" src="https://github.com/user-attachments/assets/ec01e0a7-a60e-4ab4-8c50-4b1ba914aeb6" />
 
+#### Where did these Material names come from?
+
+Back in Blender, select the Hoodie, then click on the Materials icon, which looks liked a red checked ball.
+
+<img width="804" height="585" alt="image" src="https://github.com/user-attachments/assets/7682206b-4054-4a0d-b550-ed832baca80c" />
+
+Notice that Hoodie and HoodieZip are the materials here. You can check what the other objects are using for their materials as well.
+
 #### Applying the textures
 
+In the Project view, in the Assets folder, right click and choose Create -> Folder. Name it textures.
 
+<img width="759" height="279" alt="image" src="https://github.com/user-attachments/assets/cca94e0d-16f8-4f61-b0d7-49a1685c5f57" />
 
+In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the Textures folder. 
+
+Now, select the Hoodie object.
 
 #### Setting up the costume to build in Unity.
 Introduction to the Divine Dragon Build tool.
