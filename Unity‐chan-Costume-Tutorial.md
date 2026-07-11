@@ -706,6 +706,9 @@ Observe now that the location and rotation values are zeroed out, and the scale 
 
 Do the same for the Shirt and Shorts we have been working on.
 
+#### Vertex Color
+For proper outlines in Engage, we need to set the Vertex Color for our clothing pieces.
+
 #### Exporting the costume
 
 Recall how we brought in the Unity-chan costume from the FBX file. Now we will be exporting an FBX file for use in Unity.
@@ -877,6 +880,8 @@ In the Project view, in the Assets folder, right click and choose Create -> Fold
 
 In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the Textures folder. 
 
+<img width="760" height="274" alt="image" src="https://github.com/user-attachments/assets/acdc63f4-bbf2-4290-bb12-8c4231331f19" />
+
 Now, select the Hoodie object, and scroll down to the Hoodie material.
 
 First, let's clear the default grey color that Unity gave this material.
@@ -892,19 +897,112 @@ Choose the maximally white color.
 Now, drag and drop Hoodie_Albedo into the square next to Albedo.
 
 You should now see something like this in your Scene View now.
+<img alt="image" src="https://github.com/user-attachments/assets/e618b592-9812-4ebb-aea1-5e0cc324cc5d" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/848364fe-c915-42a2-b5fe-87b7a45cda14" />
+Do the same for the Multi Map and the Normal Map, putting their corresponding Hoodie textures in the right slots.
+<img width="411" height="268" alt="image" src="https://github.com/user-attachments/assets/fd3b2809-a878-4e5e-8e85-9b371c4b167b" />
 
-Do the same for the Multi Map and the Normal Map.
+Notice that even after doing so, the Hoodie doesn't seem to have the same shadowing as Alear does in the Scene View.
 
-<img width="404" height="148" alt="image" src="https://github.com/user-attachments/assets/c287b3a4-1c3e-4e65-8e1b-7360742a3690" />
+<img width="461" height="343" alt="image" src="https://github.com/user-attachments/assets/46709429-1906-48dc-a2b7-f036863e51e8" />
 
+For the proper shading effect, we need to apply the Ramp textures.
 
-For the Alb
+Click on Alear's `Drg0AF_c051_Dress` again, and scroll to the `Mt Dress` material and note the two Ramp slots. If you don't see anything in the slots, make sure you didn't scroll too far into the `Mt Reverse` material section.
 
-#### Setting up the costume to build in Unity.
+<img width="409" height="334" alt="image" src="https://github.com/user-attachments/assets/b4e875fc-adc3-4393-9142-310267500117" />
+
+Click on the little circle next to the Toon Ramp texture preview to see what it is called. It is called `Gradients Dress`.
+
+<img width="581" height="425" alt="image" src="https://github.com/user-attachments/assets/8b714009-4f00-40ed-b65b-25dbd1e68140" />
+
+Do the same for the metal ramp. It is called `Gradients Metal`.
+
+<img width="581" height="418" alt="image" src="https://github.com/user-attachments/assets/f688e67e-6438-46f6-b2d2-c4b4441039ca" />
+
+Now that we know their names, click on the Hoodie, and scroll to the Hoodie material.
+
+Click the little circle for the Toon Ramp, and type in `Gradients Dress` and select it.
+
+You should see a change immediately for the Hoodie in the Scene view.
+
+<img alt="image" src="https://github.com/user-attachments/assets/bce8bcd1-f739-4844-87c9-dd414186015f" />
+
+Do the same for the Toon Ramp Metal. You won't notice any changes since the Hoodie doesn't have and metal, but it's still good practice to set the texture here.
+
+Now, repeat all the same steps as above for the Hoodie Zip material on the Hoodie.
+<img width="403" height="357" alt="image" src="https://github.com/user-attachments/assets/3183df5d-0e4a-4adc-9392-edf170909975" />
+
+Click on the Directional Light in the Hierarchy, and find the Transform section in the Inspector. 
+<img alt="image" src="https://github.com/user-attachments/assets/cacdea76-40fa-4dea-aeea-019ea8568221" />
+
+Hover your mouse over the white X for Rotation. Drag it around a bit to move the light. Your zipper should glean as the light changes, as if it's metal.
+
+<img alt="image" src="https://github.com/user-attachments/assets/189321a0-8b99-44cb-9127-081ccadea1bf" />
+
+Reset the X rotation back to 50 after you're done.
+
+#### The other clothing Materials
+
+Now, change the materials similarly for the Shirt and the Shorts, setting the Albedo to white, filling the texture slots, and selecting the toon ramps. 
+
+For the Shorts, note that the material it uses is called Skin, so give it the Skin textures. Be careful not to use MtSkin here.
+
+<img width="408" height="347" alt="image" src="https://github.com/user-attachments/assets/933a36a1-e206-44be-b3ff-eda41f056a3c" />
+
+<img width="409" height="345" alt="image" src="https://github.com/user-attachments/assets/6e631671-cf6a-4946-bc82-651ca4d37cf1" />
+
+#### MtSkin
+
+MtSkin has a few different settings compared to clothing pieces. The `Rim Light` settings are different, the Albedo isn't white, and it also uses a different Toon Ramp, among other things. 
+
+There's too many things to set individually, so we'll copy Alear's `Drg0AF_c051_Skin` `Mt Skin` material settings onto `uBody_Base0AF_c000_Skin`'s skin material.
+ 
+First, select `Drg0AF_c051_Skin` and scroll to `Mt Skin`.
+
+Click the three little dots in the corner of the Material, and choose Copy Material Properties.
+
+<img width="411" height="334" alt="image" src="https://github.com/user-attachments/assets/845f925c-bf43-4439-bd0a-8351830e7f9f" />
+
+Now, select Unity-chan's skin, and choose Paste Material Properties.
+
+<img width="408" height="337" alt="image" src="https://github.com/user-attachments/assets/25fde227-37f5-457e-8e41-4c729617d3ad" />
+
+This is already looking better, but there's some shading where Alear's clothing usually covers her legs.
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/781a2883-5a74-45fe-a4db-2ce9153cef4c" />
+
+To fix this, let's change the albedo to the one in the Textures folder.
+
+Click on the little circle next to Albedo, and choose MtSkin_Albedo
+<img width="581" height="152" alt="image" src="https://github.com/user-attachments/assets/aff8a14d-d5cb-44b8-b3df-74597ccceb4b" />
+
+Do the same for the Multi Map and Normal Map.
+
+You should end up with something that looks like this.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/a3142a38-e871-4129-971b-3f557e10e230" />
+
+We are done with the material settings. 
+
+#### Update When Offscreen
+
+Select Hoodie, and under Skinned Mesh Renderer, Find the `Update When Offscreen` option.
+
+Check it so it's on.
+<img width="411" height="374" alt="image" src="https://github.com/user-attachments/assets/dd68f046-f0ac-4361-9d9f-94a43ce0e6a0" />
+
+Without this step, sometimes the costume may become invisible in-game.
+
+Do the same for the rest of the objects under Unity-chan's meshGP.
+
+> [!TIP]
+> If you shift-select multiple objects, you can set this property for all of them at the same time. <img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
+
+#### Setting up the costume to build
 Introduction to the Divine Dragon Build tool.
-Talk about the setup needed to build a model bundle, assigning materials, addressables
+Talk about the setup needed to build a model bundle to be visible to the game (addressables)
+
+
 
 #### Making the costume an item: Item.xml
 First, we need to define an accessory Item that is associated with this costume.
