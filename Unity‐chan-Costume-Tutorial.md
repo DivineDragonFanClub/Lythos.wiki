@@ -4,6 +4,13 @@ No experience with Blender or Unity is required before starting this tutorial.
 
 By the end of the tutorial, this what we will have in-game as a Cobalt mod.
 
+### Required for Engage
+You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
+
+You should have a save file where you have access to the accessory shop on the Somniel. If you don't have one, you can find one on Gamebanana.
+
+A dump of the game will be helpful for later steps but isn't immediately required.
+
 ### Required Programs
 
 You will need to have these programs installed.
@@ -969,7 +976,7 @@ Now, select Unity-chan's skin, and choose Paste Material Properties.
 <img width="408" height="337" alt="image" src="https://github.com/user-attachments/assets/25fde227-37f5-457e-8e41-4c729617d3ad" />
 
 This is already looking better, but there's some shading where Alear's clothing usually covers her legs.
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/781a2883-5a74-45fe-a4db-2ce9153cef4c" />
+<img alt="image" src="https://github.com/user-attachments/assets/781a2883-5a74-45fe-a4db-2ce9153cef4c" />
 
 To fix this, let's change the albedo to the one in the Textures folder.
 
@@ -980,7 +987,7 @@ Do the same for the Multi Map and Normal Map.
 
 You should end up with something that looks like this.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/a3142a38-e871-4129-971b-3f557e10e230" />
+<img alt="image" src="https://github.com/user-attachments/assets/a3142a38-e871-4129-971b-3f557e10e230" />
 
 We are done with the material settings. 
 
@@ -999,10 +1006,124 @@ Do the same for the rest of the objects under Unity-chan's meshGP.
 > If you shift-select multiple objects, you can set this property for all of them at the same time. <img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
 
 #### Setting up the costume to build
-Introduction to the Divine Dragon Build tool.
-Talk about the setup needed to build a model bundle to be visible to the game (addressables)
 
+We will now prepare the Unity-chan costume for use in Engage.
 
+First we will inspect how Alear is set up.
+
+In the Project window, twirl open folders until you can see `Assets/Share/Addressables/Unit/Model/uBody/Drg0AF/c051/Prefabs`. This folder structure is the path where the game expects its models to be.
+
+<img width="811" height="335" alt="image" src="https://github.com/user-attachments/assets/795b9625-218e-4c87-824b-ee803bed8b99" />
+
+If you click on the Alear body in this folder, you will the Inspector update to show information about this Prefab Asset.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b78ba3e6-0332-4958-90f2-705708fe2ae5" />
+
+If you double click it, you will enter a special view where the background becomes dark blue, and only this prefab is visible. 
+
+Prefabs exist separately from scenes, and we will make a Prefab Asset for Unity-chan that will be the actual costume.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9d795648-fd87-4990-b1ec-e7ee63d65b53" />
+
+To exit this view, click the back arrow `<` in the Hierarchy window.
+
+<img width="293" height="85" alt="image" src="https://github.com/user-attachments/assets/7c9c259b-de71-4a70-a9d9-847efd378271" />
+
+First, we will make a similar folder structure for our Unity-chan costume by mimicking what `Drg0AF` has.
+
+Start by making a new folder under `uBody`. You can right-click in the empty area next to `Drg0AF` and choose Create -> Folder.
+
+<img alt="image" src="https://github.com/user-attachments/assets/fa1cea3e-c221-4b56-a50d-06e2c445c790" />
+
+Name this folder `Unity0AF`.
+
+Then, make a folder named `c000`, and under that, `Prefabs`. Note that you don't need to make a `Model` folder.
+
+You hierarchy should look like this now:
+
+<img width="156" height="198" alt="image" src="https://github.com/user-attachments/assets/f0d90fbf-400c-49d6-8bd3-4546c1aa3812" />
+
+If you mistyped a name, you can right-click on a folder and choose Rename to rename it.
+
+Now, drag in your Unity-chan costume from the Hierarchy window into the Prefabs folder. When asked what you want to make, choose `Original Prefab`. 
+<img alt="image" src="https://github.com/user-attachments/assets/334adeb8-ff72-4926-8a8f-bf77d4e33c23" />
+
+Notice that this prefab took the name of the object from the scene.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/5a4dc3f8-3080-41a7-8077-8d8ded9f7079" />
+
+Now, right-click on this prefab, and rename this prefab to be `uBody_Unity0AF_c000`. The name may look cut off, but once you press Enter, the new name will be reflected in the inspector.
+
+<img width="100" height="101" alt="image" src="https://github.com/user-attachments/assets/2c351c75-ef0a-4791-a975-056b4718a863" />
+
+#### Addressable Path
+Now, we need to make this prefab something the game can load.
+
+In the upper right corner, of the inspector, there is a box named Addressable. 
+
+<img width="411" height="100" alt="image" src="https://github.com/user-attachments/assets/e1b703f2-f88f-42a7-a467-0ac52c1ec765" />
+
+Check the box. This will give the Prefab Asset a path based on the folder structure we have constructed. 
+
+Next, we will update it to match the expected format for Engage.
+
+Go to the toolbar and find the `Divine Dragon` menu, then choose `Fix Addressable Names Tool`.
+
+<img width="289" height="207" alt="image" src="https://github.com/user-attachments/assets/38efd262-f241-4eb9-aacf-41441007accf" />
+
+Once the window opens, click the button that says `Fix Addressable Names`. 
+<img alt="image" src="https://github.com/user-attachments/assets/a3d8f549-9253-48d7-9e92-58f99f484ea1" />
+
+You will see a result that looks like this
+<img alt="image" src="https://github.com/user-attachments/assets/790cc658-a5a7-45ee-8663-21b62397214f" />
+
+The Prefab now has the right path.
+
+You can close the `Fix Addressable Names Tool` now.
+
+#### Building the mod
+
+We now need to output the costume as a bundle that Engage can use.
+
+Next, go to the `Divine Dragon` menu again, and choose `Divine Dragon Window`.
+
+<img width="268" height="210" alt="image" src="https://github.com/user-attachments/assets/e93e2e65-4431-4373-b8c2-d904376ca6f5" />
+
+You should see a window that looks like this.
+
+<img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/748c6bef-419b-41ac-831e-c4e410bb846e" />
+
+Follow the instructions and set an sdcard path. For me, I'll be using Ryujinx.
+
+For the mod path, what is expected here is a folder that holds an Engage mod. You can make a new folder in your `engage/mods` folder called `Unity Chan Costume`. Then click "Browse for mod path" and choose this new folder.
+
+In my case, I have something like this after the above steps:
+<img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/24bc9844-6c14-45a8-83b0-75e39aba8aa5" />
+
+Check the `Open output folder after build` checkbox. And then finally, click the Build button.
+<img width="558" height="90" alt="image" src="https://github.com/user-attachments/assets/5bd0369c-c874-407f-8de2-0bcab9596feb" />
+
+You will likely see a popup that says you have unsaved scenes. Click "Save and Continue" here. 
+<img alt="image" src="https://github.com/user-attachments/assets/3fb1b1ea-04b7-44e7-b757-e3e51fd5b429" />
+
+You should see a funny dialogue after that showing
+
+<img width="469" height="126" alt="image" src="https://github.com/user-attachments/assets/94508ba0-257a-44ef-a000-665becff6fc4" />
+
+This step may take a while so wait a bit.
+
+Afterwards, you should see a message showing that the build was successful. 
+
+<img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/2677a9fa-8ea2-4498-8c36-af12dbff8496" />
+
+Also, a folder showing "Switch" will pop up. 
+<img width="328" height="211" alt="image" src="https://github.com/user-attachments/assets/761aaafa-2e0c-4ff5-b357-c45adfc644ba" />
+
+If you keep clicking deeper into the nested folders, eventually, you should see your Unity-chan bundle.
+
+<img width="208" height="184" alt="image" src="https://github.com/user-attachments/assets/f3a86a77-d1fb-4659-a405-b0e31853f336" />
+
+We are done with Unity for now, and now we need to make the XML files to make the costume available in the accessory shop.
 
 #### Making the costume an item: Item.xml
 First, we need to define an accessory Item that is associated with this costume.
