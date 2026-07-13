@@ -1,8 +1,12 @@
 In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters.
 
-No experience with Blender or Unity is required before starting this tutorial.
+<img alt="image" src="https://github.com/user-attachments/assets/591b691e-d357-4624-8816-e1bd7ad21f41" />
 
 By the end of the tutorial, this what we will have in-game as a Cobalt mod.
+
+<img alt="" src="https://github.com/user-attachments/assets/98c69bc2-521a-4b87-833e-5351cc995b48" />
+
+No experience with Blender or Unity is needed before starting this tutorial.
 
 ### Required for Engage
 You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
@@ -584,7 +588,7 @@ Turn on X-Ray mode so we can get a better view of what's going on.
 
 We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) feature. 
 
-Alt/option click on an edge which is the visual boundary between the shorts and the leg. 
+Alt-click on an edge which is the visual boundary between the shorts and the leg. 
 This selects the ring that forms the leg shorts.
 
 <img alt="image" src="https://github.com/user-attachments/assets/28828668-c983-429e-af82-e5cc5d661f9e" />
@@ -827,9 +831,9 @@ The items that show up are components that the objects have. We will be using th
 
 In your operating system, open up the folder where you exported the Unity-chan costume FBX file. 
 
-Drag and drop it into the Assets area. This will put it in the assets folder. 
+Drag and drop it into the Assets area. This will put it in the Assets folder. Note that Unity makes a copy of this FBX file for the project - your exported FBX file will still be where it was at previously.
 
-After doing so, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has here.
+After the copy, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has here.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2c1e8195-b560-4b2b-904d-355780c6cc3a" />
 
@@ -1234,8 +1238,6 @@ Make sure to save your changes.
 
 Copy `AssetTable.xml` into your `xml` folder, and open it.
 
-<img width="188" height="150" alt="image" src="https://github.com/user-attachments/assets/632ec0f1-d54b-4fac-a641-598903c727c0" />
-
 Search for the string `<Param Out="" PresetName="" Mode="2" Conditions="PID_ウマ;"`. In a vanilla file, this is on line 3581.
 
 Then _above_ that line, add the following line:
@@ -1245,7 +1247,7 @@ Then _above_ that line, add the following line:
 
 It should look something like this:
 
-<img width="743" height="56" alt="image" src="https://github.com/user-attachments/assets/a92add5c-f463-4e67-bd46-7b9a86e20acc" />
+<img alt="image" src="https://github.com/user-attachments/assets/a92add5c-f463-4e67-bd46-7b9a86e20acc" />
 
 Notice how we have set `AID_UnityChanSunnySideUp` in the `Conditions`, which matches the item we defined earlier. We have also set `DressModel` to `uBody_Unity0AF_c000` with is the bundle name we defined in Unity.
 
@@ -1255,14 +1257,89 @@ Make sure to save your changes.
 
 #### Testing your model
 
-Now, you can start Engage and go to the costume shop.
+Now, you can start Engage and go to the costume shop, and equip the costume!
+
+<img width="3840" height="2160" alt="Fire Emblem Engage_2026-07-12_23-31-38" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
+
+This is a good start. But the hood part looks weird, especially on characters with long hair like Alear where it clips right through.
+
+We'll delete the hood part of the hoodie.
+
+Quit Engage for now.
 
 #### Continued refinement of the model
 
-#### What to watch out for when reloading the model in Unity
+### Deleting the hoodie
 
-#### Merging all the objects into one
+Back in Blender, select the Hoodie and enter Edit Mode.
 
+<img alt="image" src="https://github.com/user-attachments/assets/c69536d5-1176-4924-8909-b34f1b512f7e" />
+
+Things are a bit cluttered, so let's temporarily hide everything else.
+
+In the menu, choose to View -> Local View -> Toggle Local View.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4e5f13c7-e041-4ff6-99e5-110921e76519" />
+
+Your viewport should look something like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/1e32d56a-ff55-41c8-8be1-cf42c0f82374" />
+
+Now, alt-click on one of the edges in this ring around the neck part of the Hoodie.
+
+<img alt="image" src="https://github.com/user-attachments/assets/43342f1d-0716-4483-b210-d64a1766438e" />
+
+Choose Vertex -> Rip Vertices, then Enter twice.
+
+<img alt="image" src="https://github.com/user-attachments/assets/1326d3ae-59d6-4e8c-abbe-4afde1c86c93" />
+
+Now, select any vertex in the hood, and choose Select -> Select Linked -> Linked
+
+<img alt="image" src="https://github.com/user-attachments/assets/29915a4c-70d0-4fdb-a00c-099b4498c992" />
+
+Your selection should look like this:
+
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/98f2ceb2-d99a-472f-839a-19bfa9caa481" />
+
+Press the `X` key, and choose `Vertices` to delete these vertices.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f25bc5a8-37b6-4e3a-acfd-eaf09d6a5e67" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee8c142d-c34f-44ae-ba0f-27e376f43736" />
+
+Use `View -> Local View -> Toggle Local View` and show everything again.
+
+<img alt="image" src="https://github.com/user-attachments/assets/afd7c23b-d896-4bd2-85b4-63da19fe27ef" />
+
+### Exporting into the Unity project directly
+
+If we export the FBX file directly onto the copy that Unity has in the Asset folder for the project, the Prefab will be automatically updated.
+
+Back in Unity, locate your Unity chan FBX file in the Project view. It should be in the Assets folder where we first put it. Make sure you aren't looking at the prefab.
+
+Right-click on it, and choose `Show in Explorer` for Windows, or `Reveal in Finder` for Mac. This will show where Unity's copy of this FBX is.
+
+### Exporting in Blender
+
+Back in Blender, export your FBX and overwrite the on in the Unity project's Asset folder.
+
+When you open Unity, the model should be updated automatically like so:
+
+<img alt="image" src="https://github.com/user-attachments/assets/f528adff-8751-4157-bbc9-69527680c182" />
+
+You can now build the project again from the `Divine Dragon -> Divine Dragon Window -> Build`
+
+Now, we can check the costume again in Engage.
+
+#### Checking the costume
+The costume looks better now!
+
+<img alt="" src="https://github.com/user-attachments/assets/d6df5702-6105-4d2b-9f76-42cc9c002666" />
+
+<img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
+
+
+### TODOs or other guides:
 ### oBody Creation.
 
 #### Spring bones section
