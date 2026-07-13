@@ -1201,6 +1201,11 @@ Now, copy and paste this line and paste it as the last entry.
 <Param Out="" Aid="AID_UnityChanSunnySideUp" Name="MAID_UnityChanSunnySideUp" Help="MAID_H_UnityChanSunnySideUp" NameM="" HelpM="" NameF="" HelpF="" First="true" Amiibo="false" Asset="" CondtionCid="" CondtionSkills="" CondtionGender="2" Gid="" Price="42" Iron="0" Steel="0" Silver="0" Mask="1" />
 ```
 
+It should look something like this: 
+
+<img width="999" height="74" alt="image" src="https://github.com/user-attachments/assets/0a725cab-a2a9-4c12-8b9e-834d6bc64c19" />
+
+
 Notice how the `Name` and `Help` fields match the name and description we wrote in the MSBT file.
 
 Make sure to save your changes.
@@ -1219,6 +1224,11 @@ Find the `<Data>` section, and under `<Param Condition="M005" Aid="" />` (line 3
 <Param Condition="" Aid="AID_UnityChanSunnySideUp"/>
 ```
 
+It should look something like this:
+
+<img width="425" height="96" alt="image" src="https://github.com/user-attachments/assets/1c2d3604-0d71-41a9-8f3d-0d8006d5364d" />
+
+
 Notice how this `Aid` matches what we defined in the `Item.xml` file.
 
 Make sure to save your changes.
@@ -1236,11 +1246,19 @@ Then _above_ that line, add the following line:
 <Param Out="" PresetName="" Mode="2" Conditions="AID_UnityChanSunnySideUp;!チキ;!竜化;" BodyModel="" DressModel="uBody_Unity0AF_c000" MaskColor100R="0" MaskColor100G="0" MaskColor100B="0" MaskColor075R="0" MaskColor075G="0" MaskColor075B="0" MaskColor050R="0" MaskColor050G="0" MaskColor050B="0" MaskColor025R="0" MaskColor025G="0" MaskColor025B="0" HeadModel="" HairModel="" HairR="0" HairG="0" HairB="0" GradR="0" GradG="0" GradB="0" SkinR="0" SkinG="0" SkinB="0" ToonR="0" ToonG="0" ToonB="0" RideModel="" RideDressModel="" LeftHand="" RightHand="" Trail="" Magic="" Acc1.Locator="" Acc1.Model="" Acc2.Locator="" Acc2.Model="" Acc3.Locator="" Acc3.Model="" Acc4.Locator="" Acc4.Model="" Acc5.Locator="" Acc5.Model="" Acc6.Locator="" Acc6.Model="" Acc7.Locator="" Acc7.Model="" Acc8.Locator="" Acc8.Model="" BodyAnim="" InfoAnim="" TalkAnim="" DemoAnim="" HubAnim="" ScaleAll="0" ScaleHead="0" ScaleNeck="0" ScaleTorso="0" ScaleShoulders="0" ScaleArms="0" ScaleHands="0" ScaleLegs="0" ScaleFeet="0" VolumeArms="0" VolumeLegs="0" VolumeBust="0" VolumeAbdomen="0" VolumeTorso="0" VolumeScaleArms="0" VolumeScaleLegs="0" MapScaleAll="0" MapScaleHead="0" MapScaleWing="0" Voice="" FootStep="Human_M" Material="" Comment="Unity-chan tutorial costume" />
 ```
 
-The `Conditions` here dictate when this costume will be used. Notice how we have set `AID_UnityChanSunnySideUp`, which matches the item we defined earlier.
+It should look something like this:
+
+<img width="743" height="56" alt="image" src="https://github.com/user-attachments/assets/a92add5c-f463-4e67-bd46-7b9a86e20acc" />
+
+Notice how we have set `AID_UnityChanSunnySideUp` in the `Conditions`, which matches the item we defined earlier. We have also set `DressModel` to `uBody_Unity0AF_c000` with is the bundle name we defined in Unity.
+
+When a character is wearing this costume, this condition will match, and the character will use the `DressModel` `uBody_Unity0AF_c000`.
 
 Make sure to save your changes.
 
 #### Testing your model
+
+Now, you can start Engage and go to the costume shop.
 
 #### Continued refinement of the model
 
