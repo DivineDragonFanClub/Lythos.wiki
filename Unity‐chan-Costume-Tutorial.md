@@ -1148,9 +1148,11 @@ For this tutorial, we will be editing these files, directly with a text editor.
 
 You can rip them from the game's files.
 
-```AssetTable.xml
+```
+AssetTable.xml
 Shop.xml
-Item.xml```
+Item.xml
+```
 
 If you want to skip this section entirely, you can copy the XMLs from the sample mod, and just use your own Unity-chan bundle to check your work.
 
