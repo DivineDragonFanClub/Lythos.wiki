@@ -1184,9 +1184,9 @@ A tutorial costume.
 #### Making the costume an item: Item.xml
 Next, we need to define an accessory Item that is associated with this costume.
 
-Put your `Item.xml` into the `patches` folder for your mod.
+In your `patches folder, make a folder called `xml`.
 
-<img width="182" height="110" alt="image" src="https://github.com/user-attachments/assets/0565e418-f8f8-46f2-981e-329723e73549" />
+Then, put your `Item.xml` into the `xml` folder.
 
 Now, open `Item.xml`, and use the Find feature to search for the text `Name="アクセサリ"` (アクセサリ is accessory in English.)
 
@@ -1212,9 +1212,7 @@ Make sure to save your changes.
 
 #### Making the costume available in the shop
 
-Copy `Shop.xml` in your `patches` folder, and then open it. 
-
-<img width="180" height="127" alt="image" src="https://github.com/user-attachments/assets/5effac94-3f10-4def-a508-bbc52d050d70" />
+Copy `Shop.xml` in your `xml` folder, and then open it. 
 
 Search for `アクセサリー屋` (`Accessory Shop`).
 
@@ -1228,14 +1226,13 @@ It should look something like this:
 
 <img width="425" height="96" alt="image" src="https://github.com/user-attachments/assets/1c2d3604-0d71-41a9-8f3d-0d8006d5364d" />
 
-
 Notice how this `Aid` matches what we defined in the `Item.xml` file.
 
 Make sure to save your changes.
 
 #### Linking costume for use on charaacters: `AssetTable.xml`
 
-Copy over `AssetTable.xml` and open it.
+Copy `AssetTable.xml` into your `xml` folder, and open it.
 
 <img width="188" height="150" alt="image" src="https://github.com/user-attachments/assets/632ec0f1-d54b-4fac-a641-598903c727c0" />
 
