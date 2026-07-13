@@ -47,8 +47,11 @@ You can [pan](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/
 You can [zoom in and out](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#zoom-in-out) by scrolling the mouse wheel.
 <img alt="image" src="https://github.com/user-attachments/assets/ff4785a8-5b83-4fcd-90fc-e83393b6edaf" />
 
-In the upper right corner, you should see a few colored circles. This tool is called the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo). Click on the colored circles with letters on them, to quickly change viewing angles and snap to side and top views. 
+In the upper right corner, you should see a few colored circles. This tool is called the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo). 
+
+Click on the colored circles with letters on them, to quickly change viewing angles and snap to side and top views. 
 <img width="92" height="91" alt="image" src="https://github.com/user-attachments/assets/0dab617c-73af-4768-9b79-19e63dce5a77" />
+
 <img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
 
 #### Import the Unity-chan costume.
@@ -95,6 +98,7 @@ Your viewport should look like this now, with only **uBody_Base0AF_c000_Skin** a
 The **Shirt** isn't a great fit right now. It's a floating over the base body, and is a bit big.
 
 Move your mouse over to the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) the click the green circle until you're looking at the model straight on. It should show -Y. 
+
 <img width="103" height="97" alt="image" src="https://github.com/user-attachments/assets/5d772eea-e64d-43f7-bd2e-3edf3187fc04" />
 
 Now, select the **Shirt** by left clicking on it in the viewport. Notice that is it highlighted in orange, and the object saying **Shirt** is also highlighted in the side panel.
@@ -130,7 +134,7 @@ In Blender, we can scale objects by pressing the [S key](https://docs.blender.or
 With the shirt still selected, press the `S` key and move your mouse. 
 <img src="https://github.com/user-attachments/assets/ed946774-4898-4af1-8ea2-502e097557d1" />
 
-You will notice that it is getting smaller, but is also moving around in a strange way. That is because the [origin point(https://docs.blender.org/manual/en/latest/scene_layout/object/origin.html) for this object is somewhere down near the ground. The scale command, by default, scales relative to this point.
+You will notice that it is getting smaller, but is also moving around in a strange way. That is because the [origin point](https://docs.blender.org/manual/en/latest/scene_layout/object/origin.html) for this object is somewhere down near the ground. The scale command, by default, scales relative to this point.
 
 If you zoom out a bit with the mouse wheel and keep the shirt selected, you will see an orange dot near the feet. 
 <img width="698" height="749" alt="image" src="https://github.com/user-attachments/assets/b7ef0ead-87af-463c-ac72-9330302b8825" />
@@ -141,6 +145,7 @@ Making sure that the **Shirt** is selected, go to the `Object` menu, choose `Set
 <img alt="image" src="https://github.com/user-attachments/assets/2cafb823-fdb8-40ae-8b3c-61c7484971f8" />
 
 Notice that the orange dot is now near the center of the shirt.
+
 <img width="198" height="231" alt="image" src="https://github.com/user-attachments/assets/ebabb52e-e7b4-4aea-9ddf-5b7a27b78433" />
 
 Now try using the `S` key again, and scale the shirt to fit better. You can also reposition it with `G` if you need to.
@@ -235,6 +240,7 @@ The view will look like this now.
 Notice that a grid and a bunch of vertices are now overlaid the hoodie. If it doesn't look like this, switch back to Object mode, double check that you are selecting the Hoodie body before switching to Edit mode. 
 
 Select a vertex like this by moving your mouse over it and clicking it. It doesn't need to be this precise one, any in the area will be OK for this part.
+
 <img width="380" height="305" alt="image" src="https://github.com/user-attachments/assets/d9de7eed-fd6a-457c-b9d4-9b6a6356f655" />
 
 The same `G` key we used to move the hoodie as an object, can be used to move the vertices as well. 
@@ -282,7 +288,11 @@ In the upper right hand corner near the Navigation Gizmo, we can find the mesh s
 <img width="313" height="155" alt="image" src="https://github.com/user-attachments/assets/b22e2825-8f7b-4ae7-b32f-45e445a14e89" />
 
 Turn on `Enable mesh symmetry in the X axis`.
+
 <img width="240" height="72" alt="image" src="https://github.com/user-attachments/assets/723c0a46-dbd7-475a-97dd-58cd2517db5c" />
+
+After you turn it on, the button will turn blue.
+
 <img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/2504ffde-5167-49bf-9ad3-4c52bd0e324c" />
 
 Now, we can try to adjust the hoodie again. Click on one on the vertices with proportional editing on, and use the `G` key.
@@ -515,9 +525,11 @@ Find the SENT tab and click it. If you can't see this side bar, first press the 
 <img width="367" height="614" alt="image" src="https://github.com/user-attachments/assets/efad01af-d859-49a1-8905-0689472bec05" />
 
 then open Robust Weight Transfer.
+
 <img width="249" height="394" alt="image" src="https://github.com/user-attachments/assets/af61a130-b050-4754-b458-ccbb610b325d" />
 
 For the source, choose `uBody_Base0AF_c000`.
+
 <img width="310" height="295" alt="image" src="https://github.com/user-attachments/assets/04dda0d3-88ea-4a32-85f1-4fafdec96e39" />
 
 Then, select the Hoodie and click Transfer Weights. If this button is grayed out, make sure you are in Object mode, and not edit mode.
@@ -736,6 +748,7 @@ For scale, type in 0.01.
 Make sure animation is not checked.
 
 Your settings should look like this:
+
 <img width="282" height="656" alt="image" src="https://github.com/user-attachments/assets/162f22de-1a5d-4cae-9005-ee11ea5994d8" />
 
 Choose a place to save this file, then click export the FBX.
@@ -751,9 +764,11 @@ If you haven't already, set up Unity by following this [guide](https://github.co
 Open the `Unity Hub` program.
 
 Click the blue `+ New Project Button` in the upper right corner.
+
 <img width="449" height="98" alt="image" src="https://github.com/user-attachments/assets/215794e9-5565-4ead-9cd9-9ba0f807e451" />
 
-Then, choose the Engage Mod (Cobalt)
+Then, choose the Engage Mod (Cobalt).
+
 <img width="440" height="459" alt="image" src="https://github.com/user-attachments/assets/c7212f30-acfb-4801-aa9c-a14623465756" />
 
 If you don't see this option, make sure you've installed the project template, and completely quit the `Unity Hub` once after doing do.
@@ -996,6 +1011,7 @@ We are done with the material settings.
 Select Hoodie, and under Skinned Mesh Renderer, Find the `Update When Offscreen` option.
 
 Check it so it's on.
+
 <img width="411" height="374" alt="image" src="https://github.com/user-attachments/assets/dd68f046-f0ac-4361-9d9f-94a43ce0e6a0" />
 
 Without this step, sometimes the costume may become invisible in-game.
@@ -1003,7 +1019,7 @@ Without this step, sometimes the costume may become invisible in-game.
 Do the same for the rest of the objects under Unity-chan's meshGP.
 
 > [!TIP]
-> If you shift-select multiple objects, you can set this property for all of them at the same time. <img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
+> If you shift-select multiple objects, you can set this property for all of them at the same time. <img alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
 
 #### Setting up the costume to build
 
@@ -1050,7 +1066,7 @@ Now, drag in your Unity-chan costume from the Hierarchy window into the Prefabs 
 
 Notice that this prefab took the name of the object from the scene.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/5a4dc3f8-3080-41a7-8077-8d8ded9f7079" />
+<img alt="image" src="https://github.com/user-attachments/assets/5a4dc3f8-3080-41a7-8077-8d8ded9f7079" />
 
 Now, right-click on this prefab, and rename this prefab to be `uBody_Unity0AF_c000`. The name may look cut off, but once you press Enter, the new name will be reflected in the inspector.
 
@@ -1117,6 +1133,7 @@ Afterwards, you should see a message showing that the build was successful.
 <img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/2677a9fa-8ea2-4498-8c36-af12dbff8496" />
 
 Also, a folder showing "Switch" will pop up. 
+
 <img width="328" height="211" alt="image" src="https://github.com/user-attachments/assets/761aaafa-2e0c-4ff5-b357-c45adfc644ba" />
 
 If you keep clicking deeper into the nested folders, eventually, you should see your Unity-chan bundle.
