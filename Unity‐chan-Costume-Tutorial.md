@@ -1255,17 +1255,25 @@ When a character is wearing this costume, this condition will match, and the cha
 
 Make sure to save your changes.
 
-#### Testing your model
+#### Expected mod file layout
+
+After building your mod and setting up the MSBT and text files, this is what should be in your mod's folder.
+
+<img width="398" height="441" alt="image" src="https://github.com/user-attachments/assets/4689a2ef-7ad4-4429-8778-f0894245b9d0" />
+
+You may have some extra files in your data folder, such as `catalog.json` and `catalog.meta`. It's safe to delete those.
 
 Now, you can start Engage and go to the costume shop, and equip the costume!
+
+#### Testing your model
 
 <img alt="" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
 
 This is a good start! 
 
-But the hood part looks weird, especially on characters with long hair like Alear where it clips right through.
+But the hood part looks weird, especially on characters with long hair like Alear where the hair passes right through.
 
-We'll delete the hood part of the hoodie.
+For this tutorial, we'll delete the hood part of the hoodie.
 
 Quit Engage for now, and let's return to Blender.
 
