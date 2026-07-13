@@ -1,14 +1,12 @@
-In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters.
+In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters. No experience with Blender or Unity is needed before starting this tutorial.
 
-<img alt="image" src="https://github.com/user-attachments/assets/591b691e-d357-4624-8816-e1bd7ad21f41" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
 
 By the end of the tutorial, this what we will have in-game as a Cobalt mod.
 
-<img alt="" src="https://github.com/user-attachments/assets/98c69bc2-521a-4b87-833e-5351cc995b48" />
+<img width="312" height="378" alt="image" src="https://github.com/user-attachments/assets/94c47105-0382-4665-b75b-3d56a7572cb8" />
 
-No experience with Blender or Unity is needed before starting this tutorial.
-
-### Required for Engage
+### Requirements for Engage
 You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
 
 You should have a save file where you have access to the accessory shop on the Somniel. If you don't have one, you can find one on Gamebanana.
@@ -27,7 +25,7 @@ You will need to have these programs installed.
 
 ### Required Files
 
-1. An Engage female base body.
+1. This Engage female base body.
 2. The Unity Chan costume files.
 3. Mod bootstrap files? (provide XML files?)
 
