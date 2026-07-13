@@ -19,3 +19,9 @@ This guide is written with the assumption that you have downloaded and installed
 Head to the following [repository](https://github.com/DivineDragonFanClub/com.divinedragon.template) and follow the installation instructions in the README at the bottom of the front page.
 
 The template includes community-made tools to help make modding Engage easier. It also comes with some pre-created assets that you can inspect to see how Engage models are set up.
+
+## Installing Asset Ripper
+
+Download the latest version of [Asset Ripper.](https://github.com/assetripper/assetripper) This is used to extract romfs files within your project.
+
+If you don't know how to dump your romfs, read what is [linked here.](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra#what-you-need)
