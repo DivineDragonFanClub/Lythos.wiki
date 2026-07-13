@@ -1142,48 +1142,34 @@ If you keep clicking deeper into the nested folders, eventually, you should see 
 
 We are done with Unity for now, and now we need to make the XML files to make the costume available in the accessory shop.
 
-#### Making the costume an item: Item.xml
-First, we need to define an accessory Item that is associated with this costume.
+### Creating the needed MSBT and XML files
 
-Open `Item.xml`, and use the Find feature to search for the text `Name="アクセサリ"` (アクセサリ is accessory in English.)
+For this tutorial, we will be editing these files, directly with a text editor.
 
-This will take you the section where the accessories are defined. You should see a lot of AIDs being defined. Scroll to the bottom.
+You can rip them from the game's files.
 
-Scroll down until you find its <Data> section. In a vanilla game Item.xml file, `AID_まもりのせいそう` should be the last item.
+```AssetTable.xml
+Shop.xml
+Item.xml```
 
-Now, copy and paste this line and paste it as the last entry.
+If you want to skip this section entirely, you can copy the XMLs from the sample mod, and just use your own Unity-chan bundle to check your work.
 
-```<Param Out="" Aid="AID_UnityChanSunnySideUp" Name="MAID_UnityChanSunnySideUp" Help="MAID_H_UnityChanSunnySideUp" NameM="" HelpM="" NameF="" HelpF="" First="true" Amiibo="false" Asset="" CondtionCid="" CondtionSkills="" CondtionGender="2" Gid="" Price="69" Iron="0" Steel="0" Silver="0" Mask="1" />```
+#### Writing the description for the costume (MSBT)
+Go to your mod folder where you built the Unity-chan costume model.
 
-This defines an item with AID `AID_UnityChanSunnySideUp`, for females (CondtionGender="2"), with two associated strings (MAID_UnityChanSunnySideUp, MAID_H_UnityChanSunnySideUp) which will be defined later.
+Make a `patches` folder next to the `Data` folder, then create a new folder called `msbt`, then create a folder called `message`.
 
-Now, we need to make this costume associated with the bundle we built.
+Then, create a folder called `us`, and then a folder called `usen` inside of that. 
 
-#### Linking costume for use on female characters: AssetTable.xml
+The full path is `engage/mods/Unity Chan Costume/patches/msbt/message/us/usen`.
 
-Open AssetTable.xml. For the AssetTable, the order in which we add entries matters.
-Search for the string `<Param Out="" PresetName="" Mode="2" Conditions="PID_ウマ;"`.
+Using your text editor, create a new file in that folder called `accessories.txt`.
 
-Then underneath it, add the following two lines:
+At the end of all of this, the folder structure should look like this:
 
-This defines the zoomed-in costume model.
+<img width="233" height="163" alt="image" src="https://github.com/user-attachments/assets/97a7ed34-d5ed-4518-862b-486e2e48f83c" />
 
-And this defines the battle map model.
-
-The Conditions here dictate when this costume will be used. Notice how we have set AID_UnityChanSunnySideUp and 女装;.
-
-#### Making the item available in the shop
-
-
-
-#### MSBT
-Now, go to your mod's patches folder, and create a new folder called msbt, then create a folder called message.
-
-Then, create a folder called us, and then a folder called usen inside of that.
-
-Finally, using your text editor, create a new file in that folder called `accessories.txt`.
-
-Inside of it, put the following:
+Inside of `accessories.txt`, put the following:
 
 ```
 [MAID_UnityChanSunnySideUp]
@@ -1193,9 +1179,61 @@ Unity Chan Sunny Side Up
 A tutorial costume.
 ```
 
-Notice how the names of these entries are the same as what we defined in the Item.xml.
+#### Making the costume an item: Item.xml
+Next, we need to define an accessory Item that is associated with this costume.
 
-#### Building and loading the mod
+Put your `Item.xml` into the `patches` folder for your mod.
+
+<img width="182" height="110" alt="image" src="https://github.com/user-attachments/assets/0565e418-f8f8-46f2-981e-329723e73549" />
+
+Now, open `Item.xml`, and use the Find feature to search for the text `Name="アクセサリ"` (アクセサリ is accessory in English.)
+
+This will take you the section where the accessories are defined.
+
+Scroll down until you find its `<Data>` section. Then, scroll down to the end of that section. 
+In a vanilla game `Item.xml` file, `AID_まもりのせいそう` should be the last item, on line 1658. 
+
+Now, copy and paste this line and paste it as the last entry.
+
+```<Param Out="" Aid="AID_UnityChanSunnySideUp" Name="MAID_UnityChanSunnySideUp" Help="MAID_H_UnityChanSunnySideUp" NameM="" HelpM="" NameF="" HelpF="" First="true" Amiibo="false" Asset="" CondtionCid="" CondtionSkills="" CondtionGender="2" Gid="" Price="42" Iron="0" Steel="0" Silver="0" Mask="1" />```
+
+Notice how the `Name` and `Help` fields match the name and description we wrote in the MSBT file.
+
+Make sure to save your changes.
+
+#### Making the costume available in the shop
+
+Copy `Shop.xml` in your `patches` folder, and then open it. 
+
+<img width="180" height="127" alt="image" src="https://github.com/user-attachments/assets/5effac94-3f10-4def-a508-bbc52d050d70" />
+
+Search for `アクセサリー屋` (`Accessory Shop`).
+
+Find the `<Data>` section, and under `<Param Condition="M005" Aid="" />` (line 337 in a vanilla file), paste this line: 
+
+`<Param Condition="" Aid="AID_UnityChanSunnySideUp"/>`.
+
+Notice how this `Aid` matches what we defined in the `Item.xml` file.
+
+Make sure to save your changes.
+
+#### Linking costume for use on charaacters: `AssetTable.xml`
+
+Copy over `AssetTable.xml` and open it.
+
+<img width="188" height="150" alt="image" src="https://github.com/user-attachments/assets/632ec0f1-d54b-4fac-a641-598903c727c0" />
+
+Search for the string `<Param Out="" PresetName="" Mode="2" Conditions="PID_ウマ;"`. In a vanilla file, this is on line 3581.
+
+Then _above_ that line, add the following line:
+```<Param Out="" PresetName="" Mode="2" Conditions="AID_UnityChanSunnySideUp;!チキ;!竜化;" BodyModel="" DressModel="uBody_Unity0AF_c000" MaskColor100R="0" MaskColor100G="0" MaskColor100B="0" MaskColor075R="0" MaskColor075G="0" MaskColor075B="0" MaskColor050R="0" MaskColor050G="0" MaskColor050B="0" MaskColor025R="0" MaskColor025G="0" MaskColor025B="0" HeadModel="" HairModel="" HairR="0" HairG="0" HairB="0" GradR="0" GradG="0" GradB="0" SkinR="0" SkinG="0" SkinB="0" ToonR="0" ToonG="0" ToonB="0" RideModel="" RideDressModel="" LeftHand="" RightHand="" Trail="" Magic="" Acc1.Locator="" Acc1.Model="" Acc2.Locator="" Acc2.Model="" Acc3.Locator="" Acc3.Model="" Acc4.Locator="" Acc4.Model="" Acc5.Locator="" Acc5.Model="" Acc6.Locator="" Acc6.Model="" Acc7.Locator="" Acc7.Model="" Acc8.Locator="" Acc8.Model="" BodyAnim="" InfoAnim="" TalkAnim="" DemoAnim="" HubAnim="" ScaleAll="0" ScaleHead="0" ScaleNeck="0" ScaleTorso="0" ScaleShoulders="0" ScaleArms="0" ScaleHands="0" ScaleLegs="0" ScaleFeet="0" VolumeArms="0" VolumeLegs="0" VolumeBust="0" VolumeAbdomen="0" VolumeTorso="0" VolumeScaleArms="0" VolumeScaleLegs="0" MapScaleAll="0" MapScaleHead="0" MapScaleWing="0" Voice="" FootStep="Human_M" Material="" Comment="Unity-chan tutorial costume" />
+```
+
+The `Conditions` here dictate when this costume will be used. Notice how we have set `AID_UnityChanSunnySideUp`, which matches the item we defined earlier.
+
+Make sure to save your changes.
+
+#### Testing your model
 
 #### Continued refinement of the model
 
