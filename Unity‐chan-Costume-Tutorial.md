@@ -1259,13 +1259,15 @@ Make sure to save your changes.
 
 Now, you can start Engage and go to the costume shop, and equip the costume!
 
-<img alt="Fire Emblem Engage_2026-07-12_23-31-38" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
+<img alt="" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
 
-This is a good start. But the hood part looks weird, especially on characters with long hair like Alear where it clips right through.
+This is a good start! 
+
+But the hood part looks weird, especially on characters with long hair like Alear where it clips right through.
 
 We'll delete the hood part of the hoodie.
 
-Quit Engage for now.
+Quit Engage for now, and let's return to Blender.
 
 #### Continued refinement of the model
 
@@ -1299,7 +1301,7 @@ Now, select any vertex in the hood, and choose Select -> Select Linked -> Linked
 
 Your selection should look like this:
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/98f2ceb2-d99a-472f-839a-19bfa9caa481" />
+<img alt="image" src="https://github.com/user-attachments/assets/98f2ceb2-d99a-472f-839a-19bfa9caa481" />
 
 Press the `X` key, and choose `Vertices` to delete these vertices.
 
