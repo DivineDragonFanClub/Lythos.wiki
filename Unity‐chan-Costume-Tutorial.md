@@ -1257,7 +1257,7 @@ Make sure to save your changes.
 
 Now, you can start Engage and go to the costume shop, and equip the costume!
 
-<img width="3840" height="2160" alt="Fire Emblem Engage_2026-07-12_23-31-38" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
+<img alt="Fire Emblem Engage_2026-07-12_23-31-38" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
 
 This is a good start. But the hood part looks weird, especially on characters with long hair like Alear where it clips right through.
 
@@ -1336,22 +1336,20 @@ The costume looks better now!
 
 <img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
 
+#### Where to go from here and closing remarks
+
+Using what you've learned, you can try to fit the other remaining pieces of the costume.
+
+You can also try to make the costume fit better. If you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
 
 ### TODOs or other guides:
 ### oBody Creation.
+How to create models for use in the overhead battle map.
 
 #### Spring bones section
+Costume parts that move like hair.
+
 Copy the spring bones from Merrin's tail.
 
 #### Multi creation
-Possibly out of scope, and should be already created for the user.
-A separate "how to guide" may be more appropriate for multi-creation.
-
-
-
-
-
-
-
-
-
+How to create a multi texture for a model.
