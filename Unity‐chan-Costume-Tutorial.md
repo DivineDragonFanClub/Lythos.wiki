@@ -1,4 +1,6 @@
-In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters. No experience with Blender or Unity is needed before starting this tutorial.
+In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters. 
+
+No experience with Blender or Unity is needed before starting this tutorial.
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
 
