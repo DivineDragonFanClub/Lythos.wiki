@@ -1559,6 +1559,10 @@ You should be left with this.
 
 <img alt="image" src="https://github.com/user-attachments/assets/4c051460-2e38-4e46-a8fb-71daa6f3f176" />
 
+Exit `Local View` (`\`) and return to Object Mode. Rename these objects like so, and put them under meshGP.
+
+<img alt="image" src="https://github.com/user-attachments/assets/3da52984-6b64-48a3-8bbb-358842ce1de4" />
+
 #### Where to go from here and closing remarks
 
 Using what you've learned, you can try to fit the other remaining pieces of the costume.
