@@ -1444,6 +1444,121 @@ Click on `Leg Brace`, then start holding the Shift key. Drag it on top of the me
 
 You should end up with something like this. Note that you are able to do this in both Object and Edit mode.
 
+#### Finding symmetry in UV Maps
+
+We will be using the UV map to help us prove that the boots are symmetrical. You can skip ahead to the next section if you aren't interested in this section.
+
+In the top bar, find the label `UV Editing`.
+<img width="498" height="56" alt="image" src="https://github.com/user-attachments/assets/0166770c-3b1c-4e0c-94d9-8a48bfe8eb16" />
+
+Click on it.
+
+You should see something like this. If not, select the `Bootes` object, and enter edit mode.
+
+<img alt="image" src="https://github.com/user-attachments/assets/706dccb7-06d5-4faa-b04d-1dcd0bf11227" />
+
+Press and hold the Z key, and drag your mouse down in the direction of Material Preview, then release the mouse.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b599f1f9-8911-4f7a-9a33-f621958a5993" />
+
+The left side is a view of the UV Map and the texture that is being applied. 
+
+On the right side in the viewport, hover over the tip of one of the shoes, and use the `L` key to select.
+
+<img alt="image" src="https://github.com/user-attachments/assets/75ee19c2-de55-4a75-a9a2-b8499ce5f13c" />
+
+Notice how the corresponding parts of the UV Map light up along with the vertices you selected. The UV Map defines what part of the texture should be drawn onto what parts of the mesh.
+
+Now, deselect the vertices by clicking off of the shoe. Then, on the other shoe, do the same L selection.
+
+<img alt="image" src="https://github.com/user-attachments/assets/50ff9532-fbeb-4902-a4f2-a14d9465fb8c" />
+
+Notice that the same areas became highlighted in the UV Map. 
+
+This is because the UV Maps are right on top of each other, and mirrored.
+
+To see this clearly, make sure you have X-Ray mode on, and select this part of the shoe with Select Box, and then the other side.
+
+<img alt="image" src="https://github.com/user-attachments/assets/34556ca1-dff1-4130-870e-d04bff1dde70" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/d85ecf03-28c3-4fb6-a728-b4c4d6d04d41" />
+
+Finally, with Mirror Mesh editing on, try dragging on side of the boots a bit.
+
+<img alt="image" src="https://github.com/user-attachments/assets/58419798-a422-4a91-b46b-9521307e20e1" />
+
+This shows that the vertices and the textures are mirrors of each other.
+
+#### Mirror Modifier
+
+Since the shoes are mirror images of each other, this actually lets us take a shortcut when fitting the shoes. 
+
+We will keep just one shoe, fit that, and then mirror it afterwards. 
+
+One shoe will be easier to edit as we rotate around different angles.
+
+Return to Layout mode in the top bar, enter edit mode, and Select Box one of the shoes.
+<img width="482" height="479" alt="image" src="https://github.com/user-attachments/assets/5682422a-00b2-4aa3-bf89-abf1e0b98517" />
+
+Then, delete it.
+<img width="485" height="445" alt="image" src="https://github.com/user-attachments/assets/3ea8369e-e2b2-4398-b865-4153de42fea2" />
+
+Now, go to the Modifiers tab, and click `Add Modifier`
+
+<img width="806" height="460" alt="image" src="https://github.com/user-attachments/assets/c4b486e9-f66d-4ea6-add9-4a48fe5d0b9d" />
+
+Type in `mirror` and choose it
+
+<img width="499" height="258" alt="image" src="https://github.com/user-attachments/assets/56745913-ccdb-43e0-91bb-c23cc2eb2164" />
+
+You should see something like this now.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d8fe0e49-d196-4124-9c28-5cb783d4786c" />
+
+Exit `Local View` with the `/` key if you haven't already. 
+
+The move the boots under meshGP.
+
+<img alt="image" src="https://github.com/user-attachments/assets/af44255a-ce8f-4eb1-8a7f-024f4d3a8eb7" />
+
+Before fitting the shoes, let's also bring in the LowerBody parts.
+
+#### Rest of the pieces of LowerBody
+
+Unhide the LowerBody object, and then enter `Local View` (`/`).
+
+<img alt="image" src="https://github.com/user-attachments/assets/d670f37c-2d2e-4e34-a9b8-f826678e812c" />
+
+Enter Edit Mode, and use the `L` key to select these parts.
+
+<img alt="image" src="https://github.com/user-attachments/assets/05b20199-1f0a-4bb6-960a-bd321c22c632" />
+
+Use `P` to seParate them out.
+
+<img alt="image" src="https://github.com/user-attachments/assets/de849a28-5c84-4ff9-bacf-8dabd00609b0" />
+
+Return to Object Mode (you can switch back with the `Tab` key) and hide LowerBody, leaving only the legs and the stockings.
+
+<img alt="image" src="https://github.com/user-attachments/assets/51db8f5f-03be-426f-8bfa-6e1664598859" />
+
+Select `LowerBody.001`, and use `Tab` to enter Edit mode.
+
+Find the ring separating the stockings from the legs, and Alt-click on one of the edges.
+
+<img alt="image" src="https://github.com/user-attachments/assets/0a67f4be-ad77-4641-a422-f37ea95d46bc" />
+
+Last time we used `Vertex -> Rip Vertices` to separate the vertices, but we can also use the `V` key. To remember this, visualize the V as two lines separating and being ripped apart.
+
+With the ring selected, press `V` and then `Enter` to confirm.
+
+Then, use the `L` key and select the legs skins. Delete them with `X`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a85f83d5-f88c-4a2b-893c-d50194b2f56e" />
+
+You should be left with this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4c051460-2e38-4e46-a8fb-71daa6f3f176" />
+
 #### Where to go from here and closing remarks
 
 Using what you've learned, you can try to fit the other remaining pieces of the costume.
