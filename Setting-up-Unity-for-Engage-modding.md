@@ -56,7 +56,7 @@ Once your Unity Project has been made, some stuff may not have been imported pro
 8. In the top of the screen, select `Assets`, then select `Refresh`.
 <img src="https://github.com/user-attachments/assets/7605ff32-e94a-45f7-9621-0d52b214d446" />
 
-9. In the top left, click `File` then click `Save Project`.
+9. In the top left, click `File` then click `Save`.
 <img src="https://github.com/user-attachments/assets/b296d352-d592-4135-b81d-c91f6cdb347c" />
 
 10. Click `File` again, then click `Exit`.
