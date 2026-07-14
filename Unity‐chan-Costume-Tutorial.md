@@ -1348,6 +1348,102 @@ The costume looks better now!
 
 <img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
 
+Next, we'll bring in the boots.
+
+#### Fitting the boots
+
+While we'll be using similar techniques to what we saw above, we will now introduce more keyboard shortcuts to work more efficiently.
+
+##### Selection method: Select Linked with `L` key
+
+Back in Blender, make sure you're in `Object Mode`, and select the boots (named `Bootes` in the model).
+
+Then use `View -> Local View -> Toggle Local View` to show just the boots. You can also use the `/` key as a hotkey for this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/90f5389e-39bb-4ec6-a563-8862820a467a" />
+
+For some reason, this model included the hoodie horns as part of the boots object. Let's delete them.
+
+We've used `Select -> Select Linked -> Linked` a few times, but there's actually a keyboard shortcut for this.
+
+Enter edit mode, and hover your mouse over one of the horns.
+
+<img alt="image" src="https://github.com/user-attachments/assets/80ad0ce8-c39c-44fb-893f-1d727020adae" />
+
+Then press the `L` key to Select Linked.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b4215b9d-652b-4c80-91db-4ba78720857b" />
+
+Note that in the lower left corner, a set of options appears for selection. We can use the Delimit: Normal option, which should be selected by default. 
+
+Now, with the one horn still selected, mouse over the other horn and press `L`.
+
+Both should be selected now.
+
+<img width="367" height="204" alt="image" src="https://github.com/user-attachments/assets/dd32cb37-c896-48f0-8b76-6541e1911f0b" />
+
+You can use the `X` to delete their vertices now.
+
+We will be left with just the boots. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/b9ebf8d6-6ee3-4f06-9ae7-05534832a46f" />
+
+##### Selection method: Select Box with X-Ray
+
+Let's try to select the leg brace to separate it from the `Bootes` object.
+
+Hover over it, and use the `L` key to select linked.
+
+<img width="564" height="621" alt="image" src="https://github.com/user-attachments/assets/64ca40b0-4787-4a33-b9f0-bb7432f031af" />
+
+Notice that this only selected part of the brace. While we could use hovering and `L` to select the rest of the pieces, in this case, it will be faster to use the Select Box.
+
+We can use the Shift-Space combo to bring up some quick options, including choosing the selection mode.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c0bed31d-e6aa-4ec9-8a64-0d57021b2dde" />
+
+Then, click and hold the first option to see your choices.
+
+<img alt="image" src="https://github.com/user-attachments/assets/404249ae-f47a-48d7-bd6e-2021c29b9d86" />
+
+If you aren't already using Select Box, choose it now.
+
+Now, check if you are in X-Ray mode. If you aren't, use Alt-Z to toggle it on.
+
+Then, draw a box around the leg brace.
+
+<img alt="image" src="https://github.com/user-attachments/assets/850f64fd-e3fb-4a4f-aa1a-b1952d64cac7" />
+
+You can orbit around the model to make sure you selected all the vertices.
+
+<img width="535" height="737" alt="image" src="https://github.com/user-attachments/assets/64007b11-eb13-47f1-95f0-673c35ebef53" />
+
+If you didn't turn on X-Ray mode, you might see something like this where only the vertices that were visible from your selection angle, are actually selected. If this happened to you, make sure X-Ray is turned on with Alt-Z and select it again.
+
+<img width="534" height="659" alt="image" src="https://github.com/user-attachments/assets/c2c9b59c-3dcf-460b-a08c-5e018aab6932" />
+
+##### Faster separating and parenting
+
+To separate out this object, you can use the `P` key. You can remember this as `P` for seParate.
+
+<img width="716" height="167" alt="image" src="https://github.com/user-attachments/assets/3a523200-afcd-40fe-8eeb-acc269c7d7ae" />
+
+Choose `Selection`, and you should see something like this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4d2f7cb1-9e89-426e-a455-e965540ed571" />
+
+Rename the `Bootes.001` object to be `Leg Brace`, and move it under the `meshGP` object.
+
+Last time, we used `Object -> Parent -> Object` to parent objects, but we can also drag-and-drop in the side panel.
+
+Click on `Leg Brace`, then start holding the Shift key. Drag it on top of the meshGP object, and then let go of the mouse click.
+
+<img alt="image" src="https://github.com/user-attachments/assets/45c84488-1c72-45d8-8914-29c09a9f0247" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/3a226002-fffd-41ed-b8e0-32f58979cdeb" />
+
+You should end up with something like this. Note that you are able to do this in both Object and Edit mode.
+
 #### Where to go from here and closing remarks
 
 Using what you've learned, you can try to fit the other remaining pieces of the costume.
