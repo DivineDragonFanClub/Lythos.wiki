@@ -1559,16 +1559,170 @@ You should be left with this.
 
 <img alt="image" src="https://github.com/user-attachments/assets/4c051460-2e38-4e46-a8fb-71daa6f3f176" />
 
-Exit `Local View` (`\`) and return to Object Mode. Rename these objects like so, and put them under meshGP.
+Exit `Local View` (`\`) and return to Object Mode. Rename these objects to `Stocking` and `Straps` for now, and put them under `meshGP`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3da52984-6b64-48a3-8bbb-358842ce1de4" />
+
+#### Fitting the stocking
+
+In Object Mode, select the Straps, Leg Brace, and Bootes one at a time, and use the `H` key to hide them. (You can remember this with `H` as Hide 😊).
+
+You should be left with just the Stocking.
+<img alt="image" src="https://github.com/user-attachments/assets/6343dda8-ce41-4795-b6a2-0c56bc31f8b0" />
+
+#### Modifier: Shrinkwrap
+
+We will use the Shrinkwrap modifier to help us wrap the stocking around the leg.
+Select the stocking and enter Edit Mode.
+
+Go to the Modifier tab, and add the Deform -> Shrinkwrap modifier. 
+
+<img width="808" height="358" alt="image" src="https://github.com/user-attachments/assets/7ff32d28-cfba-4522-9070-1179d08b25c7" />
+
+Nothing will change in the viewport yet.
+
+For `Wrap Method`, choose `Target Normal Project`.
+For `Snap Mode`, choose `Outside Surface`.
+For `Target`, search for `uBody` and the choose `uBody_Base0AF_c000_Skin`. At this point, you will notice something changing in the viewpoint.
+For `Offset`, type in `0.005`.
+
+You should see something like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/a457e90a-0122-44cb-87e6-2cf9605f16e8" />
+
+Notice how the vertices are not matching where the stocking visually is now. The shrinkwrap modifier will try its best to fit the stocking over the surface of the base body, without modifying the underlying vertices. 
+
+Now, we can edit the mesh with our usual tools to better position the mesh over the base body.
+
+The stocking is a bit rotated compared to the Engage leg. 
+
+Make sure that the camera is facing straight on at the body by using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo)
+
+Use the A key to select all the vertices, then the `R` key to Rotate vertices to better match the leg angle. Click to confirm.
+Don't worry if this messes up the shrinkwrap temporarily.
+
+<img alt="image" src="https://github.com/user-attachments/assets/1eb698c6-1340-413c-8708-4905b1a022f4" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/7f5b7e46-6299-44dd-a225-e9f3d5a12cf8" />
+
+Then, use the `G` key to move it back to a better position.
+
+<img alt="image" src="https://github.com/user-attachments/assets/978e6f8e-e04f-4b07-b1b3-bd3be3542826" />
+
+There's still some parts of the shin showing. Use the Navigation Gizmo to switch to the side view.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f8c8c5e1-a875-4849-9341-11ede34db891" />
+
+Using the `A` key again to select everything, use `R` to rotate the leg to be more aligned, and then use `G` to move it back in place.
+
+<img alt="image" src="https://github.com/user-attachments/assets/ec158e77-fa0f-490b-aa49-a927f59656d9" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/19d64f92-394d-449c-817b-38466e7e2e35" />
+
+Go into `Object Mode` again and move the camera around a bit to inspect your work. If you wish, you can lower the offset below `0.005` for a tighter fit with the leg, though too close and the leg may start clipping through and you'll have to make more adjustments.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c82e4bfd-c4e8-45b6-b73d-582bef08d64f" />
+
+If there are any parts of the base skin poking out, you can return to Edit Mode and move some vertices so that it'll fit better.
+
+Don't worry if this part of the stocking stripes looks a little warped - one of the Straps pieces will cover it later.
+
+<img width="283" height="400" alt="image" src="https://github.com/user-attachments/assets/5408a491-d5f9-4170-92ca-2dece727ad18" />
+
+When you're happy with the results, make sure you're in `Object Mode`, and go to the Modifier tab and for Shrinkwrap, click the down arrow that is next to the little camera icon. Then click Apply. If Apply is greyed out for you, make sure you're actually in `Object Mode`.
+
+<img width="794" height="455" alt="image" src="https://github.com/user-attachments/assets/8f6357c2-7b9f-49f9-8470-4406bd6f1190" />
+
+Now, return to Edit Mode for the stockings, and notice that the vertices have actually moved to be in line with where the stocking is visually.
+
+#### Testing with a weight transfer
+
+For the `Character1_Reference` Armature on the Stocking, change it to be `uBody_Base0AF_c000`, go to the Vertex Groups tab and delete the existing groups.
+
+<img width="764" height="188" alt="image" src="https://github.com/user-attachments/assets/176c6f43-319a-4e7a-8529-a4bdca832a47" />
+
+<img width="794" height="534" alt="image" src="https://github.com/user-attachments/assets/e07b40aa-c51e-401d-9be0-7419090bff9e" />
+
+Then, making sure you have the Stocking selected, use Robust Weight Transfer and Transfer Weights.
+
+Select the Engage bones, and turn on Pose Position.
+
+<img src="https://github.com/user-attachments/assets/7b38a698-390c-4155-afdc-44c99bb66015" />
+
+You should see something like this now.
+
+<img alt="image" src="https://github.com/user-attachments/assets/fc02463a-fe1a-43b5-b58a-e85793d1822a" />
+
+If you aren't happy with the results, you can go back and adjust the fit of the stocking to your liking, but if you do, you must to retransfer the weights again.
+
+#### Fitting the Straps pieces
+
+Put the bones back into Rest position, and show the straps now by clicking its eye in the side panel.
+
+<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/b61dd1e2-539e-45b8-9380-06793bf4d8d2" />
+
+In case you don't remember where the straps are supposed to go, here's a screenshot of the costume.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/36a0234a-c17b-44e7-adce-21dcd8e4dcb9" />
+
+Jumping into UV mode for a bit and testing with the Mirror edit mode, we can actually see that the two larger leg straps are mirror images.
+
+<img width="400" height="430" alt="image" src="https://github.com/user-attachments/assets/310fe857-d3f2-4698-b825-0046ec02e64f" />
+<img width="400" height="443" alt="image" src="https://github.com/user-attachments/assets/929896ca-6368-4f52-873e-6acadd7b709c" />
+
+Back in Layout mode, use Select Box and grab this leg strap. Make sure Mirror editing is on for the X axis
+
+<img width="579" height="288" alt="image" src="https://github.com/user-attachments/assets/0c76a3e5-5730-4d82-a0c1-946014a94a74" />
+
+Checking for the side view, we can see it isn't quite aligned with the leg.
+
+<img alt="image" src="https://github.com/user-attachments/assets/32ab0e7d-8fd0-4f82-a0c5-52ba533d544d" />
+
+Use G to move it a bit,
+
+<img width="386" height="357" alt="image" src="https://github.com/user-attachments/assets/59dd23c8-eb54-43d6-8564-1b165cfd30ff" />
+
+Then R to rotate it.
+
+In my case, even after my adjustments, orbing the camera around to the back shows some clipping into the leg here.
+
+<img width="739" height="524" alt="image" src="https://github.com/user-attachments/assets/aed2f43e-bb6a-4a1e-8869-70b3e39c5634" />
+
+Using the Navigation Gizmo, set a view that's straight on the back, and use the S key to scale the strap up a bit.
+
+<img alt="image" src="https://github.com/user-attachments/assets/180bf145-5b40-4416-b57e-cbb1b740bbe3" />
+
+Then use `G` again to move it back in place.
+
+Here it seems like the strap is a bit loose in the back.
+
+Using alt-click, select the loop here. 
+
+<img width="608" height="482" alt="image" src="https://github.com/user-attachments/assets/d75f0576-79cf-4908-ba88-da2b35436df5" />
+
+Then with propotional editing turned on (`O` key is the shortcut), try moving it closer to the leg while constraining on the Y axis with the Y key.
+
+Depending on the size of your sphere of influence, you may find that the smaller bottom strap we aren't intentionally editing is also affected. To mitigate this, you can turn on the "Connected Only" feature for proportional editing.
+
+<img width="207" height="298" alt="image" src="https://github.com/user-attachments/assets/d83802d5-66c3-428e-81a6-3855c36bc117" />
+
+Repeat this fitting on the front side of the strap as well.
+
+<img width="604" height="417" alt="image" src="https://github.com/user-attachments/assets/05c4c5fb-6a23-48d7-9a59-53b76d132228" />
+
+And for the sides, you can use the Select Box and a move.
+
+<img width="874" height="355" alt="image" src="https://github.com/user-attachments/assets/b0c72077-ed87-4584-95c4-e24fd7cb2441" />
+
+Repeat what we did above for the smaller leg strap.
+
+
 
 #### Where to go from here and closing remarks
 
 Using what you've learned, you can try to fit the other remaining pieces of the costume.
 
 You can also try to make the costume fit better. If you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
-
 ### TODOs or other guides:
 ### oBody Creation.
 How to create models for use in the overhead battle map.
