@@ -1716,7 +1716,62 @@ And for the sides, you can use the Select Box and a move.
 
 Repeat what we did above for the smaller leg strap.
 
+Here is my before and after:
 
+Front
+<img width="326" height="146" alt="image" src="https://github.com/user-attachments/assets/c92d829c-bbfb-4fc1-a2fd-a922ca579296" />
+<img width="329" height="176" alt="image" src="https://github.com/user-attachments/assets/8a26c740-6242-4172-b169-b3c56e9b91f0" />
+
+Side
+<img width="326" height="158" alt="image" src="https://github.com/user-attachments/assets/7f69cebe-7ab3-4d3d-af4e-6068a04aae0a" />
+<img width="389" height="157" alt="image" src="https://github.com/user-attachments/assets/e0e973dd-fddb-4879-bc0b-a5d238419934" />
+
+Back
+<img width="342" height="115" alt="image" src="https://github.com/user-attachments/assets/c8cbe1f3-4cab-4f07-9a66-cda2123c932c" />
+<img width="377" height="131" alt="image" src="https://github.com/user-attachments/assets/64ee204d-cb7d-4953-8272-391b190d2513" />
+
+#### Leg warmer
+
+We can place this into a better position by selecting its vertices and using G to move them in place.
+Before:
+<img width="511" height="391" alt="image" src="https://github.com/user-attachments/assets/0707dcf3-b5b4-44d6-a7b8-44b42d63d602" />
+<img width="451" height="317" alt="image" src="https://github.com/user-attachments/assets/9a2c3bdf-4ecc-4816-b953-dbfa5cf92291" />
+
+After:
+<img width="539" height="323" alt="image" src="https://github.com/user-attachments/assets/613eee0e-db1a-40dc-bb44-97c423d11b2c" />
+<img width="444" height="283" alt="image" src="https://github.com/user-attachments/assets/6e016b14-8d9e-41c4-9486-15b80ade8a4c" />
+
+#### Weight transfer and test
+
+Do the usual steps for weight transferring, and then test out the fit with an animation.
+
+<img alt="image" src="https://github.com/user-attachments/assets/78b8cc8e-5e8d-4a81-ac66-1f4fb89d28da" />
+
+If you see any spots peeking out that you don't like, you can adjust the mesh in Edit Mode, retransfer weights, and preview again.
+
+#### Leg Brace
+
+Show the leg brace again, and enter Edit Mode.
+<img width="434" height="332" alt="image" src="https://github.com/user-attachments/assets/62a189a7-d96b-40b4-834e-c91fd92d4a87" />
+
+Using the techniques we've covered, position, scale, and rotate the leg brace to your liking. Remember to use Y, X, and Z to constrain your edits as needed.
+
+I ended up with something like this: 
+<img width="488" height="320" alt="image" src="https://github.com/user-attachments/assets/a9264bbe-b336-42c4-9675-feeaa7f39819" />
+
+Do a weight transfer and check how it looks.
+
+For now, we will move on to bringing this into Unity for a test!
+
+Remember to export in Rest mode with the right settings as described previously. If you have quit Blender since your last export, your settings will be reset.
+
+#### Fitting the bootes
+
+Unhide the boots and enter edit mode.
+
+From the side view, try to align the shoes better with the body.
+
+<img alt="image" src="https://github.com/user-attachments/assets/7047b029-fe4e-4a99-9897-1e522492ab98" />
 
 #### Where to go from here and closing remarks
 
