@@ -1882,9 +1882,18 @@ While it is possible to edit a prefab manually to add in the new pieces, it's of
 
 Navigate to `Assets/Share/Addressables/Unit/Model/uBody/Unity0AF/c000/Prefabs/uBody_Unity0AF_c000.prefab` in your Project window, and delete the prefab. If it was present in your Scene, you should also delete it there.
 
-Then, repeat the prefab creation steps we covered earlier in the tutorial with the fresh FBX file. 
-
 We have a new material to edit here as well, the bootes. Apply the textures the same way we covered before.
+
+Then, repeat the prefab creation steps with the fresh FBX file. 
+
+When you're ready, build the model and load up the game.
+
+Here's what we have now!
+<img src="https://github.com/user-attachments/assets/b2c32b89-79f8-479c-a44b-bcf954b800c4" />
+
+Now, let's finish off the rest of the costume back in Blender.
+
+What are left are the pieces of her shirt and her choker.
 
 #### Where to go from here and closing remarks
 
