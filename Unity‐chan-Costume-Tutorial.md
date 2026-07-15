@@ -1348,9 +1348,9 @@ The costume looks better now!
 
 <img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
 
-Next, we'll bring in the boots.
+Next, we'll bring in the stockings and boots
 
-#### Fitting the boots
+#### Preparing the stockings and boots.
 
 While we'll be using similar techniques to what we saw above, we will now introduce more keyboard shortcuts to work more efficiently.
 
@@ -1565,7 +1565,7 @@ Exit `Local View` (`\`) and return to Object Mode. Rename these objects to `Stoc
 
 #### Fitting the stocking
 
-In Object Mode, select the Straps, Leg Brace, and Bootes one at a time, and use the `H` key to hide them. (You can remember this with `H` as Hide 😊).
+In Object Mode, select the Straps, Leg Brace, and Bootes one at a time, and use the `H` key to hide each of them them. (You can remember this with `H` as Hide 😊).
 
 You should be left with just the Stocking.
 <img alt="image" src="https://github.com/user-attachments/assets/6343dda8-ce41-4795-b6a2-0c56bc31f8b0" />
