@@ -1511,7 +1511,7 @@ Type in `mirror` and choose it
 
 <img width="499" height="258" alt="image" src="https://github.com/user-attachments/assets/56745913-ccdb-43e0-91bb-c23cc2eb2164" />
 
-You should see something like this now.
+You should see something like this now. Notice how although one side has vertices, the other side does not.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d8fe0e49-d196-4124-9c28-5cb783d4786c" />
 
@@ -1733,6 +1733,8 @@ Back
 #### Leg warmer
 
 We can place this into a better position by selecting its vertices and using G to move them in place.
+Don't worry about it being perfect for now, as we'll be adjusting its position later after fitting the boots.
+
 Before:
 <img width="511" height="391" alt="image" src="https://github.com/user-attachments/assets/0707dcf3-b5b4-44d6-a7b8-44b42d63d602" />
 <img width="451" height="317" alt="image" src="https://github.com/user-attachments/assets/9a2c3bdf-4ecc-4816-b953-dbfa5cf92291" />
@@ -1761,23 +1763,135 @@ I ended up with something like this:
 
 Do a weight transfer and check how it looks.
 
-For now, we will move on to bringing this into Unity for a test!
-
-Remember to export in Rest mode with the right settings as described previously. If you have quit Blender since your last export, your settings will be reset.
-
 #### Fitting the bootes
 
-Unhide the boots and enter edit mode.
+Unhide the boots, and go to the front view.
 
-From the side view, try to align the shoes better with the body.
+<img alt="image" src="https://github.com/user-attachments/assets/df0949bb-e073-46d4-a81a-ae38aadb84f2" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/7047b029-fe4e-4a99-9897-1e522492ab98" />
+We can see that the bootes aren't quite aligned with her feet. We can quickly fix this in Object Mode, so let's try moving the shoe over the foot with G.
+
+But something is wrong! Both boots moved together and now the other shoe is very off.
+
+<img width="370" height="275" alt="image" src="https://github.com/user-attachments/assets/4300c7ff-9082-4edf-b0df-7d764d15355f" />
+
+This is because by moving in Object mode, we moved the entire object, origin point and all. 
+
+Going back to the Modifier tab and to our Mirror modifier, for `Mirror Object`, choose our uBody.
+
+<img width="753" height="230" alt="image" src="https://github.com/user-attachments/assets/07ad22ea-2edf-43a9-9fc2-2a70d19e8464" />
+
+Now the mirror will be what we expect no matter where the bootes' own origin is.
+
+<img width="544" height="377" alt="image" src="https://github.com/user-attachments/assets/00b50936-a246-4f34-b0f2-17ad3fca5e43" />
+
+Checking in the side view, we can see the shoes are a bit too far back.
+
+<img width="573" height="352" alt="image" src="https://github.com/user-attachments/assets/64047318-8c17-4324-834e-2e0c31b8a961" />
+
+This can also be rectified with a move.
+
+<img width="504" height="302" alt="image" src="https://github.com/user-attachments/assets/518b4710-6cee-4734-86ae-4907fbc633c3" />
+
+Looking at the front, the toes are sticking out a bit.
+
+<img width="555" height="407" alt="image" src="https://github.com/user-attachments/assets/edb3a18d-43b0-4fa8-8733-92d3eb9fa83b" />
+
+We can enter mesh mode, and switch to top view. Using Select Box, and making sure you have X-Ray mode turned on (with Alt-Z), select the toe tips.
+
+<img width="929" height="514" alt="image" src="https://github.com/user-attachments/assets/77ade9fc-6dc6-4307-9c31-5748227985b3" />
+
+With Proportional Editing on, lengthen the shoes a bit, using Y to constrain the move.
+
+<img alt="image" src="https://github.com/user-attachments/assets/deaf9100-b78a-4a0d-adc7-44906309f883" />
+
+If the side of the foot is sticking out a bit, you can select a vertex and pull it out out a bit with constrained move.
+
+<img width="735" height="602" alt="image" src="https://github.com/user-attachments/assets/2cbef539-1b06-470c-a00f-27a8ee2101f9" />
+
+Like so.
+
+<img width="1536" height="1026" alt="image" src="https://github.com/user-attachments/assets/ed7deabe-e799-4919-9420-fa7176bdb75b" />
+
+In my case, the bottom of the foot was also sticking out a bit, so I just moved the shoe down, using `G` and `Z` to constrain.
+
+<img width="798" height="686" alt="image" src="https://github.com/user-attachments/assets/6b4ad538-3e4d-4f14-922d-37b2cf7eee14" />
+
+When you're happy with where the boots are apply the Mirror modifier, which will make the mirrored boot real geometry again.
+
+<img width="761" height="232" alt="image" src="https://github.com/user-attachments/assets/7a35a095-c9fa-447b-9e15-4b0692449343" />
+
+Afterwards, delete the existing vertex groups and do the weight transfer steps.
+
+If part of your stocking is sticking out of the boot, you can go to edit mode for the stocking, select the vertices that should be covered by the boot, and delete them.
+
+For me, this black spot on the shot was the stockings sticking out.
+<img width="292" height="312" alt="image" src="https://github.com/user-attachments/assets/aa13483d-11df-4738-befe-05d416936b01" />
+
+<img width="461" height="418" alt="image" src="https://github.com/user-attachments/assets/cec72aa0-8dd4-424b-b813-8f96838a4f85" />
+
+<img width="250" height="249" alt="image" src="https://github.com/user-attachments/assets/a16c3547-c039-4587-8bbf-12b40b3140a8" />
+
+Now, adjust the leg warmers if you need to. If you wish, you can separate it our with `P` for easier manipulation without messing up the other leg strap pieces. Remember to transfer weights again as needed if you make adjustments.
+
+<img width="613" height="534" alt="image" src="https://github.com/user-attachments/assets/65101e35-22e8-4866-933c-44697eb85726" />
+
+<img width="442" height="489" alt="image" src="https://github.com/user-attachments/assets/a53a37a2-1540-4fb2-a88f-ce72c0e16594" />
+
+Here's how things look for our model now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/a5fcfbfe-91d5-4f7f-8b42-42f0ade5d868" />
+
+While we still have some pieces left, for now, we will move on to bringing this into Unity for a test build.
+
+Apply the scaling for our new pieces.
+
+Remember to export in Rest mode, with the right settings as described previously. If you have quit Blender since your last export, your settings will be reset.
+
+Export over your FBX that's in the Unity project.
+
+#### Prefabs and dealing with new mesh pieces
+
+Going back to Unity, open your SampleScene if it isn't currently open. 
+
+Notice that unlike last time where the deleted hoodie was immediately reflected in our model in the scene, this Unity-chan costume does not have our new parts. 
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/ff5bce88-9ff9-4bb5-89bd-a2c069d476d3" />
+
+However, if we click on the FBX file, the preview shows that indeed the new pieces are present.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/fd7d3f8c-f486-4f19-9a3c-2cfd3a3494c5" />
+
+Try dragging that FBX into the scene view.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/0f89ec62-2db7-4cf6-85d2-641d983d8959" />
+
+Then click on the red arrow and put it next to your existing Unity-chan costume.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/b3ff721e-bf0c-484d-bc83-a747aa0a78d8" />
+
+What's going on?
+
+Twirl open both Unity-chan object meshGP objects.
+
+<img width="294" height="390" alt="image" src="https://github.com/user-attachments/assets/3613430d-b4cc-42ec-b6af-f0d5a5ae5c31" />
+
+From the hierarchy, we can see that the old prefab indeed doesn't have any of the new pieces. This happens because prefabs does not automatically update to include new pieces. 
+
+While it is possible to edit a prefab manually to add in the new pieces, it's often just quicker to remake the prefab entirely. 
+
+Navigate to `Assets/Share/Addressables/Unit/Model/uBody/Unity0AF/c000/Prefabs/uBody_Unity0AF_c000.prefab` in your Project window, and delete the prefab. If it was present in your Scene, you should also delete it there.
+
+Then, repeat the prefab creation steps we covered earlier in the tutorial with the fresh FBX file. 
+
+We have a new material to edit here as well, the bootes. Apply the textures the same way we covered before.
 
 #### Where to go from here and closing remarks
 
 Using what you've learned, you can try to fit the other remaining pieces of the costume.
 
 You can also try to make the costume fit better. If you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
+
 ### TODOs or other guides:
 ### oBody Creation.
 How to create models for use in the overhead battle map.
