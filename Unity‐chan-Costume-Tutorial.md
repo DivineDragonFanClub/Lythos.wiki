@@ -2127,8 +2127,13 @@ The color I chose is hex value `#862222`.
 <img width="316" height="409" alt="image" src="https://github.com/user-attachments/assets/3587a739-4637-4f81-88f2-9e5d729508b5" />
 
 After that, your objects will have vertex color. 
-
 <img alt="image" src="https://github.com/user-attachments/assets/40f6ba86-747d-486a-a472-5c5bbfba5dee" />
+
+Some Unity-chan mesh pieces will already have an attribute there. 
+
+<img width="761" height="124" alt="image" src="https://github.com/user-attachments/assets/9526010d-d6be-4036-98be-64855e08ee1f" />
+
+You can safely delete them and continue.
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
