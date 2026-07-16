@@ -6,7 +6,8 @@ No experience with Blender or Unity is needed before starting this tutorial.
 
 By the end of the tutorial, this what we will have in-game as a Cobalt mod.
 
-<img width="312" height="378" alt="image" src="https://github.com/user-attachments/assets/94c47105-0382-4665-b75b-3d56a7572cb8" />
+<img width="282" height="513" alt="image" src="https://github.com/user-attachments/assets/3564ae0d-74bf-4eae-ba8b-e217e11f420c" />
+
 
 ### Requirements for Engage
 You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
