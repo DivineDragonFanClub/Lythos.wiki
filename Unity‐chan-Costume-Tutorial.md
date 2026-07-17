@@ -1,4 +1,4 @@
-In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** model for use on female characters. 
+In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** costume for use on female characters. 
 
 No experience with Blender or Unity is needed before starting this tutorial.
 
@@ -8,40 +8,40 @@ By the end of the tutorial, this what we will have in-game as a Cobalt mod.
 
 <img width="282" height="513" alt="image" src="https://github.com/user-attachments/assets/3564ae0d-74bf-4eae-ba8b-e217e11f420c" />
 
-
-### Requirements for Engage
+# Requirements for Engage
 You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
 
 You should have a save file where you have access to the accessory shop on the Somniel. If you don't have one, you can find one on Gamebanana.
 
 A dump of the game will be helpful for later steps but isn't immediately required.
 
-### Required Programs
+# Required Programs
 
 You will need to have these programs installed.
 
 1. [Blender](https://www.blender.org/download/), for the 3D modeling portion.
 1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a Blender plugin, for the 3D modeling portion.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), for the building portion.
-1. [something] for the Material editing portion.
-1. A text editor of your choice.
+1. A text editor of your choice. 
 
-### Required Files
+# Starting Files
 
 1. This Engage female base body.
 2. The Unity Chan costume files.
 3. Mod bootstrap files? (provide XML files?)
 
-### Modeling
+# Modeling
 
-#### Opening the base body file
+## Initial Setup
+
+### Opening the base body file
 
 Open the Engage female base body file by double-clicking on it.
 
 This is what it should look like right after it opens in Blender. 
 <img alt="image" src="https://github.com/user-attachments/assets/3c8909b1-12ff-4bb8-83e7-9a4736423fa9" />
 
-#### Camera Control Basics
+### Camera Control
 
 You can [orbit](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#orbit) the camera by clicking and holding the middle mouse button, and then moving the mouse.
 <img alt="image" src="https://github.com/user-attachments/assets/1e84168b-1807-498a-9204-42fed5a3f756" />
@@ -59,17 +59,17 @@ Click on the colored circles with letters on them, to quickly change viewing ang
 
 <img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
 
-#### Import the Unity-chan costume.
+### Importing the Unity-chan costume.
 
-Drag-and-drop the unity chan FBX you downloaded onto Blender.
+Drag-and-drop the unity chan FBX you downloaded onto the Blender window.
 
 You should see a dialog box that looks like this. Leave everything set at their defaults. Click `Import FBX`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3176c26c-0e31-4a9f-ac89-55e719263b58" />
 
-#### Hiding objects
+### Hiding objects
 
-You will notice that Unity chan shows up right on top of the base body. Additionally, a few items are highlighted in the side panel in bright orange. These are the objects that we just imported.
+You will notice that Unity-chan shows up right on top of the base body. Additionally, a few items are highlighted in the side panel in bright orange. These are the objects in the FBX that we just imported.
 <img alt="image" src="https://github.com/user-attachments/assets/85652d75-fe8f-454b-968d-a0a6cadc306d" />
 
 This are a bit messy, so we will start by [hiding](https://docs.blender.org/manual/en/latest/editors/outliner/interface.html#:~:text=Objects-,Hide%20in%20Viewports,-Toggles%20the%20visibility) the Engage base body. Move your mouse over the eye icon next to the base body in the side panel.
@@ -79,13 +79,14 @@ This are a bit messy, so we will start by [hiding](https://docs.blender.org/manu
 Shift-click the button to hide it and everything underneath it.
 <img alt="image" src="https://github.com/user-attachments/assets/2eb99106-01d1-4cf6-a6d2-ed54afc2d9e2" />
 
-You will notice that only Unity chan is left in the viewport. If this is not the case, make sure you shift-clicked the eye next to `uBody_Base0AF_c000`, and not the camera.
+You will notice that only Unity-chan is left in the viewport. If this is not the case, make sure you shift-clicked the eye next to *uBody_Base0AF_c000*, and not the camera icon.
 <img src="https://github.com/user-attachments/assets/63012016-37c0-40cc-8b10-b3035047be3c" />
 
 Click on the little arrow next to `Character1_Reference` 
 <img width="183" height="19" alt="image" src="https://github.com/user-attachments/assets/687d6634-49e8-438c-9477-d4dc2b1330be" />
 
 You should see something like this in the side panel. 
+
 <img width="615" height="608" alt="image" src="https://github.com/user-attachments/assets/6bfcd0dd-5d08-4e82-aacd-7bbe4d30d903" />
 
 There are a lot of objects here, but we will be working with the **Shirt** first.
@@ -98,7 +99,21 @@ Now scroll down in the side panel to the bottom, and click the eye next to **uBo
 Your viewport should look like this now, with only **uBody_Base0AF_c000_Skin** and **Shirt** showing.
 <img alt="image" src="https://github.com/user-attachments/assets/d39951c6-78ab-4e4d-a937-b9d3d0b61721" />
 
-#### Fitting the shirt: Movement
+### On Saving
+The [save options](https://docs.blender.org/manual/en/latest/files/blend/open_save.html#saving-files) can be found in the File menu.
+
+Notice that there are a few options here:
+
+<img width="223" height="220" alt="image" src="https://github.com/user-attachments/assets/6ddaa653-72ee-47a5-9ede-be1f529b3b32" />
+
+For now, click `Save as` and give a suitable name like `Unity Chan Costume`.
+
+We won't be calling out saving every time in this tutorial - you should `Save` every now and then. 
+
+If you want to have multiple backups along the way, you can use `Save Incremental` which will automatically save a new project with the next version number, like `Unity Chan Costume1`, `Unity Chan Costume2`, etc.
+
+### Fitting the shirt
+#### Moving objects
 
 The **Shirt** isn't a great fit right now. It's a floating over the base body, and is a bit big.
 
@@ -110,7 +125,7 @@ Now, select the **Shirt** by left clicking on it in the viewport. Notice that is
 
 <img alt="image" src="https://github.com/user-attachments/assets/900d2fa6-6bf6-4d71-9aac-93024b641f9c" />
 
-In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of `G` as standing for _Grab_. 
+In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of `G` as standing for "Grab". 
 
 Now, press the `G` key. Notice that the orange highlight is now white. Move your mouse down a bit, so the shirt on the body. 
 <img alt="image" src="https://github.com/user-attachments/assets/6aa3f713-bed7-4037-97cd-be9e1433ee6a" />
@@ -122,7 +137,7 @@ If you move the mouse now, the movement will be locked to the Z axis (up and dow
 
 When you get the shirt fitting over her shoulders, click the mouse button to confirm the move. Notice that the highlight is orange again.
 
-If you don't like where you put the shirt, you can use `control Z` to undo, or `G` to move it again.
+If you don't like where you put the shirt, you can use `Ctrl-Z` to undo, or `G` to move it again.
 
 The scene should look something like this now.
 <img alt="image" src="https://github.com/user-attachments/assets/20e35992-f400-4a19-8f24-a25fcd6541e8" />
@@ -132,16 +147,16 @@ Let's check how well the costume is fitting now. Use the [Navigation Gizmo](http
 While the **Shirt** is in a better position, it is a bit too big right now. 
 <img alt="image" src="https://github.com/user-attachments/assets/a7631386-4e5f-432a-8d43-856bcb5d4431" />
 
-#### Fitting the shirt: Scaling
+#### Scaling objects
 
-In Blender, we can scale objects by pressing the [S key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/scale.html), and then moving the mouse. To remember this, we can think of S as standing for _Scale_. 
+In Blender, we can scale objects by pressing the [S key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/scale.html), and then moving the mouse. To remember this, we can think of S as standing for "Scale". 
 
-With the shirt still selected, press the `S` key and move your mouse. 
+With the **Shirt** still selected, press the `S` key and move your mouse. 
 <img src="https://github.com/user-attachments/assets/ed946774-4898-4af1-8ea2-502e097557d1" />
 
 You will notice that it is getting smaller, but is also moving around in a strange way. That is because the [origin point](https://docs.blender.org/manual/en/latest/scene_layout/object/origin.html) for this object is somewhere down near the ground. The scale command, by default, scales relative to this point.
 
-If you zoom out a bit with the mouse wheel and keep the shirt selected, you will see an orange dot near the feet. 
+If you zoom out a bit with the mouse wheel and keep the **Shirt** selected, you will see an orange dot near the feet. 
 <img width="698" height="749" alt="image" src="https://github.com/user-attachments/assets/b7ef0ead-87af-463c-ac72-9330302b8825" />
 
 We can move the origin point to a more sensible place.
@@ -153,68 +168,72 @@ Notice that the orange dot is now near the center of the shirt.
 
 <img width="198" height="231" alt="image" src="https://github.com/user-attachments/assets/ebabb52e-e7b4-4aea-9ddf-5b7a27b78433" />
 
-Now try using the `S` key again, and scale the shirt to fit better. You can also reposition it with `G` if you need to.
+Now try using the `S` key again, and scale the **Shirt** to fit better. You can also reposition it with `G` if you need to.
 
-The shirt should look something like this now. Don't worry if the shirt isn't perfectly covering her torso, because the hoodie we'll work on next covers the rest of the upper body. 
+The **Shirt** should look something like this now. Don't worry if the **Shirt** isn't perfectly covering her torso, because the **Hoodie** we'll work on next covers the rest of the upper body. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/52da5a35-6cc8-4a5f-aeda-4638f5cd1060" />
 
-We'll come back to finish adjustments to the shirt later.
+We'll come back to finish adjustments to the shirt later. Save your work before we continue.
 
-#### Fitting the hoodie: Selecting and joining multiple objects
+### Fitting the hoodie
 
-Use the eye icon and hide the shirt. Then, show the `Hoodie` and the `Zipper`.
+#### Selecting multiple objects
+
+Use the eye icon and hide the **Shirt**. Then, show the **Hoodie** and the **Zipper**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/779d2493-85a3-4872-b983-a31da45f6cfe" />
 
-> [!NOTE]
-> We won't be using `HoodieBack` in this tutorial, so make sure not to select it.
+We won't be using `HoodieBack` in this tutorial, so make sure not to select it.
 
-The hoodie isn't a great fit right now. It's a floating over the base body.
+The **Hoodie** isn't a great fit right now, as it's just floating over the base body.
 
-Select the Hoodie the `G` key to move the costume into a better place, clicking to confirm. 
+Select the **Hoodie**, then use the `G` key to move it into a better place. Remember to click to commit the movement. 
 <img alt="image" src="https://github.com/user-attachments/assets/4ec1bdee-4665-480e-a0fb-c87cac9f3c46" />
 
-However, notice that the **Zipper** didn't move along with the **Hoodie**, even though it ought to be attached to it. This is because they are two separate objects and not actually related.
+However, notice that the **Zipper** didn't move along with the **Hoodie**, even though it reality, they should be attached together. Right now, because they are two separate objects, they are not actually related.
 
-Undo the move with control Z. 
+Undo the move with `Ctrl-Z`. 
 
-We can shift click the two objects to move them together at the same time. 
+We can shift-click the two objects to move them together at the same time. 
 
-Try this now by first clicking on the Zipper in the viewport, and then shift clicking on the Hoodie. They should both be highlighted in orange now.
+Try this now by first clicking on the **Zipper** in the viewport, and then shift-clicking on the **Hoodie**. They should both be highlighted in orange now.
 <img alt="image" src="https://github.com/user-attachments/assets/ee512182-062f-4837-8327-78ab3fd8dfd4" />
 
-Now, use the G key to move. The two objects now move together. Remember to use the G key, then the Z key, to keep the hoodie moving only up and down.
+Now, use the `G` key to move. The two objects now move together. Remember to use the `G` key, then the `Z` key to constrain the movement, to keep the **Hoodie** moving only up and down.
 
 You should have something like this now:
 <img alt="image" src="https://github.com/user-attachments/assets/f609cdf0-8f7a-427b-90ed-5e1e99f7a56a" />
 
+#### Joining objects
 Since we will be continuing to work with these two objects, we will join them so that they are one object.
 
 To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them.
 
-Select the Zipper first, and then select the Hoodie. 
+Select the **Zipper** first, and then select the **Hoodie**. 
 
-<details><summary>Having trouble selecting the Hoodie with shift-click?</summary>You can also control click (not shift click) on the name of the object in the side panel to select multiple objects. The result will be the same either way.</details>
+If you're having trouble selecting the Hoodie with shift-click, you can also control-click (not shift-click) on the name of the object in the side panel to select multiple objects. The resulting selection will be the same either way.
 
 If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
 
-Notice the colors here: in the viewport, the Zipper is darker orange, and the Hoodie is lighter orange. In the side panel, the Hoodie is the one with the lighter blue rectangle. The order in which we select objects can change the results of certain operations, including join. In this case, since Hoodie was selected second, the Zipper will join into the Hoodie object.
+Notice the colors here: in the viewport, the **Zipper** is darker orange, and the **Hoodie** is lighter orange. In the side panel, the **Hoodie** is the one with the lighter blue rectangle. 
+
+The order in which we select objects can change the results of certain operations, including join. In this case, since **Hoodie** was selected second, the **Zipper** will join into the **Hoodie** object, and **Zipper** itself will disappear.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
 
-Now, join the objects by choose Object -> Join.
+Now, join the objects by choosing `Object -> Join`.
 
 <img width="191" height="217" alt="image" src="https://github.com/user-attachments/assets/2ffb530f-d45c-4ca2-b55c-615ff1bdf2e2" />
 
-and you will be left with just the Hoodie object.
+and we will be left with just the **Hoodie** object.
 
-If you're left with the Zipper instead of the Hoodie object, undo the join and make sure you first select the Zipper, then the Hoodie.
+If you're left with the **Zipper** instead of the **Hoodie** object, undo the join with `Ctrl-Z`, and make sure you first select the **Zipper**, then the **Hoodie**.
 
 You should end up with something like this.
 <img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
 
-#### Fitting the hoodie: Object and Edit mode
+#### Object and Edit mode
 
 The next few steps will involve familiarizing ourselves with tools used in mesh editing.
 
@@ -222,11 +241,11 @@ Switch to the front view by clicking on the [Navigation Gizmo](https://docs.blen
 
 <img alt="image" src="https://github.com/user-attachments/assets/3bc3a718-1cef-4156-bda7-c540ac68014b" />
 
-Notice that while the Hoodie is overall in a good place, the sides are a bit wide compared to the base body.
+Notice that while the **Hoodie** is overall in a good place, the sides are a bit wide compared to the base body.
 
-We will need to edit the shape of the hoodie to better match the base body.
+We will need to edit the shape of the **Hoodie** to better match the base body.
 
-In the upper left corner, there is a dropdown that looks like this and current says `Object Mode` in it.
+In the upper left corner, there is a dropdown that looks like this and currently says `Object Mode` in it.
 <img width="382" height="153" alt="image" src="https://github.com/user-attachments/assets/a17a8f29-31ea-4cdc-b52f-d28eadcba32e" />
 
 This allows us to select different [modes](https://docs.blender.org/manual/en/latest/editors/3dview/modes.html#object-mode-list) for Blender. 
@@ -235,42 +254,46 @@ This allows us to select different [modes](https://docs.blender.org/manual/en/la
 
 **Edit mode** is used to edit the vertices that make up the object.
 
-Make sure that the **Hoodie** is selected, and click on the mode dropdown, then select Edit mode.
+Make sure that the **Hoodie** is selected, and click on the mode dropdown, then select `Edit Mode`.
 <img alt="image" src="https://github.com/user-attachments/assets/be4187b6-3fec-4228-80fe-3f02c4984324" />
 
 The view will look like this now. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6d366269-8b8d-4ef3-8b19-86fbd2bf570f" />
 
-Notice that a grid and a bunch of vertices are now overlaid the hoodie. If it doesn't look like this, switch back to Object mode, double check that you are selecting the Hoodie body before switching to Edit mode. 
+Notice that a grid and a bunch of dots, called vertices, are now overlaid on the **Hoodie**. If it doesn't look like this, switch back to `Object Mode`, double check that you are selecting the **Hoodie** body before switching to `Edit Mode`. 
 
-Select a vertex like this by moving your mouse over it and clicking it. It doesn't need to be this precise one, any in the area will be OK for this part.
+Select a vertex like this by moving your mouse over it and clicking it. (It doesn't need to be this precise one, any in the area will be OK for this part.)
 
 <img width="380" height="305" alt="image" src="https://github.com/user-attachments/assets/d9de7eed-fd6a-457c-b9d4-9b6a6356f655" />
 
-The same `G` key we used to move the hoodie as an object, can be used to move the vertices as well. 
+The same `G` key we used to move the **Hoodie** as an object, can be used to move the vertices as well. 
 Press `G` to start moving. Try moving your mouse in various directions.
 
-Notice that now the shape of the hoodie changes when you move your mouse.
+Notice that now the shape of the **Hoodie** changes when you move your mouse.
 <img alt="image" src="https://github.com/user-attachments/assets/aadee0c7-823b-4eda-8c53-4b9f3a0afd88" />
 
-If you left click, you will place the vertex there. With `G`, we can adjust the shape of a mesh.
+If you left click, you will place the vertex there, and end the movement. Using `G`, we can adjust the shape of the **Hoodie** mesh to fit the base body better.
 
-However, there are many vertices and it would take a lot of time to move each one of the individually. 
+However, there are many vertices, and it would take a lot of time to move each one of the individually. 
 
-Undo to cancel this change for now.
+Undo this change for now.
 
-#### Fitting the hoodie: Proportional Editing
+#### Proportional Editing
 
 In the same bar where the mode dropdown was, there is a tool called (Proportional Editing)[https://docs.blender.org/manual/en/latest/editors/3dview/controls/proportional_editing.html].
 
 <img width="903" height="149" alt="image" src="https://github.com/user-attachments/assets/e08c1221-a030-4fa7-9727-e41c9c38b372" />
 
-Click on it. It should turn blue, indicating it is active.
+Click on it. The button should turn blue, indicating it is active.
 
 <img width="63" height="31" alt="image" src="https://github.com/user-attachments/assets/ae94efd9-5c6d-43f7-b126-14b3b459e855" />
 
-Now, select the a vertex by clicking on it, and move it again with `G`. Scroll your mouse wheel, and you will see a circle changing sizes. This is the sphere of influence for the proportional edit. Notice that now when you move the mouse, the selected point and its neighbors are moved. Try a few different circle sizes to get a feel for this tool.
+Now, select the a vertex by clicking on it, and move it again with `G`. Scroll your mouse wheel up and down, and you will see a circle changing sizes. This is the sphere of influence for the proportional edit. 
+
+Notice that now when you move the mouse, the selected point and its neighbors are moved. 
+
+Try a few different circle sizes to get a feel for this tool.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a0a4bb3f-0a32-4db8-9afa-a1a0c56c0b7b" />
 
@@ -281,11 +304,11 @@ Once you find a good placement, click to confirm it.
 You may have something like this:
 <img alt="image" src="https://github.com/user-attachments/assets/8f1b6a1f-7cb3-45b7-a5af-ff42a3dbe28b" />
 
-Although we fixed one side of the hoodie, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
+Although we fixed one side of the **Hoodie**, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
 
-Undo any changes you've made so far with control-Z.
+Undo any changes you've made so far with Ctrl-Z. (Last time, I promise.)
 
-#### Fitting the hoodie: Taking advantage of symmetry
+#### Taking advantage of symmetry
 
 The Unity-chan costume was created in a way that is symmetrical.　We can take advantage of that symmetry while editing.
 
@@ -300,37 +323,37 @@ After you turn it on, the button will turn blue.
 
 <img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/2504ffde-5167-49bf-9ad3-4c52bd0e324c" />
 
-Now, we can try to adjust the hoodie again. Click on one on the vertices with proportional editing on, and use the `G` key.
+Now, we can try to adjust the **Hoodie** again. Click on one on the vertices with proportional editing on, and use the `G` key.
 
-You will notice that the opposite side moves together now when editing.
+You will notice that the opposite side move together now when editing, like a mirror image.
 <img alt="image" src="https://github.com/user-attachments/assets/b7b8ce23-f5ae-4e81-8407-55bcf074a36d" />
 
-#### Fitting the hoodie: Selecting multiple vertices.
+#### Selecting multiple vertices.
 
-We can continue adjusting the hoodie to fit the base body better.
+We can continue adjusting the **Hoodie** to fit the base body better.
 
-To help maintain the proportions of the Hoodie, you can select multiple vertices at the same time to maintain their shape.
+To help maintain the proportions of the **Hoodie**, you can select multiple vertices at the same time to maintain their shape.
 
 To see what vertex selection tools there are, left click and hold this button in the upper left corner.
 <img alt="image" src="https://github.com/user-attachments/assets/08e809ec-fdf6-4272-992b-f5122acf1235" />
 
-Let's choose the `Select Circle`, and click around the side of the Hoodie to select some vertices in this area.
+Let's choose the `Select Circle` option, and click around the side of the **Hoodie** to select some vertices in this area.
 
 <img alt="image" src="https://github.com/user-attachments/assets/298c2990-9143-4b22-8247-9953ae5060b3" />
 
-Now moving them with `G`, they will stay together and maintain their shape.
+Now moving them with `G`, they will stay together and maintain their shape and relative positions to each other.
 
 <img alt="image" src="https://github.com/user-attachments/assets/4f2ab9aa-eb22-48fd-8942-a9a0c2ab5a6e" />
 
-Try to get the sides of your hoodie looking something like this, and we will be ready for the next step.
+Try to get the sides of your **Hoodie** looking something like this, and we will be ready for the next step.
 
-#### Fitting the hoodie: X-Ray
+#### X-Ray
 
 Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo), rotate the viewport so that we are looking at the back of the model.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2e100530-8245-4d8b-8494-454887c75141" />
 
-Notice that the body is sticking out of the hoodie a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
+Notice that the body is sticking out of the **Hoodie** a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
 
 We can use the [X-Ray](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/introduction.html#x-ray) mode to see all the vertices.
 
@@ -343,7 +366,7 @@ Click it, and it should become blue to indicate it is activated.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d9781b6d-2aec-47aa-b512-7aa50cb2b4ae" />
 
-Notice now that we can see all the vertices for the hoodie. 
+Notice now that we can see all the vertices for the **Hoodie**. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/72c723ad-dd41-439e-ac86-49d304805e49" />
 
@@ -357,7 +380,7 @@ With an angle such of this one, use the `Select Circle` and select a few of the 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6890ed29-f37c-4474-93bf-4a1eeb5573f7" />
 
-Making sure you have Proportional Editing turned on, use `G` to move the vertices. Constrain the movement to be along the Y axis by pressing the Y key while this is hapepning.
+Making sure you have Proportional Editing turned on, use `G` to move the vertices. Constrain the movement to be along the Y axis by pressing the `Y` key while this is hapepning.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5e97fba2-0c5a-49f8-a754-034183d78b2d" />
 
@@ -366,17 +389,16 @@ Now, move them out of the body.
 Afterwards, you can turn off X-Ray. 
 <img alt="image" src="https://github.com/user-attachments/assets/6c5139cc-c380-4d7d-9a25-617dd9c1921a" />
 
-The hoodie should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out our changes. 
+The **Hoodie** should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out your changes. 
 
-When you're ready to move on, continue to the next step.
+When you're ready to move on, save, and continue to the next step.
 
 #### Fitting the hoodie and the shirt
+Switch back to `Object Mode`. 
 
-Switch back to Object Mode. 
+Then, turn on the shirt again via the eye in the side panel.
 
-Then, turn on the shirt again via the side panel.
-
-Depending on how you fit your shirt and hoodie, you may notice that the shirt clips out of the hoodie in some places, or the shirt and the hoodie don't properly cover the skin. 
+Depending on how you fit your **Shirt** and **Hoodie**, you may notice that the **Shirt** clips out of the **Hoodie** in some places, or the shirt and the hoodie don't properly cover the skin. 
 
 In my case, we can see that from angles, there is some exposed skin from the shirt being incompletely modeled.
 <img alt="image" src="https://github.com/user-attachments/assets/6c1e29e1-e18d-4679-af13-4a75d847afed" />
@@ -521,6 +543,8 @@ We now have the armatures set up, but we have no weight painting.
 We will reuse the weights that the Engage base body has.
 
 #### Weight transfer
+
+You need to have [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/) installed for this step. Download the latest release, and drag-and-drop it into 
 
 First, we need to set the Engage body back to Rest pose. To do so, click on the bones in Object mode, and in the Running Person tab, choose Rest Position.
 
