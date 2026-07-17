@@ -1,19 +1,17 @@
 In this tutorial, we will fit the `Unity-Chan! Sunny Side Up` costume for use on female characters. 
 
+By the end of the tutorial, we will have the costume in-game as a Cobalt mod.
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" /><img width="282" height="513" alt="image" src="https://github.com/user-attachments/assets/3564ae0d-74bf-4eae-ba8b-e217e11f420c" />
+
 No experience with Blender or Unity is needed before starting this tutorial.
-
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
-
-By the end of the tutorial, this what we will have in-game as a Cobalt mod.
-
-<img width="282" height="513" alt="image" src="https://github.com/user-attachments/assets/3564ae0d-74bf-4eae-ba8b-e217e11f420c" />
 
 # Requirements for Engage
 You should have the latest version of [Cobalt](https://github.com/Raytwo/Cobalt) installed.
 
 You should have a save file where you have access to the accessory shop on the Somniel. If you don't have one, you can find one on Gamebanana.
 
-A dump of the game will be helpful for later steps but isn't required.
+A dump of the game will be helpful for the XML steps, but isn't required.
 
 # Required Programs
 
@@ -24,14 +22,12 @@ You will need to have these programs installed.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding).
 1. A text editor of your choice. 
 
-# Required Files
+# Starting Files
 
-1. [The finished mod](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Mod/Unity%20Chan%20Sunny%20Side%20Up.zip) if you want to try it out first.
+1. (Optional) [The finished mod](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Mod/Unity%20Chan%20Sunny%20Side%20Up.zip) if you want to try it out in-game first.
 1. This Engage [female base body](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/female_base.blend.zip)
 1. The Unity-chan costume [FBX](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/unitychan.fbx.zip)
-1. Unity-chan costume [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip)
-
-## Initial Setup
+1. These Unity-chan costume [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip)
 
 ### Opening the base body file
 
@@ -40,7 +36,7 @@ Open the Engage female base body file by double-clicking on it.
 This is what it should look like right after it opens in Blender. 
 <img alt="image" src="https://github.com/user-attachments/assets/3c8909b1-12ff-4bb8-83e7-9a4736423fa9" />
 
-### Camera Control
+### Camera control
 
 You can [orbit](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/navigation.html#orbit) the camera by clicking and holding the middle mouse button, and then moving the mouse.
 <img alt="image" src="https://github.com/user-attachments/assets/1e84168b-1807-498a-9204-42fed5a3f756" />
@@ -58,7 +54,7 @@ Click on the colored circles with letters on them, to quickly change viewing ang
 
 <img alt="image" src="https://github.com/user-attachments/assets/79f0e7ae-39e9-4d29-b64e-bce046206440" />
 
-### Importing the Unity-chan costume.
+### Importing the Unity-chan costume
 
 Drag-and-drop the unity chan FBX you downloaded onto the Blender window.
 
@@ -2169,8 +2165,9 @@ You can safely delete them and continue. Do a rebuild and check in Engage how it
 
 ### Final Result
 
-<img alt="Fire Emblem Engage_2026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
+Congratulations on fitting the costume! Make sure to share your screenshots in the Discord.
 
+<img alt="Fire Emblem Engage_2026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
@@ -2185,9 +2182,13 @@ Try using the costume on other characters and in battle! If you notice anything 
 
 Just remember, if you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
 
+
+# A note to any editors
+This is a [Diátaxis](https://diataxis.fr/tutorials/) style tutorial. Please read through the page before making any edits.
+
 ### TODOs and future guides!
 
-### oBody Creation.
+#### oBody Creation.
 How to create models for use in the overhead battle map.
 
 #### Spring bones section
