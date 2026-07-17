@@ -342,6 +342,22 @@ Now moving them with `G`, they will stay together and maintain their shape and r
 
 Try to get the sides of your `Hoodie` looking something like this, and we will be ready for the next step.
 
+#### Parenting objects
+
+In Engage, the mesh pieces we have been working on belong under the `meshGP` object. We'll move them with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
+
+First, make sure you're in `Object Mode`.
+
+Click on the `Hoodie` in either the viewport or the side panel. Then, find the `meshGP` object in the side panel, and control click on it. 
+
+Then, go to `Object -> Parent -> Object` (you may need to scroll up in the menu to see this option). 
+
+Notice in the side panel that the `Hoodie` is now under `meshGP`. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
+
+<img width="601" height="252" alt="image" src="https://github.com/user-attachments/assets/de0d20bc-2641-405f-b316-bdc364697d25" />
+
+Just do this for the `Hoodie` for now, and save your project.
+
 #### X-Ray
 
 Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo), rotate the viewport so that we are looking at the back of the model.
@@ -715,19 +731,21 @@ We will be preparing our costume to try in the game in the next step. Save your 
 ### Getting ready to export to Unity
 Now, we'll do a few cleanup tasks to get the model ready for use in Unity.
 
-#### Parenting the costume pieces to meshGP.
+#### Parenting the other costume pieces to meshGP.
 
-In Engage, the mesh pieces we have been working on belong under the `meshGP` object. We'll move them with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
+scene_layout/object/editing/parent.html).
 
 First, make sure you're in `Object Mode`.
 
-Click on the `Hoodie` in either the viewport or the side panel. Then, find the `meshGP` object in the side panel, and control click on it. 
+Like you did with the `Hoodie`, we need to parent `Shirt` and the `Shorts`.
+
+Click on the `Shirt` in either the viewport or the side panel. Then, find the `meshGP` object in the side panel, and control click on it. 
 
 Then, go to `Object -> Parent -> Object` (you may need to scroll up in the menu to see this option). 
 
-Notice in the side panel that the `Hoodie` is now under `meshGP`. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
+Notice in the side panel that the `Hoodie` is now under `meshGP`. Remember that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
 
-Repeat the same for the `Shirt` and the `Shorts`.
+Repeat the same for the `Shorts`.
 
 At the end, you should have a hierarchy that looks like this. 
 <img width="735" height="211" alt="image" src="https://github.com/user-attachments/assets/dae95b7a-5f49-482e-8a05-3727631c3707" />
