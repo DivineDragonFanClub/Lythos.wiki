@@ -1,4 +1,4 @@
-In this tutorial, we will fit the **Unity-Chan! Sunny Side Up** costume for use on female characters. 
+In this tutorial, we will fit the `Unity-Chan! Sunny Side Up` costume for use on female characters. 
 
 No experience with Blender or Unity is needed before starting this tutorial.
 
@@ -29,8 +29,6 @@ You will need to have these programs installed.
 1. This Engage female base body.
 2. The Unity Chan costume files.
 3. Mod bootstrap files? (provide XML files?)
-
-# Modeling
 
 ## Initial Setup
 
@@ -89,14 +87,14 @@ You should see something like this in the side panel.
 
 <img width="615" height="608" alt="image" src="https://github.com/user-attachments/assets/6bfcd0dd-5d08-4e82-aacd-7bbe4d30d903" />
 
-There are a lot of objects here, but we will be working with the **Shirt** first.
+There are a lot of objects here, but we will be working with the `Shirt` first.
 
-Shift-click on the eye for **Character1_Reference** to hide everything underneath it, then click the eye for just the **Shirt** to unhide it.
+Shift-click on the eye for `Character1_Reference` to hide everything underneath it, then click the eye for just the `Shirt` to unhide it.
 <img alt="image" src="https://github.com/user-attachments/assets/9328476c-bf0a-4f56-a5a1-94c793a20d2a" />
 
-Now scroll down in the side panel to the bottom, and click the eye next to **uBody_Base0AF_c000_Skin**.
+Now scroll down in the side panel to the bottom, and click the eye next to `uBody_Base0AF_c000_Skin`.
 
-Your viewport should look like this now, with only **uBody_Base0AF_c000_Skin** and **Shirt** showing.
+Your viewport should look like this now, with only `uBody_Base0AF_c000_Skin` and `Shirt` showing.
 <img alt="image" src="https://github.com/user-attachments/assets/d39951c6-78ab-4e4d-a937-b9d3d0b61721" />
 
 ### On Saving
@@ -112,95 +110,95 @@ We won't be calling out saving every time in this tutorial - you should `Save` e
 
 If you want to have multiple backups along the way, you can use `Save Incremental` which will automatically save a new project with the next version number, like `Unity Chan Costume1`, `Unity Chan Costume2`, etc.
 
-### Fitting the shirt
+### Fitting the `Shirt`
 #### Moving objects
 
-The **Shirt** isn't a great fit right now. It's a floating over the base body, and is a bit big.
+The `Shirt` isn't a great fit right now. It's a floating over the base body, and is a bit big.
 
 Move your mouse over to the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) the click the green circle until you're looking at the model straight on. It should show -Y. 
 
 <img width="103" height="97" alt="image" src="https://github.com/user-attachments/assets/5d772eea-e64d-43f7-bd2e-3edf3187fc04" />
 
-Now, select the **Shirt** by left clicking on it in the viewport. Notice that is it highlighted in orange, and the object saying **Shirt** is also highlighted in the side panel.
+Now, select the `Shirt` by left clicking on it in the viewport. Notice that is it highlighted in orange, and the object saying `Shirt` is also highlighted in the side panel.
 
 <img alt="image" src="https://github.com/user-attachments/assets/900d2fa6-6bf6-4d71-9aac-93024b641f9c" />
 
 In Blender, we can move objects by pressing the [G key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/move.html), and then moving the mouse. To remember this, we can think of `G` as standing for "Grab". 
 
-Now, press the `G` key. Notice that the orange highlight is now white. Move your mouse down a bit, so the shirt on the body. 
+Now, press the `G` key. Notice that the orange highlight is now white. Move your mouse down a bit, so the `Shirt` on the body. 
 <img alt="image" src="https://github.com/user-attachments/assets/6aa3f713-bed7-4037-97cd-be9e1433ee6a" />
 
 You might find that it's tricky to move things in a straight line, so press `Z` key while the object is still being moved. You will see a blue line like this.
 <img alt="image" src="https://github.com/user-attachments/assets/f7f954ca-6cd5-433d-a300-4517ca06894f" />
 
-If you move the mouse now, the movement will be locked to the Z axis (up and down). This is called [Axis Locking](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/control/axis_locking.html). This allows us to move the shirt while keeping it centered. The same feature is available with the `X` and `Y` keys for the corresponding axes. 
+If you move the mouse now, the movement will be locked to the Z axis (up and down). This is called [Axis Locking](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/control/axis_locking.html). This allows us to move the `Shirt` while keeping it centered. The same feature is available with the `X` and `Y` keys for the corresponding axes. 
 
-When you get the shirt fitting over her shoulders, click the mouse button to confirm the move. Notice that the highlight is orange again.
+When you get the `Shirt` fitting over her shoulders, click the mouse button to confirm the move. Notice that the highlight is orange again.
 
-If you don't like where you put the shirt, you can use `Ctrl-Z` to undo, or `G` to move it again.
+If you don't like where you put the `Shirt`, you can use `Ctrl-Z` to undo, or `G` to move it again.
 
 The scene should look something like this now.
 <img alt="image" src="https://github.com/user-attachments/assets/20e35992-f400-4a19-8f24-a25fcd6541e8" />
 
 Let's check how well the costume is fitting now. Use the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/introduction.html#navigation-gizmo) and the middle mouse button to check out our work.
 
-While the **Shirt** is in a better position, it is a bit too big right now. 
+While the `Shirt` is in a better position, it is a bit too big right now. 
 <img alt="image" src="https://github.com/user-attachments/assets/a7631386-4e5f-432a-8d43-856bcb5d4431" />
 
 #### Scaling objects
 
 In Blender, we can scale objects by pressing the [S key](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/scale.html), and then moving the mouse. To remember this, we can think of S as standing for "Scale". 
 
-With the **Shirt** still selected, press the `S` key and move your mouse. 
+With the `Shirt` still selected, press the `S` key and move your mouse. 
 <img src="https://github.com/user-attachments/assets/ed946774-4898-4af1-8ea2-502e097557d1" />
 
 You will notice that it is getting smaller, but is also moving around in a strange way. That is because the [origin point](https://docs.blender.org/manual/en/latest/scene_layout/object/origin.html) for this object is somewhere down near the ground. The scale command, by default, scales relative to this point.
 
-If you zoom out a bit with the mouse wheel and keep the **Shirt** selected, you will see an orange dot near the feet. 
+If you zoom out a bit with the mouse wheel and keep the `Shirt` selected, you will see an orange dot near the feet. 
 <img width="698" height="749" alt="image" src="https://github.com/user-attachments/assets/b7ef0ead-87af-463c-ac72-9330302b8825" />
 
 We can move the origin point to a more sensible place.
 
-Making sure that the **Shirt** is selected, go to the `Object` menu, choose `Set Origin`, and then `Origin to Geometry`.
+Making sure that the `Shirt` is selected, go to the `Object` menu, choose `Set Origin`, and then `Origin to Geometry`.
 <img alt="image" src="https://github.com/user-attachments/assets/2cafb823-fdb8-40ae-8b3c-61c7484971f8" />
 
-Notice that the orange dot is now near the center of the shirt.
+Notice that the orange dot is now near the center of the `Shirt`.
 
 <img width="198" height="231" alt="image" src="https://github.com/user-attachments/assets/ebabb52e-e7b4-4aea-9ddf-5b7a27b78433" />
 
-Now try using the `S` key again, and scale the **Shirt** to fit better. You can also reposition it with `G` if you need to.
+Now try using the `S` key again, and scale the `Shirt` to fit better. You can also reposition it with `G` if you need to.
 
-The **Shirt** should look something like this now. Don't worry if the **Shirt** isn't perfectly covering her torso, because the **Hoodie** we'll work on next covers the rest of the upper body. 
+The `Shirt` should look something like this now. Don't worry if the `Shirt` isn't perfectly covering her torso, because the `Hoodie` we'll work on next covers the rest of the upper body. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/52da5a35-6cc8-4a5f-aeda-4638f5cd1060" />
 
-We'll come back to finish adjustments to the shirt later. Save your work before we continue.
+We'll come back to finish adjustments to the `Shirt` later. Save your work before we continue.
 
-### Fitting the hoodie
+### Fitting the `Hoodie`
 
 #### Selecting multiple objects
 
-Use the eye icon and hide the **Shirt**. Then, show the **Hoodie** and the **Zipper**.
+Use the eye icon and hide the `Shirt`. Then, show the `Hoodie` and the `Zipper`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/779d2493-85a3-4872-b983-a31da45f6cfe" />
 
 We won't be using `HoodieBack` in this tutorial, so make sure not to select it.
 
-The **Hoodie** isn't a great fit right now, as it's just floating over the base body.
+The `Hoodie` isn't a great fit right now, as it's just floating over the base body.
 
-Select the **Hoodie**, then use the `G` key to move it into a better place. Remember to click to commit the movement. 
+Select the `Hoodie`, then use the `G` key to move it into a better place. Remember to click to commit the movement. 
 <img alt="image" src="https://github.com/user-attachments/assets/4ec1bdee-4665-480e-a0fb-c87cac9f3c46" />
 
-However, notice that the **Zipper** didn't move along with the **Hoodie**, even though it reality, they should be attached together. Right now, because they are two separate objects, they are not actually related.
+However, notice that the `Zipper` didn't move along with the `Hoodie`, even though it reality, they should be attached together. Right now, because they are two separate objects, they are not actually related.
 
 Undo the move with `Ctrl-Z`. 
 
 We can shift-click the two objects to move them together at the same time. 
 
-Try this now by first clicking on the **Zipper** in the viewport, and then shift-clicking on the **Hoodie**. They should both be highlighted in orange now.
+Try this now by first clicking on the `Zipper` in the viewport, and then shift-clicking on the `Hoodie`. They should both be highlighted in orange now.
 <img alt="image" src="https://github.com/user-attachments/assets/ee512182-062f-4837-8327-78ab3fd8dfd4" />
 
-Now, use the `G` key to move. The two objects now move together. Remember to use the `G` key, then the `Z` key to constrain the movement, to keep the **Hoodie** moving only up and down.
+Now, use the `G` key to move. The two objects now move together. Remember to use the `G` key, then the `Z` key to constrain the movement, to keep the `Hoodie` moving only up and down.
 
 You should have something like this now:
 <img alt="image" src="https://github.com/user-attachments/assets/f609cdf0-8f7a-427b-90ed-5e1e99f7a56a" />
@@ -210,15 +208,15 @@ Since we will be continuing to work with these two objects, we will join them so
 
 To do that, we select the two items and then [join](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/join.html) them.
 
-Select the **Zipper** first, and then select the **Hoodie**. 
+Select the `Zipper` first, and then select the `Hoodie`. 
 
 If you're having trouble selecting the Hoodie with shift-click, you can also control-click (not shift-click) on the name of the object in the side panel to select multiple objects. The resulting selection will be the same either way.
 
 If you do not see the items open in the sidepanel, move your mouse over the sidepanel and press the period `.` key.
 
-Notice the colors here: in the viewport, the **Zipper** is darker orange, and the **Hoodie** is lighter orange. In the side panel, the **Hoodie** is the one with the lighter blue rectangle. 
+Notice the colors here: in the viewport, the `Zipper` is darker orange, and the `Hoodie` is lighter orange. In the side panel, the `Hoodie` is the one with the lighter blue rectangle. 
 
-The order in which we select objects can change the results of certain operations, including join. In this case, since **Hoodie** was selected second, the **Zipper** will join into the **Hoodie** object, and **Zipper** itself will disappear.
+The order in which we select objects can change the results of certain operations, including join. In this case, since `Hoodie` was selected second, the `Zipper` will join into the `Hoodie` object, and `Zipper` itself will disappear.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5bd1d3af-b4d4-474a-ae56-139a0a5240c2" />
 
@@ -226,9 +224,9 @@ Now, join the objects by choosing `Object -> Join`.
 
 <img width="191" height="217" alt="image" src="https://github.com/user-attachments/assets/2ffb530f-d45c-4ca2-b55c-615ff1bdf2e2" />
 
-and we will be left with just the **Hoodie** object.
+and we will be left with just the `Hoodie` object.
 
-If you're left with the **Zipper** instead of the **Hoodie** object, undo the join with `Ctrl-Z`, and make sure you first select the **Zipper**, then the **Hoodie**.
+If you're left with the `Zipper` instead of the `Hoodie` object, undo the join with `Ctrl-Z`, and make sure you first select the `Zipper`, then the `Hoodie`.
 
 You should end up with something like this.
 <img alt="image" src="https://github.com/user-attachments/assets/d32f4f4b-6a93-4a16-90ef-612ea6469a4c" />
@@ -241,39 +239,39 @@ Switch to the front view by clicking on the [Navigation Gizmo](https://docs.blen
 
 <img alt="image" src="https://github.com/user-attachments/assets/3bc3a718-1cef-4156-bda7-c540ac68014b" />
 
-Notice that while the **Hoodie** is overall in a good place, the sides are a bit wide compared to the base body.
+Notice that while the `Hoodie` is overall in a good place, the sides are a bit wide compared to the base body.
 
-We will need to edit the shape of the **Hoodie** to better match the base body.
+We will need to edit the shape of the `Hoodie` to better match the base body.
 
 In the upper left corner, there is a dropdown that looks like this and currently says `Object Mode` in it.
 <img width="382" height="153" alt="image" src="https://github.com/user-attachments/assets/a17a8f29-31ea-4cdc-b52f-d28eadcba32e" />
 
 This allows us to select different [modes](https://docs.blender.org/manual/en/latest/editors/3dview/modes.html#object-mode-list) for Blender. 
 
-**Object mode** is used to manipulate objects as a whole. We've been using this mode so far. 
+`Object Mode` is used to manipulate objects as a whole. We've been using this mode so far. 
 
-**Edit mode** is used to edit the vertices that make up the object.
+`Edit Mode` is used to edit the vertices that make up the object.
 
-Make sure that the **Hoodie** is selected, and click on the mode dropdown, then select `Edit Mode`.
+Make sure that the `Hoodie` is selected, and click on the mode dropdown, then select `Edit Mode`.
 <img alt="image" src="https://github.com/user-attachments/assets/be4187b6-3fec-4228-80fe-3f02c4984324" />
 
 The view will look like this now. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6d366269-8b8d-4ef3-8b19-86fbd2bf570f" />
 
-Notice that a grid and a bunch of dots, called vertices, are now overlaid on the **Hoodie**. If it doesn't look like this, switch back to `Object Mode`, double check that you are selecting the **Hoodie** body before switching to `Edit Mode`. 
+Notice that a grid and a bunch of dots, called vertices, are now overlaid on the `Hoodie`. If it doesn't look like this, switch back to `Object Mode`, double check that you are selecting the `Hoodie` body before switching to `Edit Mode`. 
 
 Select a vertex like this by moving your mouse over it and clicking it. (It doesn't need to be this precise one, any in the area will be OK for this part.)
 
 <img width="380" height="305" alt="image" src="https://github.com/user-attachments/assets/d9de7eed-fd6a-457c-b9d4-9b6a6356f655" />
 
-The same `G` key we used to move the **Hoodie** as an object, can be used to move the vertices as well. 
+The same `G` key we used to move the `Hoodie` as an object, can be used to move the vertices as well. 
 Press `G` to start moving. Try moving your mouse in various directions.
 
-Notice that now the shape of the **Hoodie** changes when you move your mouse.
+Notice that now the shape of the `Hoodie` changes when you move your mouse.
 <img alt="image" src="https://github.com/user-attachments/assets/aadee0c7-823b-4eda-8c53-4b9f3a0afd88" />
 
-If you left click, you will place the vertex there, and end the movement. Using `G`, we can adjust the shape of the **Hoodie** mesh to fit the base body better.
+If you left click, you will place the vertex there, and end the movement. Using `G`, we can adjust the shape of the `Hoodie` mesh to fit the base body better.
 
 However, there are many vertices, and it would take a lot of time to move each one of the individually. 
 
@@ -304,7 +302,7 @@ Once you find a good placement, click to confirm it.
 You may have something like this:
 <img alt="image" src="https://github.com/user-attachments/assets/8f1b6a1f-7cb3-45b7-a5af-ff42a3dbe28b" />
 
-Although we fixed one side of the **Hoodie**, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
+Although we fixed one side of the `Hoodie`, the other side is still sticking out. While we could use the same method we did just above, again, there is a better way. 
 
 Undo any changes you've made so far with Ctrl-Z. (Last time, I promise.)
 
@@ -323,21 +321,21 @@ After you turn it on, the button will turn blue.
 
 <img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/2504ffde-5167-49bf-9ad3-4c52bd0e324c" />
 
-Now, we can try to adjust the **Hoodie** again. Click on one on the vertices with proportional editing on, and use the `G` key.
+Now, we can try to adjust the `Hoodie` again. Click on one on the vertices with proportional editing on, and use the `G` key.
 
 You will notice that the opposite side move together now when editing, like a mirror image.
 <img alt="image" src="https://github.com/user-attachments/assets/b7b8ce23-f5ae-4e81-8407-55bcf074a36d" />
 
 #### Selecting multiple vertices.
 
-We can continue adjusting the **Hoodie** to fit the base body better.
+We can continue adjusting the `Hoodie` to fit the base body better.
 
-To help maintain the proportions of the **Hoodie**, you can select multiple vertices at the same time to maintain their shape.
+To help maintain the proportions of the `Hoodie`, you can select multiple vertices at the same time to maintain their shape.
 
 To see what vertex selection tools there are, left click and hold this button in the upper left corner.
 <img alt="image" src="https://github.com/user-attachments/assets/08e809ec-fdf6-4272-992b-f5122acf1235" />
 
-Let's choose the `Select Circle` option, and click around the side of the **Hoodie** to select some vertices in this area.
+Let's choose the `Select Circle` option, and click around the side of the `Hoodie` to select some vertices in this area.
 
 <img alt="image" src="https://github.com/user-attachments/assets/298c2990-9143-4b22-8247-9953ae5060b3" />
 
@@ -345,7 +343,7 @@ Now moving them with `G`, they will stay together and maintain their shape and r
 
 <img alt="image" src="https://github.com/user-attachments/assets/4f2ab9aa-eb22-48fd-8942-a9a0c2ab5a6e" />
 
-Try to get the sides of your **Hoodie** looking something like this, and we will be ready for the next step.
+Try to get the sides of your `Hoodie` looking something like this, and we will be ready for the next step.
 
 #### X-Ray
 
@@ -353,7 +351,7 @@ Using the [Navigation Gizmo](https://docs.blender.org/manual/en/latest/editors/3
 
 <img alt="image" src="https://github.com/user-attachments/assets/2e100530-8245-4d8b-8494-454887c75141" />
 
-Notice that the body is sticking out of the **Hoodie** a bit at the bottom, but the body covers the hoodie so we don't see any of the vertices.
+Notice that the body is sticking out of the `Hoodie` a bit at the bottom, but the body covers the `Hoodie` so we don't see any of the vertices.
 
 We can use the [X-Ray](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/introduction.html#x-ray) mode to see all the vertices.
 
@@ -366,7 +364,7 @@ Click it, and it should become blue to indicate it is activated.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d9781b6d-2aec-47aa-b512-7aa50cb2b4ae" />
 
-Notice now that we can see all the vertices for the **Hoodie**. 
+Notice now that we can see all the vertices for the `Hoodie`. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/72c723ad-dd41-439e-ac86-49d304805e49" />
 
@@ -389,38 +387,38 @@ Now, move them out of the body.
 Afterwards, you can turn off X-Ray. 
 <img alt="image" src="https://github.com/user-attachments/assets/6c5139cc-c380-4d7d-9a25-617dd9c1921a" />
 
-The **Hoodie** should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out your changes. 
+The `Hoodie` should no longer be clipping into the body. If you wish, you can move a few more vertices around smooth out your changes. 
 
 When you're ready to move on, save, and continue to the next step.
 
-#### Fitting the hoodie and the shirt
+#### Fitting the `Hoodie` and the `Shirt`
 Switch back to `Object Mode`. 
 
-Then, turn on the shirt again via the eye in the side panel.
+Then, turn on the `Shirt` again via the eye in the side panel.
 
-Depending on how you fit your **Shirt** and **Hoodie**, you may notice that the **Shirt** clips out of the **Hoodie** in some places, or the shirt and the hoodie don't properly cover the skin. 
+Depending on how you fit your `Shirt` and `Hoodie`, you may notice that the `Shirt` clips out of the `Hoodie` in some places, or the `Shirt` and the `Hoodie` don't properly cover the skin. 
 
-In my case, we can see that from angles, there is some exposed skin from the shirt being incompletely modeled.
+In my case, we can see that from angles, there is some exposed skin from the `Shirt` being incompletely modeled.
 <img alt="image" src="https://github.com/user-attachments/assets/6c1e29e1-e18d-4679-af13-4a75d847afed" />
 
-Using the techniques we went over above, get the shirt fitting something like this and to your liking. 
+Using the techniques we went over above, get the `Shirt` fitting something like this and to your liking. 
 
-If you want to edit the hoodie, you can switch back to the hoodie to edit that to your liking. 
+If you want to edit the `Hoodie`, you can switch back to the `Hoodie` to edit that to your liking. 
 
 Remember to use Proportional Editing and the mirror editing option. When moving vertices with `G`, remember that you can use the X, Y, Z to constrain your movements so they are predictable.
 
-If the hoodie is in your way, you can hide it with the eye button temporarily. 
+If the `Hoodie` is in your way, you can hide it with the eye button temporarily. 
 
-At the end, the shirt and the hoodie should look something like this.
+At the end, the `Shirt` and the `Hoodie` should look something like this.
 
-In my case, I edited the hoodie to fit more tightly around her torso.
+In my case, I edited the `Hoodie` to fit more tightly around her torso.
 <img alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
 
-#### Checking how well the costume fits with an animation
+### Checking how well the costume fits with an animation
 
 By the end of this section, we will be able to play an animation with our costume on the character to check how well it is fitting.
 
-For this tutorial, we included some animations to test with in the base body project. For a tutorial on how to dump your own animations, see here (unfortunately this doesn't exist yet!).
+For this tutorial, we included some animations to test with in the base body project. There will be an upcoming guide on how to import animations yourself.
 
 To be able to play the animations, we first need to be able to select the bones for body. We previously hid them, so we'll need to unhide them.
 
@@ -441,7 +439,7 @@ First, check the bottom of your screen for a collapsed section that looks like t
 
 <img alt="image" src="https://github.com/user-attachments/assets/7888f55a-8c99-489c-a009-c46f420eb856" />
 
-If you don't see a section down there, you can make one yourself by right clicking right above the help bar and choosing Horizontal Split. 
+If you see it, you can drag on it to expand it up a bit. If you don't see a section down there, you can make one yourself by right clicking right above the status bar and choosing `Horizontal Split`. 
 
 1. Right click here
 <img alt="image" src="https://github.com/user-attachments/assets/ef97d104-cccd-4617-88a9-35805631ebcf" />
@@ -454,11 +452,11 @@ If you don't see a section down there, you can make one yourself by right clicki
 
 4. You can put your mouse between the two windows to adjust its size, similar to where you put the mouse in step 1. 
 
-Click the button in the upper left corner of that window,  Sheet, then switch to Action Editor.
+Click the button in the upper left corner of that window, choose `Dope Sheet`, then switch to `Action Editor`.
 
 You can expand the bottom section by putting your mouse between that section and the viewport and dragging up. 
 
-After this, click on this button in the corner, look under the Animation section, and choose `Dope Sheet`.
+After this, click on this button in the corner, look under the `Animation` section, and choose `Dope Sheet`.
 
 <img width="422" height="342" alt="image" src="https://github.com/user-attachments/assets/b490e927-65a5-45bc-af0a-9e010386a893" />
 
@@ -476,13 +474,13 @@ You should see the base body snap into position.
 Now, by clicking and dragging the blue line in the Timeline in the action editor, we can see the base body moving.
 <img alt="image" src="https://github.com/user-attachments/assets/3ebd3f9b-549d-4b14-a516-3fe0d3196e82" />
 
-However, notice that the costume is not moving with the body. It is just floating in place. 
+However, notice that the costume is not moving with the body - it is just floating in place. 
 
 We need to do a few more things before the clothing pieces will move with the body.
 
-#### Why the base body moves
+#### How the base body moves
 
-Here's some explanation about how animations work. If you just want to get things working, you can skip ahead.
+Here's some explanation about how animations work. If you just want to get things working, you can skip ahead to 
 
 First, click on the `uBody_Base0AF_c000_Skin` object, and then the blue wrench. 
 
@@ -516,19 +514,19 @@ Now, make sure `c_hip_jnt` is selected in the `Vertex Groups` panel.
 
 Notice how some areas light up in a gradient of colors. These are the vertices that will move with that bone.
 
-Switch back to Object Mode, click on the Hoodie. On the Vertex Groups page, notice how none of these groups are named anything similar to what the the base body's names were. This is because these were created in reference to Unity-chan's bones, not Engage's bones.
+Switch back to `Object Mode`, click on the `Hoodie`. On the Vertex Groups page, notice how none of these groups are named anything similar to what the the base body's names were. This is because these were created in reference to Unity-chan's bones, not Engage's bones.
 
-In fact, if we go and check the modifiers for the Hoodie,
+In fact, if we go and check the modifiers for the `Hoodie`,
 
 <img width="805" height="676" alt="image" src="https://github.com/user-attachments/assets/7537e1c2-ffc9-4800-a503-31964118475b" />
 
-we'll find that it's not even using the right armature. `Character1_Reference` is Unity-chan's bones.
+we'll find that it's not even using the Engage armature - `Character1_Reference` is Unity-chan's bones.
 
-These two different pieces - the modifier pointing to the right armature, and the right vertex groups, are both required for our costume to move.
+These two different pieces, the modifier pointing to the right armature, and the right vertex groups, are both required for our costume to move.
 
 #### Assigning the Armature and clearing the existing vertex groups
 
-In Object mode, make sure the Hoodie is selected, and the modifier tab is open. There is an armature already, but right now, it's still assigned to the Unity-chan modifier. Click on Object and switch the Object to `uBody_Base0AF_c000`.
+In `Object Mode`, make sure the `Hoodie` is selected, and the modifier tab is open. There is an armature already, but right now, it's still assigned to the Unity-chan modifier. Click on Object and switch the Object to `uBody_Base0AF_c000`.
 
 <img width="805" height="462" alt="image" src="https://github.com/user-attachments/assets/c071d955-442d-4aea-bae1-31af208ef1f3" />
 
@@ -536,7 +534,7 @@ Then, go to the Data tab, and under `Vertex Groups`, choose `Delete All Groups`.
 
 <img width="804" height="539" alt="image" src="https://github.com/user-attachments/assets/78998dec-0624-4049-a341-71211126ce93" />
 
-Do the same for the shirt.
+Do the same for the `Shirt`.
 
 We now have the armatures set up, but we have no weight painting.
 
@@ -544,16 +542,16 @@ We will reuse the weights that the Engage base body has.
 
 #### Weight transfer
 
-You need to have [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/) installed for this step. Download the latest release, and drag-and-drop it into 
-
 First, we need to set the Engage body back to Rest pose. To do so, click on the bones in Object mode, and in the Running Person tab, choose Rest Position.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c796f6af-4f4e-4068-8dfe-a601173d2509" />
 
-Find the SENT tab and click it. If you can't see this side bar, first press the `N` key.
+You need to have [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/) installed for this step. Download the latest release, and drag-and-drop it over Blender. Then, find the SENT tab and click it. If you can't see this side bar, first press the `N` key.
 <img width="367" height="614" alt="image" src="https://github.com/user-attachments/assets/efad01af-d859-49a1-8905-0689472bec05" />
 
-then open Robust Weight Transfer.
+then open Robust Weight Transfer. Find the button that says `Install Dependencies` and click it. Then, save your project and restart Blender. Then open up your project to continue here. 
+
+With SENT open:
 
 <img width="249" height="394" alt="image" src="https://github.com/user-attachments/assets/af61a130-b050-4754-b458-ccbb610b325d" />
 
@@ -561,60 +559,62 @@ For the source, choose `uBody_Base0AF_c000`.
 
 <img width="310" height="295" alt="image" src="https://github.com/user-attachments/assets/04dda0d3-88ea-4a32-85f1-4fafdec96e39" />
 
-Then, select the Hoodie and click Transfer Weights. If this button is grayed out, make sure you are in Object mode, and not edit mode.
+Then, select the `Hoodie` and click `Transfer Weights`. If this button is grayed out, make sure you are in `Object Mode`, and not `Edit Mode`.
 
 Notice that in the Vertex Groups section, the Hoodie now has bone names from Engage's skeleton.
 <img alt="image" src="https://github.com/user-attachments/assets/3c62c7e4-d09a-464e-8e82-398a201e4dc2" />
 
-Do the same for the shirt.
+Do the same for the `Shirt`.
 
-Now, select the bones again and choose pose mode.
+Now, select the bones again and choose `Pose Mode`.
 
 <img src="https://github.com/user-attachments/assets/86ea1bea-bc0e-4676-9066-4a9fc7ae52e8" />
 
 The costume now moves with the body as you scrub through the timeline.
 <img alt="image" src="https://github.com/user-attachments/assets/d13036d6-7f80-4ff3-b3bd-5aaa181f5b96" />
 
-You can click this button and try out how other animations look. There may be some clipping but this is a good start.
+You can click this button and try out how other animations look. There may be some clipping, but this is a good start.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3a5b7565-4575-41dd-bc56-40549b51a2fe" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/2bb74d8d-4c1b-46bb-a77b-46f259be9070" />
 
-With the Hoodie selected, go to weight paint mode, and notice that the hoodie now has weight painting with the Engage bones.
+With the `Hoodie` selected, go to `Weight Paint Mode`, and notice that the `Hoodie` now has weight painting with the Engage bones.
 <img alt="image" src="https://github.com/user-attachments/assets/5fbf8f39-5c73-4722-b2c5-4973940e0803" />
 
-Before we move on to testing in game, let's get the costume in a decent shape by finishing off with the shorts.
+Before we move on to testing in game, let's get the costume in a decent shape by finishing off with the `Shorts`. Take a save before we continue.
 
-#### Fitting the shorts: Rip tool
+### Fitting the `Shorts`
 
-Now, let's work on fitting the shorts. 
+#### Rip tool
 
-Hide everything except the LowerBody for now. 
+Now, let's work on fitting the `Shorts`. 
 
-To quickly hide everything, use the shortcut Shift-H.
+Hide everything except the `LowerBody` for now. 
 
-Then, find the LowerBody object in the side panel, and select it. Then click its eye.
+To quickly hide everything, use the shortcut `Shift-H`.
+
+Then, find the `LowerBody` object in the side panel, and select it. Then click its eye.
 
 You should see something like this.
 <img alt="image" src="https://github.com/user-attachments/assets/5076e245-1637-4769-aa09-e204c8cbd347" />
 
-Make sure the LowerBody is selected, then switch to Edit mode.
+Make sure the `LowerBody` is selected, then switch to `Edit Mode`.
 
-Notice that the LowerBody itself has skin from the Unity-chan costume itself. 
+Notice that the `LowerBody` itself has skin from the Unity-chan costume itself. 
 
-Orbit the camera around a bit. Conveniently for us, a ring of vertices that just so happens to define the boundary between the shorts and the thighs.
+Orbit the camera around a bit. Conveniently for us, a ring of vertices that just so happens to define the boundary between the `Shorts` and the thighs.
 
 <img width="473" height="122" alt="image" src="https://github.com/user-attachments/assets/b490e715-83cc-427d-b21e-979b871fe5bd" />
 
-We will cut out the shorts for use in our costume. Since we have an Engage base skin already, we don't need the original Unity-chan leg skin parts.
+We will cut out the `Shorts` for use in our costume. Since we have an Engage base skin already, we don't need the original Unity-chan leg skin parts.
 
 Turn on X-Ray mode so we can get a better view of what's going on.
 
 We will use the [Select Loops](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/loops.html) feature. 
 
-Alt-click on an edge which is the visual boundary between the shorts and the leg. 
-This selects the ring that forms the leg shorts.
+Alt-click on an edge which is the visual boundary between the `Shorts` and the leg. 
+This selects the ring that forms the leg `Shorts`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/28828668-c983-429e-af82-e5cc5d661f9e" />
 
@@ -622,31 +622,31 @@ Ensure Proportional Scaling is off, and then use `G` to check that you've select
 
 <img alt="image" src="https://github.com/user-attachments/assets/ea8641ab-e440-4e5b-a24f-c2c9218da2e0" />
 
-Notice that there's some "smearing"; we can see a bit of a blend of the shorts color and the skin color when moving. This is because the shorts are still connected to the thighs. 
+Notice that there's some "smearing"; we can see a bit of a blend of the `Shorts` color and the skin color when moving. This is because the `Shorts` are still connected to the thighs. 
 
-To separate the shorts from the thighs, we can use the [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html) command.
+To separate the `Shorts` from the thighs, we can use the [Rip Vertices](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/rip_vertices.html) command.
 
 With the ring around the leg still selected, go to Vertex -> Rip Vertices. Then, hit enter twice in a row.
 <img alt="image" src="https://github.com/user-attachments/assets/cde17b63-19cb-41b3-acdb-b98003f5bbe4" />
 
-Using G now, try moving the selected ring again. You'll notice that the shorts and the skin are no longer joined.
+Using G now, try moving the selected ring again. You'll notice that the `Shorts` and the skin are no longer joined.
 <img alt="image" src="https://github.com/user-attachments/assets/14cd2c97-f7a0-40f7-b86c-7057e2a69c5f" />
 
 Even if we have mirror editing on, we still need to do this again to the other short leg. So, repeat the above process with the other leg.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5f735229-71ca-4381-972d-be6346ffc820" />
 
-#### Fitting the shorts: Separate
+#### Separate
 
-With that done, we will now separate the shorts section into its own object, like how the Hoodie and Shirt were separate.
+With that done, we will now separate the `Shorts` section into its own object, like how the Hoodie and Shirt were separate.
 
 Press A twice quickly in a row to deselect everything. 
 
-Then, click on a vertex that's on the shorts, and go to Select -> Select Linked -> Linked. This triggers the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
+Then, click on a vertex that's on the `Shorts`, and go to Select -> Select Linked -> Linked. This triggers the [Select Linked](https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/linked.html) tool.
 
 <img width="834" height="454" alt="image" src="https://github.com/user-attachments/assets/e81b312b-d68d-4705-ab61-b80cc530d555" />
 
-You should see the shorts vertices selected and nothing else. If you see the shorts and a leg or two selected, makes sure you've ripped the boundary between the shorts and the leg correctly.
+You should see the `Shorts` vertices selected and nothing else. If you see the `Shorts` and a leg or two selected, makes sure you've ripped the boundary between the `Shorts` and the leg correctly.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2f675c20-dcf5-4ccb-b270-728460eb5d22" />
 
@@ -654,19 +654,19 @@ Now we need to [separate](https://docs.blender.org/manual/en/latest/modeling/mes
 
 <img alt="image" src="https://github.com/user-attachments/assets/6b7b60ae-201d-4689-90f9-6c5c38417072" />
 
-Notice that we now have LowerBody and LowerBody.001 objects in the outliner.
+Notice that we now have `LowerBody` and `LowerBody`.001 objects in the outliner.
 
 <img alt="image" src="https://github.com/user-attachments/assets/9456df7c-bb01-4ede-9f4a-e4cb358b9723" />
 
-Switch to Object mode, and click on LowerBody.001. Double click on it and rename it to Shorts, then press Enter to confirm.
+Switch to Object mode, and click on `LowerBody`.001. Double click on it and rename it to Shorts, then press Enter to confirm.
 
 <img alt="image" src="https://github.com/user-attachments/assets/1ca964ac-35f9-4ea2-917e-40eaeb92dcd3" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/f12eb03a-feba-4a87-bc15-4c8301a58d50" />
 
-Hide the old LowerBody for now. Using the techniques we discussed above, we will modifiy the shorts so that they fit right.
+Hide the old `LowerBody` for now. Using the techniques we discussed above, we will modifiy the `Shorts` so that they fit right.
 
-#### Fitting the shorts
+#### Fixing mirroring problems with Symmetrize
 
 Using the eye button, turn on the various parts of the costume that we previously hid, along with the Engage skin.
 
@@ -676,21 +676,21 @@ Your window should look something like this now.
 
 <img alt="image" src="https://github.com/user-attachments/assets/cf4a9be0-3f6c-4301-b905-7fbed00e45d3" />
 
-Notice that there is some clipping out of the Hoodie. Hide the hoodie and orbit the camera behind the model.
+Notice that there is some clipping out of the Hoodie. Hide the `Hoodie` and orbit the camera behind the model.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7be6a5af-15f0-4f62-99eb-f8ce64e5c92c" />
 
 You'll notice that it doesn't quite fit right yet. 
 
-Turn on the Mirror editing X symmetry, and try to edit the shorts.
+Turn on the Mirror editing X symmetry, and try to edit the `Shorts`.
 
 Notice that it isn't quite editing symmetrically. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/437b29e8-be23-4e06-ad1a-8af901cacf18" />
 
-This is because the shorts are just slightly off such that we can't use this tool. Luckily, the two sides are pretty close in shape, we can use the [Symmetrize](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/symmetrize.html) tool to help fix this.
+This is because the `Shorts` are just slightly off such that we can't use this tool. Luckily, the two sides are pretty close in shape, we can use the [Symmetrize](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/symmetrize.html) tool to help fix this.
 
-Use the `A` key to select all of the vertices in the shorts, then choose Mesh -> Symmetrize
+Use the `A` key to select all of the vertices in the `Shorts`, then choose Mesh -> Symmetrize
 
 <img alt="image" src="https://github.com/user-attachments/assets/b0ece9fe-eee8-412a-950f-e0d347d07f6d" />
 
@@ -698,38 +698,39 @@ Now, when we edit, the edits will be applied to both sides.
 
 Using the techniques we went over above, make the pants fit better.
 
-You may find proportional editing and X-Ray helpful for this task. Make sure to show the Hoodie every now and then to make sure the shorts aren't clipping out. If necessary, you may adjust the Hoodie a bit so that the shorts don't clip out.
+You may find proportional editing and X-Ray helpful for this task. Make sure to show the `Hoodie` every now and then to make sure the `Shorts` aren't clipping out. If necessary, you may adjust the Hoodie a bit so that the `Shorts` don't clip out.
 
 <img alt="image" src="https://github.com/user-attachments/assets/9148442c-5182-4aed-afe2-93b6411be095" />
 
-After you get the shorts in a decent shape, update its armature modifier, delete its existing vertex groups, and do a weight transfer as we did before.
+After you get the `Shorts` in a decent shape, update its armature modifier, delete its existing vertex groups, and do a weight transfer as we did before.
 
-Don't worry too much if the shorts look a little weird in the animations. It will be mostly covered by the hoodie anyway.
+Don't worry too much if the `Shorts` look a little weird in the animations. It will be mostly covered by the `Hoodie` anyway.
 <img src="https://github.com/user-attachments/assets/c1cb703e-175e-4968-b734-80dfd9984a52" />
 
-You should have something that looks like this with the shirt, hoodie, and pants. 
+You should have something that looks like this with the `Shirt`, `Hoodie`, and pants. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/b00fbd65-cc77-4971-9eaf-6a97984159fc" />
 
 While there are still parts of the costume we haven't fitted yet, this is enough for now and we should check how the costume looks in game.
 
-We will be preparing our costume to try in the game in the next step.
+We will be preparing our costume to try in the game in the next step. Save your project.
+
+### Getting ready to export to Unity
+Now, we'll do a few cleanup tasks to get the model ready for use in Unity.
 
 #### Parenting the costume pieces to meshGP.
 
-Note: Consider doing this step first out of all of the steps since it can actually help with organization.
+In Engage, the mesh pieces we have been working on belong under the `meshGP` object. We'll move them with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
 
-In Engage, the mesh pieces we have been working on belong under the `meshGP` object. We'll make change with a feature called [Parenting Objects](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html).
+First, make sure you're in `Object Mode`.
 
-First, make sure you're in Object mode.
+Click on the `Hoodie` in either the viewport or the side panel. Then, find the `meshGP` object in the side panel, and control click on it. 
 
-Click on the Hoodie in either the viewport or the side panel. Then, find the meshGP object in the side panel, and control click on it. 
+Then, go to `Object -> Parent -> Object` (you may need to scroll up in the menu to see this option). 
 
-Then, go to Object -> Parent -> Object (you may need to scroll up in the menu to see this option). 
+Notice in the side panel that the `Hoodie` is now under `meshGP`. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
 
-Notice in the side panel that the Hoodie is now under meshGP. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
-
-Repeat the same for the Shirt and the Shorts.
+Repeat the same for the `Shirt` and the `Shorts`.
 
 At the end, you should have a hierarchy that looks like this. 
 <img width="735" height="211" alt="image" src="https://github.com/user-attachments/assets/dae95b7a-5f49-482e-8a05-3727631c3707" />
@@ -740,22 +741,19 @@ Throughout the project, we've scaled, moved, and rotated objects to get them to 
 
 Engage shading and physics work the best when things have default Transform values. We will need to [Apply](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/apply.html) our tranformations.
 
-Click on the Hoodie, and then twirl open this menu on the side of the viewport. Notice that the values for location are not all 0, and the scale is 0.010 for all the axes. 
+Click on the `Hoodie`, and then twirl open this menu on the side of the viewport. Notice that the values for location are not all `0`, and the scale is `0.010` for all the axes. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/0cdd3f2a-5570-437e-9143-322e616642dc" />
 
-Now, go to Object -> Apply -> All Transforms.
+Now, go to `Object -> Apply -> All Transforms`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c3020ad0-b7e6-4045-80ab-e2549f272cee" />
 
-Observe now that the location and rotation values are zeroed out, and the scale is all 1.000 across the board. It's expected that the Dimensions are not zero here.
+Observe now that the location and rotation values are zeroed out, and the scale is all `1.000` across the board. (It's expected that the Dimensions are not zero here.)
 
 <img alt="image" src="https://github.com/user-attachments/assets/bb1761fd-f2cf-421c-9a8d-6af69e78b7e2" />
 
-Do the same for the Shirt and Shorts we have been working on.
-
-#### Vertex Color
-For proper outlines in Engage, we need to set the Vertex Color for our clothing pieces.
+Do the same for the `Shirt` and `Shorts` we have been working on.
 
 #### Exporting the costume
 
@@ -770,9 +768,9 @@ Then, go to File -> Export -> FBX
 
 <img width="492" height="489" alt="image" src="https://github.com/user-attachments/assets/cfbadb9f-c691-4405-8432-669754fe9b2d" />
 
-Under Include, choose Visible Objects.
+Under Include, choose `Visible Objects`.
 
-For scale, type in 0.01.
+For scale, type in `0.01`.
 
 Make sure animation is not checked.
 
@@ -784,9 +782,11 @@ Choose a place to save this file, then click export the FBX.
 
 We are now ready for the Unity steps.
 
-### Ready to build in Unity
+### Setting up the costume in Unity
 
-If you haven't already, set up Unity by following this [guide](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding). Also install the Engage modding [template](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding#installing-the-template).
+If you haven't already, set up Unity by following this [guide](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding). 
+
+The Engage modding [template](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding#installing-the-template) is also required.
 
 #### Making a fresh project
 
@@ -796,7 +796,7 @@ Click the blue `+ New Project Button` in the upper right corner.
 
 <img width="449" height="98" alt="image" src="https://github.com/user-attachments/assets/215794e9-5565-4ead-9cd9-9ba0f807e451" />
 
-Then, choose the Engage Mod (Cobalt).
+Then, choose the `Engage Mod (Cobalt)`.
 
 <img width="440" height="459" alt="image" src="https://github.com/user-attachments/assets/c7212f30-acfb-4801-aa9c-a14623465756" />
 
@@ -814,8 +814,9 @@ Once Unity is done, you should see something like this:
 
 <img alt="image" src="https://github.com/user-attachments/assets/06e45ada-b083-4ae6-8b04-5f6489e0066a" />
 
-This is the sample scene. Notice that there is an Alear model loading up in this `SampleScene`.
+This is the sample scene. Notice that there is an Alear model in this `SampleScene`.
 
+#### Camera controls
 You can make the camera look around by holding the right mouse button and dragging. 
 
 While still holding the right mouse button, you can move the camera in space by using the WASD keys. 
@@ -834,6 +835,7 @@ Notice that clicking her also opens up something in the left Hierarchy view.
 
 <img width="893" height="387" alt="image" src="https://github.com/user-attachments/assets/6803c692-7bf0-4e0e-8c88-026105f93b25" />
 
+#### The Hierarchy Panel
 Similar to Blender, we can open up these objects to see what's under them.
 
 Click on the triangle next to `uBody_Drg0AF_c051` to twirl it open.
@@ -853,12 +855,13 @@ You can make the inspector panel wider by putting your mouse at the edge of the 
 The items that show up are components that the objects have. We will be using the Inspector to set various properties for our Unity-chan costume.
 
 #### Bringing in the Unity-chan FBX file
-
 In your operating system, open up the folder where you exported the Unity-chan costume FBX file. 
 
-Drag and drop it into the Assets area. This will put it in the Assets folder. Note that Unity makes a copy of this FBX file for the project - your exported FBX file will still be where it was at previously.
+Drag and drop it into the Assets area. This will put it in the `Assets` folder. 
 
-After the copy, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has here.
+Note that Unity makes a copy of this FBX file for the project - your exported FBX file will still be where it was at previously.
+
+After the copy, you will see something like this. In my case, my FBX was named `unity_chan_costume`, so that's the name it has taken here.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2c1e8195-b560-4b2b-904d-355780c6cc3a" />
 
@@ -868,23 +871,23 @@ You should end up with something like this
 
 <img alt="image" src="https://github.com/user-attachments/assets/3b9a4788-97c4-4d56-af29-5f436d5145f3" />
 
-If your costume is not about the same size as Alear, make sure you exported it from Blender with a 0.01 scale.
+If your costume is not about the same size as Alear, make sure you exported it from Blender with a `0.01` scale.
 
 Now, click on the red arrow and drag to the right a bit to move the Unity-chan model.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d0957b2d-ed4a-4404-b454-99cbf3d07168" />
 
-The costume looks grey right now because we haven't set up the shaders and textures for it yet.
+T costume looks grey right now. This is because we haven't set up the materials for it yet.
 
 #### Material Setup
 
-Select the Unity-chan object in the Hierarchy and twirl things open until you see meshGP and the costume pieces we put together.
+Select the Unity-chan object in the Hierarchy and twirl things open until you see `meshGP` and the costume pieces we put together.
 
-Click on Hoodie first. Scroll down until you see Hoodie Zip (Material) and Hoodie (Material).
+Click on `Hoodie` first. Scroll down until you see `Hoodie Zip (Material)` and `Hoodie (Material)`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/66631dab-e330-4fd5-b7e9-2632fee45d08" />
 
-Notice that it's using the "Universal Render Pipeline/Lit" shader.
+Notice that it's using the `Universal Render Pipeline/Lit `shader.
 
 When importing an FBX, Unity sets it to use Unity default shaders. We'll need to use the Engage shaders. Let's check what Alear is using.
 
@@ -899,41 +902,41 @@ Select Unity-chan's Hoodie again, and for Hoodie Zip, click the Shader dropdown.
 
 Type `CharaStandard` in the search box.
 
-Don't worry if it shows that there's a compile error - that is expected. Click to select it.
+Don't worry if it shows that there's a compile error - that can happen for older versions of the template. Click to select it.
 
 <img width="413" height="321" alt="image" src="https://github.com/user-attachments/assets/6d4134fb-2127-4ad5-a6f9-bae2744cd64f" />
 
-Now do the same for the other Hoodie material.
+Now do the same for the other `Hoodie` material.
 
 Check the scene view and notice that it already looks a bit different than before.
 
 <img alt="image" src="https://github.com/user-attachments/assets/4843b957-e2fe-4a15-b1cf-62e6b68fe119" />
 
-Do the same Shader changes for the Shirt and Shorts.
+Do the same Shader changes for the `Shirt` and `Shorts`.
 
-Now, do the same for `uBody_Base0AF_c000_Skin`. After you're done, click on a blank space in the Scene View, and then click on the Skin again to refresh its inspector. Twirl open the material settings if it isn't open, and choose the Skin preset.
+Now, do the same for `uBody_Base0AF_c000_Skin`. After you're done, click on a blank space in the Scene View, and then click on the Skin again to refresh its inspector. Twirl open the material settings if it isn't open, and choose the `Skin` preset.
 
 <img width="413" height="234" alt="image" src="https://github.com/user-attachments/assets/ec01e0a7-a60e-4ab4-8c50-4b1ba914aeb6" />
 
-#### Where did these Material names come from?
+#### Wait, where did these Material names come from?
 
-Back in Blender, select the Hoodie, then click on the Materials icon, which looks liked a red checked ball.
+Back in Blender, select the `Hoodie`, then click on the Materials icon, which looks liked a red checked ball.
 
 <img width="804" height="585" alt="image" src="https://github.com/user-attachments/assets/7682206b-4054-4a0d-b550-ed832baca80c" />
 
-Notice that Hoodie and HoodieZip are the materials here. You can check what the other objects are using for their materials as well.
+Notice that `Hoodie` and `HoodieZip` are the materials here. You can check what the other objects are using for their materials as well.
 
 #### Applying the textures
 
-In the Project view, in the Assets folder, right click and choose Create -> Folder. Name it textures.
+In the Project view, in the Assets folder, right click and choose `Create -> Folder`. Name it `Textures`.
 
 <img width="759" height="279" alt="image" src="https://github.com/user-attachments/assets/cca94e0d-16f8-4f61-b0d7-49a1685c5f57" />
 
-In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the Textures folder. 
+In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the `Textures` folder. 
 
 <img width="760" height="274" alt="image" src="https://github.com/user-attachments/assets/acdc63f4-bbf2-4290-bb12-8c4231331f19" />
 
-Now, select the Hoodie object, and scroll down to the Hoodie material.
+Now, select the `Hoodie` object, and scroll down to the `Hoodie` material.
 
 First, let's clear the default grey color that Unity gave this material.
 
@@ -945,25 +948,25 @@ Choose the maximally white color.
 
 <img width="232" height="504" alt="image" src="https://github.com/user-attachments/assets/adbb91dd-eec6-463c-a946-b9ae9ea0cc4f" />
 
-Now, drag and drop Hoodie_Albedo into the square next to Albedo.
+Now, drag and drop `Hoodie_Albedo` into the square next to Albedo.
 
 You should now see something like this in your Scene View now.
 <img alt="image" src="https://github.com/user-attachments/assets/e618b592-9812-4ebb-aea1-5e0cc324cc5d" />
 
-Do the same for the Multi Map and the Normal Map, putting their corresponding Hoodie textures in the right slots.
+Do the same for the `Multi Map` and the `Normal Map`, putting their corresponding `Hoodie` textures in the right slots.
 <img width="411" height="268" alt="image" src="https://github.com/user-attachments/assets/fd3b2809-a878-4e5e-8e85-9b371c4b167b" />
 
-Notice that even after doing so, the Hoodie doesn't seem to have the same shadowing as Alear does in the Scene View.
+Notice that even after doing so, the `Hoodie` doesn't seem to have the same shadowing as Alear does in the Scene View.
 
 <img width="461" height="343" alt="image" src="https://github.com/user-attachments/assets/46709429-1906-48dc-a2b7-f036863e51e8" />
 
-For the proper shading effect, we need to apply the Ramp textures.
+For the proper shading effect, we need to apply the `Ramp` textures.
 
-Click on Alear's `Drg0AF_c051_Dress` again, and scroll to the `Mt Dress` material and note the two Ramp slots. If you don't see anything in the slots, make sure you didn't scroll too far into the `Mt Reverse` material section.
+Click on Alear's `Drg0AF_c051_Dress` again, and scroll to the `Mt Dress` material and note the two `Ramp` slots. If you don't see anything in the slots, make sure you didn't scroll too far into the `Mt Reverse` material section.
 
 <img width="409" height="334" alt="image" src="https://github.com/user-attachments/assets/b4e875fc-adc3-4393-9142-310267500117" />
 
-Click on the little circle next to the Toon Ramp texture preview to see what it is called. It is called `Gradients Dress`.
+Click on the little circle next to the `Toon Ramp` texture preview to see what it is called. It is called `Gradients Dress`.
 
 <img width="581" height="425" alt="image" src="https://github.com/user-attachments/assets/8b714009-4f00-40ed-b65b-25dbd1e68140" />
 
@@ -971,20 +974,20 @@ Do the same for the metal ramp. It is called `Gradients Metal`.
 
 <img width="581" height="418" alt="image" src="https://github.com/user-attachments/assets/f688e67e-6438-46f6-b2d2-c4b4441039ca" />
 
-Now that we know their names, click on the Hoodie, and scroll to the Hoodie material.
+Now that we know their names, click on the `Hoodie`, and scroll to the `Hoodie` material.
 
 Click the little circle for the Toon Ramp, and type in `Gradients Dress` and select it.
 
-You should see a change immediately for the Hoodie in the Scene view.
+You should see a change immediately for the `Hoodie` in the Scene view.
 
 <img alt="image" src="https://github.com/user-attachments/assets/bce8bcd1-f739-4844-87c9-dd414186015f" />
 
 Do the same for the Toon Ramp Metal. You won't notice any changes since the Hoodie doesn't have and metal, but it's still good practice to set the texture here.
 
-Now, repeat all the same steps as above for the Hoodie Zip material on the Hoodie.
+Now, repeat all the same steps as above for the `Hoodie Zip` material on the `Hoodie`.
 <img width="403" height="357" alt="image" src="https://github.com/user-attachments/assets/3183df5d-0e4a-4adc-9392-edf170909975" />
 
-Click on the Directional Light in the Hierarchy, and find the Transform section in the Inspector. 
+Click on the `Directional Light` in the Hierarchy, and find the Transform section in the Inspector. 
 <img alt="image" src="https://github.com/user-attachments/assets/cacdea76-40fa-4dea-aeea-019ea8568221" />
 
 Hover your mouse over the white X for Rotation. Drag it around a bit to move the light. Your zipper should glean as the light changes, as if it's metal.
@@ -995,9 +998,9 @@ Reset the X rotation back to 50 after you're done.
 
 #### The other clothing Materials
 
-Now, change the materials similarly for the Shirt and the Shorts, setting the Albedo to white, filling the texture slots, and selecting the toon ramps. 
+Now, change the materials similarly for the `Shirt` and the `Shorts`, setting the Albedo to pure white, filling the texture slots, and selecting the toon ramps. 
 
-For the Shorts, note that the material it uses is called Skin, so give it the Skin textures. Be careful not to use MtSkin here.
+For the `Shorts`, note that the material it uses is called `Skin`, so give it the `Skin` textures. Be careful not to use `MtSkin` here.
 
 <img width="408" height="347" alt="image" src="https://github.com/user-attachments/assets/933a36a1-e206-44be-b3ff-eda41f056a3c" />
 
@@ -1005,26 +1008,26 @@ For the Shorts, note that the material it uses is called Skin, so give it the Sk
 
 #### MtSkin
 
-MtSkin has a few different settings compared to clothing pieces. The `Rim Light` settings are different, the Albedo isn't white, and it also uses a different Toon Ramp, among other things. 
+`MtSkin` has a few different settings compared to clothing pieces. The `Rim Light` settings are different, the Albedo isn't white, and it also uses a different Toon Ramp, among other things. 
 
-There's too many things to set individually, so we'll copy Alear's `Drg0AF_c051_Skin` `Mt Skin` material settings onto `uBody_Base0AF_c000_Skin`'s skin material.
+There's too many things to set individually, so we'll take a shortcut, and copy Alear's `Drg0AF_c051_Skin` `Mt Skin` material settings onto `uBody_Base0AF_c000_Skin`'s skin material.
  
 First, select `Drg0AF_c051_Skin` and scroll to `Mt Skin`.
 
-Click the three little dots in the corner of the Material, and choose Copy Material Properties.
+Click the three little dots in the corner of the `Material`, and choose `Copy Material Properties`.
 
 <img width="411" height="334" alt="image" src="https://github.com/user-attachments/assets/845f925c-bf43-4439-bd0a-8351830e7f9f" />
 
-Now, select Unity-chan's skin, and choose Paste Material Properties.
+Now, select Unity-chan's skin, and choose `Paste Material Properties`.
 
 <img width="408" height="337" alt="image" src="https://github.com/user-attachments/assets/25fde227-37f5-457e-8e41-4c729617d3ad" />
 
 This is already looking better, but there's some shading where Alear's clothing usually covers her legs.
 <img alt="image" src="https://github.com/user-attachments/assets/781a2883-5a74-45fe-a4db-2ce9153cef4c" />
 
-To fix this, let's change the albedo to the one in the Textures folder.
+To fix this, let's change the textures to the ones in the `Textures` folder, which is a set of community-created skin textures without any sort of extra shading.
 
-Click on the little circle next to Albedo, and choose MtSkin_Albedo
+Click on the little circle next to `Albedo`, and choose `MtSkin_Albedo`
 <img width="581" height="152" alt="image" src="https://github.com/user-attachments/assets/aff8a14d-d5cb-44b8-b3df-74597ccceb4b" />
 
 Do the same for the Multi Map and Normal Map.
@@ -1033,11 +1036,11 @@ You should end up with something that looks like this.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a3142a38-e871-4129-971b-3f557e10e230" />
 
-We are done with the material settings. 
+Now, we are done with the material settings. 
 
 #### Update When Offscreen
 
-Select Hoodie, and under Skinned Mesh Renderer, Find the `Update When Offscreen` option.
+Select `Hoodie`, and under `Skinned Mesh Renderer`, Find the `Update When Offscreen` option.
 
 Check it so it's on.
 
@@ -1045,12 +1048,11 @@ Check it so it's on.
 
 Without this step, sometimes the costume may become invisible in-game.
 
-Do the same for the rest of the objects under Unity-chan's meshGP.
+Do the same for the rest of the objects under Unity-chan's `meshGP`.
 
-> [!TIP]
-> If you shift-select multiple objects, you can set this property for all of them at the same time. <img alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
+If you shift-select multiple objects, you can set this property for all of them at the same time. <img alt="image" src="https://github.com/user-attachments/assets/8ba4ef0f-710b-426c-8d33-03c8b74163cf" />
 
-#### Setting up the costume to build
+#### Making a folder for the costume
 
 We will now prepare the Unity-chan costume for use in Engage.
 
@@ -1084,6 +1086,8 @@ Name this folder `Unity0AF`.
 
 Then, make a folder named `c000`, and under that, `Prefabs`. Note that you don't need to make a `Model` folder.
 
+The full resulting path for this folder will be `Assets/Share/Addressables/Unit/Model/uBody/Unity0AF/c000/Prefabs`
+
 You hierarchy should look like this now:
 
 <img width="156" height="198" alt="image" src="https://github.com/user-attachments/assets/f0d90fbf-400c-49d6-8bd3-4546c1aa3812" />
@@ -1097,11 +1101,11 @@ Notice that this prefab took the name of the object from the scene.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5a4dc3f8-3080-41a7-8077-8d8ded9f7079" />
 
-Now, right-click on this prefab, and rename this prefab to be `uBody_Unity0AF_c000`. The name may look cut off, but once you press Enter, the new name will be reflected in the inspector.
+Now, right-click on this prefab, and rename this prefab to be `uBody_Unity0AF_c000`. The name may look cut off, but once you press `Enter`, the new name will be reflected in the inspector.
 
 <img width="100" height="101" alt="image" src="https://github.com/user-attachments/assets/2c351c75-ef0a-4791-a975-056b4718a863" />
 
-#### Addressable Path
+#### Setting the addressable path
 Now, we need to make this prefab something the game can load.
 
 In the upper right corner, of the inspector, there is a box named Addressable. 
@@ -1138,26 +1142,26 @@ You should see a window that looks like this.
 
 <img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/748c6bef-419b-41ac-831e-c4e410bb846e" />
 
-Follow the instructions and set an sdcard path. For me, I'll be using Ryujinx.
+Follow the instructions and set an sdcard path. I'll be using Ryujinx.
 
 For the mod path, what is expected here is a folder that holds an Engage mod. You can make a new folder in your `engage/mods` folder called `Unity Chan Costume`. Then click "Browse for mod path" and choose this new folder.
 
 In my case, I have something like this after the above steps:
 <img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/24bc9844-6c14-45a8-83b0-75e39aba8aa5" />
 
-Check the `Open output folder after build` checkbox. And then finally, click the Build button.
+Check the `Open output folder after build` checkbox. And then finally, click the `Build` button.
 <img width="558" height="90" alt="image" src="https://github.com/user-attachments/assets/5bd0369c-c874-407f-8de2-0bcab9596feb" />
 
-You will likely see a popup that says you have unsaved scenes. Click "Save and Continue" here. 
+You will likely see a popup that says you have unsaved scenes. Click `Save and Continue` here. 
 <img alt="image" src="https://github.com/user-attachments/assets/3fb1b1ea-04b7-44e7-b757-e3e51fd5b429" />
 
-You should see a funny dialogue after that showing
+You should see a funny dialogue after that, showing
 
 <img width="469" height="126" alt="image" src="https://github.com/user-attachments/assets/94508ba0-257a-44ef-a000-665becff6fc4" />
 
 This step may take a while so wait a bit.
 
-Afterwards, you should see a message showing that the build was successful. 
+Finally, you should see a message showing that the build was successful. 
 
 <img width="671" height="543" alt="image" src="https://github.com/user-attachments/assets/2677a9fa-8ea2-4498-8c36-af12dbff8496" />
 
@@ -1175,7 +1179,7 @@ We are done with Unity for now, and now we need to make the XML files to make th
 
 For this tutorial, we will be editing these files, directly with a text editor.
 
-You can rip them from the game's files.
+You can rip them from the game's files, from the `Data/StreamingAssets/aa/Switch/fe_assets_gamedata` folder.
 
 ```
 AssetTable.xml
@@ -1239,7 +1243,7 @@ Notice how the `Name` and `Help` fields match the name and description we wrote 
 
 Make sure to save your changes.
 
-#### Making the costume available in the shop
+#### Making the costume available in the shop: Shop.xml
 
 Copy `Shop.xml` in your `xml` folder, and then open it. 
 
@@ -1259,7 +1263,7 @@ Notice how this `Aid` matches what we defined in the `Item.xml` file.
 
 Make sure to save your changes.
 
-#### Linking costume for use on charaacters: `AssetTable.xml`
+#### Telling the game how to use the costume on charaacters: `AssetTable.xml`
 
 Copy `AssetTable.xml` into your `xml` folder, and open it.
 
@@ -1278,11 +1282,13 @@ Notice how we have set `AID_UnityChanSunnySideUp` in the `Conditions`, which mat
 
 When a character is wearing this costume, this condition will match, and the character will use the `DressModel` `uBody_Unity0AF_c000`.
 
+Note that in this position in the AssetTable, this costume will be worn by the character even when she is engaged.
+
 Make sure to save your changes.
 
 #### Expected mod file layout
 
-After building your mod and setting up the MSBT and text files, this is what should be in your mod's folder.
+After building your mod and setting up the MSBT and XML files, this is what should be in your mod's folder.
 
 <img width="398" height="441" alt="image" src="https://github.com/user-attachments/assets/4689a2ef-7ad4-4429-8778-f0894245b9d0" />
 
@@ -1290,7 +1296,7 @@ You may have some extra files in your data folder, such as `catalog.json` and `c
 
 Now, you can start Engage and go to the costume shop, and equip the costume!
 
-#### Testing your model
+### Testing your model in Engage
 
 <img alt="" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
 
@@ -1298,13 +1304,13 @@ This is a good start!
 
 But the hood part looks weird, especially on characters with long hair like Alear where the hair passes right through.
 
-For this tutorial, we'll delete the hood part of the hoodie.
+For this tutorial, we'll delete the hood part of the `Hoodie`.
 
 Quit Engage for now, and let's return to Blender.
 
-#### Continued refinement of the model
+### Continued refinement of the model
 
-### Deleting the hoodie
+#### Deleting the `Hoodie`
 
 Back in Blender, select the Hoodie and enter Edit Mode.
 
@@ -1324,11 +1330,11 @@ Now, alt-click on one of the edges in this ring around the neck part of the Hood
 
 <img alt="image" src="https://github.com/user-attachments/assets/43342f1d-0716-4483-b210-d64a1766438e" />
 
-Choose Vertex -> Rip Vertices, then Enter twice.
+Choose `Vertex -> Rip Vertice`s, then Enter twice.
 
 <img alt="image" src="https://github.com/user-attachments/assets/1326d3ae-59d6-4e8c-abbe-4afde1c86c93" />
 
-Now, select any vertex in the hood, and choose Select -> Select Linked -> Linked
+Now, select any vertex in the hood, and choose `Select -> Select Linked -> Linked`
 
 <img alt="image" src="https://github.com/user-attachments/assets/29915a4c-70d0-4fdb-a00c-099b4498c992" />
 
@@ -1373,13 +1379,11 @@ The costume looks better now!
 
 <img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
 
-Next, we'll bring in the stockings and boots
+Next, we'll bring in the `stocking` and `boots`.
 
-#### Preparing the stockings and boots.
+### Preparing the stockings and boots.
 
 While we'll be using similar techniques to what we saw above, we will now introduce more keyboard shortcuts to work more efficiently.
-
-##### Selection method: Select Linked with `L` key
 
 Back in Blender, make sure you're in `Object Mode`, and select the boots (named `Bootes` in the model).
 
@@ -1387,7 +1391,9 @@ Then use `View -> Local View -> Toggle Local View` to show just the boots. You c
 
 <img alt="image" src="https://github.com/user-attachments/assets/90f5389e-39bb-4ec6-a563-8862820a467a" />
 
-For some reason, this model included the hoodie horns as part of the boots object. Let's delete them.
+For some reason, this model included the `Hoodie` horns as part of the boots object. Let's delete them.
+
+#### Selection method: Select Linked with `L` key
 
 We've used `Select -> Select Linked -> Linked` a few times, but there's actually a keyboard shortcut for this.
 
@@ -1413,7 +1419,7 @@ We will be left with just the boots.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b9ebf8d6-6ee3-4f06-9ae7-05534832a46f" />
 
-##### Selection method: Select Box with X-Ray
+#### Selection method: Select Box with X-Ray
 
 Let's try to select the leg brace to separate it from the `Bootes` object.
 
@@ -1447,7 +1453,7 @@ If you didn't turn on X-Ray mode, you might see something like this where only t
 
 <img width="534" height="659" alt="image" src="https://github.com/user-attachments/assets/c2c9b59c-3dcf-460b-a08c-5e018aab6932" />
 
-##### Faster separating and parenting
+#### Shorcuts for separating and parenting
 
 To separate out this object, you can use the `P` key. You can remember this as `P` for seParate.
 
@@ -1469,7 +1475,7 @@ Click on `Leg Brace`, then start holding the Shift key. Drag it on top of the me
 
 You should end up with something like this. Note that you are able to do this in both Object and Edit mode.
 
-#### Finding symmetry in UV Maps
+#### Analyzing symmetry in UV Maps
 
 We will be using the UV map to help us prove that the boots are symmetrical. You can skip ahead to the next section if you aren't interested in this section.
 
@@ -1546,11 +1552,11 @@ The move the boots under meshGP.
 
 <img alt="image" src="https://github.com/user-attachments/assets/af44255a-ce8f-4eb1-8a7f-024f4d3a8eb7" />
 
-Before fitting the shoes, let's also bring in the LowerBody parts.
+Before fitting the shoes, let's also bring in the `LowerBody` parts.
 
-#### Rest of the pieces of LowerBody
+#### Rest of the pieces of `LowerBody`
 
-Unhide the LowerBody object, and then enter `Local View` (`/`).
+Unhide the `LowerBody` object, and then enter `Local View` (`/`).
 
 <img alt="image" src="https://github.com/user-attachments/assets/d670f37c-2d2e-4e34-a9b8-f826678e812c" />
 
@@ -1562,13 +1568,13 @@ Use `P` to seParate them out.
 
 <img alt="image" src="https://github.com/user-attachments/assets/de849a28-5c84-4ff9-bacf-8dabd00609b0" />
 
-Return to Object Mode (you can switch back with the `Tab` key) and hide LowerBody, leaving only the legs and the stockings.
+Return to Object Mode (you can switch back with the `Tab` key) and hide `LowerBody`, leaving only the legs and the `Stockings`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/51db8f5f-03be-426f-8bfa-6e1664598859" />
 
-Select `LowerBody.001`, and use `Tab` to enter Edit mode.
+Select ``LowerBody`.001`, and use `Tab` to enter `Edit Mode`.
 
-Find the ring separating the stockings from the legs, and Alt-click on one of the edges.
+Find the ring separating the `Stockings` from the legs, and Alt-click on one of the edges.
 
 <img alt="image" src="https://github.com/user-attachments/assets/0a67f4be-ad77-4641-a422-f37ea95d46bc" />
 
@@ -1595,7 +1601,7 @@ In Object Mode, select the Straps, Leg Brace, and Bootes one at a time, and use 
 You should be left with just the Stocking.
 <img alt="image" src="https://github.com/user-attachments/assets/6343dda8-ce41-4795-b6a2-0c56bc31f8b0" />
 
-#### Modifier: Shrinkwrap
+#### Shrinkwrap Modifier
 
 We will use the Shrinkwrap modifier to help us wrap the stocking around the leg.
 Select the stocking and enter Edit Mode.
@@ -1658,9 +1664,9 @@ When you're happy with the results, make sure you're in `Object Mode`, and go to
 
 <img width="794" height="455" alt="image" src="https://github.com/user-attachments/assets/8f6357c2-7b9f-49f9-8470-4406bd6f1190" />
 
-Now, return to Edit Mode for the stockings, and notice that the vertices have actually moved to be in line with where the stocking is visually.
+Now, return to Edit Mode for the `Stockings`, and notice that the vertices have actually moved to be in line with where the stocking is visually.
 
-#### Testing with a weight transfer
+#### Testing the stocking
 
 For the `Character1_Reference` Armature on the Stocking, change it to be `uBody_Base0AF_c000`, go to the Vertex Groups tab and delete the existing groups.
 
@@ -1684,7 +1690,7 @@ If you aren't happy with the results, you can go back and adjust the fit of the 
 
 Put the bones back into Rest position, and show the straps now by clicking its eye in the side panel.
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/b61dd1e2-539e-45b8-9380-06793bf4d8d2" />
+<img  alt="image" src="https://github.com/user-attachments/assets/b61dd1e2-539e-45b8-9380-06793bf4d8d2" />
 
 In case you don't remember where the straps are supposed to go, here's a screenshot of the costume.
 
@@ -1703,7 +1709,7 @@ Checking for the side view, we can see it isn't quite aligned with the leg.
 
 <img alt="image" src="https://github.com/user-attachments/assets/32ab0e7d-8fd0-4f82-a0c5-52ba533d544d" />
 
-Use G to move it a bit,
+Use `G` to move it a bit,
 
 <img width="386" height="357" alt="image" src="https://github.com/user-attachments/assets/59dd23c8-eb54-43d6-8564-1b165cfd30ff" />
 
@@ -1788,7 +1794,7 @@ I ended up with something like this:
 
 Do a weight transfer and check how it looks.
 
-#### Fitting the bootes
+#### Fitting the "bootes"
 
 Unhide the boots, and go to the front view.
 
@@ -1850,7 +1856,7 @@ Afterwards, delete the existing vertex groups and do the weight transfer steps.
 
 If part of your stocking is sticking out of the boot, you can go to edit mode for the stocking, select the vertices that should be covered by the boot, and delete them.
 
-For me, this black spot on the shot was the stockings sticking out.
+For me, this black spot on the shot was the `Stockings` sticking out.
 <img width="292" height="312" alt="image" src="https://github.com/user-attachments/assets/aa13483d-11df-4738-befe-05d416936b01" />
 
 <img width="461" height="418" alt="image" src="https://github.com/user-attachments/assets/cec72aa0-8dd4-424b-b813-8f96838a4f85" />
@@ -1879,7 +1885,7 @@ Export over your FBX that's in the Unity project.
 
 Going back to Unity, open your SampleScene if it isn't currently open. 
 
-Notice that unlike last time where the deleted hoodie was immediately reflected in our model in the scene, this Unity-chan costume does not have our new parts. 
+Notice that unlike last time where the deleted `Hoodie` was immediately reflected in our model in the scene, this Unity-chan costume does not have our new parts. 
 
 <img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/ff5bce88-9ff9-4bb5-89bd-a2c069d476d3" />
 
@@ -1924,7 +1930,7 @@ Back in Blender, show the UpperBody object.
 
 <img alt="image" src="https://github.com/user-attachments/assets/ce72d315-c1ac-472a-9f5d-1f61a9fc7850" />
 
-These could be part or a shirt or just arm wraps, but since we already have a Shirt object, we'll refer to them as arm wraps here.
+These could be part or a `Shirt` or just arm wraps, but since we already have a Shirt object, we'll refer to them as arm wraps here.
 
 Checking in the UV editing mode, and using L to Select Linked, we can see that the two arms are using the same UVs, just flipped.
 
@@ -1980,7 +1986,7 @@ Notice how the hand (it looks like a hand shape) is a separate island from the s
 
 Also note that part of the sleeve is also selected. We need to be careful about how we do this deletion.
 
-Return to Layout mode, and make sure you're in Edit mode.
+Return to `Layout`, and make sure you're in `Edit Mode`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/35681dbc-f057-4050-9114-f668053d1b16" />
 
@@ -2048,7 +2054,7 @@ Do a check in Object mode, and when you're done adjusting, apply the Shrinkwrap 
 
 Now, show the wrist ribbon again.
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/888ca261-7ccb-40d4-85c3-a692200273f1" />
+<img  alt="image" src="https://github.com/user-attachments/assets/888ca261-7ccb-40d4-85c3-a692200273f1" />
 
 And checking from multiple angles, put it around here, and make it fit to your liking.
 
@@ -2106,7 +2112,7 @@ We'll end up with something like this:
 
 Do the usual weight transfer steps, and check the results in the animation.
 
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/39451f31-de94-4711-9d4a-82daee0cdc5d" />
+<img  alt="image" src="https://github.com/user-attachments/assets/39451f31-de94-4711-9d4a-82daee0cdc5d" />
 
 #### Outlines
 To make sure outlines look proper on the costume, we need to apply their scales and give them a red vertex color.
@@ -2141,7 +2147,7 @@ Try deleting the Col item.
 <img width="766" height="138" alt="image" src="https://github.com/user-attachments/assets/d608e0a1-a492-4387-81be-cb783996d70b" />
 
 And you will see the colors have disappeared. Undo it. This is where the color information lives.
-<img width="2032" height="1162" alt="image" src="https://github.com/user-attachments/assets/0a023e40-8afe-4660-acfd-7e8921435408" />
+<img  alt="image" src="https://github.com/user-attachments/assets/0a023e40-8afe-4660-acfd-7e8921435408" />
 
 To add your own color attribute, to an object's Color Attribute section, and click the + Button, and use these settings
 
@@ -2158,7 +2164,12 @@ Some Unity-chan mesh pieces will already have an attribute there.
 
 <img width="761" height="124" alt="image" src="https://github.com/user-attachments/assets/9526010d-d6be-4036-98be-64855e08ee1f" />
 
-You can safely delete them and continue.
+You can safely delete them and continue. Do a rebuild and check in Engage how it looks.
+
+### Final Result
+
+<img alt="Fire Emblem Engage_2026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
+
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
@@ -2173,7 +2184,8 @@ Try using the costume on other characters and in battle! If you notice anything 
 
 Just remember, if you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
 
-### TODOs or other guides:
+### TODOs and future guides!
+
 ### oBody Creation.
 How to create models for use in the overhead battle map.
 
