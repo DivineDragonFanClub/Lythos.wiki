@@ -1,6 +1,9 @@
+> [!IMPORTANT]
+>[This guide here is much more helpful](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial) and was written by someone far more skilled at Blender than I am.
+
 This guide covers how to set up a custom model in Blender to later be imported into Unity, then Fire Emblem Engage. This example is using Blender version 3.5, but any version afterwards should be able to follow these same steps. In this example, I will be importing Saber's outfit from Honkai: Star Rail (which is based on her outfit in Fate/Stay Night).
 
-Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they came from, but this is one method to go about the process and what the guide below will cover.
+Here's a [video on Blender rigging using Saber's Honkai Star Rail outfit](https://www.youtube.com/watch?v=ieQQiGvTsl0). Model setups are of course going to be different depending on the game they came from, but this is one method to go about the process and what the guide below will cover. Again,[this guide here is much more helpful](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial).
 
 > [!IMPORTANT]
 > Having basic knowledge on how Blender works is recommended. I'll list instructions along with key press combinations, but this guide is written assuming you know how these work.
