@@ -768,7 +768,13 @@ Observe now that the location and rotation values are zeroed out, and the scale 
 
 <img alt="image" src="https://github.com/user-attachments/assets/bb1761fd-f2cf-421c-9a8d-6af69e78b7e2" />
 
-Do the same for the `Shirt` and `Shorts` we have been working on.
+Do the same for the `Shirt` and `Shorts` we have been working on. 
+
+You can safely apply transformations for all of the pieces under `meshGP`, but do not apply the Transforms for the `uBody_Base0AF_c000` object.
+
+It must have an X Rotation of `90` to work properly in the Unity project.
+
+<img width="979" height="464" alt="image" src="https://github.com/user-attachments/assets/435baa64-e542-4023-9186-62fad5d860ce" />
 
 #### Exporting the costume
 
@@ -886,7 +892,11 @@ You should end up with something like this
 
 <img alt="image" src="https://github.com/user-attachments/assets/3b9a4788-97c4-4d56-af29-5f436d5145f3" />
 
-If your costume is not about the same size as Alear, make sure you exported it from Blender with a `0.01` scale.
+It's expected that your costume will be a little shorter than Alear, but if it's huge or a miniature, make sure you exported it from Blender with a `0.01` scale.
+
+If your model looks like this or is otherwise rotated, make sure you didn't apply the Transform on the the `uBody_Base0AF_c000` object. It must have an X Rotation of `90` in Unity to work properly in the Unity project when it's being exported.
+
+<img width="126" height="128" alt="image" src="https://github.com/user-attachments/assets/d0119aa8-46a1-4120-bec9-fcc5eb590f99" />
 
 Now, click on the red arrow and drag to the right a bit to move the Unity-chan model.
 
@@ -2205,6 +2215,9 @@ Try using the costume on other characters and in battle! If you notice anything 
 
 Just remember, if you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
 
+# Special thanks
+
+Thanks to Redundo being the first to follow this guide and uncover quite a few bugs!
 
 # A note to any editors
 This is a [Diátaxis](https://diataxis.fr/tutorials/) style tutorial. Please read through the page before making any edits.
