@@ -1618,7 +1618,8 @@ You should be left with just the Stocking.
 
 #### Shrinkwrap Modifier
 
-We will use the Shrinkwrap modifier to help us wrap the stocking around the leg.
+The Shrinkwrap modifier makes it so that a mesh will try to wrap around another mesh. We will use the Shrinkwrap modifier to help us wrap the stocking around the leg.
+
 Select the stocking and enter Edit Mode.
 
 Go to the Modifier tab, and add the Deform -> Shrinkwrap modifier. 
@@ -1636,7 +1637,9 @@ You should see something like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/a457e90a-0122-44cb-87e6-2cf9605f16e8" />
 
-Notice how the vertices are not matching where the stocking visually is now. The shrinkwrap modifier will try its best to fit the stocking over the surface of the base body, without modifying the underlying vertices. 
+Notice how the vertices are not matching where the stocking visually is now. 
+
+The Shrinkwrap modifier will try its best to wrap the stocking over the surface of the base body, without modifying the underlying vertices until the modifier is applied, which we will see later.. 
 
 Now, we can edit the mesh with our usual tools to better position the mesh over the base body.
 
@@ -2041,11 +2044,13 @@ Then, add a Shrinkwrap Modifier to the arm wrap piece.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3e050b77-282a-45df-8742-e58aff6331c2" />
 
-Use these settings
+Use these settings:
 
 <img width="756" height="166" alt="image" src="https://github.com/user-attachments/assets/db811137-0bea-4c4d-9109-38a2814dca19" />
 
-And then move the mesh onto the body. Remember to check different angles!
+Don't be alarmed if the arm wrap looks messed up right now. Once you move the mesh over the body, it will start wrapping around the arm. 
+
+Remember to check different angles!
 
 <img alt="image" src="https://github.com/user-attachments/assets/0c4e015e-2b1e-490f-b722-3725aeb7a345" />
 
