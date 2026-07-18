@@ -3,6 +3,8 @@ WIP
 ## AssetTable.xml
 [Linked](https://github.com/thane98/Astra/issues/36) are lists of strings the game uses in vanilla.
 
+`Preset` - Preset name of the entry. Entries with this field defined will not be included in creating a result for any of the modes. 
+
 `Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`).
 
 `Conditions` - Conditions that need to be met for the entry to be used. Conditions are separated by `;` for `AND` and `|` for `OR`.
@@ -41,13 +43,13 @@ WIP
 
 `BodyAnim` - The animation set that a unit will use when in Combat.
 
-`InfoAnim` - The animation set that a unit will use when in the Inventory and similar screens.
+`InfoAnim` - The animation set that a unit will use when in UnitStatus/UnitInfo.
 
-`TalkAnim` - The animation set that a unit will use in dialogue?
+`TalkAnim` - The animation set used in dialogue text boxes.
 
-`DemoAnim` - The animation set that a unit will use when selected?
+`DemoAnim` - The animation set used in in-game cutscenes.
 
-`HubAnim` - The animation set that a unit will use in the Somniel.
+`HubAnim` - The animation set used in exploration / somniel.
 
 `ScaleX` - The scale of a part of the model.
 
@@ -302,9 +304,82 @@ c551（善）、c556（悪）、c557（フード影・善）、c559（フード�
 ```
 </details>
 
-## General tips
-* The game will read lines from top to bottom and prioritize the lines at the bottom. For example, if an equippable outfit from a mod is put at the bottom of AssetTable, then equipping this outfit will override the outfit change when engaging. 
+# Asset Table Conditions and Result
+Various conditions are used to determine which AssetTable entries are added to create the ``AssetTable Result``. The ``AssetTable Result`` is then used to create the character/model/emblem. 
+
+* All three modes (Map/Combat/World Map) will include any matching entries with ``Mode=0``.
+
+* Entries with a non-blank ``Preset`` will not be used in generating the result. Presets are used in a separate list.
+
+* Entries are applied in order (top to bottom) when conditions matched. Any non-zero / non-blank fields in the entry, except ``BodyAnim`` and accessories, will overwrite that respective field in the result. ``BodyAnim`` are not overwritten; they are instead added. Accessories models are only replaced by locator.
+
+* Maximum of 6 different accessory locators are used.
+
+* Accessory locators are removed if the assigned model is ``null``.
+
 * There does not seem to be a strict limit to the number of lines in AssetTable. However, there does seem to be a limit on the number of unique conditions that the game will read before turning everyone's models into the [Box Man](https://cdn.discordapp.com/attachments/1078157324667064360/1192174293237375076/image.png?ex=65a81dd5&is=6595a8d5&hm=010a654539cb1e3c958374022cc21025fd6ae7fc4df9a10dfa3f225ef2f41eb0&).
+
+## Unit / Character Conditions
+* Unit's `PID`, from PersonData. (Example: `PID_リュール` for Alear) 
+* Unit's `Name` from PersonData. (Example: `MPID_Lueur` for Alear)
+* Unit's Dress Gender: `男装` (Male) / `女装` (Female)
+* PersonData's `AID` field.
+* PersonData's `BID` field. 
+* All equipped accessories AccessoryData's `AID`/`Asset` fields. Somniel Only.
+* All skills present on the unit as SIDs.
+* Current Chapter's CID, if currently on map. (`CID_M001` for Chapter 1)
+* Conditions from Unit's class. 
+* Conditions from Unit's equipped item.
+* Equipped emblem's **engaged condition**, if engaged. The **engage condition** is the emblem's ``GID`` with "EID" replacing "GID".
+<details><summary> Viewing Conditions</summary>
+
+`会話` - Talk (Dialogue Box)
+
+`詳細` - Detail (Zoom-In Battle Display)
+
+`会話` - Hub (Somniel)
+
+`デモ` - Demo (Cutscenes)
+
+`情報` - UnitInfo / UnitStatus
+
+`拠点` - Kizuna (Exploration)
+
+`クラスチェンジ中` - Class Change
+
+`コンバット` - Combat
+
+`私服` - Personal Somniel Clothing. Default condition if no accessories are equipped.
+
+`竜化` - Dragon Stone. Unit attacks with a dragon stone flagged weapon. Mode 1 Entry is the transformed model.
+
+</details>
+
+<details><summary> Engage State</summary>
+
+`エンゲージ合体` - Engaging. Used to generate engaging scene with the Unit and the Emblem.
+
+`エンゲージ中` - While engaged. Used with the emblem's engaged condition (Replace `GID` with `EID` in the emblem's GID)
+
+`エンゲージ技` - Engage Attack. Usually used to assign the engage attack animations.
+
+`エンゲージ合体技` - Combo Engage Attack. (Alear's Bond Blast)
+
+`メイン` - Main Unit in Combo Engage Attack
+
+`サブ` - Partner Unit in Combo Engage Attack
+
+`協力エンゲージ技` - Houses Unite+ condition for the emblems
+
+</details>
+
+## Class Related Conditions
+* Class's `JID` from JobData
+* Class's `AID` field
+* Class's Battle Style
+* 
+
+
 
 ## Common Conditions
 * `PID` - Person ID
