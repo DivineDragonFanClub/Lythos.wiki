@@ -2147,6 +2147,11 @@ Do the usual weight transfer steps, and check the results in the animation.
 #### Outlines
 To make sure outlines look proper on the costume, we need to apply their scales and give them a red vertex color.
 
+Here's how your model will look in game depending on the lack or presence of vertex colors.
+
+Left: No vertex colors.  Right: Red vertex colors
+<img alt="vertex color compare" src="https://github.com/user-attachments/assets/832f50d3-63bb-436f-9b26-483b1f3bea29" />
+
 First, check that all the pieces for the costume have their scales applied. 
 
 For example, here we have these Straps objects the scale is still 0.010.
