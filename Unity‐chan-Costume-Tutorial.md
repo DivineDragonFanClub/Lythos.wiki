@@ -2152,6 +2152,8 @@ Here's how your model will look in game depending on the lack or presence of ver
 Left: No vertex colors.  Right: Red vertex colors
 <img alt="vertex color compare" src="https://github.com/user-attachments/assets/832f50d3-63bb-436f-9b26-483b1f3bea29" />
 
+Notice how much stronger the outlines are on left side versus the right.
+
 First, check that all the pieces for the costume have their scales applied. 
 
 For example, here we have these Straps objects the scale is still 0.010.
@@ -2218,7 +2220,11 @@ When you're ready to make a final build, you can join all the pieces together fo
 
 Try using the costume on other characters and in battle! If you notice anything off, you can always come back and adjust.
 
-Just remember, if you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
+If you move parts of the costume to fit better, you should re-run the Weight Transfer so that clothes will move as expected.
+
+The Textures folder also includes the textures for Unity-chan's headphones, if you want to add that finishing touch.
+
+If you find the outline effect to be too strong on certain parts of the costume, you can try adjusting the outline scale for that material - but beware the objects sharing the material will all be affected. You can also try different shades of red for the vertex color!
 
 # Special thanks
 
