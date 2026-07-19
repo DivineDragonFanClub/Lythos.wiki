@@ -8,6 +8,7 @@ WIP
 `Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`).
 
 `Conditions` - Conditions that need to be met for the entry to be used. Conditions are separated by `;` for `AND` and `|` for `OR`.
+### Cobalt can read up to 2048 unique Asset Table Conditions!
 
 `BodyModel` - This is used for `uRig` in mode `2` or `oBody` for mode `1`, `uRig` determines a separate rig from `DressModel` if needed and determines the model used on the battle map from oBody.
 
@@ -63,8 +64,7 @@ WIP
 
 `Material` - ? possibly also affects the sound made when the unit moves.
 
-`Comment` - is just that, a `Comment` on the entry.
-<details><summary>Click to see all <code>Comments</code> used in vanilla as well as their <a href="https://www.deepl.com/en/translator">Deep L</a> translations to English.</summary>
+<details><summary><code>Comment</code> - is just that, a <code>Comment</code>  on the entry. Click to see all <code>Comments</code> used in vanilla as well as their <a href="https://www.deepl.com/en/translator">Deep L</a> translations to English.</summary>
 
 ```
 *テストコメント* // *Test Comment*
