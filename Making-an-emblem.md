@@ -201,9 +201,9 @@ https://github.com/user-attachments/assets/716d4aa2-5c83-4474-9118-196f23fd8747
 
 <br>
 
-**GBID**
+**GBID GodBond ID**
 
-Every emblem must have a unique **GBID** - The game use this to manage the bond level, and also, the skills for each level. If a GBID is not unique, something unexpected & bad could happen.
+Every emblem must have a unique **GBID** - The game use this to manage bond levels and everything regarding sync skills/inheritable skills. If a GBID is not unique then bonds/skills will be shared with all emblems with the same GBID.
 
 It's named as `GBID_NameOfEmblem`. If your emblem is named Ephraim, naming it `GBID_Ephraim` is a good choice..
 
@@ -273,7 +273,7 @@ Checked for DLC Emblems. Removing it will affect DLC emblems. While removed, emb
 
 **AI Engage Attack Type**
 
-Allows AI units equipped with emblems in Nintendo Switch online modes to use the correct engage attack. Match the value with whatever engage attack most resembles the one for your custom emblem.
+Allows AI units equipped with emblems in Nintendo Switch online modes to use the correct engage attack, or enemies with ``AI_AT_Versus`` AI. Match the value with whatever engage attack most resembles the one for your custom emblem.
 
 | Value | Term | Emblem |
 |-|-|-|
@@ -290,7 +290,7 @@ Allows AI units equipped with emblems in Nintendo Switch online modes to use the
 
 <br>
 
-Now that you're finished, duplicate the item onto `相手NameOfEmblem`. Make sure they have these differences.
+Now that you're finished, duplicate the item to create an enemy version, by using ``GID_相手`` prefix for the GID. Make sure that this version of the emblem has a different GBID (GBID_相手xxxx is fine) and is ForceType=Enemy.
 
 | Equip | Enemy |
 |-|-|
