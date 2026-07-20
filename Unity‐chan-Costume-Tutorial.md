@@ -352,7 +352,11 @@ Click on the `Hoodie` in either the viewport or the side panel. Then, find the `
 
 Then, go to `Object -> Parent -> Object` (you may need to scroll up in the menu to see this option). 
 
-Notice in the side panel that the `Hoodie` is now under `meshGP`. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
+You should see this panel pop up in the lower left corner - check `Keep Transform` to make sure the mesh doesn't shift out of place.
+
+<img alt="image" src="https://github.com/user-attachments/assets/fd93379b-6f97-49ef-a686-2eb5881d460b" />
+
+Now, notice in the side panel that the `Hoodie` is now under `meshGP`. Note that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
 
 <img width="601" height="252" alt="image" src="https://github.com/user-attachments/assets/de0d20bc-2641-405f-b316-bdc364697d25" />
 
