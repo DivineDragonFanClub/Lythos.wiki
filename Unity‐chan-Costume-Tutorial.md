@@ -17,8 +17,8 @@ A dump of the game will be helpful for the XML steps, but isn't required.
 
 You will need to have these programs installed.
 
-1. [Blender](https://www.blender.org/download/)
-1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a free Blender plugin.
+1. [Blender](https://www.blender.org/download/). This tutorial using Blender 5.0, but should be compatible with future versions as well.
+1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a free Blender plugin. Note that if you have Blender 5.1 or above, you should download `robust-weight-transfer-libigl26.zip`.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding).
 1. A text editor of your choice. 
 
@@ -567,6 +567,8 @@ You need to have [Robust Weight Transfer](https://github.com/sentfromspacevr/rob
 <img width="367" height="614" alt="image" src="https://github.com/user-attachments/assets/efad01af-d859-49a1-8905-0689472bec05" />
 
 then open Robust Weight Transfer. Find the button that says `Install Dependencies` and click it. Then, save your project and restart Blender. Then open up your project to continue here. 
+
+If you see an error message saying `Installation Failed`, make sure you downloaded the right version of Robust Weight Transfer for your version of Blender.
 
 With SENT open:
 
