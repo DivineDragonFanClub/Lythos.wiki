@@ -1,8 +1,6 @@
-`Unity-Chan! Sunny Side Up` is a model created by Unity as a demo character.
+`Unity-Chan! Sunny Side Up` is a model created by Unity as a demo character. This series of tutorials covers the steps needed to get her clothes into Engage as a costume.
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
-
-This series of tutorials covers the steps needed to get her clothes into Engage as a costume.
 
 ### Unity-chan Costume Tutorial
 
