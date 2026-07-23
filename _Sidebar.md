@@ -16,7 +16,7 @@
   * [Custom Models (Unity)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
   * [Custom Hair (Unity-Blender)](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Hair)
   * [Custom Outfit Guide in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-in-Blender)
-  * [Unity-chan Costume Series](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series)
+  * [Unity-chan Costume Tutorials](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series)
     * [Creating a costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial)
     * [Preparing textures](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial)
 * **Animations**
