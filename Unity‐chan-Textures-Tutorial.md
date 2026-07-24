@@ -174,9 +174,11 @@ Put your mouse over the 3D view, and use the scroll wheel to zoom in and out.
 <img width="602" height="958" alt="image" src="https://github.com/user-attachments/assets/62a0a281-f63d-43eb-a403-cf29fddd3147" />
 
 Press alt and left click the mouse to orbit the camera.
+
 <img width="596" height="958" alt="image" src="https://github.com/user-attachments/assets/ba28c501-094e-46a7-bc43-0e0e63f00d5b" />
 
 Press alt and click the middle mouse button to pan.
+
 <img width="600" height="956" alt="image" src="https://github.com/user-attachments/assets/2962f347-fdc7-444b-838f-5d9863f8059c" />
 
 Press the `F` key to fit the model in view. 
@@ -192,7 +194,7 @@ You should have something that looks like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/28f97340-6ab1-488f-ac5f-50496c5911be" />
 
-Notice how there is a `UCSSU_Hoodie_NRM` texture. Normal maps help add some virtual detail to a model. Sometimes, models will come with a normal map, but not always. Notice how even for Unity-chan, not every texture has a corresponding normal map file. 
+Notice how there is a `UCSSU_Hoodie_NRM` texture. Sometimes, models will come with a normal map, but not always. Notice how even for Unity-chan, not every texture has a corresponding normal map file. 
 
 Since we have it, let's use this as the normal map.
 
@@ -204,23 +206,63 @@ Drag-and-drag `UCSSU_Hoodie_NRM` into the layer panel.
 
 <img alt="image" src="https://github.com/user-attachments/assets/029597b1-7ad3-452b-a6d4-4893453240fd" />
 
-To better see the effect of the normal map we just applied, click on the Eye next to the `UCSSU_Hoodie_NRM` layer.
+To better see the effect of the normal map we just applied, zoom into the hoodie a bit, click on the Eye next to the `UCSSU_Hoodie_NRM` layer.
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/114fdb21-8831-45cf-b6bb-6ee8d641297a" />
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ee589c57-fa6d-4e55-9fc4-11f41c020312" />
 
+Notice how there are increased details and shadowing when the normal map is on. Normal maps help add some virtual detail to a model. 
+
+## Light control
+
+Hold shift and right click and drag, in either the 2D or 3D view to move the light.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/96e57d0e-fe15-4e31-8f33-991671707830" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/42b84a86-45b0-485c-b5f2-1e3c8aa4bd5e" />
+
+## HoodieZip and metallic
 
 For `HoodieZip`, let's use the same `UCSSU_Hoodie_Base` as the Base color and `UCSSU_Hoodie_NRM` as the Normal map.
 
-Also make a fill layer for the `HoodieZip`, and enable `metal`, `rough`, `nrm` (even though we are providing a normal map, we will be using it for a demonstration), and `ao`.
+Also make a fill layer for the `HoodieZip`, and enable `metal`, `rough`, `nrm` (even though we are providing a normal map, we will be using it for the demonstration), and `ao`.
 
 You should see something like this now:
 
-<img alt="image" src="https://github.com/user-attachments/assets/6eaf2758-b6c5-4047-b128-6bce5adc4a07" />
+<img alt="image" src="https://github.com/user-attachments/assets/b5cf17ea-f200-46ed-b6cc-0ec945fe8514" />
 
+Hide and show the normal map to see the difference it makes for the zipper's 3d effect.
 
+<img alt="image" src="https://github.com/user-attachments/assets/cab55ad8-5bcd-490d-8d44-2740a9f06aec" />
 
+Now, while the zipper responds to light pretty well now, it lacks a bit of a metallic glint that a real zipper would have. 
 
+With `HoodieZip` selected in the Texture Set List, choose the fill layer we made again.
 
+Scroll down until the `Metallic` and `Roughness` gradient sliders are visible. If you don't see their sliders, make sure `metal` and `rough` are enabled above. 
 
+<img width="327" height="950" alt="image" src="https://github.com/user-attachments/assets/2253c197-d25c-4371-bb41-61ccfba6f266" />
 
+Crank `Metallic` to max white (`1`).
 
+<img width="287" height="87" alt="image" src="https://github.com/user-attachments/assets/56d141a0-58ff-41f9-a30c-17a23de73830" />
+
+Notice how in the preview, it looks more metallic.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e60dbefc-5ed6-4fbb-9cd0-29f15234d4a0" />
+
+Rotate the light a bit with Shift and right mouse drag to examine the reflective effect.
+
+<img alt="image" src="https://github.com/user-attachments/assets/693eeb8a-dadd-4c5b-9325-32a7083b1e8e" />
+
+Now, with an eye on the preview, change the roughness. Notice how the metal becomes rather flat looking if the roughness is up at `1`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c770509b-6080-4721-99c6-3506e13d38ff" />
+
+Try experimenting with different combinations of roughness and metallic values to get different types of metallic effects!
+
+## Creating a texture for the shirt
+
+Unity-chan doesn't have any regular textures for the shirt. We can make a simple black shirt for her. 
+
+Select `Shirt` in the Texture Set List, and create a fill layer, but instead of choosing our usual options, click Material mode instead.
