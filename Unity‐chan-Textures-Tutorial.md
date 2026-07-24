@@ -25,7 +25,7 @@ Original `Unity-chan Sunny Side Up!` textures. Note that these are different fro
 
 At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
 
-## Downloading Mooning's Shaders
+## Downloading Moonling's Shaders
 
 Download Moonling's Substance Painter shaders from [here](https://github.com/VelouriasMoon/FE-Engage-SP).
 
