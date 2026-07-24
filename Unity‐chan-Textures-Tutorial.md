@@ -160,6 +160,66 @@ Now, toggle `metal`, `rough`, `nrm`, and `ao` on. Things should looks a lot bett
 
 Now, the `UCSSU_Body_Base` is providing the color, and this fill layer is providing the rest. With the needed components, the render preview looks better.
 
+## Saving the project
+You can save the project any time with `File -> Save`. 
+
+<img width="271" height="220" alt="image" src="https://github.com/user-attachments/assets/14194b44-7d7d-4582-8314-a6d5ecb80388" />
+
+Name your project something suitable.
+
+## Camera controls
+
+Put your mouse over the 3D view, and use the scroll wheel to zoom in and out.
+
+<img width="602" height="958" alt="image" src="https://github.com/user-attachments/assets/62a0a281-f63d-43eb-a403-cf29fddd3147" />
+
+Press alt and left click the mouse to orbit the camera.
+<img width="596" height="958" alt="image" src="https://github.com/user-attachments/assets/ba28c501-094e-46a7-bc43-0e0e63f00d5b" />
+
+Press alt and click the middle mouse button to pan.
+<img width="600" height="956" alt="image" src="https://github.com/user-attachments/assets/2962f347-fdc7-444b-838f-5d9863f8059c" />
+
+Press the `F` key to fit the model in view. 
+
+These same controls work in the 2D texture view as well!
+
+## Continuing with the rest of the textures
+Repeat what we did above with the `Boots` and `Hoodie`.
+
+Note that we included some variation textures, file names ending in `_Base`, `_1st`, and `_2nd`. In the costume tutorial, we used the `_Base` textures. While this tutorial will continue using the `_Base` textures, you are feel to use the variation you like.
+
+You should have something that looks like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/28f97340-6ab1-488f-ac5f-50496c5911be" />
+
+Notice how there is a `UCSSU_Hoodie_NRM` texture. Normal maps help add some virtual detail to a model. Sometimes, models will come with a normal map, but not always. Notice how even for Unity-chan, not every texture has a corresponding normal map file. 
+
+Since we have it, let's use this as the normal map.
+
+<img width="320" height="713" alt="image" src="https://github.com/user-attachments/assets/c4d77261-ae8f-4347-a35d-d63495f03788" />
+
+Drag-and-drag `UCSSU_Hoodie_NRM` into the layer panel.
+
+<img width="327" height="362" alt="image" src="https://github.com/user-attachments/assets/c9235243-d3ce-4d6d-ba5e-f7d609a9cff8" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/029597b1-7ad3-452b-a6d4-4893453240fd" />
+
+To better see the effect of the normal map we just applied, click on the Eye next to the `UCSSU_Hoodie_NRM` layer.
+
+
+
+
+For `HoodieZip`, let's use the same `UCSSU_Hoodie_Base` as the Base color and `UCSSU_Hoodie_NRM` as the Normal map.
+
+Also make a fill layer for the `HoodieZip`, and enable `metal`, `rough`, `nrm` (even though we are providing a normal map, we will be using it for a demonstration), and `ao`.
+
+You should see something like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/6eaf2758-b6c5-4047-b128-6bce5adc4a07" />
+
+
+
+
 
 
 
