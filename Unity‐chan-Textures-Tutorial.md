@@ -19,5 +19,124 @@ Paid options
 * [Substance Painter](http://substance3d.adobe.com/)
 
 # Starting Files
-Original `Unity-chan Sunny Side Up!` textures. These are different from the textures in the costume tutorial.
+Original `Unity-chan Sunny Side Up!` textures. Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
+
+# Substance Painter
+
+At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
+
+## Downloading Mooning's Shaders
+
+Download Moonling's Substance Painter shaders from [here](https://github.com/VelouriasMoon/FE-Engage-SP).
+
+Press the green Code button, then choose Download ZIP.
+
+<img width="452" height="378" alt="image" src="https://github.com/user-attachments/assets/fa48d852-a243-427c-84f2-8035c77de1c3" />
+
+Then follow the instructions [here](https://github.com/VelouriasMoon/FE-Engage-SP#setup) to get them setup.
+
+## Project setup
+Start Substance Painter, then go to `File -> New Project...`, then pick the `FE-Engage-V2` Template.
+
+<img width="295" height="65" alt="image" src="https://github.com/user-attachments/assets/ec2d116f-3423-4580-9c18-9878be25650b" />
+
+<img width="543" height="236" alt="image" src="https://github.com/user-attachments/assets/2564705c-be98-46df-8545-0b2de8e237fd" />
+
+The window should now look like this:
+
+<img width="732" height="783" alt="image" src="https://github.com/user-attachments/assets/5d7a2d41-5c04-429b-bc43-71228cc20653" />
+
+Notice that for `3D mesh`, right now it says _No file selected_.
+
+Click the `Select...` button and choose the Unity-chan FBX that is in your Unity project. (In the tutorial, we put the FBX into Unity on [this step](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#bringing-in-the-unity-chan-fbx-file).
+
+Now the window should look like this: 
+
+<img width="720" height="783" alt="image" src="https://github.com/user-attachments/assets/108b541e-d0ea-4f88-a55c-398a61ab0874" />
+
+Click the `Create` button to continue.
+
+You should see something like this now:
+
+<img width="2030" height="1162" alt="image" src="https://github.com/user-attachments/assets/64560566-3017-4945-9b38-f7359c95225e" />
+
+## Bringing in the textures
+
+Choose `File -> Import resources...`
+
+<img width="275" height="324" alt="image" src="https://github.com/user-attachments/assets/cb4ee719-93e7-4b0b-accb-fa4ec0f18cfa" />
+
+A window like this will show up:
+
+<img width="783" height="745" alt="image" src="https://github.com/user-attachments/assets/f7c065b0-c160-4373-a843-335903fce530" />
+
+In your operating system, go to the folder where you downloaded the textures for this tutorial, and drag-and-drag all of the textures into this window. 
+
+With all the textures in, it should look like this:
+
+<img width="783" height="745" alt="image" src="https://github.com/user-attachments/assets/9c0a769b-d5ee-4e1b-a136-202ee50d5ae4" />
+
+Click the first texture's name, then holding the shift key, click on the last texture. 
+
+They should turn dark from being selected.
+
+<img width="783" height="745" alt="image" src="https://github.com/user-attachments/assets/d37b546b-9ce0-4cef-a262-b4919399dbb5" />
+
+Then, on the first texture, click on the box that says `undefined`, and choose `Texture`.
+
+<img width="202" height="141" alt="image" src="https://github.com/user-attachments/assets/d846174b-f6a6-42e5-a138-e2f0e1278278" />
+
+All entries should now say `Texture`.
+
+<img width="783" height="745" alt="image" src="https://github.com/user-attachments/assets/cdec30e0-8f19-40b1-a672-21a3837a5434" />
+
+Click `Import` at the bottom of the window to continue.
+
+You should see a bunch of textures show up now in the Assets window.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b8ecb10c-9ed9-4ecf-9e2a-c06674124bcd" />
+
+If you don't see the Assets Window, use `Window -> Reset UI`. 
+
+<img width="166" height="213" alt="image" src="https://github.com/user-attachments/assets/1bc4b833-9347-492b-835d-0e2bedcae6b3" />
+
+## Applying textures
+
+Find the `TEXTURE SET LIST` in the upper right corner (if you don't see it, use `Window -> Reset UI`), and put your mouse right between the two panels.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e74d9698-a807-4a17-977a-99d88283e018" />
+
+Click and drag down until you can see all the names in this list.
+
+<img width="327" height="501" alt="image" src="https://github.com/user-attachments/assets/116d179e-50db-4037-84bb-e1e016e2617f" />
+
+Where do these names come from? These are the [material names](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#wait-where-did-these-material-names-come-from).
+
+Click on `Skin` in the list.
+
+<img width="334" height="287" alt="image" src="https://github.com/user-attachments/assets/2cdf8cd0-bf36-4341-93ca-254829339d96" />
+
+Then, find `UCSSU_Body_Base` from the Assets Panel.
+
+<img width="404" height="620" alt="image" src="https://github.com/user-attachments/assets/1e82f8ff-cfbc-4680-8ed8-ade329df65e1" />
+
+Drag-and-drop it into the `LAYERS` tab. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/96d51df9-34bb-4ccf-99b0-dd1a24c87bb8" />
+
+From the options, choose `Base color`
+
+<img width="321" height="295" alt="image" src="https://github.com/user-attachments/assets/c44bf402-ca0f-4343-90ad-c5eb4ec7d270" />
+
+Notice how we now see this texture on the 3D model on the left, and also see it as a flat texture on the right.
+
+<img alt="image" src="https://github.com/user-attachments/assets/28802f9d-c01f-41ca-9930-7716c3f52df8" />
+
+However, things look a little washed out right now.
+
+## Adding the needed parts for the material
+
+
+
+
 
