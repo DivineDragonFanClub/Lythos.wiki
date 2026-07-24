@@ -739,8 +739,6 @@ Now, we'll do a few cleanup tasks to get the model ready for use in Unity.
 
 #### Parenting the other costume pieces to meshGP.
 
-scene_layout/object/editing/parent.html).
-
 First, make sure you're in `Object Mode`.
 
 Like you did with the `Hoodie`, we need to parent `Shirt` and the `Shorts`.
