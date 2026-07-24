@@ -58,7 +58,7 @@ Click the `Create` button to continue.
 
 You should see something like this now:
 
-<img width="2030" height="1162" alt="image" src="https://github.com/user-attachments/assets/64560566-3017-4945-9b38-f7359c95225e" />
+<img alt="image" src="https://github.com/user-attachments/assets/64560566-3017-4945-9b38-f7359c95225e" />
 
 ## Bringing in the textures
 
@@ -135,6 +135,30 @@ Notice how we now see this texture on the 3D model on the left, and also see it 
 However, things look a little washed out right now.
 
 ## Adding the needed parts for the material
+
+Click on the paint bucket icon.
+
+<img width="327" height="152" alt="image" src="https://github.com/user-attachments/assets/c64960cc-3e6b-42c5-aafa-fd33c5ccd40c" />
+
+This will create and select `Fill Layer 1`. The clothing color will disappear as well, as it is being covered by this layer. We will fix this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a5866378-c87a-434d-a7c5-a7e3fccbe336" />
+
+Scroll down in the `PROPERTIES - FILL` window until the `MATERIAL` section is visible. 
+
+<img width="328" height="719" alt="image" src="https://github.com/user-attachments/assets/fc030bdf-71c1-4f4d-ac0f-37d1c5ba724b" />
+
+Notice how `color` is selected, but nothing else is.
+
+Toggle `color` off, and everything will return to how it was before. Now, the `UCSSU_Body_Base` is providing the color again.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9d47c5bb-5cca-43d3-aeb6-e0e09ba2faa9" />
+
+Now, toggle `metal`, `rough`, `nrm`, and `ao` on. Things should looks a lot better!
+
+<img alt="image" src="https://github.com/user-attachments/assets/a16c6b79-9324-48c3-8cf4-a5bf8bb971ed" />
+
+Now, the `UCSSU_Body_Base` is providing the color, and this fill layer is providing the rest. With the needed components, the render preview looks better.
 
 
 
