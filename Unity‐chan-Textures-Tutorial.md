@@ -415,6 +415,95 @@ With everything applied, you should have something that looks like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/78903832-84d0-4b9d-8727-8d99b6108fe6" />
 
+## Making parts of the boot metallic 
+
+In my interpretation, the X parts on the boots should have a bit of a metallic glean to them.
+
+<img width="400" height="491" alt="image" src="https://github.com/user-attachments/assets/31df2305-d53a-4e14-8c4a-ccaa5cac52d0" />
+
+However, if we turn up the Metallic value for `Boots` like we did for `HoodieZipper`, the entire boot becomes metal-looking.
+
+<img width="435" height="507" alt="image" src="https://github.com/user-attachments/assets/05044d01-197b-4bed-89a5-4047f60c4f69" />
+
+Are we out luck since there isn't a convenient texture set like `HoodieZip`?
+
+Not quite!
+
+### Masking
+
+First, make sure you have the `Boots` texture set selected, and make a new Fill Layer. Double click on its name to name it Metal Parts.
+
+<img width="324" height="492" alt="image" src="https://github.com/user-attachments/assets/fa2dd837-be75-469b-a845-66cb0a7f1e4c" />
+
+Down in Material, enable `metal` and `rough`. 
+
+<img width="336" height="433" alt="image" src="https://github.com/user-attachments/assets/5394dad8-4426-4611-a858-98f2cde385a8" />
+
+Now, with `Metal Parts` still highlighted, click the `Add Mask` button and choose `Add black mask`
+
+<img width="368" height="271" alt="image" src="https://github.com/user-attachments/assets/ca92d5bb-9ef8-4bdf-a857-3c78950fc4cd" />
+
+Nothing will change in the viewport, but in next to `Metal Parts`, you'll see a little mask icon surrounded in blue. 
+
+<img width="334" height="64" alt="image" src="https://github.com/user-attachments/assets/083e5350-0c0b-4dc8-9478-7bd76c0e676f" />
+
+Notice that the properties window has changed as well, 
+
+<img width="333" height="783" alt="image" src="https://github.com/user-attachments/assets/ced7720b-8d8a-4767-be5d-3a580bbc90ab" />
+
+If you click the black next to the mask icon, you'll select the layer again with our familiar material.
+
+<img width="326" height="771" alt="image" src="https://github.com/user-attachments/assets/305533be-f6b5-4fae-a15e-8dfc22638e4a" />
+
+Bump up Metallic to a high value.
+
+Notice that even as we do this, the boot is not becoming all metallic like last time. This is because the effect of this layer is being "masked" by the mask we just made.
+
+<img alt="image" src="https://github.com/user-attachments/assets/8419133b-73fb-41f4-b162-7726350d5a68" />
+
+Reselect the mask by clicking on it.
+
+<img width="340" height="59" alt="image" src="https://github.com/user-attachments/assets/66b42404-86ac-4446-aa63-23a5f175ed2a" />
+
+In the top corner of the 2D view, click the dropdown that says "Material" and scroll down to "Mask".
+
+<img width="196" height="257" alt="image" src="https://github.com/user-attachments/assets/fd1db112-88c4-4b75-887d-3d608410114b" />
+
+Notice how the viewport changes, and we indeed see a black blob over the boots. 
+
+<img width="1272" height="961" alt="image" src="https://github.com/user-attachments/assets/4dcce31c-c5e4-437a-b0cc-e8112e8e3fa9" />
+
+Now for our first painting - make sure that Paint is selected in the upper left corner
+
+<img width="292" height="230" alt="image" src="https://github.com/user-attachments/assets/7fc14827-d119-4a09-aad4-998f16979579" />
+
+And try to click on one of the Xs on the boot to paint it.
+
+You might end up with something like this:
+
+<img width="1271" height="960" alt="image" src="https://github.com/user-attachments/assets/670bb375-7882-44ed-9405-1c829b433ebd" />
+
+Notice how even though you were painting only one part of the boot, a bunch of other parts of the boot got painted too. This is because these parts of the boot share the same UV mapping. 
+
+Now, to see what this masking did, use the same dropdown you used to switch _to_ Mask, and go back to Material mode.
+
+<img width="191" height="255" alt="image" src="https://github.com/user-attachments/assets/96a56499-dd9f-47e6-993b-89c3827b93e6" />
+
+Now if you go back to the layer's fill properties and try cycling the metal value, you'll see only the masked part respond to that change.
+
+<img width="1599" height="971" alt="image" src="https://github.com/user-attachments/assets/fd18f822-ef01-403b-b802-a53b867d69dc" />
+
+<img width="1587" height="964" alt="image" src="https://github.com/user-attachments/assets/af0f3e71-0f12-4b9e-b08b-eef3f6991654" />
+
+However, going back Map mode to check what we did, while the mask worked, it was quite imprecise.
+
+<img width="496" height="561" alt="image" src="https://github.com/user-attachments/assets/d50b3178-b035-497c-894c-bca920f926fd" />
+
+Luckily, there's a better tool for this kind of task.
+
+# Polygon Fill
+
+
 
 
 
