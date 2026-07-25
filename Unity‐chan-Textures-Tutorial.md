@@ -256,4 +256,167 @@ Try experimenting with different combinations of roughness and metallic values t
 
 Unity-chan doesn't have any regular textures for the shirt. We can make a simple black shirt for her. 
 
-Select `Shirt` in the Texture Set List, and create a fill layer, but instead of choosing our usual options, click Material mode instead.
+Select `Shirt` in the Texture Set List, and create a fill layer, but instead of choosing our usual options, click `Material mode` instead.
+
+<img width="406" height="216" alt="image" src="https://github.com/user-attachments/assets/6d7a26f3-2779-4f8a-b3e1-ba46c0c221ea" />
+
+This panel will then show up:
+
+<img width="364" height="357" alt="image" src="https://github.com/user-attachments/assets/d1dcf8d2-9939-4e38-9e8a-1904f3d9333b" />
+
+Search for the Jersey fabric, and select it. (If you don't have this material, you can try another fabric or cloth material!) 
+
+<img width="555" height="498" alt="image" src="https://github.com/user-attachments/assets/a53f02a2-f470-4c6e-be32-a68224ab476c" />
+
+Once it's applied, you'll see something like this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/dbaa0203-32de-41b9-afa7-cc6d2827a442" />
+
+Turn off `height` and turn on `normal`.
+
+Scroll down until you can see the `Fabric Color` and choose a dark black, something like this.
+
+<img width="317" height="605" alt="image" src="https://github.com/user-attachments/assets/d771c2d6-3243-4659-8787-f7f57a25614f" />
+
+Zoom in and you should see some detail on the shirt! You can play with the other Parameters and see what you can get.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4a06e7b4-8a9c-4041-90e6-8919fa7d784d" />
+
+## Giving the skin some color
+
+Now, import the MtSkin textures if you haven't already. Remember to set their type from `undefined` to `texture`.
+
+Notice how instead of one file for the multi, we have multiple files. These are the multimap separated into different color channels. To learn more about the multimap, see [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Costume-References#understanding-the-multimap).
+
+Here we'll go over another way to set textures instead of having a layer for each.
+
+Start by clicking `MtSkin`, and clicking on `Main shader`. 
+
+Change it to `Skin shader`.
+
+<img width="368" height="164" alt="image" src="https://github.com/user-attachments/assets/9fe1437e-c976-4c76-a743-533c1eff9684" />
+
+You should see something like this now. Notice how the skin color changed.
+
+<img alt="image" src="https://github.com/user-attachments/assets/aa1ed59d-1024-4990-9d10-d83f95d26af1" />
+
+Then, make a new `Fill layer`.
+
+<img width="333" height="781" alt="image" src="https://github.com/user-attachments/assets/71a55b52-258b-41b2-947d-b9a674bbc059" />
+
+Scroll down to the material section if it isn't showing currently.
+
+Click on `Base color`, search for MtSkin, and choose the Albedo.
+
+<img width="364" height="436" alt="image" src="https://github.com/user-attachments/assets/46d19795-e4ac-4288-83b5-9342490cccb8" />
+
+<img width="572" height="562" alt="image" src="https://github.com/user-attachments/assets/8688c791-946f-4de4-bd08-02dcc7860d7f" />
+
+Now, turn on `metal`, and, then click Metallic.
+
+<img width="314" height="431" alt="image" src="https://github.com/user-attachments/assets/8e5595d9-590d-46d5-83e8-94b350193b64" />
+
+Search for `MtSkin_Multi_Green` and set that.
+
+Repeat these steps for 
+- `rough`, assigning `MtSkin_Multi_Red`
+- `nrm`, assigning `MtSkin_Normal`
+- `ao`, assigning `MtSkin_Multi_Blue`
+- `alpha`, assigning `MtSkin_Multi_Alpha`
+
+You will end up with something like this:
+<img alt="image" src="https://github.com/user-attachments/assets/9a86a4f9-4f68-42b1-8924-0d67ebd84df9" />
+
+Note that not every assignment changed the look of the skin. That means that they are unused, but we assigned them as an exercise to match what the vanilla game has.
+
+To see the effect of each, you can unassign the texture with the `x` button and control-Z to undo it.
+
+Now, try toggling the `Ambient occlusion`.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f3be87bb-bccd-4823-91c5-e91cac56956c" /><img width="400" alt="image" src="https://github.com/user-attachments/assets/9d43a2dc-a9bd-4181-814b-d846e2a72258" />
+
+Notice how there is subtle shadowing on the legs when the `Ambient occlusion` texture is applied, vs when it's just a flat color without the texture.
+
+We are to create this same effect for the rest of the costume.
+
+## Baking Ambient Occlusion
+
+Save your project if you haven't in a while. 
+
+In the upper right corner, there is a button that looks like a (baked) Croissant. Click it to switch to Baking mode.
+
+<img width="709" height="236" alt="image" src="https://github.com/user-attachments/assets/7282f8b9-9c02-4285-b74c-5d276a1fba61" />
+
+Once you click it, you'll see something like this:
+
+<img alt="image" src="https://github.com/user-attachments/assets/df1bc0b8-0ba8-4568-812a-c00cfd9e8154" />
+
+Baking mode lets us create new textures of various types based on the model. However, we don't need to bake all of the maps right now.
+
+With `MtSkin` selected in the sidepanel, go down to the `Mesh Map Bakers` section. 
+
+<img width="396" height="782" alt="image" src="https://github.com/user-attachments/assets/4e742a4f-69d7-4e2b-9903-3e0521da6810" />
+
+Uncheck everything except `Ambient occlusion`. You can left click and drag your mouse to uncheck multiple checkboxes at the same time.
+
+Then, in this menu, choose `Apply checked to all Texture Sets`.
+
+<img width="610" height="325" alt="image" src="https://github.com/user-attachments/assets/2d5ad7cc-4d40-4fd1-a406-81feffa806f6" />
+
+Now, the bake button should say Bake (6) on it. Click it.
+
+This make take a moment - 
+
+<img alt="image" src="https://github.com/user-attachments/assets/7c8b8294-0e3d-433e-9a66-0311ea3a4132" />
+
+But when it's done, you will see a Unity-chan with some shadowing effects on it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e1c9420b-5115-4f5a-a377-63a1ff9bc2de" />
+
+We are done with Baking mode for now. Click on the Brush icon in the upper right corner to return to the previous view.
+
+<img width="248" height="115" alt="image" src="https://github.com/user-attachments/assets/ff8f9095-6974-4d1d-b13a-ec75dd9065e0" />
+
+## Assigning our Ambient occlusion maps
+
+Back in painting mode, let's use the maps we just baked. 
+
+With MtSkin selected, replace the `Ambient occlusion` texture with the one we just baked. The baked texture will have the name `ambient occlusion MtSkin`.
+
+<img width="369" height="431" alt="image" src="https://github.com/user-attachments/assets/2930fc12-2087-4491-8d45-66f837b9d2c8" />
+
+Notice how the before (left) and after (right) here look different, with the costume now also casting some shadow on the legs.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/db96ebee-b0ed-4335-bb5f-624b13342a2d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7feadeed-0e34-4862-bcfa-cbb3aef03ee2" />
+
+Now, going through the rest of your Texture sets, apply the baked Ambient occlusion map to each of them. You can reuse the Fill Layers we created earlier in them. Be careful not to confuse `Skin` (which is Unity-chan's material) and `MtSkin` (which is Engage's actual skin.)
+
+As an example, here is what I did with the Boots.
+
+<img width="332" height="1008" alt="image" src="https://github.com/user-attachments/assets/760878b5-0bfe-44ca-a6cb-ac562b5f800c" />
+
+(For the Shirt, you will need to create a new Fill layer, as we have the fabric material applied already.)
+<img width="337" height="733" alt="image" src="https://github.com/user-attachments/assets/4ab4a2f8-8e47-406c-a9dd-406f1df47a29" />
+
+Instead of searching in the popup window for the texture you want, you can also pick them from the Assets panel.
+
+Choose `Project` from this dropdown,
+
+<img width="264" height="341" alt="image" src="https://github.com/user-attachments/assets/156b4b8d-a46c-47ca-82a2-5dee7bcc69db" />
+
+And clear your filters if you have any by choosing `Show all`
+
+<img width="261" height="317" alt="image" src="https://github.com/user-attachments/assets/8cb1f990-ad87-44c4-9ab4-796df5574853" />
+
+Now you can drag-and-drop the textures into the `Ambient occlusion` box. 
+
+With everything applied, you should have something that looks like this now:
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d2eace2c-d806-4306-a87c-96f738da99ff" />
+
+
+
+
+
+
