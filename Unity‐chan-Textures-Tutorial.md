@@ -297,8 +297,7 @@ Change it to `Skin shader`.
 <img width="368" height="164" alt="image" src="https://github.com/user-attachments/assets/9fe1437e-c976-4c76-a743-533c1eff9684" />
 
 You should see something like this now. Notice how the skin color changed.
-
-<img alt="image" src="https://github.com/user-attachments/assets/aa1ed59d-1024-4990-9d10-d83f95d26af1" />
+<img width="860" height="967" alt="image" src="https://github.com/user-attachments/assets/57670204-1633-4fd9-bf78-03c9d34a937c" />
 
 Then, make a new `Fill layer`.
 
@@ -325,7 +324,7 @@ Repeat these steps for
 - `alpha`, assigning `MtSkin_Multi_Alpha`
 
 You will end up with something like this:
-<img alt="image" src="https://github.com/user-attachments/assets/9a86a4f9-4f68-42b1-8924-0d67ebd84df9" />
+<img width="635" height="972" alt="image" src="https://github.com/user-attachments/assets/275152b5-7b18-4f4d-9213-bde84d9a464e" />
 
 Note that not every assignment changed the look of the skin. That means that they are unused, but we assigned them as an exercise to match what the vanilla game has.
 
@@ -333,9 +332,9 @@ To see the effect of each, you can unassign the texture with the `x` button and 
 
 Now, try toggling the `Ambient occlusion`.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/f3be87bb-bccd-4823-91c5-e91cac56956c" /><img width="400" alt="image" src="https://github.com/user-attachments/assets/9d43a2dc-a9bd-4181-814b-d846e2a72258" />
-
 Notice how there is subtle shadowing on the legs when the `Ambient occlusion` texture is applied, vs when it's just a flat color without the texture.
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/766ecd53-b8b0-4ee6-8274-0f36e0f8ee1c" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/69e5e228-ac0e-4588-9d04-8b3f99a9e7a7" />
 
 We are to create this same effect for the rest of the costume.
 
@@ -346,10 +345,6 @@ Save your project if you haven't in a while.
 In the upper right corner, there is a button that looks like a (baked) Croissant. Click it to switch to Baking mode.
 
 <img width="709" height="236" alt="image" src="https://github.com/user-attachments/assets/7282f8b9-9c02-4285-b74c-5d276a1fba61" />
-
-Once you click it, you'll see something like this:
-
-<img alt="image" src="https://github.com/user-attachments/assets/df1bc0b8-0ba8-4568-812a-c00cfd9e8154" />
 
 Baking mode lets us create new textures of various types based on the model. However, we don't need to bake all of the maps right now.
 
@@ -365,13 +360,13 @@ Then, in this menu, choose `Apply checked to all Texture Sets`.
 
 Now, the bake button should say Bake (6) on it. Click it.
 
-This make take a moment - 
+This make take a moment...
 
-<img alt="image" src="https://github.com/user-attachments/assets/7c8b8294-0e3d-433e-9a66-0311ea3a4132" />
+<img alt="image" src="https://github.com/user-attachments/assets/649920fc-7e3e-401d-ab23-90c645e2b119" />
 
-But when it's done, you will see a Unity-chan with some shadowing effects on it.
+but when it's done, you will see a Unity-chan with some shadowing effects on it.
 
-<img alt="image" src="https://github.com/user-attachments/assets/e1c9420b-5115-4f5a-a377-63a1ff9bc2de" />
+<img alt="image" src="https://github.com/user-attachments/assets/ac0ae8e3-62be-4c3b-951d-351ef679964f" />
 
 We are done with Baking mode for now. Click on the Brush icon in the upper right corner to return to the previous view.
 
