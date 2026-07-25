@@ -7,16 +7,7 @@ If starting new with this tutorial, follow the Unity projection creation steps, 
 # Required Programs
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding).
 1. [Blender](https://www.blender.org/download/). This tutorial using Blender 5.0, but should be compatible with future versions as well.
-
-and one of the following for painting your texture
-
-Free options
-* [Krita](https://krita.org/)
-* [Gimp](https://www.gimp.org/)
-
-Paid options
-* [Photoshop](https://www.adobe.com/products/photoshop.html)
-* [Substance Painter](http://substance3d.adobe.com/)
+1. [Substance Painter](http://substance3d.adobe.com/)
 
 # Starting Files
 Original `Unity-chan Sunny Side Up!` textures. Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
