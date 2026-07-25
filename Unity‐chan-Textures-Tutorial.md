@@ -413,6 +413,7 @@ Now you can drag-and-drop the textures into the `Ambient occlusion` box.
 
 With everything applied, you should have something that looks like this now:
 
+<img alt="image" src="https://github.com/user-attachments/assets/78903832-84d0-4b9d-8727-8d99b6108fe6" />
 
 
 
