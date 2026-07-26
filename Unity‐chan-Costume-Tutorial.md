@@ -27,7 +27,9 @@ You will need to have these programs installed.
 1. (Optional) [The finished mod](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Mod/Unity%20Chan%20Sunny%20Side%20Up.zip) if you want to try it out in-game first.
 1. This Engage [female base body](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/female_base.blend.zip)
 1. The Unity-chan costume [FBX](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/unitychan.fbx.zip)
-1. These Unity-chan costume [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip)
+1. The Unity-chan costume textures: you can either
+- Download these pre-made [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). 
+- Follow these steps to make your textures yourself [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial). (This tutorial will tell you when to start this step.)
 
 ### Opening the base body file
 
@@ -805,7 +807,12 @@ Your settings should look like this:
 
 Choose a place to save this file, then click export the FBX.
 
-We are now ready for the Unity steps.
+### Textures
+Although Unity-chan comes with textures, they need to be prepared into a format we call the "Multi Map". 
+
+If you wish to make the Multi Map textures yourself, now is the time to start following the [texture creation](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) tutorial.
+
+Alternatively, you can download the completed multi maps [here](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). Note that you can follow the texture creation tutorial later without any problems even if you use these pre-made textures for now.
 
 ### Setting up the costume in Unity
 
@@ -961,7 +968,7 @@ In the Project view, in the Assets folder, right click and choose `Create -> Fol
 
 <img width="759" height="279" alt="image" src="https://github.com/user-attachments/assets/cca94e0d-16f8-4f61-b0d7-49a1685c5f57" />
 
-In your operating system, locate the Unity-chan texture files that you downloaded at the start of the tutorial, and drag and drop them into the `Textures` folder. 
+In your operating system, locate the Unity-chan texture files, and drag and drop them into the `Textures` folder. 
 
 <img width="760" height="274" alt="image" src="https://github.com/user-attachments/assets/acdc63f4-bbf2-4290-bb12-8c4231331f19" />
 
