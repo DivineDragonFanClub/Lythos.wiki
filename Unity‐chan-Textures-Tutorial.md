@@ -12,11 +12,11 @@ If starting new with this tutorial, follow the Unity projection creation steps, 
 # Starting Files
 Original `Unity-chan Sunny Side Up!` textures. Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
 
-# Substance Painter
+## Substance Painter
 
 At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
 
-## Downloading Moonling's Shaders
+### Downloading Moonling's Shaders
 
 Download Moonling's Substance Painter shaders from [here](https://github.com/VelouriasMoon/FE-Engage-SP).
 
@@ -26,7 +26,7 @@ Press the green Code button, then choose Download ZIP.
 
 Then follow the instructions [here](https://github.com/VelouriasMoon/FE-Engage-SP#setup) to get them setup.
 
-## Project setup
+### Project setup
 Start Substance Painter, then go to `File -> New Project...`, then pick the `FE-Engage-V2` Template.
 
 <img width="295" height="65" alt="image" src="https://github.com/user-attachments/assets/ec2d116f-3423-4580-9c18-9878be25650b" />
@@ -53,7 +53,7 @@ You should see something like this now:
 
 The left is a 3D viewport which shows the model, and the right is a 2D viewport showing the texture for the currently selected Texture Set.
 
-## Bringing in the textures
+### Bringing in the textures
 
 Choose `File -> Import resources...`
 
@@ -93,7 +93,7 @@ If you don't see the Assets Window, use `Window -> Reset UI`.
 
 <img width="166" height="213" alt="image" src="https://github.com/user-attachments/assets/1bc4b833-9347-492b-835d-0e2bedcae6b3" />
 
-## Applying textures
+### Applying textures
 
 Find the `TEXTURE SET LIST` in the upper right corner (if you don't see it, use `Window -> Reset UI`), and put your mouse right between the two panels.
 
@@ -127,7 +127,7 @@ Notice how we now see this texture on the 3D model on the left, and also see it 
 
 However, things look a little washed out right now.
 
-## Adding the needed parts for the material
+### Adding the needed parts for the material
 
 Click on the paint bucket icon.
 
@@ -153,14 +153,14 @@ Now, toggle `metal`, `rough`, `nrm`, and `ao` on. Things should looks a lot bett
 
 Now, the `UCSSU_Body_Base` is providing the color, and this fill layer is providing the rest. With the needed components, the render preview looks better.
 
-## Saving the project
+### Saving the project
 You can save the project any time with `File -> Save`. 
 
 <img width="271" height="220" alt="image" src="https://github.com/user-attachments/assets/14194b44-7d7d-4582-8314-a6d5ecb80388" />
 
 Name your project something suitable.
 
-## Camera controls
+### Camera controls
 
 Put your mouse over the 3D view, and use the scroll wheel to zoom in and out.
 
@@ -207,14 +207,14 @@ To better see the effect of the normal map we just applied, zoom into the hoodie
 
 Notice how there are increased details and shadowing when the normal map is on. Normal maps help add some virtual detail to a model. 
 
-## Light control
+### Light control
 
 Hold shift and right click and drag, in either the 2D or 3D view to move the light.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/96e57d0e-fe15-4e31-8f33-991671707830" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/42b84a86-45b0-485c-b5f2-1e3c8aa4bd5e" />
 
-## HoodieZip and metallic
+### HoodieZip and metallic
 
 For `HoodieZip`, let's use the same `UCSSU_Hoodie_Base` as the Base color and `UCSSU_Hoodie_NRM` as the Normal map.
 
@@ -254,7 +254,7 @@ Now, with an eye on the preview, change the roughness. Notice how the metal beco
 
 Try experimenting with different combinations of roughness and metallic values to get different types of metallic effects!
 
-## Creating a texture for the shirt
+### Creating a texture for the shirt
 
 Unity-chan doesn't have any regular textures for the shirt. We can make a simple black shirt for her. 
 
@@ -284,7 +284,7 @@ Zoom in and you should see some detail on the shirt! You can play with the other
 
 <img alt="image" src="https://github.com/user-attachments/assets/4a06e7b4-8a9c-4041-90e6-8919fa7d784d" />
 
-## Giving the skin some color
+### Giving the skin some color
 
 Now, import the MtSkin textures if you haven't already. Remember to set their type from `undefined` to `texture`.
 
@@ -344,7 +344,7 @@ We are to create this same effect for the rest of the costume.
 
 Save your project if you haven't in a while. 
 
-In the upper right corner, there is a button that looks like a (baked) Croissant. Click it to switch to Baking mode.
+In the upper right corner, there is a button that looks like a (baked) Croissant. Click it to switch to [Baking mode](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking-interface).
 
 <img width="709" height="236" alt="image" src="https://github.com/user-attachments/assets/7282f8b9-9c02-4285-b74c-5d276a1fba61" />
 
@@ -426,7 +426,7 @@ Are we out luck since there isn't a convenient texture set like `HoodieZip`?
 
 Not quite!
 
-### Masking
+## Masking
 
 Masks allow us to limit the effect of a layer to specific parts.
 
@@ -508,9 +508,9 @@ It should now reset to all black.
 
 <img width="1519" height="964" alt="image" src="https://github.com/user-attachments/assets/9ea10e70-c929-4513-a0eb-cf414f8ca308" />
 
-# Polygon Fill
+### Polygon Fill
 
-In the left panel, click on the `Polygon Fill` option. You can also select it with `4` on your keyboard.
+In the left panel, click on the [Polygon Fill](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill) option. You can also select it with `4` on your keyboard.
 
 <img width="116" height="237" alt="image" src="https://github.com/user-attachments/assets/f6a41526-75ed-4ba3-8ce2-1c4be8a1c9e2" />
 
@@ -556,13 +556,13 @@ Selecting the mask again, and going back to the mask view option, since there is
 
 <img alt="image" src="https://github.com/user-attachments/assets/d04bff6a-080c-4a3a-ada8-b5800c518397" />
 
-However, no matter how carefully you click, you will end up selecting quite a bit more than you intended.
+Notice that no matter how carefully you click, you will end up selecting quite a bit more than you intended.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a56dde06-ceb9-4372-b754-f0f67bf5fb48" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/a186e278-1070-4928-b00e-8c839bc30d14" />
 
-This happens because in the 3D viewport, the tool selects through the model, hitting things in the back. This is a [known limitation](https://community.adobe.com/questions-59/prevent-poly-fill-from-affecting-faces-hidden-from-the-camera-628292) of the tool.
+This happens because in the 3D viewport, the `Polygon select` tool selects through the model, hitting things in the back. This is a [known limitation](https://community.adobe.com/questions-59/prevent-poly-fill-from-affecting-faces-hidden-from-the-camera-628292) of the tool.
 
 First, let's make sure to color all of the dots white. 
 
@@ -600,15 +600,50 @@ Returning to Material view mode, you can check your our work now by tweaking the
 
 <img alt="image" src="https://github.com/user-attachments/assets/110a961b-6148-4d08-8546-b3783c89e5f4" />
 
+When you are happy, save your project.
 
+### Exporting the textures
 
+To export these textures for use in Unity, go to `File -> Export Textures`
 
+<img width="278" height="380" alt="image" src="https://github.com/user-attachments/assets/d29aee27-085c-4ae0-94f4-00bbdfcb815c" />
 
+A window should pop up.
 
+<img alt="image" src="https://github.com/user-attachments/assets/fc18bedf-692e-4f83-93c4-9f7d703fc793" />
 
+Now, click on the dropdown next to `Output template`.
 
+Scroll down until you find Engage, and select it.
 
+<img width="732" height="236" alt="image" src="https://github.com/user-attachments/assets/44d7f5fc-c85a-49f6-9385-08e0768b227b" />
 
+For output directory, you can set it to be directly inside your Unity project, under the `Textures` folder we [made previously](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#applying-the-textures). Whenever you export textures from Substance Painter, Unity will automatically update them. You don't need to update your Unity prefab or materials for textures you have already applied. 
 
+Go to the `List of Exports` tab to double check what we're outputting. This tutorial doesn't make use of the Emission map, but it's fine to also output it (they will fail harmlessly).
 
+<img alt="image" src="https://github.com/user-attachments/assets/d1e1d0fa-9c6d-4820-85db-20b586d956b8" />
 
+Now, click Export, and wait a moment. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/042f6626-32e4-49ee-8641-1e8041135f1b" />
+
+And the materials are ready for use!
+
+### Other notes
+
+#### Updating the mesh
+If you update the Unity-chan model by adding more parts of the costume, or changing existing parts, you can always reimport the mesh to this project. To do so, you can use a couple of options in the Edit menu.
+
+Either `Reimport mesh`, to reimport the same file,
+
+<img width="260" height="248" alt="image" src="https://github.com/user-attachments/assets/39e35faa-f474-4f43-b6f3-86dff16e71f1" />
+
+or in the `Project configuration`, you can choose a different mesh.
+
+<img width="595" height="139" alt="image" src="https://github.com/user-attachments/assets/c319a7ea-fbed-4fe7-b1c4-e10dfbbfae28" />
+
+If you're choosing a new mesh, it should be the same scale as your original mesh.
+
+#### Material names
+If you change or remove any material names in Blender, it will mess up the known texture set list, and while Substance Painter can help you reassign texture sets, 
