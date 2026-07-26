@@ -1,8 +1,8 @@
-In the Unity-chan Costume Tutorial, we provided textures that were already for use in Engage. This tutorial is a follow-up where we will go over how to prepare textures from other sources for Engage use.
+This tutorial covers how the multimaps provided in the [costume tutorial](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial) were made.
 
-If you're continuing from the Costume tutorial, you can use the Unity-chan FBX you made yourself for these steps.
+If you're coming from the Costume tutorial, you can use the Unity-chan FBX you made yourself for this tutorial.
 
-If starting new with this tutorial, you can use [this](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/unity_chan_costume.fbx.zip). 
+If starting fresh with this tutorial, you can use [this](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/unity_chan_costume.fbx.zip). 
 
 ## Required Programs
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
@@ -11,6 +11,7 @@ If starting new with this tutorial, you can use [this](https://github.com/Divine
 ## Starting Files
 1. [Original `Unity-chan Sunny Side Up!` textures.](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/Texture%20Tutorial%20Textures.zip) Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
 1. [Engage skin textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/MtSkin_Textures.zip). These are the same as what are in the Unity project, but in a split into a form usable by Substance Painter. We used [this tool](https://github.com/BadAtGames26/feemultitool) by BadAtGames26 to create these.
+1. (Optional) The [FBX](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/unity_chan_costume.fbx.zip) we have at the end of the costume tutorial.
 
 ## Substance Painter
 
