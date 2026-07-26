@@ -51,6 +51,8 @@ You should see something like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/64560566-3017-4945-9b38-f7359c95225e" />
 
+The left is a 3D viewport which shows the model, and the right is a 2D viewport showing the texture for the currently selected Texture Set.
+
 ## Bringing in the textures
 
 Choose `File -> Import resources...`
@@ -426,7 +428,9 @@ Not quite!
 
 ### Masking
 
-First, make sure you have the `Boots` texture set selected, and make a new Fill Layer. Double click on its name to name it Metal Parts.
+Masks allow us to limit the effect of a layer to specific parts.
+
+First, make sure you have the `Boots` texture set selected, and make a new Fill Layer. Double click on its name to name it `Metal Parts`.
 
 <img width="324" height="492" alt="image" src="https://github.com/user-attachments/assets/fa2dd837-be75-469b-a845-66cb0a7f1e4c" />
 
@@ -468,7 +472,7 @@ Notice how the viewport changes, and we indeed see a black blob over the boots.
 
 <img width="1272" height="961" alt="image" src="https://github.com/user-attachments/assets/4dcce31c-c5e4-437a-b0cc-e8112e8e3fa9" />
 
-Now for our first painting - make sure that Paint is selected in the upper left corner
+Now for our first painting - make sure that Paint is selected in the upper left corner. You can also press `1` on your keyboard to select this tool.
 
 <img width="292" height="230" alt="image" src="https://github.com/user-attachments/assets/7fc14827-d119-4a09-aad4-998f16979579" />
 
@@ -484,7 +488,7 @@ Now, to see what this masking did, use the same dropdown you used to switch _to_
 
 <img width="191" height="255" alt="image" src="https://github.com/user-attachments/assets/96a56499-dd9f-47e6-993b-89c3827b93e6" />
 
-Now if you go back to the layer's fill properties and try cycling the metal value, you'll see only the masked part respond to that change.
+Now if you go back to the layer's fill properties and try cycling the metal value, you'll see only the parts where we painted white, respond to that change. So, black is blocking, and white is letting the effect of the layer through.
 
 <img width="1599" height="971" alt="image" src="https://github.com/user-attachments/assets/fd18f822-ef01-403b-b802-a53b867d69dc" />
 
@@ -496,7 +500,112 @@ However, going back Map mode to check what we did, while the mask worked, it was
 
 Luckily, there's a better tool for this kind of task.
 
+Right click on mask, and choose `Clear mask`. 
+
+It should now reset to all black. 
+
+<img width="357" height="362" alt="image" src="https://github.com/user-attachments/assets/1b61b1d6-9d81-4aad-9d68-9565634cbf1d" />
+
+<img width="1519" height="964" alt="image" src="https://github.com/user-attachments/assets/9ea10e70-c929-4513-a0eb-cf414f8ca308" />
+
 # Polygon Fill
+
+In the left panel, click on the `Polygon Fill` option. You can also select it with `4` on your keyboard.
+
+<img width="116" height="237" alt="image" src="https://github.com/user-attachments/assets/f6a41526-75ed-4ba3-8ce2-1c4be8a1c9e2" />
+
+Notic that a red grid appears over the model and the texture.
+
+<img alt="image" src="https://github.com/user-attachments/assets/42442244-dc6d-4180-bd10-b26aeb772365" />
+
+Right click anywhere in the viewports, and choose the 4th option, called `UV Chunk Fill`.
+
+<img width="688" height="527" alt="image" src="https://github.com/user-attachments/assets/9703c65e-2bd9-4ba4-91be-a52934470734" />
+
+<img width="355" height="120" alt="image" src="https://github.com/user-attachments/assets/768adc37-66e7-4e91-96eb-efe7d86830e3" />
+
+Now, find the X shape in the 2D panel, and click anywhere in it.
+
+<img width="397" height="444" alt="image" src="https://github.com/user-attachments/assets/aa2482f4-9fc5-4b8d-9ccc-e1362bfa7e34" />
+
+You should see the areas of white light up in both the 2D and 3D panel.
+
+<img alt="image" src="https://github.com/user-attachments/assets/612f8ef3-4ccf-4a21-8fc9-0ee20745e07c" />
+
+Switch back to Material view.
+
+<img width="207" height="260" alt="image" src="https://github.com/user-attachments/assets/8414fe07-2d8c-4c98-867e-974e8246f646" />
+
+Now click on the black rectangle next to the `Metal Parts` mask.
+
+<img width="342" height="50" alt="image" src="https://github.com/user-attachments/assets/2fd7c0e4-b695-4a84-9abb-f060c372ccfd" />
+
+Notice that the red grid is now gone. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/ae9cc2a3-65e2-4f5c-b82f-a25689de3ee9" />
+
+Go back to the material options, and slide the Metallic slider around a bit. You can also change the roughness.
+
+Notice that now, only the Xs on the boot change visually.
+
+Now let's make these dots also metallic.
+
+<img width="208" height="231" alt="image" src="https://github.com/user-attachments/assets/a12b3248-2b96-4d6c-a120-cdc60d1550ac" />
+
+Selecting the mask again, and going back to the mask view option, since there isn't an easy thing to find in 2D view, this time try selecting the area directly in the 3D viewport using `Polygon Fill`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d04bff6a-080c-4a3a-ada8-b5800c518397" />
+
+However, no matter how carefully you click, you will end up selecting quite a bit more than you intended.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a56dde06-ceb9-4372-b754-f0f67bf5fb48" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/a186e278-1070-4928-b00e-8c839bc30d14" />
+
+This happens because in the 3D viewport, the tool selects through the model, hitting things in the back. This is a [known limitation](https://community.adobe.com/questions-59/prevent-poly-fill-from-affecting-faces-hidden-from-the-camera-628292) of the tool.
+
+First, let's make sure to color all of the dots white. 
+
+<img width="342" height="495" alt="image" src="https://github.com/user-attachments/assets/d89dc07e-846d-449a-b248-929b39ad8654" />
+
+Now, let's restore the unwanted parts to be black.
+
+In the topbar, click the `Invert grayscale` button to change the `Polygon fill` tool deselect mode. You can also do this switch quickly with the `X` key.
+
+<img width="318" height="116" alt="image" src="https://github.com/user-attachments/assets/39649019-af60-429e-8e7b-d55c3e10e314" />
+
+Make sure the color in the rectangle is black.
+
+<img width="300" height="47" alt="image" src="https://github.com/user-attachments/assets/c46fab04-bd7b-4490-8fb4-a2c2d22378de" />
+
+Then, in the 2D panel, click on the parts that we didn't intend to color white.
+
+<img alt="image" src="https://github.com/user-attachments/assets/0be4b61b-5609-44c0-9799-724b2ac45ce3" />
+
+You should end up with something like this.
+
+<img alt="image" src="https://github.com/user-attachments/assets/50603afc-f884-4596-bbbe-7183ba08ed7d" />
+
+By the way, those four dots where actually here right next to the X.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6d32ae81-e825-44cd-bcd7-2079d3a4a6f9" />
+
+When possible, we should try to do Polygon selections in the 2D window.
+
+Let's also make this fastener masked white.
+
+<img width="1048" height="526" alt="image" src="https://github.com/user-attachments/assets/f89cbeee-6d37-42fe-8e55-d4ca5fb69fe5" />
+
+Returning to Material view mode, you can check your our work now by tweaking the metallic settings to your liking.
+
+<img alt="image" src="https://github.com/user-attachments/assets/110a961b-6148-4d08-8546-b3783c89e5f4" />
+
+
+
+
+
+
+
 
 
 
