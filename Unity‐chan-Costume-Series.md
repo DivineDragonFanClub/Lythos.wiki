@@ -16,8 +16,11 @@ Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90ch
 
 This will cover how to modify textures that come with the `Unity-Chan! Sunny Side Up` model for use in Engage.
 
-No image editing experience is required.
+Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) to start.
 
 ### Unity-chan Spring Bones Tutorial
 
 This will cover how to add physics to various parts of the Sunny Side Up! costume.
+
+### Original files
+The original Unity-chan files were downloaded from [here](https://unity3d.jp/unity-chan/releaseNote?id=ssu_hdrp&lang=en).
