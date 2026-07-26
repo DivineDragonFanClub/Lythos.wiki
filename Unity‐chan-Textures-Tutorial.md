@@ -16,7 +16,7 @@ It's recommended that you do the costume tutorial first before starting this tut
 
 At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
 
-<img width="2030" height="1162" alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
+<img alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
 
 ### Downloading Moonling's Shaders
 
