@@ -27,9 +27,7 @@ You will need to have these programs installed.
 1. (Optional) [The finished mod](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Mod/Unity%20Chan%20Sunny%20Side%20Up.zip) if you want to try it out in-game first.
 1. This Engage [female base body](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/female_base.blend.zip)
 1. The Unity-chan costume [FBX](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/unitychan.fbx.zip)
-1. The Unity-chan costume textures: you can either
-- Download these pre-made [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). 
-- Follow these steps to make your textures yourself [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial). (This tutorial will tell you when to start this step.)
+1. The Unity-chan costume [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). 
 
 ### Opening the base body file
 
@@ -808,11 +806,11 @@ Your settings should look like this:
 Choose a place to save this file, then click export the FBX.
 
 ### Textures
-Although Unity-chan comes with textures, they need to be prepared into a format we call the "Multi Map". 
+Although Unity-chan comes with textures, they need to be prepared into a format for use with Engage.
 
-If you wish to make the Multi Map textures yourself, now is the time to start following the [texture creation](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) tutorial.
+You can download the prepared textures [here](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip).
 
-Alternatively, you can download the completed multi maps [here](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). Note that you can follow the texture creation tutorial later without any problems even if you use these pre-made textures for now.
+There is another tutorial on how to create these yourself [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial). We recommend trying out after finishing this tutorial!
 
 ### Setting up the costume in Unity
 
@@ -2221,7 +2219,11 @@ You can safely delete them and continue. Do a rebuild and check in Engage how it
 
 Congratulations on fitting the costume! Make sure to share your screenshots in the Discord.
 
-<img alt="Fire Emblem Engage_2026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
+<img alt="Fire Emblem Engage_026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
+
+### Next: Texturing Tutorial
+
+We have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) on how to create textures for use in Engage.
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
