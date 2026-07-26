@@ -2,9 +2,9 @@
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
 
-### [Creating the costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial)
+### Creating the costume
 
-By the end of this tutorial, we will have the costume in-game as a Cobalt mod.
+By the end of this tutorial, we will have this costume in-game as a Cobalt mod.
 
 <img width="282" height="513" alt="image" src="https://github.com/user-attachments/assets/3564ae0d-74bf-4eae-ba8b-e217e11f420c" />
 
