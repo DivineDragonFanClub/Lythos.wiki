@@ -2,8 +2,7 @@ This tutorial covers how the multimaps provided in the [Unity-chan costume tutor
 
 It's recommended that you do the costume tutorial first before starting this tutorial. 
 
-## Required Programs
-1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
+## Required Program
 1. [Substance Painter](http://substance3d.adobe.com/). Currently, the tutorial only contains instructions for Substance Painter, which is a paid program.
 
 ## Starting Files
