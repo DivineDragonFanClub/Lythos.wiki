@@ -1,16 +1,14 @@
 In the Unity-chan Costume Tutorial, we provided textures that were already for use in Engage. This tutorial is a follow-up where we will go over how to prepare textures from other sources for Engage use.
 
-If you're continuing from the previous tutorial, you can continue with your existing Unity project. 
+If you're continuing from the Costume tutorial, you can use the Unity-chan FBX you made yourself for these steps.
 
-If starting new with this tutorial, follow the Unity projection creation steps, and then download this Unity-chan package, and import it into Unity so you can follow along. 
+If starting new with this tutorial, you can use [this](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/unity_chan_costume.fbx.zip). 
 
-Currently, the tutorial only contains instructions for Substance Painter, which is a paid program.
+## Required Programs
+1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding)
+1. [Substance Painter](http://substance3d.adobe.com/). Currently, the tutorial only contains instructions for Substance Painter, which is a paid program.
 
-# Required Programs
-1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding).
-1. [Substance Painter](http://substance3d.adobe.com/)
-
-# Starting Files
+## Starting Files
 1. [Original `Unity-chan Sunny Side Up!` textures.](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/Texture%20Tutorial%20Textures.zip) Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
 1. [Engage skin textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/MtSkin_Textures.zip). These are the same as what are in the Unity project, but in a split into a form usable by Substance Painter. We used [this tool](https://github.com/BadAtGames26/feemultitool) by BadAtGames26 to create these.
 
@@ -19,7 +17,6 @@ Currently, the tutorial only contains instructions for Substance Painter, which 
 At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
 
 <img width="2030" height="1162" alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
-
 
 ### Downloading Moonling's Shaders
 
@@ -623,7 +620,7 @@ Scroll down until you find Engage, and select it.
 
 <img width="732" height="236" alt="image" src="https://github.com/user-attachments/assets/44d7f5fc-c85a-49f6-9385-08e0768b227b" />
 
-For output directory, you can set it to be directly inside your Unity project, under the `Textures` folder we [made previously](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#applying-the-textures). Whenever you export textures from Substance Painter, Unity will automatically update them. You don't need to update your Unity prefab or materials for textures you have already applied. 
+For output directory, you can set it to be directly inside your Unity project, under the `Textures` folder we [made previously](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#applying-the-textures). Whenever you export textures from Substance Painter, Unity will automatically update them. You don't need to update your Unity prefab or materials for textures you have already applied. If you don't have a Unity project yet, feel free to export anywhere else.
 
 Go to the `List of Exports` tab to double check what we're outputting. This tutorial doesn't make use of the Emission map, but it's fine to also output it (they will fail harmlessly).
 
