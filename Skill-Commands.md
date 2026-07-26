@@ -80,15 +80,15 @@ For future editors, do not just move `Timings` into other sections, actually che
 | WeaponWeight | 武器の重さ |:white_check_mark: | | :white_check_mark: 3<br>:x: | | | | | | |
 | WeaponExpend | 武器の消費 |:white_check_mark: | Can't affect weapons with unlimited uses. | :white_check_mark: 3-4, 16-17<br>:x: | | | | | | |
 | WeaponEndurance | 武器の耐久値 |:white_check_mark: | | :white_check_mark:<br>:x: | | | | | | |
-| WeaponAttack | 武器攻撃力 | | | :white_check_mark: 3, 5, 8, 18<br>:x: | | | | | | |
-| WeaponEfficacy | 武器特効 | | | :white_check_mark: 8<br>:x: | | | | | | |
+| WeaponAttack | 武器攻撃力 |:white_check_mark: | | :white_check_mark: 3, 5, 8, 18<br>:x: | | | | | | |
+| WeaponEfficacy | 武器特効 |:white_check_mark: | | :white_check_mark: 8<br>:x: | | | | | | |
 | WeaponInteract | 武器相性 |:white_check_mark: | Checks if unit has weapon advantage. | :white_check_mark: 3-5, 11<br>:x: | | | | | | |
 | WeaponAttribute | 武器属性 |:white_check_mark:| | :white_check_mark: 8<br>:x: | | | | | | |
 | WeaponLevel | 武器レベル |:white_check_mark: | | :white_check_mark: 3<br>:x: | | | | | | |
 | WeaponKind | 武器の種類 |:white_check_mark: | | :white_check_mark: 0, 3-5, 8, 10-12<br>:x: | | | | | | |
 | RodType | 杖の種類 |:white_check_mark: | | :white_check_mark: 3<br>:x: | | | | | | |
 | AttackAttribute | 攻撃属性 |:white_check_mark: | | :white_check_mark: 3, 8, 12<br>:x: | | | | | | |
-| CheckClassType | 戦闘スタイル | | | :white_check_mark:<br>:x: | | | | | | |
+| BattleStyle | 戦闘スタイル |:white_check_mark: | | :white_check_mark:<br>:x: | | | | | | |
 | SupportHit | 支援命中 |:white_check_mark: | | :white_check_mark:<br>:x: | | | | | | |
 | SupportAvoid | 支援回避 |:white_check_mark: | | :white_check_mark:<br>:x: | | | | | | |
 | SupportCritical | 支援必殺 |:white_check_mark: | | :white_check_mark:<br>:x: | | | | | | |
@@ -216,7 +216,7 @@ These following commands return a specific value when used. Often used to check 
 | DragonClassType | 竜族スタイル | 8| |
 | PhysicalAttribute | 物理属性 | 1| |
 | MagicAttribute | 魔法属性 | 2| |
-| NoneAttribute | 無属性 | | |
+| NoneAttribute | 無属性 |0| |
 | FireAttribute | 炎属性 | 1| |
 | ThunderAttribute | 雷属性 | 2| |
 | WindAttribute | 風属性 | 3| |
@@ -224,9 +224,9 @@ These following commands return a specific value when used. Often used to check 
 | LightAttribute | 光属性 | 5| |
 | DarkAttribute | 闇属性 | 6| |
 | WalkAttribute | 歩行属性 | 1| |
-| Good | 有利 | | Weapon advantage. |
-| Bad | 不利 | | Weapon disadvantage. |
+| Good | 有利 |1 | Weapon advantage. |
+| Bad | 不利 |2 | Weapon disadvantage. |
 | GenderMale | 男性 | 1| |
-| GenderFemale | 女性 2| |
+| GenderFemale | 女性| 2| |
 | JobRankLow | 下級職 |0| Base Class|
 | JobRankHigh| 上級職 |1| Promoted or Advanced Class|
