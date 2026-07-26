@@ -16,6 +16,8 @@ Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90ch
 
 This will cover how to modify textures that come with the `Unity-Chan! Sunny Side Up` model for use in Engage.
 
+<img alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
+
 Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) to start.
 
 ### Unity-chan Spring Bones Tutorial
