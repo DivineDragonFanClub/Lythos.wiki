@@ -11,11 +11,15 @@ Currently, the tutorial only contains instructions for Substance Painter, which 
 1. [Substance Painter](http://substance3d.adobe.com/)
 
 # Starting Files
-Original `Unity-chan Sunny Side Up!` textures. Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
+1. [Original `Unity-chan Sunny Side Up!` textures.](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/Texture%20Tutorial%20Textures.zip) Note that these are different from the textures in the costume tutorial - they are not processed yet and come straight from the original Sunny Side Up! project.
+1. [Engage skin textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Texture%20Tutorial/MtSkin_Textures.zip). These are the same as what are in the Unity project, but in a split into a form usable by Substance Painter. We used [this tool](https://github.com/BadAtGames26/feemultitool) by BadAtGames26 to create these.
 
 ## Substance Painter
 
 At the end of this tutorial, you will have something that looks like this in your Substance Painter project:
+
+<img width="2030" height="1162" alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
+
 
 ### Downloading Moonling's Shaders
 
