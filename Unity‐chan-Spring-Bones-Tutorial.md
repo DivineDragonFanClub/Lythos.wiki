@@ -23,6 +23,8 @@ import back onto unity chan
 
 test in game
 
+shadowmesh
+
 setting up our own bones for the ribbon pieces
 
 remarks on oBody:
