@@ -278,6 +278,38 @@ You should see something like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/51e3debd-8087-4252-8c0e-3c3ffb9071cb" />
 
+Return to Object mode.
+
+Next, find the `Tale` object in the original Unity-chan object. Click the eye to show it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/0749ef43-f480-4267-be13-a97af74d8e85" />
+
+Reparent it into costume we've been working on. You can drag-and-drag it over `meshGP` while holding shift.
+
+<img width="485" height="245" alt="image" src="https://github.com/user-attachments/assets/05e27877-1047-4c65-93a8-663b2fc13c9b" />
+
+Now, go back to Merrin and show `Cav2CF_c452_Dress` by clicking on its eye.
+
+<img alt="image" src="https://github.com/user-attachments/assets/2965240b-1a6f-42f7-80ad-d7663b51651f" />
+
+Now, select `Cav2CF_c452_Dress` and enter Edit mode.
+
+Hover over part of the tail and press `L` to select linked. You can use `Normal` mode.
+
+<img alt="image" src="https://github.com/user-attachments/assets/8c5c7850-e6ed-4394-958c-82bcc96792d4" />
+
+Separate out the tail with `P` -> Selection. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/0d950197-a32b-4d99-ba4c-31e1fbdffde7" />
+
+Return to Object mode, select `Cav2CF_c452_Dress.001` and then hide `Cav2CF_c452_Dress`.
+
+
+
+
+
+
+
 
 We will borrow Merin's tail physics for Unity.
 
