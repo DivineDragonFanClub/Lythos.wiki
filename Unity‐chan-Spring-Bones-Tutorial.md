@@ -260,11 +260,11 @@ In the `Parent` field, enter `c_spine1vol_jnt` and accept it.
 
 <img width="489" height="445" alt="image" src="https://github.com/user-attachments/assets/d66d7e91-587c-4531-9502-6a014c876e73" />
 
-Press `.` again with your mouse over the side panel to locate where it went. The bone is now where it should be in the hierarchy.
+Press `.` again with your mouse over the side panel to locate where it went. The bone is now where it should be in the hierarchy - under `c_spine1vol_jnt`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/8a366a82-4868-4981-a5e9-d2fc1e32ceab" />
 
-#### Tail fitting
+#### Grabbing Merrin's tail
 
 Now, shift-click the eye for Merrin `uBody_Cav2CF_c452` to hide all of her for now.
 
@@ -304,12 +304,70 @@ Separate out the tail with `P` -> Selection.
 
 Return to Object mode, select `Cav2CF_c452_Dress.001` and then hide `Cav2CF_c452_Dress`.
 
+Although the tails are broadly in the same position, Merrin's tail is quite a bit larger than Unity-chan's tail. We can still use a weight transfer even in this situation. 
 
+If you wish, you can scale up Unity chan's tale to match up with Merrin's tale. 
 
+For this tutorial, will be proceeding with the tails being different sizes.
 
+#### Tail/tale weight transfer
 
+Open `Robust Weight Transfer` by clicking the `SENT` tab.
 
+Set the source to `Cav2CF_c452_Dress.001` (Merrin's tail), uncheck `Limit Vertex Groups`, and then choose Subset: `All Groups`. 
 
+<details><summary>Why do we need these settings?</summary>We need to change away `Deform Pose Bones` because we removed all of the bones from Merrin and moved them onto our base body. With `All Groups` in this situation, we would transfer no weights at all. If we duplicated the bones instead, we could leave Subset: on `Deform Pose Bones`.</details>
+
+The settings should look like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/40a05e85-62d9-487f-abe5-09576389711c" />
+
+Now, select `Tale`, and delete its vertex groups. 
+
+<img width="478" height="490" alt="image" src="https://github.com/user-attachments/assets/05f6b70d-6ea2-4d9e-a8bf-c904d8da9163" />
+
+and click `Transfer Weights` in `Robust Weight Transfer`. You should see the new vertex groups.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4a92b827-7ca1-4d44-be1c-b416a6068c52" />
+
+Go to the modifier tab, and change the armature to the base body.
+
+<img width="481" height="499" alt="image" src="https://github.com/user-attachments/assets/1cbe035d-d02c-46ee-9e49-1bfd61c84d5e" />
+
+Close Robust Weight Transfer, and hide Merrin's tail. 
+
+Click on `uBody_Base0AF_c000`, and enter `Pose position`. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/e62791d4-dfd4-403d-a712-0b28ef992175" />
+
+Notice that even if you scrub the animation, the tail doesn't move, but rather sticks up in place. This is expected since, we don't have Spring Bone physics simulation in Blender.
+
+However, we can test if the weighting was transferred well.
+
+Enter `Pose mode`.
+
+<img width="364" height="157" alt="image" src="https://github.com/user-attachments/assets/61c9d133-30e9-405d-9dff-ba33f596ee30" />
+
+And click on any of the tale bones, and try moving them around with `G`. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/c3fd0918-2979-48a7-8e45-4777788dbe6f" />
+
+You should see the tale moving with the bone!
+
+#### Preparing to export into Unity
+
+Remember to apply the scale for the tale.
+<img alt="image" src="https://github.com/user-attachments/assets/5f7af150-2094-42d2-83ad-fecd4d60a9a3" />
+
+With the tale selected, Ctrl-A, and `All Transforms`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/7fc3f0c9-e2a9-4e59-ac42-a1c6bc983bb9" />
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/58f38c1b-b2d0-4f9b-a0cf-242971b79ac8" />
+
+Make sure to export with Visible Objects, the scale set to 0.01, and Animations unchecked.
+
+### Back in Unity
 
 We will borrow Merin's tail physics for Unity.
 
