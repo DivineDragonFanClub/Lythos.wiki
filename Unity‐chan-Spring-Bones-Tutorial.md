@@ -1,4 +1,4 @@
-We recommend following this tutorial after the Costume tutorial.
+This tutorial should be followed after the Costume tutorial as it relies on the Unity-chan Blender and Unity projects. 
 
 At the end of this tutorial, you will have a tail for the Unity-chan costume that moves around like this.
 
@@ -37,7 +37,7 @@ Then, press the Play button in the middle of the top bar.
 
 After a bit of loading, the Editor will jump to the Game tab.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/3aae5d17-15f8-4710-9d19-8f6e922826b9" />
+<img alt="image" src="https://github.com/user-attachments/assets/3aae5d17-15f8-4710-9d19-8f6e922826b9" />
 
 Click on the Scene tab again to jump back to looking at Merrin's uBody.
 
@@ -59,7 +59,7 @@ Now, open Merrin's uBody prefab by clicking on it in the Hierarchy, the clicking
 
 You should see a focused view like this now:
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/d444971e-5e0b-4ed3-9fea-afcf047e80a1" />
+<img alt="image" src="https://github.com/user-attachments/assets/d444971e-5e0b-4ed3-9fea-afcf047e80a1" />
 
 The list of items under `c_trans` are the bones that you saw in the [animation section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#checking-how-well-the-costume-fits-with-an-animation) of the costume tutorial.
 
@@ -67,7 +67,7 @@ Find the object called `c_mngtal_jnt` and click on it. (This object would show u
 
 Notice how a `Spring Job Manager` component shows up in the Inspector panel. If you scroll around in it, you can see some settings.
 
-<img width="1236" height="797" alt="image" src="https://github.com/user-attachments/assets/05721d02-cdbd-49dd-a879-4a5b904663e8" />
+<img alt="image" src="https://github.com/user-attachments/assets/05721d02-cdbd-49dd-a879-4a5b904663e8" />
 
 Now try selecting a few of the objects below `c_mngtal_jnt` one by one.
 
@@ -79,13 +79,19 @@ and `c_sprtal2_jnt` selected.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3e8df0ac-a320-4144-a82b-0f265d785d7d" />
 
-And in the side panel, we see a component called Spring Bone.
+And in the side panel, we see a component called `Spring Bone`.
 
 <img width="422" height="653" alt="image" src="https://github.com/user-attachments/assets/4cb922e9-72e2-42b5-8e1b-d86cc7627dcb" />
 
 It also has a lot settings that you can scroll to check out a bit.
 
-The `Spring Job Manager` and `Spring Bone`s work together to describe how the objects should be animated. 
+Finally, click on the object named `c_sprtal1_piv`. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/4a0c8350-9a77-4863-89de-583d84aedff6" />
+
+Notice how it has a `Spring Bone Pivot` component.
+
+The `Spring Job Manager` and `Spring Bone` and `Pivot`s work together to describe how the physics should be animated. 
 
 We'll be copying over the bones and the physics for the tail onto the Unity-chan costume.
 
@@ -105,7 +111,7 @@ If you _don't_ see the `Apply Sommie's Recommended Defaults` button, make sure t
 
 If you see `Apply Sommie's Recommended Defaults` and it isn't greyed out, click it.
 
-You can leave everything set at the defaults, and click Export.
+You can leave everything set at the defaults, and click Export. By default, this will export the Merrin uBody straight into the `Assets` folder.
 
 #### Exporting the Spring Bone information
 
@@ -143,11 +149,134 @@ If you open it in a spreadsheet editor, `c_mngtal_jnt_Dynamics.csv` might look s
 
 We will use this later to copy settings onto our Unity-chan tail.
 
+### Back in Blender
 
+We will now be doing a bone transplant to reuse Merrin's tail bones for the Unity-chan costume.
 
-####
+#### Importing Merrin's uBody
 
+First, open your Unity-chan Blender project.
 
+In your operating system, locate the Merrin uBody FBX that you exported (`uBody_Cav2CF_c452.fbx`) in your Unity project, and drag it into Blender.
+
+The default settings are fine.
+
+<img alt="image" src="https://github.com/user-attachments/assets/8b83eb58-9d6d-46ed-aca4-1605bc0533d1" />
+
+You'll see something like this with Merrin's uBody right on top of the Unity-chan work we've been doing.
+
+<img alt="image" src="https://github.com/user-attachments/assets/10d72a0c-1351-4e74-96dc-72940eb4f32a" />
+
+Shift-click on the eye for `uBody_Base0AF_c000` to hide it for now. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/441589cc-803b-4685-becf-fa1595bce8f4" />
+
+Then click on one of the Merrin bones,
+
+<img alt="image" src="https://github.com/user-attachments/assets/0f644d02-4e61-4cca-b63e-455847c9e1b1" />
+
+and enter `Edit mode`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/2e3511ec-b399-4cab-ac6d-2020af2af444" />
+
+#### Finding the bones we need
+Let's find the tail bones for Merrin.
+
+In the sidepanel, type in `c_mngtal_jnt` to locate that bone. Note that this was the bone the Spring Job Manager component was attached to in Unity. Once you see it, click on it in the sidepanel.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4f3ad303-f79a-43a4-a934-3111b260b317" />
+
+Clear the search. You will momentarily lose sight of the selection.
+
+<img width="492" height="355" alt="image" src="https://github.com/user-attachments/assets/72977b0c-ee10-4f63-8ff0-94209f966c04" />
+
+However, it is actually still selected. With your mouse hovering over the sidepanel, press the `.` (period) key. 
+
+<img width="490" height="352" alt="image" src="https://github.com/user-attachments/assets/a5cf74da-562b-44a7-875c-f86a5f4e0e2a" />
+
+The sidepanel will flip open to your selection. Note how the parent for this bone is `c_spine1vol_jnt`. 
+
+Now, shift-click on the twirly next to `c_mngtal_jnt`. These bones are the same ones we inspected in Unity earlier.
+
+<img width="490" height="350" alt="image" src="https://github.com/user-attachments/assets/478b132c-3043-4e86-9117-daff7478ec8c" />
+
+#### Separating the bones from Merrin's armature
+We need to separate the bones now from Merrin so we can attach them to the Unity-chan costume base body.
+
+With `c_mngtal_jnt` still selected, go to `Select -> Select Similar -> Select Children`, and choose this option. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/23147673-9f5f-46e4-a584-07b382256d95" />
+
+You should see something like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/47704ebf-0084-4fc4-8e71-5e8200386699" />
+
+Then, with your mouse hovering over the viewport, press `P` to Separate them from this armature.
+
+If this succeeded, you will see a message at the bottom of the screen saying `Separated bones`
+
+<img alt="image" src="https://github.com/user-attachments/assets/318afdce-a4b0-4885-8714-83ad7e323ef0" />
+
+#### Reattaching the bones
+
+Scroll down in the sidepanel to locate the separated bones.
+
+<img width="492" height="356" alt="image" src="https://github.com/user-attachments/assets/c7f3ab5b-5eb7-473b-8639-337fcefd6127" />
+
+Enter Object Mode and click on `uBody_Cav2CF_c452.001`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f59406ba-cce2-40c5-9d05-df503709f200" />
+
+Then, scroll up in your sidepanel and find `uBody_Base0AF_c000`. Click on its eye to show it. Then, Ctrl-click on it.
+
+You should see the tail bones in outlined in dark orange, and the `uBody_Base0AF_c000` bones outlined in light orange.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d4b3d45e-022b-45e5-87fc-af7361f13c82" />
+
+Now, with the mouse hovering over the viewport, press Ctrl-J to join the two armatures.
+
+<img alt="image" src="https://github.com/user-attachments/assets/1d075ee1-8b6c-4321-a6d9-d175bcda9e43" />
+
+Notice how the little bone count has increased.
+
+<img width="212" height="27" alt="image" src="https://github.com/user-attachments/assets/a7c1fe94-04c3-45bf-b778-223cd7ae94bb" />
+<img width="208" height="26" alt="image" src="https://github.com/user-attachments/assets/f2629b7c-6032-4296-834e-97a9e7008003" />
+
+`uBody_Cav2CF_c452.001` is also gone. 
+
+Twirl open the green `uBody_Base0AF_c000`.
+
+<img width="234" height="285" alt="image" src="https://github.com/user-attachments/assets/6bb48f3d-6e94-40ea-a344-6c900780f814" />
+
+Notice that the `c_mngtal_jnt` is not in the right place yet.
+
+Click on `c_mngtal_jnt`, and enter Edit mode. Your sidepanel may lose view of the bone, so hover your mouse over the sidepanel and press the `.` (period) key to show it again.
+
+Select it, and scroll down to the `Relations` section in the `Bone` properties tab.
+
+<img alt="image" src="https://github.com/user-attachments/assets/94086dab-9ed3-4fe3-88a9-aad02e107777" />
+
+In the `Parent` field, enter `c_spine1vol_jnt` and accept it.
+
+<img width="489" height="445" alt="image" src="https://github.com/user-attachments/assets/d66d7e91-587c-4531-9502-6a014c876e73" />
+
+Press `.` again with your mouse over the side panel to locate where it went. The bone is now where it should be in the hierarchy.
+
+<img alt="image" src="https://github.com/user-attachments/assets/8a366a82-4868-4981-a5e9-d2fc1e32ceab" />
+
+#### Tail fitting
+
+Now, shift-click the eye for Merrin `uBody_Cav2CF_c452` to hide all of her for now.
+
+<img width="477" height="159" alt="image" src="https://github.com/user-attachments/assets/8ec9b353-cff2-40ae-ae3e-cc7aa3f275df" />
+
+And shift-click the eye for the Unity-chan costume twice to show everything.
+
+<img width="485" height="228" alt="image" src="https://github.com/user-attachments/assets/b5d23c60-e1df-4e5b-9760-7bb97d9485c7" />
+
+You should see something like this now:
+
+<img alt="image" src="https://github.com/user-attachments/assets/51e3debd-8087-4252-8c0e-3c3ffb9071cb" />
 
 
 We will borrow Merin's tail physics for Unity.
