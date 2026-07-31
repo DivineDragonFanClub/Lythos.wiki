@@ -1939,7 +1939,7 @@ Try dragging that FBX into the scene view.
 
 Then click on the red arrow and put it next to your existing Unity-chan costume.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/b3ff721e-bf0c-484d-bc83-a747aa0a78d8" />
+<img alt="image" src="https://github.com/user-attachments/assets/b3ff721e-bf0c-484d-bc83-a747aa0a78d8" />
 
 What's going on?
 
