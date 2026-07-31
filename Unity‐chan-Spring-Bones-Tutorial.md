@@ -351,11 +351,9 @@ Enter `Pose mode`.
 And click on any of the tale bones, and try moving them around with `G`. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/c3fd0918-2979-48a7-8e45-4777788dbe6f" />
-
 You should see the tale moving with the bone!
 
 #### Preparing to export into Unity
-
 Remember to apply the scale for the tale.
 <img alt="image" src="https://github.com/user-attachments/assets/5f7af150-2094-42d2-83ad-fecd4d60a9a3" />
 
@@ -363,13 +361,70 @@ With the tale selected, Ctrl-A, and `All Transforms`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7fc3f0c9-e2a9-4e59-ac42-a1c6bc983bb9" />
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/58f38c1b-b2d0-4f9b-a0cf-242971b79ac8" />
+<img alt="image" src="https://github.com/user-attachments/assets/58f38c1b-b2d0-4f9b-a0cf-242971b79ac8" />
 
-Make sure to export with Visible Objects, the scale set to 0.01, and Animations unchecked.
+<details><summary>Vertex Color Sidequest</summary>If you wish, you can color the tale with with the instructions in the [costume ](tutorial).
+One interesting thing to note is that the color for Merrin's tail is not quite as red as the parts of her body.
+
+<img alt="image" src="https://github.com/user-attachments/assets/5b462258-e476-4471-9669-a095ba561160" />
+<img alt="image" src="https://github.com/user-attachments/assets/a1a04974-19e6-4631-9c6b-190fcd23ba2b" /></details>
+
+Double check that you are only showing the Unity-chan costume in Blender and that all the Merrin parts are hidden.
+
+Then, export with Visible Objects, the scale set to 0.01, and Animations unchecked, as described in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#exporting-the-costume) in the costume tutorial.
+
+You can export it right into your Unity project's `Asset` folder and overwrite your existing FBX.
+
+### Updating your textures
+#### If you haven't done the textures tutorial yet
+Now is a good time to try doing the texture tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial#updating-the-mesh).
+
+#### If you already did the textures tutorial
+If you wish, you can [reimport](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial#updating-the-mesh) your new Unity-chan FBX file, and bake an occlusion map for the tale.
 
 ### Back in Unity
 
-We will borrow Merin's tail physics for Unity.
+#### Setting up the model
+Since we added a new mesh piece, delete your existing prefab, and drag in the updated FBX into your scene.
+
+You should see something like this now. Note that since the tale uses the `Skin` material, it will already be textured in Unity.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e7092710-fa23-4e4b-b7d7-622ec35c6968" />
+
+Before making it into a prefab, let's apply the Spring Bone settings we previously saved.
+
+#### Applying Spring Bones settings
+Now we will apply some of the settings we exported from Merrin's uBody earlier onto the Unity-chan costume.
+
+Under the Unity-chan costume object, find and select the bone called `c_mngtal_jnt`.
+
+<img width="292" height="383" alt="image" src="https://github.com/user-attachments/assets/066e2078-605e-45b1-87c2-ecb8879be562" />
+
+Then, open the `Spring Bone Window`.
+
+<img width="167" height="58" alt="image" src="https://github.com/user-attachments/assets/6f2fd7ac-2772-4968-973e-f5593ab9f29e" />
+
+Under Dynamics CSV, click `Open`.
+
+<img width="627" height="124" alt="image" src="https://github.com/user-attachments/assets/5fd92bbf-f6c8-46d0-8065-4bc3ad3411e5" />
+
+You should see something like this now.
+
+<img width="564" height="713" alt="image" src="https://github.com/user-attachments/assets/68abc967-4f78-4719-9070-5c859dbe56d7" />
+
+Verify that the `Spring bone root` is set to `c_mngtal_jnt`. If not, select `c_mngtal_jnt`, then click `Get root from selection`.
+
+Now click `Load CSV and Setup`, and locate and select the file called `c_mngtal_jnt_Dynamics`. Then confirm your choice.
+
+<img width="688" height="517" alt="image" src="https://github.com/user-attachments/assets/8977dce4-18ab-4501-93cf-b80b1857799a" />
+
+You can close the Spring Bones window now.
+
+<img alt="image" src="https://github.com/user-attachments/assets/12b7b1f9-8730-4cef-b6af-3a7427aeef61" />
+
+Notice how there is now a Spring Job Manager on the `c_mngtal_jnt` object. You can also check that the Spring Bones and Pivot objects are also in the hierarchy now.
+
+
 
 Use dumper to dump Merin
 
