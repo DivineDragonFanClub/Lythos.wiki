@@ -434,11 +434,22 @@ https://github.com/user-attachments/assets/b62197b8-5942-42d3-a048-480b5d23fdbf
 
 Now, make this object into a Prefab, as we did in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#creating-a-prefab-by-dragging-an-object) in the costume tutorial.
 
-#### 
+Build using `Divine Builder` and let's check the result in-game!
 
-However, if you look on the ground, you may notice that there's something funny - even as it is flailing around, the tail doesn't seem to cast a shadow! Only the core body is casting a shadow. 
+#### Seeing the "tale" in game
 
-This is because we are missing a ShadowMesh for the Unity-chan costume.
+Looking at it on Etie, if you see the tale (tail) moving a bit in the wind, then everything is working!
+
+https://github.com/user-attachments/assets/7a2a2e24-9b9a-473b-84cf-5a0f4d199c6a
+
+If you're using female Alear, equip the costume and try running around a bit.
+
+You may notice that there's something missing from the shadow! Even as the tail is flailing around, it doesn't cast a shadow.
+Only the core body is casting a shadow. 
+
+https://github.com/user-attachments/assets/8dbd031d-ab37-4296-a17f-1320db2d69b0
+
+This is because we are missing a _ShadowMesh_ for the Unity-chan costume.
 
 ### Shadowmesh
 
