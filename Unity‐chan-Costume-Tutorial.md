@@ -1128,6 +1128,8 @@ You hierarchy should look like this now:
 
 If you mistyped a name, you can right-click on a folder and choose Rename to rename it.
 
+#### Creating a prefab by dragging an object
+
 Now, drag in your Unity-chan costume from the Hierarchy window into the Prefabs folder. When asked what you want to make, choose `Original Prefab`. 
 <img alt="image" src="https://github.com/user-attachments/assets/334adeb8-ff72-4926-8a8f-bf77d4e33c23" />
 
