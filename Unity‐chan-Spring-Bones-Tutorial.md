@@ -444,8 +444,9 @@ https://github.com/user-attachments/assets/7a2a2e24-9b9a-473b-84cf-5a0f4d199c6a
 
 If you're using female Alear, equip the costume and try running around a bit.
 
-You may notice that there's something missing from the shadow! Even as the tail is flailing around, it doesn't cast a shadow.
-Only the core body is casting a shadow. 
+You may notice that there's something missing from the shadow! 
+
+The core body is casting a shadow, and so is Alear's hair. But even as the tail is flailing around, it doesn't cast a shadow.
 
 https://github.com/user-attachments/assets/8dbd031d-ab37-4296-a17f-1320db2d69b0
 
