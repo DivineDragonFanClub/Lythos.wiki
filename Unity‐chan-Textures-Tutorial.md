@@ -325,7 +325,7 @@ Repeat these steps for
 - `rough`, assigning `MtSkin_Multi_Red`
 - `nrm`, assigning `MtSkin_Normal`
 - `ao`, assigning `MtSkin_Multi_Blue`
-- `alpha`, assigning `MtSkin_Multi_Alpha`
+- `op`, assigning `MtSkin_Multi_Alpha`
 
 You will end up with something like this:
 <img width="635" height="972" alt="image" src="https://github.com/user-attachments/assets/275152b5-7b18-4f4d-9213-bde84d9a464e" />
