@@ -308,19 +308,23 @@ Although the tails are broadly in the same position, Merrin's tail is quite a bi
 
 If you wish, you can scale up Unity chan's tale to match up with Merrin's tale. 
 
-For this tutorial, will be proceeding with the tails being different sizes.
+For this tutorial, will be proceeding with the tails being different sizes, but I will move the tale up a little bit so that its "root" matches where the tail comes out for Merrin.
+
+<img width="691" height="574" alt="image" src="https://github.com/user-attachments/assets/208ce52b-4bcf-4377-81a6-a0a3480f4fb4" />
+
+<img width="684" height="570" alt="image" src="https://github.com/user-attachments/assets/9c4029ef-3d17-4963-8e92-c9bd0962b8a8" />
 
 #### Tail/tale weight transfer
 
 Open `Robust Weight Transfer` by clicking the `SENT` tab.
 
-Set the source to `Cav2CF_c452_Dress.001` (Merrin's tail), uncheck `Limit Vertex Groups`, and then choose Subset: `All Groups`. 
+Set the source to `Cav2CF_c452_Dress.001` (Merrin's tail), uncheck `Limit Vertex Groups`, and then choose Subset: `All Groups`. Also, since we're transfering weights from the larger tail to the smaller tale, let's lower the Max Distance to 0.001m.
 
 <details><summary>Why do we need these settings?</summary>We need to change away `Deform Pose Bones` because we removed all of the bones from Merrin and moved them onto our base body. With `All Groups` in this situation, we would transfer no weights at all. If we duplicated the bones instead, we could leave Subset: on `Deform Pose Bones`.</details>
 
 The settings should look like this now:
 
-<img alt="image" src="https://github.com/user-attachments/assets/40a05e85-62d9-487f-abe5-09576389711c" />
+<img width="251" height="490" alt="image" src="https://github.com/user-attachments/assets/09c4851d-9988-4364-9183-6b1cc5b5c14b" />
 
 Now, select `Tale`, and delete its vertex groups. 
 
@@ -328,7 +332,7 @@ Now, select `Tale`, and delete its vertex groups.
 
 and click `Transfer Weights` in `Robust Weight Transfer`. You should see the new vertex groups.
 
-<img alt="image" src="https://github.com/user-attachments/assets/4a92b827-7ca1-4d44-be1c-b416a6068c52" />
+<img width="480" height="499" alt="image" src="https://github.com/user-attachments/assets/3d6e4c9d-7072-4224-b9c7-d20db6da5d03" />
 
 Go to the modifier tab, and change the armature to the base body.
 
@@ -424,7 +428,29 @@ You can close the Spring Bones window now.
 
 Notice how there is now a Spring Job Manager on the `c_mngtal_jnt` object. You can also check that the Spring Bones and Pivot objects are also in the hierarchy now.
 
+You can use `Play` now to check the result!
 
+https://github.com/user-attachments/assets/b62197b8-5942-42d3-a048-480b5d23fdbf
+
+Now, make this object into a Prefab, as we did in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#creating-a-prefab-by-dragging-an-object) in the costume tutorial.
+
+#### 
+
+However, if you look on the ground, you may notice that there's something funny - even as it is flailing around, the tail doesn't seem to cast a shadow! Only the core body is casting a shadow. 
+
+This is because we are missing a ShadowMesh for the Unity-chan costume.
+
+### Shadowmesh
+
+Back in Blender, let's take a look at Merrin's uBody again.
+
+Notice how there is a `ShadowMesh_Dress` object. Show it with the eye, then focus on it with `/`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9ec2112c-3691-4533-b81a-b67aea98a009" />
+
+It isn't her whole costume - just the most salient parts of the shadow that would be noticeable sticking out from the body.
+
+Let's start by making a Shadow Mesh for Unity chan's tale. 
 
 Use dumper to dump Merin
 
