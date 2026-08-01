@@ -632,6 +632,8 @@ Now, click Export, and wait a moment.
 
 And the materials are ready for use!
 
+This is the end of the tutorial.
+
 ## Continued iteration ideas
 
 This section will be less of a tutorial and just random ideas to try!
@@ -675,10 +677,24 @@ And try giving it a bit of a textured look:
 
 <img alt="image" src="https://github.com/user-attachments/assets/57fc9cc2-219a-407b-8dc7-d7a94598fe97" />
 
-
-
-
 ### Other notes
+
+#### Why do the textures look funny after exporting them?
+
+If you look at the textures, you might see strange stretching lines like this
+
+<img alt="Boots_Albedo" src="https://github.com/user-attachments/assets/2eee32fe-32d9-404a-b149-7e7699decf8e" />
+
+Or like this
+<img alt="Shirt_Normal" src="https://github.com/user-attachments/assets/bb2b699c-e752-41b1-b192-629bae17121f" />
+
+The reason this happens is because of the padding settings in the Export window.
+
+<img width="725" height="136" alt="image" src="https://github.com/user-attachments/assets/233889cb-3428-464f-bf89-072ab388e036" />
+
+You can read more about why this setting is used [here](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/workflow-issues/export-issues/texture-dilation-or-padding). 
+
+For our purposes, it is harmless. 
 
 #### Updating the mesh
 If you update the Unity-chan model by adding more parts of the costume, or changing existing parts, you can always reimport the mesh to this project. To do so, you can use a couple of options in the Edit menu.
