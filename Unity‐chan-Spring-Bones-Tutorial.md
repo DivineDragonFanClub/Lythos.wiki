@@ -2,10 +2,7 @@ This tutorial should be followed after the Costume tutorial as it relies on the 
 
 At the end of this tutorial, you will have a tail for the Unity-chan costume that moves around like this.
 
-Required:
-
-Blender
-Unity
+https://github.com/user-attachments/assets/708072e3-a1d2-429c-8fec-81847f4b3871
 
 ### What are Spring Bones and what are they for?
 
@@ -367,11 +364,32 @@ With the tale selected, Ctrl-A, and `All Transforms`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/58f38c1b-b2d0-4f9b-a0cf-242971b79ac8" />
 
-<details><summary>Vertex Color Sidequest</summary>If you wish, you can color the tale with with the instructions in the [costume ](tutorial).
+If you wish, you can color the tale with with the instructions in the [costume ](tutorial).
 One interesting thing to note is that the color for Merrin's tail is not quite as red as the parts of her body.
 
 <img alt="image" src="https://github.com/user-attachments/assets/5b462258-e476-4471-9669-a095ba561160" />
-<img alt="image" src="https://github.com/user-attachments/assets/a1a04974-19e6-4631-9c6b-190fcd23ba2b" /></details>
+
+<img alt="image" src="https://github.com/user-attachments/assets/a1a04974-19e6-4631-9c6b-190fcd23ba2b" />
+
+To get a sample of this color, make sure you selected Merrin's tail and enter Vertex paint mode.
+
+Click this little arrow here in the upper right of the viewport.
+
+<img width="261" height="244" alt="image" src="https://github.com/user-attachments/assets/6a653572-fb4c-4c00-be33-270002486164" />
+
+Then under Lighting, choose "flat".
+
+<img alt="image" src="https://github.com/user-attachments/assets/f9381e59-6848-4a61-a3c3-94cf3b0029d6" />
+
+Now, with the Brush tool selected, press Shift-X, which should turn your mouse into a eyedropped, and click on the tail.
+
+The resulting color will be something like this (hex #260000).
+
+<img width="206" height="361" alt="image" src="https://github.com/user-attachments/assets/481d58a2-5089-4770-b7b4-f8c8ba86f44c" />
+
+You can copy that value and apply it as a color for Unity-chan's tale like we did in the [outlines](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#outlines) section.
+
+Remember to turn the lighting setting back to Studio.
 
 Double check that you are only showing the Unity-chan costume in Blender and that all the Merrin parts are hidden.
 
@@ -518,29 +536,21 @@ Delete the old Unity-chan prefab, and remake the prefab with the new Unity-chan 
 
 Also remember you need to reapply the spring bones settings before you build!
 
-#### Back in game:
+#### Back in game
 
+The tale now has a shadow.
 
+https://github.com/user-attachments/assets/e3639ee2-80df-403c-8ef5-a02726612384
 
-Use dumper to dump Merin
+This is the end of this tutorial.
 
-Use export FBX to get an FBX of merin.
+### Where to go from here
 
-Import into Blender
+You can try to tweak the tale to have physics more to your liking! For a comprehensive guide on editing springbones and making your own, go [here](https://github.com/Raytwo/Cobalt/wiki/Spring-bones).
 
-Cut off the bones to transfer onto base engage body.
+You can add spring bones to the other parts of the Unity-chan costume that might move, like the little tag on her stockings and wrists.
 
-weight transfer the tail
-
-export CSV from merin
-
-import back onto unity chan
-
-test in game
-
-shadowmesh
-
-setting up our own bones for the ribbon pieces
+### Notes
 
 remarks on oBody:
-spring bones also work on obody.
+spring bones also work on obody!
