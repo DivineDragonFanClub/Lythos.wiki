@@ -460,9 +460,67 @@ Notice how there is a `ShadowMesh_Dress` object. Show it with the eye, then focu
 
 <img alt="image" src="https://github.com/user-attachments/assets/9ec2112c-3691-4533-b81a-b67aea98a009" />
 
-It isn't her whole costume - just the most salient parts of the shadow that would be noticeable sticking out from the body.
+It isn't her whole costume - just the most salient parts of the shadow that would be noticeable sticking out from the body. Also notice that it has an `MtShadow` material.
 
-Let's start by making a Shadow Mesh for Unity chan's tale. 
+Cancel the focus with `/`.
+
+Let's make a Shadow Mesh for Unity chan's tale. 
+
+#### Duplicating objects
+First, we need to make a duplicate of Unity-chan's tale.
+
+Make sure you're in `Object mode`, and run `Object -> Duplicate Objects`. Then `Enter` to confirm the duplication.
+
+<img alt="image" src="https://github.com/user-attachments/assets/734a3eea-ca68-4a5c-926e-e414d3ce6ffb" />
+
+You will now be selecting the duplicate Tale.
+<img width="477" height="62" alt="image" src="https://github.com/user-attachments/assets/83b1fcd2-b132-4242-8cf2-226e9321f1d9" />
+
+Double click on the name, and rename it to `ShadowMesh`.
+
+Now, go to the Material tab. It should say `Boots` right now.
+
+<img width="476" height="584" alt="image" src="https://github.com/user-attachments/assets/56308adc-bac3-4ed5-9e68-e3d362910fa5" />
+
+Click on the material ball next to `Boots`.
+
+<img width="437" height="278" alt="image" src="https://github.com/user-attachments/assets/f5f1422c-7072-4ae3-9044-dfccd56a0365" />
+
+Search for `MtShadow`, and select it.
+
+<img width="477" height="323" alt="image" src="https://github.com/user-attachments/assets/8ae5b895-84ac-45dc-a4af-d96d6108ce62" />
+
+You won't see anything different in the viewport immediately, but if you hide the original `Tale`, you'll see an uncolored tale remaining.
+
+<img alt="image" src="https://github.com/user-attachments/assets/597f4da7-cefa-4d6d-aec5-878bdec0250f" />
+
+This is expected since we don't have any textures for the shadow mesh as it's just a shader.
+
+Make sure everything is unhidden, and export the costume again.
+
+#### Setting up the MtShadow material
+
+Jumping back into Unity,  re-drag out the Unity-chan FBX into the scene, since we have now added a mesh piece. 
+
+Open up `meshGP` and select the `ShadowMesh`.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/3a7defd4-b3c7-40a6-b2a5-b130445619b6" />
+
+Scroll down to the `Mt Shadow (Material)`, and click on the Shader dropdown and search for `Shadow`.
+
+After you apply, it should look like this.
+
+<img width="412" height="83" alt="image" src="https://github.com/user-attachments/assets/b6521e5f-a424-455c-b8d8-2aa5962b4cc9" />
+
+You can flip over it to look at some settings, but there's nothing we need to change.
+
+Delete the old Unity-chan prefab, and remake the prefab with the new Unity-chan object.
+
+Also remember you need to reapply the spring bones settings before you build!
+
+#### Back in game:
+
+
 
 Use dumper to dump Merin
 
