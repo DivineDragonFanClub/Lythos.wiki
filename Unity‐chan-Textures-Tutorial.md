@@ -632,6 +632,52 @@ Now, click Export, and wait a moment.
 
 And the materials are ready for use!
 
+## Continued iteration ideas
+
+This section will be less of a tutorial and just random ideas to try!
+
+### Play with different color sets
+
+Here's changing all the base colors to be the _2nd set.
+
+<img alt="image" src="https://github.com/user-attachments/assets/64364048-ba28-4c3a-a459-d18be48a096b" />
+
+You can also try making your own color sets in an image editor. 
+
+### Draw something on the shirt
+
+The shirt doesn't have to be a solid black color. Try drawing or importing something fun!
+
+### Use Substance Materials to add detail
+
+#### Hoodie
+You can try to add a bit more texture to the hoodie. 
+
+It can have a bit of a "wet" look to it when in shadow.
+
+<img width="657" height="955" alt="image" src="https://github.com/user-attachments/assets/a5d562ed-7042-4818-b50a-aa83e1f7aae0" />
+
+Here I added `Fabric Wool Herringbone` (but you can try any other material!)
+
+<img width="654" height="951" alt="image" src="https://github.com/user-attachments/assets/7b11aae3-05af-480d-8ac0-dce6075df9ab" />
+
+And here are the settings I used - just setting the `nrm` with the material, and increasing the tiling size a bit.
+
+<img width="329" height="685" alt="image" src="https://github.com/user-attachments/assets/02744fb6-cc08-4b8e-94c9-d81aa1fa0560" />
+
+#### Leg wraps
+
+Using a mask, you can target the leg wraps (which are in the `Skin` material).
+
+<img alt="image" src="https://github.com/user-attachments/assets/abe50633-91da-4d6f-9011-1dc312d47955" />
+
+And try giving it a bit of a textured look:
+
+<img alt="image" src="https://github.com/user-attachments/assets/57fc9cc2-219a-407b-8dc7-d7a94598fe97" />
+
+
+
+
 ### Other notes
 
 #### Updating the mesh
