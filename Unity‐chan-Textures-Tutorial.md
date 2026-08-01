@@ -648,4 +648,7 @@ or in the `Project configuration`, you can choose a different mesh.
 If you're choosing a new mesh, it should be the same scale as your original mesh.
 
 #### Material names
-If you change or remove any material names in Blender, it will mess up the known texture set list, and while Substance Painter can help you reassign texture sets, 
+If you change or remove any material names in Blender, it will mess up the known texture set list, and while Substance Painter can help you reassign texture sets, this can be tedious.
+
+# Special thanks
+Thanks for Bad for being the first to review this guide. Thanks to Redundo to pointing out issues with the instructions.
