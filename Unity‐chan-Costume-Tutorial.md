@@ -1571,6 +1571,7 @@ Return to Layout mode in the top bar, enter edit mode, and Select Box one of the
 <img width="482" height="479" alt="image" src="https://github.com/user-attachments/assets/5682422a-00b2-4aa3-bf89-abf1e0b98517" />
 
 Then, delete it.
+
 <img width="485" height="445" alt="image" src="https://github.com/user-attachments/assets/3ea8369e-e2b2-4398-b865-4153de42fea2" />
 
 Now, go to the Modifiers tab, and click `Add Modifier`
@@ -1741,6 +1742,7 @@ In case you don't remember where the straps are supposed to go, here's a screens
 Jumping into UV mode for a bit and testing with the Mirror edit mode, we can actually see that the two larger leg straps are mirror images.
 
 <img width="400" height="430" alt="image" src="https://github.com/user-attachments/assets/310fe857-d3f2-4698-b825-0046ec02e64f" />
+
 <img width="400" height="443" alt="image" src="https://github.com/user-attachments/assets/929896ca-6368-4f52-873e-6acadd7b709c" />
 
 Back in Layout mode, use Select Box and grab this leg strap. Make sure Mirror editing is on for the X axis
@@ -1832,6 +1834,7 @@ Show the leg brace again, and enter Edit Mode.
 Using the techniques we've covered, position, scale, and rotate the leg brace to your liking. Remember to use Y, X, and Z to constrain your edits as needed.
 
 I ended up with something like this: 
+
 <img width="488" height="320" alt="image" src="https://github.com/user-attachments/assets/a9264bbe-b336-42c4-9675-feeaa7f39819" />
 
 Do a weight transfer and check how it looks.
@@ -1884,7 +1887,7 @@ If the side of the foot is sticking out a bit, you can select a vertex and pull 
 
 Like so.
 
-<img width="1536" height="1026" alt="image" src="https://github.com/user-attachments/assets/ed7deabe-e799-4919-9420-fa7176bdb75b" />
+<img alt="image" src="https://github.com/user-attachments/assets/ed7deabe-e799-4919-9420-fa7176bdb75b" />
 
 In my case, the bottom of the foot was also sticking out a bit, so I just moved the shoe down, using `G` and `Z` to constrain.
 
@@ -1929,15 +1932,15 @@ Going back to Unity, open your SampleScene if it isn't currently open.
 
 Notice that unlike last time where the deleted `Hoodie` was immediately reflected in our model in the scene, this Unity-chan costume does not have our new parts. 
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/ff5bce88-9ff9-4bb5-89bd-a2c069d476d3" />
+<img alt="image" src="https://github.com/user-attachments/assets/ff5bce88-9ff9-4bb5-89bd-a2c069d476d3" />
 
 However, if we click on the FBX file, the preview shows that indeed the new pieces are present.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/fd7d3f8c-f486-4f19-9a3c-2cfd3a3494c5" />
+<img alt="image" src="https://github.com/user-attachments/assets/fd7d3f8c-f486-4f19-9a3c-2cfd3a3494c5" />
 
 Try dragging that FBX into the scene view.
 
-<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/0f89ec62-2db7-4cf6-85d2-641d983d8959" />
+<img alt="image" src="https://github.com/user-attachments/assets/0f89ec62-2db7-4cf6-85d2-641d983d8959" />
 
 Then click on the red arrow and put it next to your existing Unity-chan costume.
 
