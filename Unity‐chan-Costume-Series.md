@@ -22,7 +22,11 @@ Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90ch
 
 ### Unity-chan Spring Bones Tutorial
 
-This will cover how to add physics to various parts of the Sunny Side Up! costume.
+This will cover how to add physics to the tail.
+
+https://github.com/user-attachments/assets/b1b4dbc5-0154-4dcd-b4a4-a2390ab069fb
+
+Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) to start.
 
 ### Original files
 The original Unity-chan files were downloaded from [here](https://unity3d.jp/unity-chan/releaseNote?id=ssu_hdrp&lang=en).
