@@ -125,10 +125,23 @@ Move it to side a bit by dragging on the arrows, so it doesn't overlap with anyt
 
 <img alt="image" src="https://github.com/user-attachments/assets/62ca3871-7baf-49b5-a9c0-2140f0494775" />
 
-Now is a good chance to check that you renamed all of your oBody materials. If you did, the model should look grey. If you missed a material, go back and rename it as needed.
+#### Material
+Now is a good chance to check that you renamed all of your oBody materials. If you did, the model should look grey. If you missed a material and something is in color, go back and rename it as needed.
+
+#### Animator
+Now is also a chance to check if there's an `Animator` component attached to this object.
+
+<img width="421" height="193" alt="image" src="https://github.com/user-attachments/assets/2ac9e440-42a7-4199-ba14-f15167e9434d" />
+
+If you don't, make sure you export the model from Blender with a filename ending in `oBody`, and re-import the model.
+
+Note that if you check on the `uBody` version of this costume (which you worked on earlier), you will notice that it doesn't have an animator. That is expected - the `uBody` doesn't need an animator, but the `oBody` does.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d3714976-bc12-4d5e-ae6e-2692062cc399" />
+
 
 ### Preparing low detail textures
-Let's start by creating a set of textures for our `oBody`. They do not need to be the same resolution as our `uBody` textures since they will never be seen up close.
+Let's continue by creating a set of textures for our `oBody`. They do not need to be the same resolution as our `uBody` textures since they will never be seen up close. We can base them off our existing textures.
 
 First, locate your Textures folder in the `Project` tab. 
 
@@ -191,6 +204,35 @@ For `MtoSkin`, set the color to `FFFCC9` to match Engage defaults.
 You should end up with something like this now. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/0fc47b62-5a25-4c7e-ac79-c59453d3f58b" />
+
+### Update When Offscreen? 
+
+Unlike the `uBodies`, `oBodies` do not need the Update When Offscreen option checked.
+
+<img width="420" height="249" alt="image" src="https://github.com/user-attachments/assets/3333475a-719d-4990-8111-513dea05accd" />
+
+### Apply the spring bones if you have them
+
+If you've done the [Spring Bones](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) tutorial, you can also apply the spring bones the same way to the `oBody`, as many map models also have physics.
+
+### Preparing the addressable
+
+Open up the `Share` folder and its children, and make the folders needed to have this path:
+
+`Assets/Share/Addressables/Unit/Model/oBody/Unity0AF/c000/Prefabs`
+
+Drag-and-drop your oBody into this folder.
+
+Then mark it addressable. Its name should be `oBody_Unity0AF_c000`, and the Addressable path should be `Unit/Model/oBody/Unity0AF/c000/Prefabs/oBody_Unity0AF_c000`. 
+
+<img width="879" height="652" alt="image" src="https://github.com/user-attachments/assets/9f1b6e75-928b-4569-97f7-189484c0f505" />
+
+### Build your project!
+
+Build your project with the usual Divine Dragon build.
+
+
+### What's up with Alear being "bald"?
 
 
 
