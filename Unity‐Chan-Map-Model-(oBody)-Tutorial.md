@@ -315,3 +315,10 @@ And back in game:
 You now have an `oBody`!
 
 This is the end of the Map Model (`oBody`) tutorial.
+
+### Next things to try
+For the curious:
+
+How much can you decimate your oBody model and still have it look OK on the map?
+
+While we reused the bones from the `uBody`, in reality `oBodies` have far fewer bones. Can you remake the `oBody` using the right boneset? 
