@@ -3,16 +3,21 @@ This tutorial assumes that you've done at least the [costume creation](https://g
 The other tutorials in the [series](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series) are recommended, but not required. Note that screenshots shown here will include the tail added in [this tutorial](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial).
 
 ## What is is an oBody?
-This tutorial will cover how to make an `oBody`, which is used on the battle map. 
-
 Previously in the costume tutorial, we defined a `uBody`, which is the model used for a costume in close-ups. 
+<img width="744" height="594" alt="image" src="https://github.com/user-attachments/assets/6e038d5e-4efd-4b4b-bc90-3614cdd37dfa" />
+
+This tutorial will cover how to make an `oBody`, which is the model type used on the battle map. 
 
 `oBody` models are lower-detailed versions of the costumes - they have less geometry and lower resolution textures. 
+
+<img width="200" height="153" alt="image" src="https://github.com/user-attachments/assets/37617923-2abb-4599-b50a-ad66aac3a43c" />
 
 ## Starting in Blender
 By the end of this section, we'll have something that looks like this in Blender.
 
-### Make a copy of your current project
+<img alt="image" src="https://github.com/user-attachments/assets/a5daacd4-c948-4699-a289-1afd72363026" />
+
+### Make a copy of your current Blender project
 
 We will be making some destructive changes to the costume, so you should make a copy of the project. 
 
@@ -138,7 +143,6 @@ If you don't, make sure you export the model from Blender with a filename ending
 Note that if you check on the `uBody` version of this costume (which you worked on earlier), you will notice that it doesn't have an animator. That is expected - the `uBody` doesn't need an animator, but the `oBody` does.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d3714976-bc12-4d5e-ae6e-2692062cc399" />
-
 
 ### Preparing low detail textures
 Let's continue by creating a set of textures for our `oBody`. They do not need to be the same resolution as our `uBody` textures since they will never be seen up close. We can base them off our existing textures.
@@ -305,13 +309,4 @@ And back in game:
 
 <img src="https://github.com/user-attachments/assets/012a07bd-a856-4efa-a63f-b37b3658944e" />
 
-This is the end of the Map Model (`oBody`) tutorial
-
-
-
-
-
-
-
-
-
+This is the end of the Map Model (`oBody`) tutorial.
