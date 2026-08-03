@@ -2,15 +2,14 @@ This tutorial assumes that you've done at least the [costume creation](https://g
 
 The other tutorials in the [series](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series) are recommended, but not required. Note that screenshots shown here will include the tail added in [this tutorial](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial).
 
-# What is is an oBody?
+## What is is an oBody?
 This tutorial will cover how to make an `oBody`, which is used on the battle map. 
-
 
 Previously in the costume tutorial, we defined a `uBody`, which is the model used for a costume in close-ups. 
 
 `oBody` models are lower-detailed versions of the costumes - they have less geometry and lower resolution textures. 
 
-# Starting in Blender
+## Starting in Blender
 By the end of this section, we'll have something that looks like this in Blender.
 
 ### Make a copy of your current project
@@ -70,9 +69,12 @@ Rename the Hoodie and HoodieZip materials to have an _oBody ending.
 
 <img width="428" height="188" alt="image" src="https://github.com/user-attachments/assets/d2cf3947-7b82-4f78-b651-0d7c15053e9d" />
 
+### Special note on the Engage skin material name
+For `MtSkin`, rename it to `MtoSkin`. This ensures that skin color can be set correctly for different characters. (Technically, any name that starts with `MtoSkin` will do. For those with Ghidra and are curious, check `7101fbd60c` and `7101fbbf7c` for the details.)
+
 ### Decimating the other parts of the costume
 
-Now, we will continue decimating the other parts of the costume, and renaming their materials.
+Now, we will continue decimating the other parts of the costume, and renaming their materials. 
 
 Also, we can delete `ShadowMesh` as `oBodies` don't need that.
 <img width="368" height="167" alt="image" src="https://github.com/user-attachments/assets/1cad9cf4-4403-4c5c-86c3-eb41bd063596" />
@@ -81,19 +83,114 @@ You can also delete the `Shorts` since `oBodies` are never viewed from a low ang
 
 After adding the `Decimate` modifier and tweaking their values, I got something like this.
 
-<img alt="image" src="https://github.com/user-attachments/assets/3d3ee4ad-5903-4371-935d-ac7f3a25daa5" />
+<img alt="image" src="https://github.com/user-attachments/assets/03e03f46-e6ed-42e9-bc4b-4ecc552780ec" />
 
 If you named your objects the same and kept the same meshes as I did throughout the tutorial series, you can refer to this settings for `Decimate` on each mesh object. Feel free to choose your own values.
 
-`Arm Wrap`: `0.15`
-`Bootes`: `0.01`
+`Arm Wrap`: `0.05`
+`Bootes`: `0.05`
 `Choker`: `0.1`
-`Leg Brace`: `0.02`
+`Hoodie`: `0.0345`
+`Leg Brace`: `0.01`
 `Shirt`: `0.05`
 `Stockings`: `0.05`
-`Straps`: `0.05`
-`Tale`: `0.05`
+`Straps`: `0.02`
+`Tale`: `0.02`
 `uBody_Base0AF_c000_Skin`: `0.15`
+
+### Exporting your model
+
+Note that you do not need to apply these modifiers for their effect to applied to the export. Keeping them un-applied will also allow you to tweak their settings later if you aren't happy. 
+
+You can export with our [usual settings](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#exporting-the-costume), but be careful not to override your `uBody`.
+
+It's important that you name it with something ending in `obody` so the template's import settings automatically apply some settings needed for Engage to use it as an `oBody` model.
+
+I named mine `unity_chan_costume_obody`. 
+
+If you look at the file size for the custom in your operating system's explorer, you might see that the new model is much smaller in size.
+
+<img width="550" height="47" alt="image" src="https://github.com/user-attachments/assets/71db1f0e-14bf-4c10-8ea2-6a19c4d25183" />
+
+(Note that the game's artists usually do a better job of making the model even smaller, but we're just automating the process in Blender.)
+
+## Back in Unity
+
+### Importing and checking the new model
+Now, drag your new model into the Sample Scene.
+
+Move it to side a bit by dragging on the arrows, so it doesn't overlap with anything else in your scene. If you don't see the arrows when `unity_chan_costume_obody` is selected, double check you have the `Move Tool` chosen in the top bar.
+
+<img width="231" height="35" alt="image" src="https://github.com/user-attachments/assets/60b4ec0d-4e92-4662-9737-c132bae54cdf" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/62ca3871-7baf-49b5-a9c0-2140f0494775" />
+
+Now is a good chance to check that you renamed all of your oBody materials. If you did, the model should look grey. If you missed a material, go back and rename it as needed.
+
+### Preparing low detail textures
+Let's start by creating a set of textures for our `oBody`. They do not need to be the same resolution as our `uBody` textures since they will never be seen up close.
+
+First, locate your Textures folder in the `Project` tab. 
+
+<img width="749" height="276" alt="image" src="https://github.com/user-attachments/assets/1debc89b-8eb5-4275-885f-a9a3208c1d54" />
+
+With it selected, choose `Edit -> Duplicate`.
+
+<img width="272" height="408" alt="image" src="https://github.com/user-attachments/assets/7a5cd0b9-367c-473a-a7c2-2c41e3ea1e54" />
+
+You should end up with a new folder called `Textures 1`.
+
+<img width="747" height="267" alt="image" src="https://github.com/user-attachments/assets/926bce5b-6464-4ef9-8b47-e3f19370bea5" />
+
+Rename it to `Textures oBody` by pressing `Enter` and typing a new name.
+
+With the folder selected, choose `Edit -> Select All`.
+
+<img width="264" height="169" alt="image" src="https://github.com/user-attachments/assets/4688fadf-2dad-4ba6-b6ee-e3542aa0b486" />
+
+With that, all textures should be selected. Depending on how many textures are in your project, it might not be exactly 21, but you will see  `(Number) Texture 2Ds Import Settings` in the Inspector.
+
+<img alt="image" src="https://github.com/user-attachments/assets/cde29943-5cbc-4502-8114-7ef743d90fbc" />
+
+Scroll down until you see this section in the inspector.
+
+<img width="397" height="151" alt="image" src="https://github.com/user-attachments/assets/eea1a2bc-d505-4fc8-8131-b7b71b716bb4" />
+
+For `Max Size`, choose `128`, then click Apply.
+
+<img width="398" height="185" alt="image" src="https://github.com/user-attachments/assets/d0e2f495-114b-4012-9a91-3235d5f83200" />
+
+You will see some loading, and then the textures will be lower resolution now.
+
+### Map Shader
+
+Let's start with the `Arm Wrap` for the oBody.
+
+Select the Arm Wrap, and scroll down to show the Material settings.
+
+<img width alt="image" src="https://github.com/user-attachments/assets/9a2fbecb-e030-4799-b74f-57e37b34f857" />
+
+`oBody` materials should use the `CharaBmap` shader.
+
+<img width="407" height="79" alt="image" src="https://github.com/user-attachments/assets/14dc73eb-db3e-43dd-bdc5-afd02c4e5369" />
+
+Note that you can use the little slider in the bottom right in the folder view to change between list and icon mode. Choose the mode you prefer.
+
+<img width="459" height="233" alt="image" src="https://github.com/user-attachments/assets/909a0eca-e330-49a1-83a5-67f5b189401d" />
+
+<img width="455" height="232" alt="image" src="https://github.com/user-attachments/assets/04004f20-681a-4a1e-8d2e-1fed7fd173ac" />
+
+Now, you can drag-and-drop your `oBody` textures from the oBody folder into this material. Note that there is no normal map for the CharaBmap shader. Make sure to to set the `Color` to `FFFFFF`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/5bc4bf24-aac3-40e5-99da-bd1deaa8f374" />
+
+Continue doing the same for all the other materials.
+
+For `MtoSkin`, set the color to `FFFCC9` to match Engage defaults.
+
+You should end up with something like this now. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/0fc47b62-5a25-4c7e-ac79-c59453d3f58b" />
 
 
 
