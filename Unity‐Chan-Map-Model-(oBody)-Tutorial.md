@@ -8,7 +8,7 @@ Previously in the costume tutorial, we defined a `uBody`, which is the model use
 
 This tutorial will cover how to make an `oBody`, which is the model type used on the battle map. 
 
-`oBody` models are lower-detailed versions of the costumes - they have less geometry and lower resolution textures. 
+`oBody` models are lower-detailed versions of the costumes - they have less geometry and lower resolution textures, since they won't really be seen up close.
 
 <img width="200" height="153" alt="image" src="https://github.com/user-attachments/assets/37617923-2abb-4599-b50a-ad66aac3a43c" />
 
@@ -120,6 +120,10 @@ If you look at the file size for the custom in your operating system's explorer,
 (Note that the game's artists usually do a better job of making the model even smaller, but we're just automating the process in Blender.)
 
 ## Back in Unity
+
+By the end of this section, you'll have something like this in Unity.
+
+<img alt="image" src="https://github.com/user-attachments/assets/0d2e3794-44b8-4699-b3b4-01c01b3ed2d7" />
 
 ### Importing and checking the new model
 Now, drag your new model into the Sample Scene.
@@ -256,11 +260,10 @@ If you don't do this, you will end up with a funny map model that isn't centered
 <img width="165" height="182" alt="image" src="https://github.com/user-attachments/assets/ba648112-8e47-4620-b2d1-3a717d7bd4ec" /></details>
 
 ### Build your project!
+Build your project with the usual Divine Dragon build steps.
 
-Build your project with the usual Divine Dragon build.
-
-### XML change
-For the AssetTable, we need to add a line that tells the game to use this `oBody` costume on the map. 
+### XML addition
+For the `AssetTable.xml`, we need to add a line that tells the game to use this `oBody` costume on the map. 
 
 Copy and paste this line under your current UnityChan costume line. 
 
@@ -308,5 +311,7 @@ Editing the prefab directly, I set `E6E6E6`.
 And back in game:
 
 <img src="https://github.com/user-attachments/assets/012a07bd-a856-4efa-a63f-b37b3658944e" />
+
+You now have an `oBody`!
 
 This is the end of the Map Model (`oBody`) tutorial.
