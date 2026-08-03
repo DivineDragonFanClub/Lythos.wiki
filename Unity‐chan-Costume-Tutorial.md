@@ -1331,7 +1331,7 @@ You will need a dump of romfs and Astra set up. This tutorial will not cover set
 #### Creating the Accessory
 Create your project and open the `Accessory` tab. Click on the `...` icon left of the search bar and select `Add New Item`.
 
-<img width="2560" height="1392" alt="Screenshot 2026-08-02 170503" src="https://github.com/user-attachments/assets/04e6b842-c73a-40ce-a3c0-a936eec87ad7" />
+<img width="845" height="459" alt="Screenshot 2026-08-02 170503" src="https://github.com/user-attachments/assets/04e6b842-c73a-40ce-a3c0-a936eec87ad7" />
 
 This will pull up a text box asking for the ID of the Accessory, enter `AID_UnityChanSunnySideUp`.
 
