@@ -20,6 +20,7 @@
     * [Creating the costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial)
     * [Preparing textures](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial)
     * [Adding physics (Spring bones)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial)
+    * [Creating a map model (oBody)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial)
 * **Animations**
   * [Extracting Animation Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/Extracting-Animation-Clips)
   * [Animation Tools](https://github.com/DivineDragonFanClub/Lythos/wiki/Animation-Tools)
