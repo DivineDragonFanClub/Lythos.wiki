@@ -20,7 +20,7 @@ You will need to have these programs installed.
 1. [Blender](https://www.blender.org/download/). This tutorial using Blender 5.0, but should be compatible with future versions as well.
 1. [Robust Weight Transfer](https://github.com/sentfromspacevr/robust-weight-transfer/releases/), a free Blender plugin. Note that if you have Blender 5.1 or above, you should download `robust-weight-transfer-libigl26.zip`.
 1. [Unity](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding).
-1. A text editor of your choice. 
+1. A text editor of your choice OR [Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra).
 
 # Starting Files
 
@@ -1211,7 +1211,9 @@ If you keep clicking deeper into the nested folders, eventually, you should see 
 
 We are done with Unity for now, and now we need to make the XML files to make the costume available in the accessory shop.
 
-### Creating the needed MSBT and XML files
+For this part, you can proceed with either a text editor (the next section) or jump to the [Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#creating-the-needed-msbt-and-xml-files-astra) section.
+
+### Creating the needed MSBT and XML files (Text Editor)
 
 For this tutorial, we will be editing these files, directly with a text editor.
 
@@ -2306,7 +2308,7 @@ If you find the outline effect to be too strong on certain parts of the costume,
 
 # Special thanks
 
-Thanks to Redundo being the first to follow this guide and uncover quite a few bugs! Also thanks to Bad for additional testing.
+Thanks to Redundo being the first to follow this guide and uncover quite a few bugs! Also thanks to Bad for authoring the Astra portion of this tutorial and for additional testing.
 
 # A note to any editors
 This is a [Diátaxis](https://diataxis.fr/tutorials/) style tutorial. Please read through the page before making any edits.
