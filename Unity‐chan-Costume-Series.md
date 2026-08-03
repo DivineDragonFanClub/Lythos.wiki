@@ -28,5 +28,12 @@ https://github.com/user-attachments/assets/b1b4dbc5-0154-4dcd-b4a4-a2390ab069fb
 
 Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) to start.
 
+### Unity-chan Map Model Tutorial
+
+This will cover how to make a map model, also called an `oBody`.
+<img src="https://github.com/user-attachments/assets/ead99102-0182-4423-80d6-5e921a718246" />
+
+Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial) to start.
+
 ### Original files
 The original Unity-chan files were downloaded from [here](https://unity3d.jp/unity-chan/releaseNote?id=ssu_hdrp&lang=en).
