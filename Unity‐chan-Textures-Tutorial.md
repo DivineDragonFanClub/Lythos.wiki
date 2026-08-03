@@ -362,6 +362,10 @@ Then, in this menu, choose `Apply checked to all Texture Sets`.
 
 <img width="610" height="325" alt="image" src="https://github.com/user-attachments/assets/2d5ad7cc-4d40-4fd1-a406-81feffa806f6" />
 
+With `Ambient occlusion` still selected, look for the `Mesh map settings` and turn the `Secondary rays` up to `256`. (This setting will also be applied automatically to the other texture sets.)
+
+<img width="365" height="108" alt="image" src="https://github.com/user-attachments/assets/ae5ddbdd-96ec-4bd5-88d2-79ca91b056ab" />
+
 Now, the bake button should say Bake (6) on it. Click it.
 
 This make take a moment...
