@@ -221,11 +221,35 @@ Open up the `Share` folder and its children, and make the folders needed to have
 
 `Assets/Share/Addressables/Unit/Model/oBody/Unity0AF/c000/Prefabs`
 
+### Creating the Prefab
 Drag-and-drop your oBody into this folder.
 
 Then mark it addressable. Its name should be `oBody_Unity0AF_c000`, and the Addressable path should be `Unit/Model/oBody/Unity0AF/c000/Prefabs/oBody_Unity0AF_c000`. 
 
 <img width="879" height="652" alt="image" src="https://github.com/user-attachments/assets/9f1b6e75-928b-4569-97f7-189484c0f505" />
+
+As a minor cleanup, if you moved your `oBody` in the Scene View before dragging it to make a prefab, it inherited any position or rotation. 
+
+Double-click on the new prefab you made, and select the root.
+
+<img width="1280" height="841" alt="image" src="https://github.com/user-attachments/assets/5de0e2ee-ef04-40ee-8173-42bc0e80258d" />
+
+In my case, the positions were not zeroed out.
+
+<img width="423" height="99" alt="image" src="https://github.com/user-attachments/assets/19ab8c33-5095-4c98-ba8d-562c201dd076" />
+
+Click on the three dots, and choose reset.
+
+<img width="419" height="98" alt="image" src="https://github.com/user-attachments/assets/7a3ed724-09cc-4b1f-a05b-9e8d75df63ab" />
+
+You will see the prefab move to the origin.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e82a33b4-9d72-43e9-8651-6e6c27cbc715" />
+
+If you don't do this, you will end up with a funny map model that isn't centered on a tile. (Don't ask me how I know...)
+
+<details><summary>How I know</summary>
+<img width="165" height="182" alt="image" src="https://github.com/user-attachments/assets/ba648112-8e47-4620-b2d1-3a717d7bd4ec" /></details>
 
 ### Build your project!
 
@@ -243,8 +267,47 @@ Copy and paste this line under your current UnityChan costume line.
 
 The conditions remain the same.
 
+Save your changes.
 
-### What's up with Alear being "bald"?
+If you have female Alear, equip the costume on her, and also equip it on another female character of your choice. 
+
+And load up for a test!
+
+### In-game
+The costume looks good on Etie, but if you have Alear as one of her personal classes you will probably be thinking, what's up with Alear being "bald"?
+
+<img src="https://github.com/user-attachments/assets/e68f8e61-3f1a-4087-851a-156eb5656df4" />
+
+In her default classes, her hair is provided by her `oBody`, but our costume overrides that.
+
+Thus, Alear's hair needs to be set by giving her a `HeadModel` of either `oHair_h051` (her default hair) or `oHair_h051h` (ponytail).
+
+You can do so by adding this XML line. For this example, I chose to give her a ponytail.
+
+```<Param Out="" PresetName="" Mode="1" Conditions="MPID_Lueur;AID_UnityChanSunnySideUp;女装;!チキ;!竜化;" BodyModel="oBody_Unity0AF_c000" DressModel="" MaskColor100R="0" MaskColor100G="0" MaskColor100B="0" MaskColor075R="0" MaskColor075G="0" MaskColor075B="0" MaskColor050R="0" MaskColor050G="0" MaskColor050B="0" MaskColor025R="0" MaskColor025G="0" MaskColor025B="0" HeadModel="oHair_h051h" HairModel="" HairR="0" HairG="0" HairB="0" GradR="0" GradG="0" GradB="0" SkinR="0" SkinG="0" SkinB="0" ToonR="0" ToonG="0" ToonB="0" RideModel="" RideDressModel="" LeftHand="" RightHand="" Trail="" Magic="" Acc1.Locator="" Acc1.Model="" Acc2.Locator="" Acc2.Model="" Acc3.Locator="" Acc3.Model="" Acc4.Locator="" Acc4.Model="" Acc5.Locator="" Acc5.Model="" Acc6.Locator="" Acc6.Model="" Acc7.Locator="" Acc7.Model="" Acc8.Locator="" Acc8.Model="" BodyAnim="" InfoAnim="" TalkAnim="" DemoAnim="" HubAnim="" ScaleAll="0" ScaleHead="0" ScaleNeck="0" ScaleTorso="0" ScaleShoulders="0" ScaleArms="0" ScaleHands="0" ScaleLegs="0" ScaleFeet="0" VolumeArms="0" VolumeLegs="0" VolumeBust="0" VolumeAbdomen="0" VolumeTorso="0" VolumeScaleArms="0" VolumeScaleLegs="0" MapScaleAll="0" MapScaleHead="0" MapScaleWing="0" Voice="" FootStep="Human_M" Material="" Comment="Unity-chan tutorial costume, for Alear" />
+```
+
+After a reload,
+
+<img src="https://github.com/user-attachments/assets/98813211-58ca-40ff-a584-adefab147d33" />
+
+Alear is no longer bald!
+
+If you find the Unity-chan costume to be a bit too bright  whiteon the map, you can turn down the `Hoodie` and `Arm Wrap` Material albedo to be a more grey color.
+
+Editing the prefab directly, I set `E6E6E6`.
+
+<img width="658" height="509" alt="image" src="https://github.com/user-attachments/assets/6471cf4a-9e82-49fc-9fa7-ac6c08fedff9" />
+
+And back in game:
+
+<img src="https://github.com/user-attachments/assets/012a07bd-a856-4efa-a63f-b37b3658944e" />
+
+This is the end of the Map Model (`oBody`) tutorial
+
+
+
+
 
 
 
