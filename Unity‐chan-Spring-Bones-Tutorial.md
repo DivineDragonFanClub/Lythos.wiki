@@ -92,8 +92,32 @@ The `Spring Job Manager` and `Spring Bone` and `Pivot`s work together to describ
 
 We'll be copying over the bones and the physics for the tail onto the Unity-chan costume.
 
-#### Exporting the model for use in Blender
+#### Making sure we have the right FBX Exporter
+We need a certain version of the FBX package in Unity for this next step.
 
+To check if you have the right version, go to `Window -> Package Manager`
+
+<img width="205" height="301" alt="image" src="https://github.com/user-attachments/assets/dce0d56f-e810-496b-b5f2-a6b2bf5af7a9" />
+
+In the window that pops up, make sure the `Packages: In Project` option is selected.
+
+<img width="181" height="200" alt="image" src="https://github.com/user-attachments/assets/3bd971ca-42d6-4a5f-baca-bd553c23a33c" />
+
+Look for `FBX Exporter (Divine Dragon Edition)`. If you see only `FBX Exporter`, you need to switch to our version.
+
+Press the `+` corner in the upper left corner, and choose `Add package from Git Url`
+
+<img width="174" height="119" alt="image" src="https://github.com/user-attachments/assets/81492c2b-df60-4fbe-8497-11f25da384c3" />
+
+Then, paste this address.
+
+```https://github.com/DivineDragonFanClub/com.unity.formats.fbx.git?path=/com.unity.formats.fbx```
+
+Afterwards, you will have `FBX Exporter (Divine Dragon Edition)`.
+
+<img width="912" height="713" alt="image" src="https://github.com/user-attachments/assets/ca7e26ff-3bc9-4298-8fe5-0dcbf600c2a2" />
+
+#### Exporting the model for use in Blender
 We will export this model for use in Blender so we can borrow the bones. 
 
 While still in this focused Prefab mode, right click on the root object (`uBody_Cav2CF_c452`), and choose `Export to FBX...`
