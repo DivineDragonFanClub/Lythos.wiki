@@ -574,7 +574,5 @@ You can try to tweak the tale to have physics more to your liking! For a compreh
 
 You can add spring bones to the other parts of the Unity-chan costume that might move, like the little tag on her stockings and wrists.
 
-### Notes
-
-remarks on oBody:
-spring bones also work on obody!
+### Special thanks
+Thanks to Redundo for testing this tutorial!
