@@ -300,4 +300,4 @@ You should have something that looks like this with the `Shirt`, `Hoodie`, and p
 
 While there are still parts of the costume we haven't fitted yet, this is enough for now and we should check how the costume looks in game.
 
-We will be preparing our costume to try in the game in the next step. Save your project.
+We will be preparing our costume to try in the game in the next step. Save your project, and continue onto the [next section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Preparing-for-Export).
