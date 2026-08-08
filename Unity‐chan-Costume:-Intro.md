@@ -29,6 +29,5 @@ You will need to have these programs installed.
 1. The Unity-chan costume [FBX](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Models/unitychan.fbx.zip)
 1. The Unity-chan costume [textures](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip). 
 
-## Getting started
-
+## Getting started in Blender
 Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-First-steps-in-Blender) to get started in Blender.
