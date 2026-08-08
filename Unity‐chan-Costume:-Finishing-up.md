@@ -260,13 +260,19 @@ Congratulations on fitting the costume! Make sure to share your screenshots in t
 
 ### Next: Texturing Tutorial
 
+<img alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
+
 We have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) on how to create textures for use in Engage.
 
 ### Next: Spring bones tutorial
 
+https://github.com/user-attachments/assets/b1b4dbc5-0154-4dcd-b4a4-a2390ab069fb
+
 If you want to add Unity-chan's tail to this costume, we have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) on how to add physics to costumes in Engage.
 
 ### Next: Map model (oBody) tutorial
+
+<img src="https://github.com/user-attachments/assets/ead99102-0182-4423-80d6-5e921a718246" />
 
 This tutorial covers how to make a map model for the costume. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial) to check it out.
 
