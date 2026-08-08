@@ -13,7 +13,7 @@ Now, you can start Engage and go to the costume shop, and equip the costume!
 <img alt="" src="https://github.com/user-attachments/assets/9b1aa5df-aef9-4906-bf15-0167fa985fda" />
 
 If your costume is missing from the shop, make sure you set up the Item and and Shop XMLs and they are in the right folders.
-If equipping the costume gives you a floating character head, make sure your bundle is in the [expected folder](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#expected-mod-file-layout).
+If equipping the costume gives you a floating character head, make sure your bundle is in the [expected folder](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test-and-edits#expected-mod-file-layout).
 
 This is a good start! 
 
