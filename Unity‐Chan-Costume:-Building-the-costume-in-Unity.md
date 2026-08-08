@@ -1,5 +1,4 @@
-
-### Textures
+### A note on Textures
 Although Unity-chan comes with textures, they need to be prepared into a format for use with Engage.
 
 You can download the prepared textures [here](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Textures/Textures.zip).
