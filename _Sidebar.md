@@ -18,7 +18,6 @@
   * [Custom Outfit Guide in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-in-Blender)
   * [Unity-chan Costume Tutorials](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series)
     * [Creating the costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial)
-      * [Intro](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Intro)
       * [First steps in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-First-steps-in-Blender)
       * [Weight transfer](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Weight-transfer-and-further-editing)
       * [Exporting from Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Preparing-for-Export)
