@@ -58,7 +58,7 @@ You should see a focused view like this now:
 
 <img alt="image" src="https://github.com/user-attachments/assets/d444971e-5e0b-4ed3-9fea-afcf047e80a1" />
 
-The list of items under `c_trans` are the bones that you saw in the [animation section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#checking-how-well-the-costume-fits-with-an-animation) of the costume tutorial.
+The list of items under `c_trans` are the bones that you saw in the [animation section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Animations,-weight-transfer-and-further-editing#checking-how-well-the-costume-fits-with-an-animation) of the costume tutorial.
 
 Find the object called `c_mngtal_jnt` and click on it. (This object would show up as a bone in Blender.)
 
@@ -411,13 +411,13 @@ The resulting color will be something like this (hex #260000).
 
 <img width="206" height="361" alt="image" src="https://github.com/user-attachments/assets/481d58a2-5089-4770-b7b4-f8c8ba86f44c" />
 
-You can copy that value and apply it as a color for Unity-chan's tale like we did in the [outlines](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#outlines) section.
+You can copy that value and apply it as a color for Unity-chan's tale like we did in the [outlines](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Finishing-up#outlines) section.
 
 Remember to turn the lighting setting back to Studio.
 
 Double check that you are only showing the Unity-chan costume in Blender and that all the Merrin parts are hidden.
 
-Then, export with Visible Objects, the scale set to 0.01, and Animations unchecked, as described in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#exporting-the-costume) in the costume tutorial.
+Then, export with Visible Objects, the scale set to 0.01, and Animations unchecked, as described in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Preparing-for-Export) in the costume tutorial.
 
 You can export it right into your Unity project's `Asset` folder and overwrite your existing FBX.
 
@@ -474,7 +474,7 @@ You can use `Play` now to check the result!
 
 https://github.com/user-attachments/assets/b62197b8-5942-42d3-a048-480b5d23fdbf
 
-Now, make this object into a Prefab, as we did in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#creating-a-prefab-by-dragging-an-object) in the costume tutorial.
+Now, make this object into a Prefab, as we did in [this section](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Building-the-costume-in-Unity#creating-a-prefab-by-dragging-an-object) in the costume tutorial.
 
 Build using `Divine Builder` and let's check the result in-game!
 
