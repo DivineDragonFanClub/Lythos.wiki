@@ -1,3 +1,7 @@
+By the end of this section, we'll have a Unity project set up that can build the costume for use in Engage. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/5a4dc3f8-3080-41a7-8077-8d8ded9f7079" />
+
 ### A note on Textures
 Although Unity-chan comes with textures, they need to be prepared into a format for use with Engage.
 
