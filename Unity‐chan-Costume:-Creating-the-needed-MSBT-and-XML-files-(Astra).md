@@ -2,9 +2,11 @@ This section was written by BadAtGames26.
 
 ### Creating the needed MSBT and XML files (Astra)
 
-For this version of the tutorial, we will be editing these files directly in Astra. If you have already set up the files manually, you may skip to [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#expected-mod-file-layout).
+For this version of the tutorial, we will be editing these files directly in Astra.
 
-You will need a dump of romfs and Astra set up. This tutorial will not cover setting up a Cobalt project through Astra.
+You will need a dump of romfs and Astra set up. This tutorial will not cover setting up a Cobalt project through Astra - see [this](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra) tutorial for Astra setup instructions.
+
+If you want to skip this section entirely, you can copy the XMLs from [the finished mod](https://github.com/DivineDragonFanClub/Lythos/raw/refs/heads/master/unity-chan-tutorial-resources/Mod/Unity%20Chan%20Sunny%20Side%20Up.zip), and use your own Unity-chan bundle to check your work.
 
 #### Creating the Accessory
 Create your project and open the `Accessory` tab. Click on the `...` icon left of the search bar and select `Add New Item`.
