@@ -94,4 +94,4 @@ The costume looks better now!
 
 <img alt="" src="https://github.com/user-attachments/assets/4ed43b79-57cf-4e47-8ad5-703705040607" />
 
-Next, we'll bring in the `stocking` and `boots`.
+Next, we'll bring in the `stocking` and `boots`. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-continued-refinement) to continue.
