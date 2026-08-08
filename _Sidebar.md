@@ -29,7 +29,6 @@
       * [Testing in-game](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test-and-edits)
       * [Continued iteration](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Animations,-weight-transfer-and-further-editing)
       * [Finishing up](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Finishing-up)
-      * [Notes and credits](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Notes-and-credits)
     * [Preparing textures](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial)
     * [Adding physics (Spring bones)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial)
     * [Creating a map model (oBody)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial)
