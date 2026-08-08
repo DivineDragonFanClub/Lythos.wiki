@@ -26,7 +26,7 @@
         * [Text Editor](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Creating-the-needed-MSBT-and-XML-files-(Text-Editor))
         * [Astra](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Creating-the-needed-MSBT-and-XML-files-(Astra))
       * [Testing in-game](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test-and-edits)
-      * [Continued iteration](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Animations,-weight-transfer-and-further-editing)
+      * [Continued iteration](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-continued-refinement)
       * [Finishing up](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Finishing-up)
     * [Preparing textures](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial)
     * [Adding physics (Spring bones)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial)
