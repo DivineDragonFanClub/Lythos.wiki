@@ -107,7 +107,7 @@ If you named your objects the same and kept the same meshes as I did throughout 
 
 Note that you do not need to apply these modifiers for their effect to applied to the export. Keeping them un-applied will also allow you to tweak their settings later if you aren't happy. 
 
-You can export with our [usual settings](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#exporting-the-costume), but be careful not to override your `uBody`.
+You can export with our [usual settings](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Preparing-for-Export), but be careful not to override your `uBody`.
 
 It's important that you name it with something ending in `obody` so the template's import settings automatically apply some settings needed for Engage to use it as an `oBody` model.
 
