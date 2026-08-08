@@ -279,3 +279,10 @@ If you move parts of the costume to fit better, you should re-run the Weight Tra
 The Textures folder also includes the textures for Unity-chan's headphones, if you want to add that finishing touch.
 
 If you find the outline effect to be too strong on certain parts of the costume, you can try adjusting the outline scale for that material - but beware the objects sharing the material will all be affected. You can also try different shades of red for the vertex color!
+
+# Special thanks
+
+Thanks to Redundo being the first to follow this guide and uncover quite a few bugs! Also thanks to Bad for authoring the Astra portion of this tutorial and for additional testing.
+
+# A note to any editors
+This is a [Diátaxis](https://diataxis.fr/tutorials/) style tutorial. Please read through the page before making any edits.
