@@ -261,7 +261,11 @@ We have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Uni
 
 ### Next: Spring bones tutorial
 
-We have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) on how to add physics to costumes in Engage.
+If you want to add Unity-chan's tail to this costume, we have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) on how to add physics to costumes in Engage.
+
+### Next: Map model (oBody) tutorial
+
+This tutorial covers how to make a map model for the costume. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial) to check it out.
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
