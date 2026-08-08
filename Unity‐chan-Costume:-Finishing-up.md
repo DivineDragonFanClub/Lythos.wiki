@@ -1,3 +1,6 @@
+By the end of this section, we will have the Arm Wraps and Choker added to the costume.
+<img alt="image" src="https://github.com/user-attachments/assets/c1747c7b-1101-4a5f-ac4e-1dd8f3ef5c8b" />
+
 #### Arm wraps
 
 Back in Blender, show the UpperBody object.
