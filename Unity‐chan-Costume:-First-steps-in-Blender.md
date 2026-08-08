@@ -400,3 +400,7 @@ At the end, the `Shirt` and the `Hoodie` should look something like this.
 
 In my case, I edited the `Hoodie` to fit more tightly around her torso.
 <img alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
+
+#### Checking our results
+
+Let's get an animation set up to check how well the costume fits. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Animations,-weight-transfer-and-further-editing) to continue to the next section.
