@@ -254,27 +254,28 @@ You can safely delete them and continue. Do a rebuild and check in Engage how it
 
 ### Final Result
 
-Congratulations on fitting the costume! Make sure to share your screenshots in the Discord.
+Congratulations on fitting the costume! Make sure to share your screenshots in the Discord. 
 
 <img alt="Fire Emblem Engage_026-07-16_00-16-09" src="https://github.com/user-attachments/assets/5e019e95-e80e-47a9-a6ba-3f8d9822ff6e" />
 
-### Next: Texturing Tutorial
-
-<img alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
+### Next step: Texturing Tutorial
 
 We have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial) on how to create textures for use in Engage.
 
-### Next: Spring bones tutorial
+<img alt="image" src="https://github.com/user-attachments/assets/387071be-9827-4777-be59-6c412f9ed9af" />
 
-https://github.com/user-attachments/assets/b1b4dbc5-0154-4dcd-b4a4-a2390ab069fb
+### Next step: Spring bones tutorial
 
 If you want to add Unity-chan's tail to this costume, we have a tutorial [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial) on how to add physics to costumes in Engage.
 
-### Next: Map model (oBody) tutorial
+https://github.com/user-attachments/assets/b1b4dbc5-0154-4dcd-b4a4-a2390ab069fb
+
+### Next step: Map model (oBody) tutorial
+
+This tutorial covers how to make a map model for the costume. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial) to check it out.
 
 <img src="https://github.com/user-attachments/assets/ead99102-0182-4423-80d6-5e921a718246" />
 
-This tutorial covers how to make a map model for the costume. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial) to check it out.
 
 #### On merging objects
 We've kept the different pieces of our costume separate objects for now, for easier adjusting and editing. However, if you inspect the Alear sample model in Unity, you'll see that there aren't that many mesh pieces.
