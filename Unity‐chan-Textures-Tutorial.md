@@ -41,7 +41,7 @@ The window should now look like this:
 
 Notice that for `3D mesh`, right now it says _No file selected_.
 
-Click the `Select...` button and choose the Unity-chan FBX that is in your Unity project. (In the tutorial, we put the FBX into Unity on [this step](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial#bringing-in-the-unity-chan-fbx-file).
+Click the `Select...` button and choose the Unity-chan FBX that is in your Unity project. (In the tutorial, we put the FBX into Unity on [this step](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Building-the-costume-in-Unity#bringing-in-the-unity-chan-fbx-file).
 
 Now the window should look like this: 
 
