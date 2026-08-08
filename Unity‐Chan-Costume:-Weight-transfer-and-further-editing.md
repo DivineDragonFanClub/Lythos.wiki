@@ -236,23 +236,3 @@ You should have something that looks like this with the `Shirt`, `Hoodie`, and p
 While there are still parts of the costume we haven't fitted yet, this is enough for now and we should check how the costume looks in game.
 
 We will be preparing our costume to try in the game in the next step. Save your project.
-
-### Getting ready to export to Unity
-Now, we'll do a few cleanup tasks to get the model ready for use in Unity.
-
-#### Parenting the other costume pieces to meshGP.
-
-First, make sure you're in `Object Mode`.
-
-Like you did with the `Hoodie`, we need to parent `Shirt` and the `Shorts`.
-
-Click on the `Shirt` in either the viewport or the side panel. Then, find the `meshGP` object in the side panel, and control click on it. 
-
-Then, go to `Object -> Parent -> Object` (you may need to scroll up in the menu to see this option). 
-
-Notice in the side panel that the `Hoodie` is now under `meshGP`. Remember that the order in which you click the objects matters, so if you get something unexpected, double check what order you clicked them in. 
-
-Repeat the same for the `Shorts`.
-
-At the end, you should have a hierarchy that looks like this. 
-<img width="735" height="211" alt="image" src="https://github.com/user-attachments/assets/dae95b7a-5f49-482e-8a05-3727631c3707" />
