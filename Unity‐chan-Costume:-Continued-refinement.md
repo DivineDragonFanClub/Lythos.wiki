@@ -1,6 +1,10 @@
+By the end of this section, we'll have more parts of the costume fitted, like so:
+
+<img src="https://github.com/user-attachments/assets/b2c32b89-79f8-479c-a44b-bcf954b800c4" />
+
 ### Preparing the stockings and boots.
 
-While we'll be using similar techniques to what we saw above, we will now introduce more keyboard shortcuts to work more efficiently.
+While we'll be using similar techniques to what we saw before, we will now introduce more keyboard shortcuts to work more efficiently.
 
 Back in Blender, make sure you're in `Object Mode`, and select the boots (named `Bootes` in the model).
 
