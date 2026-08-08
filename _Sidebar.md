@@ -18,6 +18,8 @@
   * [Custom Outfit Guide in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Outfit-Guide-in-Blender)
   * [Unity-chan Costume Tutorials](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Series)
     * [Creating the costume](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-Tutorial)
+      *[Intro](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Intro)
+      *[First steps in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-First-steps-in-Blender)
     * [Preparing textures](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Textures-Tutorial)
     * [Adding physics (Spring bones)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Spring-Bones-Tutorial)
     * [Creating a map model (oBody)](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Map-Model-(oBody)-Tutorial)
