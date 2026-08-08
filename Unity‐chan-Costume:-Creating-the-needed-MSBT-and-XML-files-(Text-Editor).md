@@ -107,4 +107,4 @@ When a character is wearing this costume, this condition will match, and the cha
 
 Note that in this position in the AssetTable, this costume will be worn by the character even when she is engaged.
 
-Make sure to save your changes, and continue [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test).
+Make sure to save your changes, and continue [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test-and-edits).
