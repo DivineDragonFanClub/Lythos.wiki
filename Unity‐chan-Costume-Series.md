@@ -1,7 +1,10 @@
-`Unity-Chan! Sunny Side Up` is a model created by Unity as a demo character. This series of tutorials covers the steps needed to get her clothes into Engage as a costume.
+`Unity-Chan! Sunny Side Up` is a model created by Unity as a demo character. 
+
+This series of tutorials covers the steps needed to get her clothes into Engage as a costume.
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/d17ba657-2a9b-4902-948e-c864ccc73873" />
-<img height="500" alt="Fire Emblem Engage_2026-08-08_21-32-16" src="https://github.com/user-attachments/assets/060e0dcd-0a3c-4901-80fa-40baa71b8d2e" />
+
+<img height="500" alt="Fire Emblem Engage_2026-08-08_21-33-282" src="https://github.com/user-attachments/assets/88e2022e-930a-42e8-afb0-189f2fe38d03" />
 
 ### Creating the costume
 
