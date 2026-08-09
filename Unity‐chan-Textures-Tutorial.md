@@ -654,6 +654,40 @@ You can also try making your own color sets in an image editor.
 
 The shirt doesn't have to be a solid black color. Try drawing or importing something fun!
 
+#### Lowering the brightness for the Hoodie and Arm Wrap
+
+If you compare the costume with the Alear sample model, you'll see that the white color for the hoodie is quite a bit stronger than Alear's more subdued white color. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/f392a256-79c3-4264-b20d-89270b577998" />
+
+If you wish to turn down the brightness a bit, back in Substance Painter, go to the `UCSSU_Hoodie_Base` layer in the `Hoodie` texture set, and add a `Levels` effect.
+
+<img alt="image" src="https://github.com/user-attachments/assets/97b472c3-dab1-4977-9f3d-a3aadf9ee5ff" />
+
+Your panel will change as the `Levels` effect gets selected.
+
+<img width="336" height="540" alt="image" src="https://github.com/user-attachments/assets/17990ab1-f98f-4949-9263-b58a581c0020" />
+
+Change the dropdown at the bottom to `Lum`:
+
+<img width="331" height="319" alt="image" src="https://github.com/user-attachments/assets/1ace0743-f2a7-46eb-b6d5-cc461f57216c" />
+
+The drag the lower white slider to the left a bit.
+
+<img width="328" height="288" alt="image" src="https://github.com/user-attachments/assets/867a21b1-76a6-4dc7-ab9c-307cd8d98d65" />
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/85cc40c9-d1e8-4f71-96e6-c4873c60e7e3" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/85b9604a-baa5-4907-91c4-08510911fd7e" />
+
+Repeat the same for the arm wraps (the Skin texture set). 
+
+<img alt="image" src="https://github.com/user-attachments/assets/651a271f-7b31-48dc-a100-bc3f85d9bdea" />
+
+And export your textures to see the change in Unity. 
+
+<img width="552" height="347" alt="image" src="https://github.com/user-attachments/assets/096c6d57-2deb-4e6c-8350-abc20b583d24" />
+
+
 ### Use Substance Materials to add detail
 
 #### Hoodie
