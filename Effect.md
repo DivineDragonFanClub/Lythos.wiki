@@ -7,7 +7,7 @@ Table of existing skill effects from Effect.xml (Translations are from [DeepL.)]
 
 :white_check_mark: = Effect can be played, :x: = Effect can't be played
 
-> [Test Effects With Support Commands.zip](https://github.com/user-attachments/files/31484488/Test.Effects.With.Support.Commands.zip)<br>
+> [Test Effects With Support Commands.zip](https://github.com/user-attachments/files/31485423/Test.Effects.With.Support.Commands.zip)<br>
 > description: Player Team units inherently have 298 new Support Commands, each assigned a unique effect. Player Team units never lose action. Help text names are Deep L translations or author given names. Made to test effects. Expect funkiness out of the box.
 
 https://github.com/user-attachments/assets/7718fc17-6b10-4346-91a7-06ffb565471f
