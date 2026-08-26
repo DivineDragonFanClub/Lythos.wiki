@@ -78,7 +78,7 @@
   * Items
     * [Staves](https://github.com/DivineDragonFanClub/Lythos/wiki/Staves)
   * [Skills](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing) [Repository](https://github.com/heritorofrain/Engage-Skill-Repo) & [Skill Icons Repository](https://github.com/DivineDragonFanClub/Lythos/wiki/Public-Skill-Icon-Repository)
-    * [Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Commands)
+    * [Conditionals and Skill Commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Conditionals-and-Skill-Commands)
     * [The Art of Battle ‐ Skills and Combat](https://github.com/DivineDragonFanClub/Lythos/wiki/The-Art-of-Battle-%E2%80%90-Skills-and-Combat)
   * [Effect](https://github.com/DivineDragonFanClub/Lythos/wiki/Effect)
   * [Range](https://github.com/DivineDragonFanClub/Lythos/wiki/Range)
