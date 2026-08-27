@@ -406,4 +406,4 @@ In my case, I edited the `Hoodie` to fit more tightly around her torso.
 
 #### Checking our results
 
-Let's get an animation set up to check how well the costume fits. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Animations,-weight-transfer-and-further-editing) to continue to the next section.
+Let's get an animation set up to check how well the costume fits. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-%E2%80%90-Animations,-weight-transfer-and-further-editing) to continue to the next section.
