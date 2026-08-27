@@ -71,4 +71,4 @@ Choose a place to save this file, then click export the FBX.
 
 Next, we'll be setting up the Unity project needed to build the model to test in Engage.
 
-Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-E2%80%90-Building-the-costume-in-Unity) to continue to the next section.
+Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-%E2%80%90-Building-the-costume-in-Unity) to continue to the next section.
