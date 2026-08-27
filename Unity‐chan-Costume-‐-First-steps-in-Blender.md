@@ -2,7 +2,6 @@ By the end of this section, we'll have a few pieces of the costume fitted to the
 
 <img alt="image" src="https://github.com/user-attachments/assets/ba5ed1b1-4e33-4243-99c8-14934d26ba32" />
 
-
 ### Opening the base body file
 
 Open the Engage female base body file by double-clicking on it.
