@@ -1,4 +1,4 @@
-_All Unity-chan Costume related pages were written by DogeThis._
+
 
 In this tutorial, we will fit the `Unity-Chan! Sunny Side Up` costume for use on female characters. 
 
@@ -33,5 +33,5 @@ You will need to have these programs installed.
 
 # First steps
 
-Once you have Blender set up and have downloaded the starting files, you can continue to the [first steps in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-First-steps-in-Blender) section.
+Once you have Blender set up and have downloaded the starting files, you can continue to the [first steps in Blender](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-%E2%80%90-First-steps-in-Blender) section.
 
