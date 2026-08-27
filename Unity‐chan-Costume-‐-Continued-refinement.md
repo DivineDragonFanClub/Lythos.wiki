@@ -549,4 +549,4 @@ When you're ready, build the model and load up the game.
 Here's what we have now!
 <img src="https://github.com/user-attachments/assets/b2c32b89-79f8-479c-a44b-bcf954b800c4" />
 
-Now, let's finish off the rest of the costume back in Blender. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Finishing-up) to continue.
+Now, let's finish off the rest of the costume back in Blender. Click [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-%E2%80%90-Finishing-up) to continue.
