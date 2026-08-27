@@ -53,4 +53,4 @@ Now search for "{unnamed}" to find the blank entry. Under 'Condition" select the
 
 Finally, set the `DressModel` to be `uBody_Unity0AF_c000`.
 
-Be sure to save your project, and continue [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume:-First-in%E2%80%90game-test-and-edits).
+Be sure to save your project, and continue [here](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-costume-%E2%80%90-First-in%E2%80%90game-test-and-edits).
