@@ -1,3 +1,5 @@
+_All Unity-chan Costume related pages were written by DogeThis._
+
 In this tutorial, we will fit the `Unity-Chan! Sunny Side Up` costume for use on female characters. 
 
 By the end of the tutorial, we will have the costume in-game as a Cobalt mod.
