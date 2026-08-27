@@ -408,5 +408,5 @@ If you keep clicking deeper into the nested folders, eventually, you should see 
 
 We are done with Unity for now, and now we need to make the XML files to make the costume available in the accessory shop, and the MSBT files to provide descriptions for it.
 
-If you want to use a text editor for the next step, see [this](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume:-Creating-the-needed-MSBT-and-XML-files-(Text-Editor)) tutorial.
-If you want to use Astra for the next step, see [this](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume:-Creating-the-needed-MSBT-and-XML-files-(Astra)) tutorial.
+If you want to use a text editor for the next step, see [this](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90chan-Costume-%E2%80%90-Creating-the-needed-MSBT-and-XML-files-(Text-Editor)) tutorial.
+If you want to use Astra for the next step, see [this](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity%E2%80%90Chan-Costume-%E2%80%90-Creating-the-needed-MSBT-and-XML-files-(Astra)) tutorial.
