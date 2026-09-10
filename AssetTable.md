@@ -5,7 +5,7 @@ WIP
 
 `Preset` - Preset name of the entry. Entries with this field defined will not be included in creating a result for any of the modes. 
 
-`Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`).
+`Mode` - Which mode the entry will apply to, `1` is for Battle Map (`oBody`), `2` is for Combat/Exploration (`uBody`) and `0` is always used. `3` is exclusively used for Alear's world map model (`gBody`). The Dance Condition, `踊り`, can't change `Mode 1 BodyAnim`.
 
 `Conditions` - Conditions that need to be met for the entry to be used. Conditions are separated by `;` for `AND` and `|` for `OR`.
 ### Cobalt can read up to 2048 unique Asset Table Conditions!
