@@ -34,9 +34,9 @@ The above & character [growths](https://fengage-calc.vercel.app/) & offsets dete
 
 ###### Core
 
-**Name** is the name of your class. All name addresses start as `MJID_` & ends usually in the name of the class.<br>If your class is named `Prince`, naming the address as `MJID_Prince` is a good choice.<br>If unit doesn't have **Characters - Name**, unit will use **Classes - Name** as the **Characters - Name**.
+**Name** is the name of your class. All name labels start as `MJID_` & ends usually in the name of the class.<br>If your class is named `Prince`, naming the label as `MJID_Prince` is a good choice.<br>If unit doesn't have **Characters - Name**, unit will use **Classes - Name** as the **Characters - Name**.
 
-**Help** is the description that shows when you hover over the **Name** of the class. All help addresses start as `MJID_H_` & ends usually in the name of the class.<br>If your class is named `Prince`, naming the address as `MJID_H_Prince` is a good choice.
+**Help** is the description that shows when you hover over the **Name** of the class. All help labels start as `MJID_H_` & ends usually in the name of the class.<br>If your class is named `Prince`, naming the label as `MJID_H_Prince` is a good choice.
 
 **Rank** determines if the class is [Base](https://fe17.triangleattack.com/classes#base) or [Advanced](https://fe17.triangleattack.com/classes#advanced). A class set as [Base,](https://fe17.triangleattack.com/classes#base) can be [Special](https://fe17.triangleattack.com/classes#special) depending on the class' **Max Level**.<br>The [skill commands](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Commands) JobRankCommand down to JobRankHighCommand check for this. [Skill Commands Plugin](https://gamebanana.com/mods/574346) affects those particular skill commands.
 
@@ -121,7 +121,7 @@ Once you click the link that lets you see the class trees, make sure that you cl
 
 **Base Class** is set for classes that are Advanced.
 
-It uses name addresses. The name addresses can be found either in the Classes section or in the Text section, when you search for `Sortie` in the top left field bar.
+It uses name labels. The name labels can be found either in the Classes section or in the Text section, when you search for `Sortie` in the top left field bar.
 
 ![Text Sortie Class Change](https://github.com/user-attachments/assets/e05d7e35-636a-4ecd-800f-f64492444213)
 
