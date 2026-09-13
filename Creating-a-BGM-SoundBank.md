@@ -6,7 +6,7 @@
 
 Here's a [video example using non-dynamic music](https://www.youtube.com/watch?v=43hsqp_3nSs) using "Betrayal - Fates" from Fire Emblem Shadows.
 
-Here's a [video example using dynamic music](https://www.youtube.com/watch?v=5zs36_y5nt4) using "Justice RIP" from Fire Emblem Fates.
+Here's a [video example using dynamic music](https://www.youtube.com/watch?v=5zs36_y5nt4) using "Justice RIP" and "Justice RIP (Storm)" from Fire Emblem Fates.
 
 ## Setting up WWise
 
