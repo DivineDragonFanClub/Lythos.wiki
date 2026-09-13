@@ -4,7 +4,9 @@
 > [!NOTE]
 > Make sure to read the instructions on this page **before** following the guides as the instructions here will provide extra details and context to the generic guides.
 
-Here's a [video on example on the process](https://www.youtube.com/watch?v=43hsqp_3nSs) using "Betrayal - Fates" from Fire Emblem Shadows.
+Here's a[video example using non-dynamic music](https://www.youtube.com/watch?v=43hsqp_3nSs) using "Betrayal - Fates" from Fire Emblem Shadows.
+
+Here's a [video example using dynamic music](https://www.youtube.com/watch?v=5zs36_y5nt4) using "Justice RIP" from Fire Emblem Fates.
 
 ## Setting up WWise
 
