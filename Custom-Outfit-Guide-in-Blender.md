@@ -160,9 +160,12 @@ Go into Pose Mode once more and move the "c_trans" bone around. Both models shou
 > - Bone Parenting provides greater precision and accuracy as it preserves the custom model's bones, but it takes a longer time to complete and requires a bit of patience. I personally prefer this method when working with dresses and kimonos, but what you do is your choice. This will be covered in step 17A.<br/><br/> 
 > - Weight Paint Transfer provides slightly less precision and accuracy for complex parts, but can be very helpful when working with very similar parts such as legs. This will be covered in step 17B.<br/><br/> 
 > - You can follow a mix of both step 17A and step 17B. In my Saber outfit here, I separate the mesh into different pieces with "Separate By Material" like we did earlier, and merge the different pieces together into two objects based on the steps I wanted to apply to them. As you can see here, I decided to do the Weight Paint Transferring method for the pants and shoes while also following the Bone Parenting for the dress and arms.
+
+> [!WARNING]
+> It is recommended to use the Bone Parenting method (17A) only for precise parts that may not have an Engage equivalent. Using the Weight Paint Transfer method (17B) whenever possible should be preferred.
+
 ![Picture Guide](https://github.com/user-attachments/assets/e8e13fc4-ca9c-4c92-99e8-948af5ffd027)
 <br/><br/>
-
 17A) Using the Bone Parenting method, this is the part where we compare bone similarities. I'm going to showcase a different custom model in this step since that model's bones are in English.
 
 I'm going to start with this left leg as an example. Here in Pose Mode, I'm rotating "l_leg1_jnt" (which belongs to the base game's model). We're going to need to find the equivalent of it in the custom game's model.
