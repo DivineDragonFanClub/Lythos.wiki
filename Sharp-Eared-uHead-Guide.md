@@ -92,8 +92,20 @@ In Object Mode, select the "Eye" mesh and then go to Edit Mode.
 
 When viewing the face from the front side, select the vertices of the eye on the left side of your view and select all the vertices that make up the inner circle. In the "Data" menu on the right side (the icon of the inverted green triangle), click the "+" icon in the Vertex Group section to create a new "Group". Rename this group to `r_eyeblack_jnt`, then click the "Assign" button. Why r? because this is the right eye, but we are viewing it from the front so it appears on the left.
 > [!IMPORTANT]
->It is imperative that you don't forget to click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game.
+>It is imperative that you click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game.
 
 ![Picture Guide](https://github.com/user-attachments/assets/0e138b9f-2199-47e0-a813-92f87dda1107)
 ![Picture Guide](https://github.com/user-attachments/assets/5ba949c1-8847-4230-bcc8-eea2d072efc4)
+<br><br>
+
+Next, get the vertices of the eye on the left side of your view that you didn't select last time (as pictured below) and create a new Group, rename it to `r_eyeball_jnt`, and click "Assign".
+![Picture Guide](https://github.com/user-attachments/assets/b92f052e-e93c-4370-bb85-28c8bcf37cab)
+<br><br>
+
+Now for the eye on the right side of your screen, select all the vertices that make up the inner circle and assign a group to them called `l_eyeblack_jnt`.
+![Picture Guide](https://github.com/user-attachments/assets/c99abf42-9992-4605-bf10-0f7702e10a76)
+<br><br>
+
+The vertices that make up the outer circles of the eye on the right side get assigned a group called `l_eyeball_jnt`.
+![Picture Guide](https://github.com/user-attachments/assets/4b117a1a-a295-4252-94c7-9c93adf9c650)
 <br><br>
