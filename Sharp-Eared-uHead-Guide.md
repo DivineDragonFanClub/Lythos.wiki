@@ -32,9 +32,27 @@ Then select select the primary uHead armature, go to Pose Mode, then go to Pose 
 <br><br>
 
 ## Part 2: Preparing the uHeads
-Go back to Object Mode. Then for the secondary head, delete the locator and all meshes except for the Face mesh.
+Go back to Object Mode and hide the primary head. Then for the secondary head, delete the locator and all meshes except for the Face mesh.
 ![Picture Guide](https://github.com/user-attachments/assets/b960a07c-067d-4ec9-bc95-f89235b9396b)
 <br><br>
 
-Select the Face mesh and go to Edit Mode. Then press the `P` key and select "Loose Parts"
+Select the Face mesh and go to Edit Mode. Then press the `P` key and select "Loose Parts",
 ![Picture Guide](https://github.com/user-attachments/assets/f9effa0d-b23d-4d96-af12-7e81076b2371)
+<br><br>
+
+Go back to Object mode and delete all meshes in this secondary head except for the ears. Once you do that, select all the remaining ear meshes and combine with the `J` key.
+![Picture Guide](https://github.com/user-attachments/assets/09252df8-6489-4b5b-9b2e-dafc0bb64c97)
+<br><br>
+
+Hide the secondary mesh for now and unhide the primary head. Go to the "meshHeadGP" locator and make sure it's position is x:0, y:-0.01, z:0
+![Picture Guide](https://github.com/user-attachments/assets/20198e37-5f4c-4444-b831-1dd222ab9ade)
+<br><br>
+
+Then select all the primary meshes. You can use `Shift+Click` to select consecutive adjacent objects, and then `Cntrl+Click` to select non-adjacent objects. Once they are all selected, then the "meshHeadGP" and in an open space, `Cntrl+P` and select Object (Keep Transform)
+![Picture Guide](https://github.com/user-attachments/assets/825a1635-d233-47fe-925d-8e3130842c15)
+<br><br>
+
+Now hide all of the primary meshes except the face mesh. Select the face, go to Edit Mode, then begin deleting all the vertices that make up the ears.
+![Picture Guide](https://github.com/user-attachments/assets/e1b4d8b0-bbd8-4a4f-9aee-cf8478d34985)
+![Picture Guide](https://github.com/user-attachments/assets/8c029944-7687-44c6-babb-3c498a02f618)
+
