@@ -163,3 +163,32 @@ Back to Object Mode, select both mouth meshes and then in an open space, press w
 
 Then, export the blender project in FBX form at 0.01 scale. Congratulations! You finished the Blender section. Next is the Unity side of the guide.
 ![Picture Guide](https://github.com/user-attachments/assets/c4173ca6-1b98-44bc-8c32-1c039a1b9b08)
+<br><br>
+
+## Part 6: Preparing the uHead's directory and materials in Unity
+Using the [Divine Dragon tool](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), import the primary and secondary heads. This will allow you to reuse their textures and materials easily.
+![Picture Guide](https://github.com/user-attachments/assets/df8d3b75-25c9-4c6d-a583-dad713513dc8)
+<br><br>
+
+Import your FBX into an organized section of the Assets folder (in my case, Assets/Imported Assets/Azalea Head), then drag the FBX to the hierarchy on the top left side
+![Picture Guide](https://github.com/user-attachments/assets/da530bf1-c4db-4935-b094-84e789670dce)
+<br><br>
+
+At "Assets/Share/Assessables/Unit/Model/uHead", create the folder for your uHead. In my case, I'll name it "c2000" for the head uHead_c2000".
+> [!WARNING]
+> It is recommended to use a name that you believe no one else will use in their mods are else naming conflicts may arise! c2000 can easily be conflicted with, so some of my newer heads use more unique folder/head names like "cFSN4010" for "uHead_cFSN4010".
+![Picture Guide](https://github.com/user-attachments/assets/3a0994cb-1436-4b0d-a5a5-f7cd97cc37f8)
+<br><br>
+
+Within that folder, create a folder called "Prefabs".
+![Picture Guide](https://github.com/user-attachments/assets/09a64247-8b9a-4957-a049-91865be8dae7)
+<br><br>
+
+Now go to the Prefabs folder of the primary head you dumped earlier (in my case, c252/Prefabs), can copy the Resources folder by selecting it and pressing `Cntrl+D` to duplicate it (in my case, uHead_c252_Resources).
+![Picture Guide](https://github.com/user-attachments/assets/e6015572-3cb9-4af1-9604-29868b1c8685)
+<br><br>
+
+Then drag the duplicated resource folder to the Prefabs you amde for your custom head
+![Picture Guide](https://github.com/user-attachments/assets/6cf0b9c6-9ec6-449f-a8eb-570b8df755a2)
+<br><br>
+
