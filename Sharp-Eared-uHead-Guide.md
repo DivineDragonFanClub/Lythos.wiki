@@ -55,4 +55,26 @@ Then select all the primary meshes. You can use `Shift+Click` to select consecut
 Now hide all of the primary meshes except the face mesh. Select the face, go to Edit Mode, then begin deleting all the vertices that make up the ears.
 ![Picture Guide](https://github.com/user-attachments/assets/e1b4d8b0-bbd8-4a4f-9aee-cf8478d34985)
 ![Picture Guide](https://github.com/user-attachments/assets/8c029944-7687-44c6-babb-3c498a02f618)
+<br><br>
 
+Once you finish, go to Object mode and make the secondary Face mesh visible. You are free to move around the ears to get them into the position you want. Tiki's ears, for example, may need to be moved outward so it doesn't clip through the head too much. Once you finish adjustments, select the secondary Face mesh, then `Cntrl+Click` the primary Face mesh, then in an open space, use `Cntrl+J` to merge them.
+![Picture Guide](https://github.com/user-attachments/assets/1fe3e24d-cb32-4566-86a7-26bfeb59882a)
+<br><br>
+
+You can delete the secondary armature since it no longer has any use.
+![Picture Guide](https://github.com/user-attachments/assets/b80ce188-c51f-4dd7-b243-afeb3b1708ac)
+<br><br>
+
+Next, select the newly combined Face mesh and go to Edit Mode and look around the ears. You may notice some gaps in between the ears and the head.
+![Picture Guide](https://github.com/user-attachments/assets/062900d3-bc9e-48fc-b80d-94aafe6201ff)
+<br><br>
+
+Go to Viewport Shading: Wireframe (the wireframe circle icon) and select ear and head vertices that are close to each other. Then, press the `M` key and select a merge option. I recommend "At Center", but try the option that best works for you.
+![Picture Guide](https://github.com/user-attachments/assets/d076218b-f10f-4c3c-88b0-37a91af69047)
+![Picture Guide](https://github.com/user-attachments/assets/5d15522f-329c-4c13-8867-7506312d47d3)
+![Picture Guide](https://github.com/user-attachments/assets/eb0804f4-5831-4c84-aa6a-29ab79aee6ff)
+<br><br>
+
+Once you finish, you can return to Viewport Shading: Solid and look around the head to make sure all gaps between the ears and head are covered.
+![Picture Guide](https://github.com/user-attachments/assets/daa0a8b8-a0c9-435c-ace2-17b8204550c2)
+![Picture Guide](https://github.com/user-attachments/assets/5d3e2658-ca7c-4054-95b2-f00bc67b5c24)
