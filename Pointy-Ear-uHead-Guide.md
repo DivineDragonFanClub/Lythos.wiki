@@ -214,3 +214,13 @@ Then go back to the Prefabs folder and double click the custom head prefab to en
 ![Picture Guide](https://github.com/user-attachments/assets/5064246c-aa71-4acc-89c8-2938966c31d8)
 ![Picture Guide](https://github.com/user-attachments/assets/6345d1c8-d0e8-4a49-8edd-9b275d8bb248)
 <br><br>
+
+Select all the meshes and enable "Update When Offscreen" to prevent the head from offloading under certain cricumstances.
+![Picture Guide](https://github.com/user-attachments/assets/b8e82ded-41e8-4e30-80ee-0f8cf306ef95)
+<br><br>
+
+Next, apply all the material values. I'm looking at the copied material of "MtColor" which uses the "CharaStandard" shader. Click the three dots at the top of the material then select "Copy Material Properties". Then go to the MtColor on your custom head and apply the same shader. So I apply CharaStandard to my MtColor material. Then you can click the three dots of the custom material and select "Paste Material Properties"
+![Picture Guide](https://github.com/user-attachments/assets/9aced09e-8081-4777-9f1d-561b69a46ddc)
+![Picture Guide](https://github.com/user-attachments/assets/ba8f7b50-1cb9-47f8-9c57-08308e330ab9)
+![Picture Guide](https://github.com/user-attachments/assets/6a15350f-ee5c-41a1-96bb-924df8ffb688)
+![Picture Guide](https://github.com/user-attachments/assets/075f2de5-621d-43ab-bd71-497afaef74f0)
