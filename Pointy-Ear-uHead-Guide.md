@@ -219,8 +219,27 @@ Select all the meshes and enable "Update When Offscreen" to prevent the head fro
 ![Picture Guide](https://github.com/user-attachments/assets/b8e82ded-41e8-4e30-80ee-0f8cf306ef95)
 <br><br>
 
-Next, apply all the material values. I'm looking at the copied material of "MtColor" which uses the "CharaStandard" shader. Click the three dots at the top of the material then select "Copy Material Properties". Then go to the MtColor on your custom head and apply the same shader. So I apply CharaStandard to my MtColor material. Then you can click the three dots of the custom material and select "Paste Material Properties"
+Next, apply all the material values. I'm looking at the copied material of "MtColor" which uses the "CharaStandard" shader. Click the three dots at the top of the material then select "Copy Material Properties".
 ![Picture Guide](https://github.com/user-attachments/assets/9aced09e-8081-4777-9f1d-561b69a46ddc)
 ![Picture Guide](https://github.com/user-attachments/assets/ba8f7b50-1cb9-47f8-9c57-08308e330ab9)
+<br><br>
+
+Then go to the MtColor on your custom head and apply the same shader. So I apply CharaStandard to my MtColor material. Then you can click the three dots of the custom material and select "Paste Material Properties"
 ![Picture Guide](https://github.com/user-attachments/assets/6a15350f-ee5c-41a1-96bb-924df8ffb688)
 ![Picture Guide](https://github.com/user-attachments/assets/075f2de5-621d-43ab-bd71-497afaef74f0)
+![Picture Guide](https://github.com/user-attachments/assets/088d5f91-e149-4134-b8fd-404b4c33df0a)
+<br><br>
+
+Do the same process for the four other materials. For MtSkin, you will see a MtSkin and MtSkin.001. Use the base MtSkin material values for both of these for now. After copying all the materials values over, the custom head will resemble the primary head based it was off of (aside from the eye highlights which will be fixed in a moment).
+![Picture Guide](https://github.com/user-attachments/assets/8c427eab-49fa-47eb-bbe0-e58ae066b416)
+<br><br>
+
+To fix the ear shading, select the Multi Map of MtSkin.001 and select the MultiMap for the secondary base head (in my case, uHead_c585.
+![Picture Guide](https://github.com/user-attachments/assets/3dc56fce-3a0e-461e-b34a-81efb1febea8)
+![Picture Guide](https://github.com/user-attachments/assets/5407bd71-d0f2-4f43-ac56-99053b8e4763)
+<br><br>
+
+To fix the eye highlights, select the EyeHL and expand the MtHLEye material and scroll down. Set the Render Queue value to 2471. The Eye Highlights should appear.
+![Picture Guide](https://github.com/user-attachments/assets/055880a7-1e9e-4dd4-b3fe-880edee2b061)
+![Picture Guide](https://github.com/user-attachments/assets/95b8be57-7333-4863-8529-ed6b2564357c)
+![Picture Guide](https://github.com/user-attachments/assets/f098e4b5-3501-416a-bcee-38d8319335ee)
