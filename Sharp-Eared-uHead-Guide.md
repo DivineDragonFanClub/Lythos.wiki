@@ -2,7 +2,9 @@ This guide covers how to make edits to uHeads in Blender to later be imported in
 
 Here's a [video on the Blender process](https://www.youtube.com/watch?v=nNI5Bhhwfd4) using the uHeads mentioned above.
 
-In this example, I will refer to Citrinne's head (uHead_c252) as the primary head and Corrin's head (uHead_c585) as the secondary head.
+In this example, I will refer to Citrinne's head (uHead_c252) as the primary head and Corrin's head (uHead_c585) as the secondary head. The head of the character with the purple hair in the image below is the result of this guide. The pointy eared Alear is the result of using Merrin's head (uHead_c452) as the primary head and Tiki's head (uHead_c560) as the secondary head.
+![Picture Guide](https://github.com/user-attachments/assets/2c471a90-17f1-4c80-9bc7-8ee4b3c257af)
+
 
 ## Part 1: Obtaining the Base Game Models
 First, download [AssetStudio](https://github.com/perfare/assetstudio). Then set the Unity version to 2020.3.18f1.
@@ -90,7 +92,7 @@ In Object Mode, select the "Eye" mesh and then go to Edit Mode.
 ![Picture Guide](https://github.com/user-attachments/assets/147e9e2c-d142-4c29-90bb-9bcd12bafb7c)
 <br><br>
 
-When viewing the face from the front side, select the vertices of the eye on the left side of your view and select all the vertices that make up the inner circle. In the "Data" menu on the right side (the icon of the inverted green triangle), click the "+" icon in the Vertex Group section to create a new "Group". Rename this group to `r_eyeblack_jnt`, then click the "Assign" button. Why r? because this is the right eye, but we are viewing it from the front so it appears on the left.
+When viewing the face from the front side, select all the vertices that make up the inner circle of the eye on the left side of your screen. In the "Data" menu on the right side (the icon of the inverted green triangle), click the "+" icon in the Vertex Group section to create a new "Group". Rename this group to `r_eyeblack_jnt`, then click the "Assign" button. Why r? because this is the right eye, but we are viewing it from the front so it appears on the left.
 > [!IMPORTANT]
 >It is imperative that you click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game.
 
@@ -109,3 +111,55 @@ Now for the eye on the right side of your screen, select all the vertices that m
 The vertices that make up the outer circles of the eye on the right side get assigned a group called `l_eyeball_jnt`.
 ![Picture Guide](https://github.com/user-attachments/assets/4b117a1a-a295-4252-94c7-9c93adf9c650)
 <br><br>
+
+### Vertex Group: "EyeHL" mesh
+In Object Mode, select the "Eye" mesh and then go to Edit Mode. When viewing the face from the front side, select all the vertices of the eye on the left side of your screen. In the "Data" menu on the right side (the icon of the inverted green triangle), click the "+" icon in the Vertex Group section to create a new "Group". Rename this group to `r_eyeball_jnt`, then click the "Assign" button. Why r? because this is the right eye, but we are viewing it from the front so it appears on the left.
+> [!IMPORTANT]
+>It is imperative that you click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game. I reiterate this in case the "Eye" mesh section of this guide did not apply to the uHead you are working with.
+
+![Picture Guide](https://github.com/user-attachments/assets/cbe3856b-d9f0-47dd-81e2-548cf8229cbd" />
+<br><br>
+
+Now for the eye on the right side of your screen, select all the vertices of that eye and assign a group to them called `l_eyeball_jnt`.
+![Picture Guide](https://github.com/user-attachments/assets/7f280732-d5c8-494d-be90-3ec55463c39e)
+<br><br>
+
+### Vertex Group: "Mucous" mesh
+In Object Mode, select the "Mucuos" mesh, then go to Edit Mode, then press the `P` key in an open space to separate "By Loose Parts"
+![Picture Guide](https://github.com/user-attachments/assets/25f79f2e-7e8b-403b-9045-451676a6416a)
+
+Now `Shift+Click` all the meshes that make up the top part of the mouth. There are usually 7 or 6 different parts that make up the top mouth (Citrinne has 7 while Merrin has 6). Going into Wireframe view can make it easier to get the parts you need. Keep in mind that the tongue is considered the lower part of the mouth so don't accidentally click it here.
+![Picture Guide](https://github.com/user-attachments/assets/055acb70-a1f3-4fed-b399-9a2d757be55c)
+<br><br>
+
+When you think you have all of the top mouth pieces selected, you can move them with the `G` key to check your work. When you finish, `Cntrl+Z` to move it back to into place. 
+![Picture Guide](https://github.com/user-attachments/assets/4369dc37-e3a6-48fa-a397-a6c403019ebe)
+![Picture Guide](https://github.com/user-attachments/assets/4dc1b67d-b090-4ec2-8925-fbc9543718a5)
+<br><br>
+
+Then, combine all the top mouth meshes with the `J` key in an open area.
+![Picture Guide](https://github.com/user-attachments/assets/fb1c4ee8-4fe5-49b6-ba8a-29ee3acbc810)
+<br><br>
+
+Likewise, combine all the bottom mouth part meshes into their own mesh.
+![Picture Guide](https://github.com/user-attachments/assets/13e72330-552e-4dba-befd-6ebcf538628e)
+![Picture Guide](https://github.com/user-attachments/assets/c3b033eb-9201-47a1-9d9c-919a17c9a2b6)
+<br><br>
+
+Select the top mouth mesh and go to Edit Mode. Make sure all the vertices of this top mouth mesh are selected, which they should be, and create a Vertex Group and name it to `c_toothUp_jnt`, then click "Assign".
+> [!IMPORTANT]
+>Again, don't forget to click "Assign"!
+![Picture Guide](https://github.com/user-attachments/assets/88c2c99b-ac56-4d16-b3c7-bda851719535)
+<br><br>
+
+Then go to Object Mode so you can select the bottom mouth mesh. Back to Edit Mode, create a Vertex Group, name it to `c_toothLow_jnt`, then click "Assign"
+![Picture Guide](https://github.com/user-attachments/assets/1c56eaa9-253a-4069-9b18-b8fd9efc876d)
+<br><br>
+
+Back to Object Mode, select both mouth meshes and then in an open space, press with the `J` key in an open area to merge them. Then rename the mouth to make sure there are no trailing numbers (so in the case of Citrinne's head, "Mucuous_c252")
+![Picture Guide](https://github.com/user-attachments/assets/94ffbcab-430f-41af-a9cc-db81ff60a012)
+![Picture Guide](https://github.com/user-attachments/assets/72a68d0a-2fd2-457e-aac2-65089154a408)
+<br><br>
+
+Then, export the blender project in FBX form at 0.01 scale. Congratulations! You finished the Blender section. Next is the Unity side of the guide.
+![Picture Guide](https://github.com/user-attachments/assets/c4173ca6-1b98-44bc-8c32-1c039a1b9b08)
