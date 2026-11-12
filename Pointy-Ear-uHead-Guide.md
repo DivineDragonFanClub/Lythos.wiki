@@ -165,7 +165,7 @@ Then, export the blender project in FBX form at 0.01 scale. Congratulations! You
 ![Picture Guide](https://github.com/user-attachments/assets/c4173ca6-1b98-44bc-8c32-1c039a1b9b08)
 <br><br>
 
-## Part 6: Preparing the uHead's directory and materials in Unity
+## Part 5: Preparing the uHead's directory and materials in Unity
 Using the [Divine Dragon tool](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), import the primary and secondary heads. This will allow you to reuse their textures and materials easily.
 ![Picture Guide](https://github.com/user-attachments/assets/df8d3b75-25c9-4c6d-a583-dad713513dc8)
 <br><br>
@@ -230,7 +230,7 @@ Then go to the MtColor on your custom head and apply the same shader. So I apply
 ![Picture Guide](https://github.com/user-attachments/assets/088d5f91-e149-4134-b8fd-404b4c33df0a)
 <br><br>
 
-Do the same process for the four other materials. For MtSkin, you will see a MtSkin and MtSkin.001. Use the base MtSkin material values for both of these for now. After copying all the materials values over, the custom head will resemble the primary head based it was off of (aside from the eye highlights which will be fixed in a moment).
+Do the same process for the four other materials. For MtSkin, you will see a MtSkin and MtSkin.001. Use the base MtSkin material values for both of these for now. After copying all the materials values over, the custom head will resemble the primary head based it was off of (aside from the eye highlights which will be fixed in a moment). You can see [11:25](https://youtu.be/nNI5Bhhwfd4?t=695) of the video guide to see all the other materials applied.
 ![Picture Guide](https://github.com/user-attachments/assets/8c427eab-49fa-47eb-bbe0-e58ae066b416)
 <br><br>
 
@@ -243,3 +243,43 @@ To fix the eye highlights, select the EyeHL and expand the MtHLEye material and 
 ![Picture Guide](https://github.com/user-attachments/assets/055880a7-1e9e-4dd4-b3fe-880edee2b061)
 ![Picture Guide](https://github.com/user-attachments/assets/95b8be57-7333-4863-8529-ed6b2564357c)
 ![Picture Guide](https://github.com/user-attachments/assets/f098e4b5-3501-416a-bcee-38d8319335ee)
+<br><br>
+
+## Part 6: Assigning Controllers to the uHead
+Go to the primary head's prefab and look at its components in the Inspector on the right. First, do "Copy Component" on the "Animator"
+![Picture Guide](https://github.com/user-attachments/assets/1985994d-8023-4c5b-a630-20f035ba826c)
+<br><br>
+
+Go to your custom head, add the "Animator" onto it, and select "Paste Component Values" onto it.
+![Picture Guide](https://github.com/user-attachments/assets/5c2af4c4-42d0-4bfc-933c-fafe04359077)
+![Picture Guide](https://github.com/user-attachments/assets/ed29f631-0471-4a4b-8622-c96672300a7e)
+<br><br>
+
+Do this same process for the "Event Character Mouth Controller", "Look at IK Rotation Limit_Bridge", and "Look At IK". You can see [14:39](https://youtu.be/nNI5Bhhwfd4?t=879) of the video guide for these parts.
+<br><br>
+
+Next, while the components of your custom head are still in the Inspector on the right, double click the custom head prefab. The c_root_jnt, l_eyeball, and r_eyeball of the primary head are still here so you need to replace them with your custom head's equivalent. Just drag them over from the heierarchy on the left to replace them.
+![Picture Guide](https://github.com/user-attachments/assets/ca322614-d7cf-49b0-b704-bcffc342c212)
+<br><br>
+
+Now, go to the primary head's l_eyeball_jnt and select "Copy Component" on the Rotation Limit Spline.
+![Picture Guide](https://github.com/user-attachments/assets/1903f70e-b74a-4f08-ad5d-26b619065e9f)
+<br><br>
+
+Then go to your custom head's l_eyeball_jnt and create a Rotation Limit Spline, then "Paste Component Values".
+![Picture Guide](https://github.com/user-attachments/assets/1b5daba3-d545-409e-bf80-57d84b8b6d7b)
+![Picture Guide](https://github.com/user-attachments/assets/d4b82b5c-597b-452f-8ff2-02bbcea00750)
+<br><br>
+
+> [!IMPORTANT]
+>Do the same process for r_eyeball_jnt! This also needs its proper Rotation Limit Spline.
+![Picture Guide](https://github.com/user-attachments/assets/d3bf0be3-0acf-4443-a0b4-3c741f2988c9)
+<br><br>
+
+## Part 7: Setting the Addressable and building the project
+Trim the addressable of the custom head so it starts with "Unit" and ends with the custom head name (no ".prefab" extension)
+![Picture Guide](https://github.com/user-attachments/assets/8fb6dbfe-d484-4cfb-b954-0d158ad319ef)
+<br><br>
+
+Now you can test it out in game. Congratulations, you did it!
+![Picture Guide](https://github.com/user-attachments/assets/4f0829db-fd2c-42af-a889-b457561467f6)
