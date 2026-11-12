@@ -177,6 +177,7 @@ Import your FBX into an organized section of the Assets folder (in my case, Asse
 At "Assets/Share/Assessables/Unit/Model/uHead", create the folder for your uHead. In my case, I'll name it "c2000" for the head uHead_c2000".
 > [!WARNING]
 > It is recommended to use a name that you believe no one else will use in their mods are else naming conflicts may arise! c2000 can easily be conflicted with, so some of my newer heads use more unique folder/head names like "cFSN4010" for "uHead_cFSN4010".
+
 ![Picture Guide](https://github.com/user-attachments/assets/3a0994cb-1436-4b0d-a5a5-f7cd97cc37f8)
 <br><br>
 
@@ -184,11 +185,32 @@ Within that folder, create a folder called "Prefabs".
 ![Picture Guide](https://github.com/user-attachments/assets/09a64247-8b9a-4957-a049-91865be8dae7)
 <br><br>
 
-Now go to the Prefabs folder of the primary head you dumped earlier (in my case, c252/Prefabs), can copy the Resources folder by selecting it and pressing `Cntrl+D` to duplicate it (in my case, uHead_c252_Resources).
+Now go to the Prefabs folder of the primary head you dumped earlier (in my case, "c252/Prefabs"), can copy the Resources folder by selecting it and pressing `Cntrl+D` to duplicate it (in my case, "uHead_c252_Resources").
 ![Picture Guide](https://github.com/user-attachments/assets/e6015572-3cb9-4af1-9604-29868b1c8685)
 <br><br>
 
-Then drag the duplicated resource folder to the Prefabs you amde for your custom head
+Then drag the duplicated resource folder to the Prefabs you made for your custom head. Rename the numerical value to what your head should have and remove the appended 1 (so I would change "uHead_c252_Resources 1" to "uHead_c2000_Resources")
 ![Picture Guide](https://github.com/user-attachments/assets/6cf0b9c6-9ec6-449f-a8eb-570b8df755a2)
+![Picture Guide](https://github.com/user-attachments/assets/994b7630-65e7-4d3f-81d9-01b15d8055ce)
 <br><br>
 
+In the hierarchy, rename your custom head (so I would change it to uHead_c2000)
+![Picture Guide](https://github.com/user-attachments/assets/6c597a72-0ecb-46cc-ab09-201a7b5646ab)
+<br><br>
+
+Drag the head from the hierarchy into your Prefabs folder, and you'll be asked to make a Prefab. Select "Original Prefab".
+![Picture Guide](https://github.com/user-attachments/assets/073da147-ee08-4a8f-a56c-0f837a2e26d8)
+<br><br>
+
+If you set this part up correctly, then the bottom most recent console message should say that the UHeadFixer applied.
+![Picture Guide](https://github.com/user-attachments/assets/227a513b-70f6-4b2a-b8b2-c90acdc3d1ae)
+<br><br>
+
+Now go to the resources folder and to the "Material" folder. All the materials from the primary head will be here.
+![Picture Guide](https://github.com/user-attachments/assets/773e4a57-bf34-4331-8dca-32766b2387c5)
+<br><br>
+
+Then go back to the Prefabs folder and double click the custom head prefab to enter this screen with the head and a blue background.
+![Picture Guide](https://github.com/user-attachments/assets/5064246c-aa71-4acc-89c8-2938966c31d8)
+![Picture Guide](https://github.com/user-attachments/assets/6345d1c8-d0e8-4a49-8edd-9b275d8bb248)
+<br><br>
