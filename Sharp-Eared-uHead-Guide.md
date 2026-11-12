@@ -4,7 +4,7 @@ Here's a [video on the Blender process](https://www.youtube.com/watch?v=nNI5Bhhw
 
 In this example, I will refer to Citrinne's head (uHead_c252) as the primary head and Corrin's head (uHead_c585) as the secondary head.
 
-## Obtaining the Base Game Models
+## Part 1: Obtaining the Base Game Models
 First, download [AssetStudio](https://github.com/perfare/assetstudio). Then set the Unity version to 2020.3.18f1.
 <br/><br/>
 ![Picture Guide](https://github.com/user-attachments/assets/06f5a5e9-aae0-4308-a320-2549b9d3d7f8)
@@ -14,7 +14,7 @@ Drop in the head you want to use as the primary head. In my case, uHead_c252. Th
 ![Picture Guide](https://github.com/user-attachments/assets/a2b74ebb-cafc-4239-a490-7cc0f5c4a0a8)
 <br/><br/>
 
-## Part 1: Setting up Blender
+## Part 2: Setting up Blender
 Import both uHeads into a new blender project
 ![Picture Guide](https://github.com/user-attachments/assets/1c14be04-19a1-472f-8c43-baba71569bde)
 <br><br>
@@ -31,7 +31,7 @@ Then select select the primary uHead armature, go to Pose Mode, then go to Pose 
 ![Picture Guide](https://github.com/user-attachments/assets/8f17058b-87b5-46eb-92c0-3eb5b17f1f29)
 <br><br>
 
-## Part 2: Preparing the uHeads
+## Part 3: Preparing the uHeads
 Go back to Object Mode and hide the primary head. Then for the secondary head, delete the locator and all meshes except for the Face mesh.
 ![Picture Guide](https://github.com/user-attachments/assets/b960a07c-067d-4ec9-bc95-f89235b9396b)
 <br><br>
@@ -78,3 +78,22 @@ Go to Viewport Shading: Wireframe (the wireframe circle icon) and select ear and
 Once you finish, you can return to Viewport Shading: Solid and look around the head to make sure all gaps between the ears and head are covered.
 ![Picture Guide](https://github.com/user-attachments/assets/daa0a8b8-a0c9-435c-ace2-17b8204550c2)
 ![Picture Guide](https://github.com/user-attachments/assets/5d3e2658-ca7c-4054-95b2-f00bc67b5c24)
+<br><br>
+
+## Part 4: Assigning Vertex Groups
+You may notice that some of the imported uhead objects are missing Vertex Groups. Every object needs certain vertex groups are else they'll be invisible in-game. The "EyeBrow", "EyeLash", and "Face" meshes should all have their Vertex Groups but depending on the uHead, "Eye", "EyeHL", and "Mucuous" may not. Below, you can see that the "Eye" mesh of uHead_c252 lacks vertex groups. You may skip some of the Vertex Group mesh sections below if your head comes with them already.
+![Picture Guide](https://github.com/user-attachments/assets/f9621f19-12f6-48a3-9b1a-8ff9d834106e).
+<br><br>
+
+### Vertex Group: "Eye" mesh
+In Object Mode, select the "Eye" mesh and then go to Edit Mode.
+![Picture Guide](https://github.com/user-attachments/assets/147e9e2c-d142-4c29-90bb-9bcd12bafb7c)
+<br><br>
+
+When viewing the face from the front side, select the vertices of the eye on the left side of your view and select all the vertices that make up the inner circle. In the "Data" menu on the right side (the icon of the inverted green triangle), click the "+" icon in the Vertex Group section to create a new "Group". Rename this group to `r_eyeblack_jnt`, then click the "Assign" button. Why r? because this is the right eye, but we are viewing it from the front so it appears on the left.
+> [!IMPORTANT]
+>It is imperative that you don't forget to click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game.
+
+![Picture Guide](https://github.com/user-attachments/assets/0e138b9f-2199-47e0-a813-92f87dda1107)
+![Picture Guide](https://github.com/user-attachments/assets/5ba949c1-8847-4230-bcc8-eea2d072efc4)
+<br><br>
