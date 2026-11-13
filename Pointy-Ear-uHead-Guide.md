@@ -1,6 +1,6 @@
 This guide covers how to make edits to uHeads in Blender to make them have pointy ears, then how to work with them in Unity, then Fire Emblem Engage. In this example, I will be editing Citrinne's head (uHead_c252) to use Corrin's ears (uHead_c585). The following guide was done in Blender 4.5. Make sure you have [set up your Unity project](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding) if you haven't already.
 
-Here's a [video on the Blender process](https://www.youtube.com/watch?v=nNI5Bhhwfd4) using the uHeads mentioned above.
+Here's a [video on the Blender and Unity process](https://www.youtube.com/watch?v=nNI5Bhhwfd4) using the uHeads mentioned above. It is also where a majority of the screenshots used in this guide are from.
 
 In this example, I will refer to Citrinne's head (uHead_c252) as the primary head and Corrin's head (uHead_c585) as the secondary head. The head of the character with the purple hair in the image below is the result of this guide. The pointy eared Alear is the result of using Merrin's head (uHead_c452) as the primary head and Tiki's head (uHead_c560) as the secondary head.
 ![Picture Guide](https://github.com/user-attachments/assets/2c471a90-17f1-4c80-9bc7-8ee4b3c257af)
