@@ -161,6 +161,13 @@ Back to Object Mode, select both mouth meshes and then in an open space, press w
 ![Picture Guide](https://github.com/user-attachments/assets/72a68d0a-2fd2-457e-aac2-65089154a408)
 <br><br>
 
+Here's a recap on the Vertex Groups<br>
+Eye (center) - l_eyeblack_jnt / r_eyeblack_jnt<br>
+Eye (outside) -	l_eyeball_jnt  / r_eyeball_jnt<br>
+EyeHL - l_eyeball_jnt  / r_eyeball_jnt<br>
+Mucous - c_toothUp_jnt   / c_toothLow_jnt<br>
+<br><br>
+
 Then, export the blender project in FBX form at 0.01 scale. Congratulations! You finished the Blender section. Next is the Unity side of the guide.
 ![Picture Guide](https://github.com/user-attachments/assets/c4173ca6-1b98-44bc-8c32-1c039a1b9b08)
 <br><br>
