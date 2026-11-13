@@ -117,7 +117,7 @@ In Object Mode, select the "Eye" mesh and then go to Edit Mode. When viewing the
 > [!IMPORTANT]
 >It is imperative that you click "Assign" after renaming the group! Otherwise, that part of the mesh will be invisible in game. I reiterate this in case the "Eye" mesh section of this guide did not apply to the uHead you are working with.
 
-![Picture Guide](https://github.com/user-attachments/assets/cbe3856b-d9f0-47dd-81e2-548cf8229cbd" />
+![Picture Guide](https://github.com/user-attachments/assets/cbe3856b-d9f0-47dd-81e2-548cf8229cbd)
 <br><br>
 
 Now for the eye on the right side of your screen, select all the vertices of that eye and assign a group to them called `l_eyeball_jnt`.
