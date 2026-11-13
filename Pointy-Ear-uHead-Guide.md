@@ -176,7 +176,7 @@ Import your FBX into an organized section of the Assets folder (in my case, Asse
 
 At "Assets/Share/Assessables/Unit/Model/uHead", create the folder for your uHead. In my case, I'll name it "c2000" for the head uHead_c2000".
 > [!WARNING]
-> It is recommended to use a name that you believe no one else will use in their mods are else naming conflicts may arise! c2000 can easily be conflicted with, so some of my newer heads use more unique folder/head names like "cFSN4010" for "uHead_cFSN4010".
+> It is recommended to use a name that you believe no one else will use in their mods or else naming conflicts may arise! c2000 can easily be conflicted with, so some of my newer heads use more unique folder/head names like "cFSN4010" for "uHead_cFSN4010".
 
 ![Picture Guide](https://github.com/user-attachments/assets/3a0994cb-1436-4b0d-a5a5-f7cd97cc37f8)
 <br><br>
