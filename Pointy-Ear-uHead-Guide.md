@@ -55,6 +55,9 @@ Then select all the primary meshes. You can use `Shift+Click` to select consecut
 <br><br>
 
 Now hide all of the primary meshes except the face mesh. Select the face, go to Edit Mode, then begin deleting all the vertices that make up the ears.
+> [!NOTE]
+> You can also separate the Face mesh by Loose Parts like what was done secondary head earlier if you want. Just remember to merge all the Face mesh assets back together again when you finish.
+
 ![Picture Guide](https://github.com/user-attachments/assets/e1b4d8b0-bbd8-4a4f-9aee-cf8478d34985)
 ![Picture Guide](https://github.com/user-attachments/assets/8c029944-7687-44c6-babb-3c498a02f618)
 <br><br>
@@ -176,6 +179,10 @@ Then, export the blender project in FBX form at 0.01 scale. Congratulations! You
 Using the [Divine Dragon tool](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Unity-for-Engage-modding), import the primary and secondary heads. This will allow you to reuse their textures and materials easily.
 ![Picture Guide](https://github.com/user-attachments/assets/df8d3b75-25c9-4c6d-a583-dad713513dc8)
 <br><br>
+
+> [!IMPORTANT]
+> When the dumped models and their files import, be sure to set their Compression to "Low Quality". This will not affect the textures at all (most of the time) but will greatly reduce the storage space of the final model, ultimately allowing it to run smoother in game.
+![Picture Guide](https://github.com/user-attachments/assets/c2f076a3-3e85-4844-8364-ed188c241f45)
 
 Import your FBX into an organized section of the Assets folder (in my case, Assets/Imported Assets/Azalea Head), then drag the FBX to the hierarchy on the top left side
 ![Picture Guide](https://github.com/user-attachments/assets/da530bf1-c4db-4935-b094-84e789670dce)
