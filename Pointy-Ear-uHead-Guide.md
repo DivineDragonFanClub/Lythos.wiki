@@ -283,3 +283,6 @@ Trim the addressable of the custom head so it starts with "Unit" and ends with t
 
 Now you can test it out in game. Congratulations, you did it!
 ![Picture Guide](https://github.com/user-attachments/assets/4f0829db-fd2c-42af-a889-b457561467f6)
+<br><br>
+One more thing I'd recommend is to temporarily put the custom head over an existing character and watching a dialogue scene to make sure the mouth and eyes move properly.
+![Picture Guide](https://github.com/user-attachments/assets/aeda3151-d127-49a3-bafc-c08543cf260e)
