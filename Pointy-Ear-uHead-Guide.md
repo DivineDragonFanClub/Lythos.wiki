@@ -271,9 +271,9 @@ Then go to your custom head's l_eyeball_jnt and create a Rotation Limit Spline, 
 ![Picture Guide](https://github.com/user-attachments/assets/d4b82b5c-597b-452f-8ff2-02bbcea00750)
 <br><br>
 
-> [!IMPORTANT]
->Do the same process for r_eyeball_jnt! This also needs its proper Rotation Limit Spline.
-![Picture Guide](https://github.com/user-attachments/assets/d3bf0be3-0acf-4443-a0b4-3c741f2988c9)
+
+>Do the same process for r_eyeball_jnt. This also needs its proper Rotation Limit Spline.
+![Picture Guide](https://github.com/user-attachments/assets/ff4e024f-edd6-4afd-948b-5af2b3418204)
 <br><br>
 
 ## Part 7: Setting the Addressable and building the project
