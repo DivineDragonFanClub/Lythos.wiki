@@ -182,7 +182,7 @@ Using the [Divine Dragon tool](https://github.com/DivineDragonFanClub/Lythos/wik
 
 > [!IMPORTANT]
 > When the dumped models and their files import, be sure to set their Compression to "Low Quality". This will not affect the textures at all (most of the time) but will greatly reduce the storage space of the final model, ultimately allowing it to run smoother in game.
-![Picture Guide](https://github.com/user-attachments/assets/c2f076a3-3e85-4844-8364-ed188c241f45)
+![Picture Guide](https://github.com/user-attachments/assets/08eeaea2-0eee-4e66-9d51-f192c458144d)
 
 Import your FBX into an organized section of the Assets folder (in my case, Assets/Imported Assets/Azalea Head), then drag the FBX to the hierarchy on the top left side
 ![Picture Guide](https://github.com/user-attachments/assets/da530bf1-c4db-4935-b094-84e789670dce)
