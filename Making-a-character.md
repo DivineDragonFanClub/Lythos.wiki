@@ -36,7 +36,7 @@ The emblem section is explained in the [Making an emblem guide.](https://github.
 
 Now to explain the fields.
 
-###### Top Right Stats
+### Top Right Stats
 
 **Offsets** are basically join stats modifiers. N stands for Normal, H stands for Hard, & L stands for Lunatic, which is named Maddening ingame.
 
@@ -44,7 +44,7 @@ Now to explain the fields.
 
 The above & the personal/class [growths](https://fengage-calc.vercel.app/) & [class bases](https://serenesforest.net/engage/classes/base-stats/) determine the official join stats of your character. You can download this [spreadsheet](https://docs.google.com/spreadsheets/d/1v7WQyuRc3u4EoYopM2Xx8K0-C_uhWwdNcYMeU9Z5-gI/edit?usp=sharing) to calculate the bases of your unit.
 
-###### Core
+### Core
 
 > [!IMPORTANT]
 > All text requires labels for the text to show ingame.
@@ -112,7 +112,7 @@ If unit also has **Dark Warp** checked, **Dark Warp** map animation will play in
 
 Used attached zip from the top of [this page](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-item) to make the videos in this section.
 
-###### Stats
+### Stats
 
 **Level** & **SP** set here is what the unit will join with. **Level** + **Internal Level** = Total Level. The higher the Total Level the lower the exp gain.
 Primary Weapons & Secondary Weapons determine the unit's proficiencies, which is used for reclassing.
@@ -133,7 +133,7 @@ This is an edit, actual values within gray squares are integers.
 
 **Attrs** - If foe has SID which **Skills - [Efficacy - Efficacy](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums)** matches **Attrs**, foe's weapon might is multiplied by **Skills - [Efficacy](https://github.com/DivineDragonFanClub/Lythos/wiki/Engage-Enums-and-XML-Flags#common-flagsenums) - Value**, which is usually 3. Specific [skill commands,](https://github.com/DivineDragonFanClub/Lythos/wiki/Skill-Editing#skill-commands) UnitAttributeCommand down to MorphAttributeCommand check for it.
 
-###### Skills
+### Skills
 
 **Common** are skills unit will have in all difficulties. <br>**Normal** are skills unit will have in Normal difficulty.<br>**Hard** are skills unit will have in Hard difficulty.<br>**Lunatic** are skills unit will have in Maddening difficulty.
 
@@ -143,13 +143,13 @@ If unit has multiple SIDs, personal skill that has visible [IconLabel](https://g
 
 To make a [personal item](https://fireemblemwiki.org/wiki/Personal_weapons#Engage) for your character, assign them a dummy skill, then have that [item's EquipCondition be that dummy skill.](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-an-item#weapon-data)
 
-###### Items
+### Items
 
 **Drop Item** likely drops items but how is unknown. Does it even work ingame?<br>**Drop Ratio** is the chance to drop the item out of 100.
 
 The items within **Inventory** is what the unit will have when they appear in a chapter or join. If a unit has items in a chapter but it doesn't show in the **Characters - Inventory** section, it's because they have items set in their **Chapter - Dispos** & vice versa.
 
-###### Misc.
+### Misc.
 
 **Die** is set for the Fell Xenologue versions of Nel, Zelestia, Gregory & Madeline.
 
@@ -342,7 +342,7 @@ If you've ever stuck, you can always look at these examples.
 
 [Astral Paralogues](https://gamebanana.com/mods/654022)
 
-###### Credits
+### Credits
 <details>
 
 Ashai, DogeThis, Seikatsu, Sierra, triabolical, [Serenes Forest,](https://serenesforest.net/engage/) [Fire Emblem Wiki](https://fireemblemwiki.org/wiki/Fire_Emblem_Engage) - Info
