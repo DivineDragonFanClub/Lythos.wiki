@@ -3,6 +3,29 @@
 
 ---
 
+**Using and making mods (WIP)**
+  * **Cobalt, the mod loader**
+    * [What is Cobalt?](https://github.com/Raytwo/Cobalt)
+    * Installation
+    * How to use it
+
+  * **Modding features**
+    * Data merging & Hot Reloading
+    * Loading Lua when visiting Somniel
+    * Creating new supports
+    * Loading new sprites
+    * New Lua features
+    * Editing the game's code
+    * Patches
+    * Create or replace audio files
+
+  * **Downloading mods**
+    * [Cobalt Manager](https://github.com/DivineDragonFanClub/cobalt-manager) (preferred)
+    * [Gamebanana](https://gamebanana.com/games/17832)
+    * [NexusMods](https://www.nexusmods.com/games/fireemblemengage/mods)
+
+---
+
 **Modding guides**
 
 * **Game data**
