@@ -11,7 +11,7 @@ Both formats go in the `patches` directory at the root of your mod within a `xml
 ## GameData (XML)
 
 > [!WARNING]
-> Files must be located in `/patches/xml/`
+> Files must be located in `/patches/xml/`. 
 > Files must be in XML format.  
 > They must respect casing (eg. `AssetTable.xml`).
 
@@ -27,10 +27,10 @@ Instead, set the mod as a dependency of yours and edit the data under the assump
 ## MessageByte (TXT)
 
 > [!WARNING]
-> Files must be located in `/patches/msbt/message/`
+> Files must be located in `/patches/msbt/message/`.  
 > Files must be in TXT format.  
-> Filenames are lowercase.
-> Labels must not contain non alphanumeric characters besides underscores
+> Filenames are lowercase.  
+> Labels must not contain non alphanumeric characters besides underscores.
 
 MessageByte (also known as **MSBT** and referred as such going forward) are a proprietary message archive format using in most first-party Nintendo games. They pair labels with a message and contain some fancy features such as using commands within the text to drive the game.
 
