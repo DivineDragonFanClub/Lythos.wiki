@@ -6,7 +6,7 @@
 **Using and making mods (WIP)**
   * **Cobalt, the mod loader**
     * [Introduction](https://github.com/DivineDragonFanClub/Lythos/wiki/Introduction-(Cobalt))
-    * Installation
+    * [Installation](https://github.com/DivineDragonFanClub/Lythos/wiki/Installation)
     * [How to use it](https://github.com/DivineDragonFanClub/Lythos/wiki/How-to-use-it-(Cobalt))
 
   * **Modding features**
