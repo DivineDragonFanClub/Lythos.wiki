@@ -14,7 +14,7 @@
     * Loading Lua when visiting Somniel
     * Creating new supports
     * Loading new sprites
-    * Lua scripting
+    * [Lua scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Lua-scripting)
     * Modifying the game's code
     * Create or replace audio files
 
