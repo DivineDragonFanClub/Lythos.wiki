@@ -129,7 +129,7 @@ AddBondRing("RNID_Name_S", 69)
 
 > [!CAUTION]
 > This feature might be deprecated or made to be less powerful in the semi-near future.  
-> If you make use of it to recruit units, please be aware it might stop working one day.
+> If you make use of it to recruit units, please be aware it might stop working one day.  
 > For alternatives, give your units through the story or a custom chapter. Or wait for the Outrealm feature!
 
 > [!WARNING]
