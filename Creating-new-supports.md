@@ -1,0 +1,1 @@
+But you have no friends so don't wait too long
