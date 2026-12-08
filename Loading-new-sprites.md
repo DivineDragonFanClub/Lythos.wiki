@@ -31,7 +31,10 @@ If you want to acquire the existing sprites, you'll need to extract them with th
 Job sprites are named based on the unit, job and weapon they're holding, such as `UnitIconID_ClassIconID_WeaponIconID.png`. For example, `001Lueur_602DragonKing_Sword.png` is Alear as a Divine Dragon holding a sword.
 
 If a sprite is not found for a specific combo, Cobalt will first look for `UnitIconID_UnitIconID.png` (unequipped) before falling back to the default black silhouette.  
-This lets you make a single sprite for a custom unit so that you don't have to make variants for every class and weapon. Example: `068Lueur_068Lueur.png`.
+
+> [!TIP]
+> This lets you make a single sprite for a custom unit so that you don't have to make variants for every class and weapon.  
+> Example: `068Lueur_068Lueur.png`.
 
 > [!CAUTION]
 > Do **not** use transparency on the character's sprite. Transparent pixels will display as solid white.  
