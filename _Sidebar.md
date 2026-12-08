@@ -10,7 +10,7 @@
     * [How to use it](https://github.com/DivineDragonFanClub/Lythos/wiki/How-to-use-it-(Cobalt))
 
   * **Modding features**
-    * Data merging & Hot Reloading
+    * [Data merging](https://github.com/DivineDragonFanClub/Lythos/wiki/Data-merging)
     * Loading Lua when visiting Somniel
     * Creating new supports
     * Loading new sprites
