@@ -7,7 +7,7 @@
   * **Cobalt, the mod loader**
     * [Introduction](https://github.com/DivineDragonFanClub/Lythos/wiki/Introduction-(Cobalt))
     * Installation
-    * How to use it
+    * [How to use it](https://github.com/DivineDragonFanClub/Lythos/wiki/How-to-use-it-(Cobalt))
 
   * **Modding features**
     * Data merging & Hot Reloading
