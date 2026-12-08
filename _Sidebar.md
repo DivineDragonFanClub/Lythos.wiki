@@ -12,7 +12,7 @@
   * **Modding features**
     * [Data merging](https://github.com/DivineDragonFanClub/Lythos/wiki/Data-merging)
     * Creating new supports
-    * Loading new sprites
+    * [Loading new sprites](https://github.com/DivineDragonFanClub/Lythos/wiki/Loading-new-sprites)
     * [Lua scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Lua-scripting)
     * Modifying the game's code
     * Create or replace audio files
