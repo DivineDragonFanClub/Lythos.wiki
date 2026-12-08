@@ -25,10 +25,6 @@
 
 ---
 
-# Test
-## Test
-### Test
-
 **Modding guides**
 
 * **Game data**
