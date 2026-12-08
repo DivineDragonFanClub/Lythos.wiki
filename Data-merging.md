@@ -4,6 +4,10 @@ So far, it can merge most GameData XMLs (besides Dispos and other single use fil
 
 Both formats go in the `patches` directory at the root of your mod within a `xml` or `msbt` sub-directory that mirrors the layout of the game's filesystem.
 
+> [!TIP]
+> For convenience, Cobalt offers utilities to reload these files without shutting down the game.  
+> Visit the `Options > Cobalt` menu on the Title Screen and pick an entry to Reload the relevant patches.
+
 ## GameData (XML)
 
 > [!WARNING]
