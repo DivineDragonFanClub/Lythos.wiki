@@ -6,7 +6,7 @@
 ## Managing mods
 
 > [!NOTE]
-> If you are using a emulator, use the emulator's own `sdcard`/`sdmc` directory for this purpose.
+> If you are using a emulator, use the emulator's own `sdcard`/`sdmc` directory for this purpose.  
 > You can usually find it by clicking on `File > Open Ryujinx folder` or similar phrasing.
 
 Cobalt mods are stored on the SD card in the `/engage/mods/` directory. If the directories somehow do not exist after installing Cobalt, feel free the create them yourself.
