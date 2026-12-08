@@ -12,9 +12,9 @@ If you want to acquire the existing sprites, you'll need to extract them with th
 
 | Type | Size (px) | Location | Description |
 |---|---|---|---|
-| Job | 48x48 | `patches/icon/job/` | Pixel sprites of units displayed in various places of the UI, picked based on the unit, class and weapon. See [Job sprites](#job-sprites) below |
+| Job | 48x48 | `patches/icon/job/` | Pixel sprites of units displayed in various places of the UI, picked based on the unit, class and weapon|
 | Item | 64x64 | `patches/icon/item/` | Item icons |
-| Skill | 56x56 | `patches/icon/skill/` | Skill icons. See [Skill sprites](#skill-sprites) below |
+| Skill | 56x56 | `patches/icon/skill/` | Skill icons |
 | Facethumb (Unit) | 188x74 | `patches/icon/facethumb/unit/` | Unit thumbnail shown in sorties |
 | Facethumb (Emblem) | 188x74 | `patches/icon/facethumb/emblem/` | Emblem thumbnail shown in sorties |
 | Facethumb (Bond) | 188x74 | `patches/icon/facethumb/bond/` | Bond Ring character thumbnail shown in sorties |
@@ -22,7 +22,7 @@ If you want to acquire the existing sprites, you'll need to extract them with th
 | Godface | 388x388 | `patches/icon/emblem/godface/` | Emblem faces for the Ring Reference menu |
 | Godring | 74x74 | `patches/icon/emblem/godring/` | Emblem Ring icons shown in menus |
 | Godsymbol | 72x72 | `patches/icon/emblem/godsymbol/` | Emblem symbols shown in places like the Smithy. Supports hex colors from a `.txt` file with the same name |
-| Mapstatus | 48x48 | `patches/icon/mapstatus/` | Various icons displayed on the battle map. See [Map status sprites](#map-status-sprites) below |
+| Mapstatus | 48x48 | `patches/icon/mapstatus/` | Various icons displayed on the battle map |
 | Mapstatus (Godface) | 64x64 | `patches/icon/mapstatus/` | Emblem faces for the Engage gauge on the map |
 | InfoThumb (Gmap) | 468x256 | `patches/ui/gmap/infothumb/` | Chapter thumbnail on the world map |
 
