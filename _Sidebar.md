@@ -108,4 +108,4 @@
   * [Chapter Scripting](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
   * [Puppet Files (Cutscenes)](https://github.com/DivineDragonFanClub/Lythos/wiki/Puppet-Files-(Cutscenes))
 * **MSBT**
-  * [Unity TextMeshPro & Container sizes](https://github.com/DivineDragonFanClub/Lythos/wiki/Chapter-Scripting)
+  * [Unity TextMeshPro & Container sizes](https://github.com/DivineDragonFanClub/Lythos/wiki/Unity-TextMeshPro-&-Container-sizes)
