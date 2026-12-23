@@ -61,7 +61,6 @@
   * [UAC_Template Clips](https://github.com/DivineDragonFanClub/Lythos/wiki/UAC_Template-Clips)
   * [Remixing Animations (Old)](https://github.com/DivineDragonFanClub/Lythos/wiki/Repurposing-Replacing-an-animation)
   * [Fixing Lip Sync for uHeads](https://github.com/DivineDragonFanClub/Lythos/wiki/Fixing-Lip-Sync-Animations-for-uHeads)
-  * [Custom Non‐Human Model and Animations](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Non%E2%80%90Human-Model-and-Animations)
 * **Audio**
   * [Creating a BGM SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-BGM-SoundBank)
   * [Creating a Voice SoundBank](https://github.com/DivineDragonFanClub/Lythos/wiki/Creating-a-Voice-SoundBank)
@@ -87,6 +86,13 @@
   * Post-Battle Exploration
     * HubRoot
     * HubCollision
+
+* **Chapter Gameplay**
+    * Custom Boss Guide
+        * Part 1: [Model and Animations](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-Boss-Guide:-Model-and-Animations)
+        * Part 2: Planning
+        * Part 3: XML, txt, and dispos
+        * Part 4: Map Scripting
 
 ---
 
